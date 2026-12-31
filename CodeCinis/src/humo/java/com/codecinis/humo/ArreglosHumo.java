@@ -351,4 +351,18 @@ public final class ArreglosHumo {
         h.assertTrue(!j.trabaja() && j.vivo.recuerda(Hecho.HACE) == 1, "la vaca le cortó el oficio: paso " + j.paso());
         fin(h, p);
     }
+
+    /** El atril del mundo de prueba, sin ninguna clase nombrada, ofrece solo las que están en juego. «Ninguna» se guarda como cero, que también es el número de una clase. */
+    @GameTest(template = SALA, batch = "arreglos", timeoutTicks = 100)
+    public static void elAtrilOfreceSoloLasQueEstanEnJuego(GameTestHelper h) {
+        java.util.List<?> son;
+        try {
+            var hace = com.codecinis.mas.DesdeCero.class.getDeclaredConstructor(); hace.setAccessible(true);
+            var lista = com.codecinis.mas.DesdeCero.class.getDeclaredMethod("son"); lista.setAccessible(true);
+            son = (java.util.List<?>) lista.invoke(hace.newInstance());
+        } catch (ReflectiveOperationException e) { throw new IllegalStateException(e); }
+        h.assertTrue(!son.isEmpty(), "el atril quedó sin clases");
+        for (Object n : son) h.assertTrue(com.codecinis.core.Activas.es((Integer) n), "el atril ofrece la clase " + n + ", que no está en juego");
+        h.succeed();
+    }
 }

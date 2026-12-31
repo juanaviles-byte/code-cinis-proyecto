@@ -61,3 +61,84 @@ Los tres quedaron corregidos en los scripts el 31-12-2026. Se comprobó compilan
 - La clase 3: el edicto, el sello y El Hilo.
 - El segundo jugador: tiene que instalar una vez a mano `instalar-codecinis.zip`.
 - La tablet: no se tocó.
+
+# La 16.9, de prueba, 31-12-2026
+
+**Es una prueba: no se publicó ni se firmó.** Se jugó solo en la copia `C:\dev\prueba-16`, en un mundo nuevo, «Prueba 16.9». El juego del autor, sus mundos y su configuración no se tocaron.
+
+## Lo que quedó
+| Qué | Cómo |
+| --- | --- |
+| Rama | `la-17`. Se jugó el JAR armado en `18623f8`, antes de que llegaran la clase 45 y lo demás de la dirección |
+| Compilar | `armar.sh` termina en LISTO |
+| Pruebas sin juego | Con lo último de la rama pasan 270 de 285 (en `18623f8`, 265 de 280). Las 15 que fallan son las de los seis grupos de `conocidas.txt` |
+| Pruebas del servidor | En `18623f8`, 532 de 533; la que fallaba estaba vieja y se puso al día. Con lo último de la rama, 535 de 538: dos fallan por la clase 45 y una falló por azar (repetida sola, pasa). Ver abajo |
+| Instalada | Solo en la copia: la 16.0 de la copia se apartó en `apartado/mods-16.0` y se puso `codecinis-16.9.jar`. Al terminar se repuso la 16.0 y la 16.9 quedó apartada, sin borrar |
+| Juego del autor | Sin cambios: sigue con el cargador y la 16.0 activa, la misma del segundo jugador; la 15.0 quedó guardada. La 16.9 nunca se puso ahí |
+| Registro | Sin errores de `codecinis` ni de la luz en NVIDIA. Lo único de `codecinis` es el aviso esperado de que sobra un JAR en `mods` |
+
+## Lo revisado
+Todo con teclado y ratón, manejando la ventana desde Code. **El mando físico no se pudo apretar.**
+
+| Qué | Resultado |
+| --- | --- |
+| Chispa | Bien de frente, en tercera persona y vista de frente. Vuela, prende al caer, echa raíces cortas de luz y deja una marca oscura en el suelo |
+| Atrapar con carta | Bien sin clase y con la 42, la 3 y la 19: un animal y un enemigo débil con cada una. El animal se queda; el enemigo débil se va con el aspecto de la clase. Un aldeano no cabe en una carta, y lo dice |
+| Puntero | Con clase: su signo quieto, rojo sobre un enemigo, verde sobre un cofre y esquinas de carta sobre lo que se puede atrapar. Sin clase se ve la cruz de Minecraft |
+| Cambio de clase | En el atril del mundo de prueba. La barra cambia al tiro; los corazones, de a poco: las dos últimas piezas se ven gastadas y lo que se pierde vuelve con la forma nueva. No se esperó el día entero |
+| Globo del aldeano | Agachado y con la mano libre: el globo sale chico, sobre la cabeza, y la cara queda a la vista |
+| Mesa de viaje | Abre, fabricó tablones de un tronco y devolvió al inventario el tronco que quedó adentro al cerrar |
+| Las seis vetas | Están las seis en terreno nuevo y se picaron una de cada una; todas sueltan lo suyo. Se buscaron leyendo el mundo guardado (3233 trozos) y se llegó con comandos, no a pie |
+| Noche con el libro afuera | En el hongal: el libro no aclara la noche |
+| El mar | Desde arriba se ve hasta el fondo; buceando, bien |
+| Lluvia entera | Llega de a poco, en medio minuto, y se va de a poco, en un minuto |
+
+Vetas contadas en esos 3233 trozos: glosita 31.058, cinisita 26.659, umbrío 16.794, ámbar de raíz 11.968, lunaria 4.537 y vigilita 1.267. La vigilita sale solo en montaña alta (entre 83 y 179): en la sabana donde se empieza no hay ninguna.
+
+## Medidas
+Las mismas condiciones de la 15: NVIDIA, ventana maximizada (1920x1009), vista 20, simulación 8, sin tope ni sincronía, 4 GB, `/codecinis_luz mide`, 5 segundos cada una. **Otro mundo y otros lugares que en la 15,** y con la app de Claude abierta. La copia carga 44 mods.
+
+Con la calidad en **Máxima**:
+
+| Lugar | Quieto | Lo más lento | Caminando | Lo más lento | La 15, quieto |
+| --- | --- | --- | --- | --- | --- |
+| Aldea de llanura, día | 188 | 10,28 ms (97) | 160 | 15,71 ms (64) | 246, 9,24 ms (108) |
+| Hongal, noche | 221 | 9,92 ms (101) | 237 | 8,68 ms (115) | 228, 9,79 ms (102) |
+| Costa honda, día | 344 | 6,33 ms (158) | 347 | 7,25 ms (138) | sin medir |
+| Captura de cerca, en la costa | 300 | 7,09 ms (141) | | | sin medir |
+
+- **El hongal quedó igual que en la 15.** La costa y la captura van sobradas.
+- **La aldea bajó,** y lo más lento quedó bajo 100. No es la luz: en la misma vista, Normal dio 205 y Alta 190, y la luz en Máxima cuesta lo mismo que antes, 0,62 ms. La aldea de este mundo es otra y la 16.9 le suma 6 edificios. Para comparar de verdad hay que medir la 16.0 en esta misma aldea; no se hizo.
+- Caminando en la aldea se cruzó una calle y se terminó frente a una puerta; en el hongal se caminó de lado sobre un hongo; en la costa se entró al agua.
+- La luz en Máxima costó entre 0,46 y 0,81 ms por cuadro.
+
+## Lo que falló y cómo se resolvió
+1. **Una prueba del servidor estaba vieja:** `chispaVuelaDoceBloques` esperaba la Chispa de antes. En la 17 vuela más rápido y cruza su alcance en 8 ticks. Se puso al día la prueba; el juego no cambió.
+2. **El atril del mundo de prueba ofrecía la clase 0, que está en suspensión.** En `mas/DesdeCero`, «ninguna clase nombrada» se guarda como 0, que también es el número de una clase, y por eso se saltaba el filtro de `activas.txt`. Corregido, con su prueba del servidor, `elAtrilOfreceSoloLasQueEstanEnJuego`: falla sin el arreglo («el atril ofrece la clase 0») y pasa con él. **No se alcanzó a mirar en el juego después de corregir:** la pantalla del computador se bloqueó.
+3. **Dos pruebas del servidor fallan con la clase 45.** Es de lo que sube la dirección: se anota y no se tocó.
+   - `sonidosdecadaclase`: «tarotista: L2 a un enemigo contestó 0 y negó 0».
+   - `rev_todas_con_todas`: «de 0 a 45 la base se confundió», y lo mismo desde cada una de las demás clases.
+4. **`botanicorenuevoysitios` falló una vez** («renuevo dejó 4», pide 5). Repetida sola pasó: es azar de la prueba.
+
+## Para mirar: es de diseño y no se cambió
+- **La pista sale dos veces,** abajo a la izquierda y a la derecha: «Habla con el animal», «Elige el metal que vas a cargar».
+- **Con una carta en la mano,** frente a un aldeano la pista dice «Saludar», pero actúa la carta; frente a un animal dice «Habla con el animal».
+- **El mismo animal se puede atrapar varias veces seguidas.**
+- **En el atril,** la clase que ya se lleva sigue saliendo como «Página cerrada».
+- **El ámbar de raíz** pide pala; con pico se rompe igual, más lento.
+- **Bajo tierra con visión nocturna** aparecen manchas grandes amarillo verdosas en la pantalla. Pueden ser partículas vistas de muy cerca; no se buscó la causa.
+- **Desde muy alto sobre el mar** el horizonte se ve curvo.
+- **Al abrir el juego** sale la página «Sobra un archivo», por el JAR suelto de la prueba. Es lo esperado.
+- **Registro:** un aviso de `rendertype_entity_translucent_emissive` («Sampler2») sin origen claro, y un cuadro colgado en mala posición al generar terreno, como en la 15.
+
+## Sin probar
+- **El mando físico.** Nada de la lista se revisó con el mando.
+- Encontrar las vetas explorando a pie.
+- El cambio de corazones durante el día de juego completo.
+- Que el libro no ofrezca las clases en suspensión, que no aparezcan sus portadores y que sus instrumentos no salgan en JEI.
+- Lo que la dirección subió después a la rama: se compiló y se corrieron las pruebas, pero no se jugó.
+- El atril, en el juego, después del arreglo.
+- Medir la 16.0 en los mismos lugares de este mundo.
+
+## Lo que quedó en el Lenovo, sin borrar
+- `C:\dev\prueba-16`: la copia de prueba, con el mundo «Prueba 16.9». En esa copia «Agacharse» quedó en Alternar y el salto automático encendido. En `apartado` están la 16.9 que se jugó y la 16.9 con el arreglo.
