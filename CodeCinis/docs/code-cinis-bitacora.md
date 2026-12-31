@@ -1,6 +1,6 @@
 # Code Cinis: bitácora
 
-**Número 147, 31-12-2026. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
+**Número 148, 31-12-2026. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
 
 - **Las reglas del juego y de trabajo** están en el manifiesto. Aquí no se repiten.
 - **El detalle de cada cosa** está en su documento, que se nombra entre paréntesis.
@@ -359,6 +359,7 @@ Aprobada el 29-12-2026.
 
 - **El grimorio afuera solo entibia lo que está al lado.** Antes su luz llegaba a 8 bloques y de noche parecía encender todo.
 - **El agua refleja el cielo,** las orillas y el sol o la luna, con olas y brillo en cuadritos. Se ve el fondo de cerca. Su color ya no es azul eléctrico y el dibujo perdió la trama. Adentro se distingue el fondo, con luz que baila de día, y oscurece con la hondura y de noche.
+- **El agua se apaga hacia lo hondo:** arriba clara, abajo más oscura, nunca negra. Antes el fondo del mar se aclaraba porque la luz lo tomaba por una cueva.
 - **Cielo y nubes responden a la hora y a la lluvia:** resplandor alrededor del sol y la luna, nubes entibiadas por donde les da el sol, y atardecer y amanecer con su color.
 - **La lluvia llega en cerca de un minuto y se va en algo más,** con su cielo, su luz y su sonido. Las gotas son gris frío, no azules.
 

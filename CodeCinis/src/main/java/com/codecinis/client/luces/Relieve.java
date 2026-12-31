@@ -43,7 +43,7 @@ final class Relieve {
         for (int i = -64; i < 64; i++) {
             int x = conZ ? px + i : fijo, z = conZ ? fijo : pz + i, k = ((z & M) * LADO + (x & M)) * 4, q = (conZ ? x : z) >> 4; if (c == null || q != cx) { cx = q; c = l.getChunkSource().getChunk(x >> 4, z >> 4, ChunkStatus.FULL, false); }
             if (c == null || c.isEmpty()) { A[k] = A[k + 1] = NADA; A[k + 3] = MACIZA; continue; } int y = c.getHeight(Heightmap.Types.MOTION_BLOCKING, x & 15, z & 15); BlockState s = c.getBlockState(m.set(x, y, z)); float copa = MACIZA, alto = y + alto(s);
-            if (!s.getFluidState().isEmpty()) { A[k] = A[k + 1] = y + s.getFluidState().getOwnHeight(); A[k + 3] = AGUA; continue; }
+            if (!s.getFluidState().isEmpty()) { A[k] = A[k + 1] = y + s.getFluidState().getOwnHeight(); A[k + 3] = AGUA - fondo(c, m, x, y, z); continue; }
             float piso = alto; if (s.is(BlockTags.LEAVES)) { copa = y; for (int j = 1; j < 40; j++) { s = c.getBlockState(m.set(x, y - j, z)); if (s.is(BlockTags.LEAVES)) copa = y - j; else if (!s.isAir() && !s.is(BlockTags.LOGS) && (s.blocksMotion() || !s.getFluidState().isEmpty())) { piso = y - j + alto(s); break; } } }
             A[k] = alto; A[k + 1] = piso; A[k + 3] = copa;
         }
@@ -51,6 +51,9 @@ final class Relieve {
         for (int i = 0; i < LADO; i++) { int x = conZ ? i : fijo & M, z = conZ ? fijo & M : i, k = (z * LADO + x) * 4, n = 0; float t = 0; for (int u = -2; u <= 2; u++) for (int v = -2; v <= 2; v++) { float h = A[((z + u * 5 & M) * LADO + (x + v * 5 & M)) * 4 + 1]; if (h > NADA) { t += h; n++; } } A[k + 2] = n == 0 ? NADA : t / n; TIRA.put(A, k, 4); }
         TIRA.flip(); RenderSystem.activeTexture(GL13C.GL_TEXTURE0); RenderSystem.bindTexture(tela); GL15C.glBindBuffer(GL21C.GL_PIXEL_UNPACK_BUFFER, 0); GlStateManager._pixelStore(3314, 0); GlStateManager._pixelStore(3315, 0); GlStateManager._pixelStore(3316, 0); GlStateManager._pixelStore(3317, 4); GL11C.glTexSubImage2D(3553, 0, conZ ? 0 : fijo & M, conZ ? fijo & M : 0, conZ ? LADO : 1, conZ ? 1 : LADO, 6408, 5126, TIRA);
     }
+    /** Cuanta agua hay desde ahi hacia abajo, hasta 40. Se mira de a dos bloques. */
+    private static int fondo(LevelChunk c, BlockPos.MutableBlockPos m, int x, int y, int z) { int n = 0; while (n < 40 && y - n > c.getMinBuildHeight() && !c.getFluidState(m.set(x, y - n, z)).isEmpty()) n += 2; return n; }
+    /** Esa columna es agua. */ static boolean agua(int x, int z) { return A[((z & M) * LADO + (x & M)) * 4 + 3] < -1500; }
     private static float alto(BlockState s) { return ALTO.computeIfAbsent(s, q -> { try { double y = q.getShape(EmptyBlockGetter.INSTANCE, BlockPos.ZERO).max(net.minecraft.core.Direction.Axis.Y); return y > 0 && y < 1 ? (float) y : 1F; } catch (RuntimeException e) { return 1F; } }); }
     /** El suelo medio cerca del ojo, para saber donde se apoya la niebla. */
     static float suelo(int x, int z) { return A[((z & M) * LADO + (x & M)) * 4 + 2]; }

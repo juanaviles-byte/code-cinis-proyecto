@@ -54,7 +54,7 @@ public final class Luces {
         if (m.isPaused()) return; long t0 = System.nanoTime(); viva = true; boolean max = nivel() == Calidad.MAXIMO; Vec3 p = m.gameRenderer.getMainCamera().getPosition(); BlockPos b = BlockPos.containing(p); float alto = Mth.cos(l.getSunAngle(1));
         if (l.getGameTime() % 20 == 0) aguaCae = l.getBiome(b).value().getPrecipitationAt(b) == Biome.Precipitation.RAIN;
         Tonos.pasa(l, p, alto, aguaCae); Relieve.pasa(l, b, Tonos.relieve()); Focos.pasa(l, b, max ? 12 : 6); DESTELLOS.removeIf(d -> ++d.t > 16);
-        antesHondo = hondo; float q = 0; if (Tonos.relieve() && Relieve.listo() > 0) q = Mth.clamp((Math.min(Relieve.suelo(b.getX(), b.getZ()), Relieve.piso(b.getX(), b.getZ())) - (float) p.y - 2) / 7, 0, 1); hondo += (q - hondo) * .12F; if (Relieve.listo() < 1) { hondo = q; antesHondo = q; }
+        antesHondo = hondo; float q = 0; if (Tonos.relieve() && Relieve.listo() > 0 && !Relieve.agua(b.getX(), b.getZ())) q = Mth.clamp((Math.min(Relieve.suelo(b.getX(), b.getZ()), Relieve.piso(b.getX(), b.getZ())) - (float) p.y - 2) / 7, 0, 1); hondo += (q - hondo) * .12F; if (Relieve.listo() < 1) { hondo = q; antesHondo = q; }
         porTick += System.nanoTime() - t0; ticks++;
     }
     private static boolean aguaCae, hayVista;

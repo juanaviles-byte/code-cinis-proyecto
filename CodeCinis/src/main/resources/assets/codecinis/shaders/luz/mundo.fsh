@@ -68,6 +68,8 @@ void main() {
             arriba = refleja(S + vec3(0, .03, 0), R, arriba);
 #endif
             c *= .86 + .28 * mancha(z * .11 + TIEMPO * .015); c = mix(c, vec3(dot(c, LUMA)) * vec3(.75, .95, 1.15), .55 * DE_NOCHE) * (1.0 - .30 * DE_NOCHE); // de noche el agua es oscura, no azul
+            // Mientras mas agua hay debajo, menos luz vuelve: primero se va lo rojo, despues lo verde. Nunca a negro.
+            float hay = honda(z) / max(-V.y, .45), va = 1.0 - exp(-hay * .055); c = mix(c, mix(c * vec3(.35, .48, .58), CIELO * vec3(.09, .19, .25) + vec3(.001, .003, .006), .55), va * e);
             c = mix(c, arriba, (.07 + .68 * f) * e);
             // El brillo del sol o de la luna, en cuadritos sueltos que titilan.
             vec3 Q = reflect(V, ola(z, .55)); float b = pow(max(dot(Q, DISCO), 0.0), 40.0), t = floor(TIEMPO * mix(5.0, 1.0, ESTADO.w)); b = step(.62, b * (.12 + 1.0 * azar(vec3(floor(z * 8.0), t)))); c += COLOR_ASTRO * b * mix(.75, .22, DE_NOCHE) * (1.0 - LLUEVE) * step(.01, SOMBRA) * e;
@@ -75,6 +77,8 @@ void main() {
             c += (CIELO + .02) * step(.985, azar(vec3(floor(W.xz * 8.0), floor(TIEMPO * 7.0) + 3.0))) * LLUEVE * .5 * cerca * e;
         }
     }
+    // Bajo el agua la luz viene de arriba: lo que esta mas abajo recibe menos, y mirar hacia lo hondo es mirar a lo oscuro.
+    if (EN_AGUA > .5 && HAY_MAPA > 0.0) { vec4 m = columna(CAMARA); if (m.a < -1500.0) { float y = CAMARA.y + (cielo ? V.y * 48.0 : V.y * min(lejos, 48.0)), b = max(m.r - y, 0.0); c *= mix(vec3(1), 1.9 * mix(vec3(.42, .60, .70), vec3(1), exp(-b * .045)), HAY_MAPA); /* el agua misma se ve: mas clara cerca de la luz */ c += (CIELO * vec3(.05, .15, .19) + vec3(.0004, .0014, .002)) * (1.0 - exp(-min(lejos, 48.0) * .045)) * exp(-b * .038) * (cielo ? .4 : 1.0) * HAY_MAPA; } }
     // Con la cabeza adentro: la luz de arriba baila en el fondo, y se pierde con la hondura.
     if (!cielo && EN_AGUA > .5 && HAY_MAPA > 0.0) {
         vec3 W = S + CAMARA; vec4 m = columna(W); if (m.a < -1500.0 && W.y < m.r + .1) { vec2 z = floor((W.xz + W.y * .35) * 16.0) / 16.0; float t = TIEMPO * .35 * (1.0 - ESTADO.w * .8), k = abs(mancha(z * .9 + t) - mancha(z * .9 - t + 9.0)), r = 1.0 - smoothstep(.0, .13, k); r = floor(r * 3.0 + .5) / 3.0; c *= 1.0 + r * (.35 + .65 * step(.5, N.y)) * .85 * SOMBRA * mix(1.0, .5, DE_NOCHE) * exp(-(m.r - W.y) * .10) * enMapa(S) * (1.0 - smoothstep(10.0, 28.0, lejos)); }
