@@ -1,6 +1,6 @@
 # El mundo por causas
 
-**Propuesta, 31-12-2026.** Cómo se mueve el mundo entre las clases en juego. No está construido.
+**Aprobado, 31-12-2026.** Cómo se mueve el mundo entre las clases en juego. Por construir.
 
 ## La idea
 
@@ -74,6 +74,5 @@ Simulado: 200 mundos de 90 días por cada manera de jugar.
 
 ## Qué falta decidir
 
-- El sí del autor.
 - Los textos de cada suceso, que van por el chat de historias.
 - Medir cuánto pesa. Se calcula una vez al día, así que debería ser casi nada.

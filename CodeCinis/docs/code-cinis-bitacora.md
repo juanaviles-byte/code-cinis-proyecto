@@ -1,6 +1,6 @@
 # Code Cinis: bitácora
 
-**Número 149, 31-12-2026. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
+**Número 150, 31-12-2026. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
 
 - **Las reglas del juego y de trabajo** están en el manifiesto. Aquí no se repiten.
 - **El detalle de cada cosa** está en su documento, que se nombra entre paréntesis.
@@ -196,6 +196,8 @@ Contiene a la 12.3 y a la 12.4. Informe en `entrega-12.5\code\HECHO.md`.
 - **Las cartas y los arcanos también son para el segundo jugador** (31-12-2026).
 - **Unas pocas clases en juego, las demás en suspensión** (31-12-2026). Es a mediano plazo. El autor decide cuáles entran después; la dirección no las reparte en fases.
 - **El Tarotista también es una clase** (31-12-2026). Cambia lo anterior, donde era solo un complemento. Los arcanos siguen siendo de todos.
+- **El mundo por causas, el Tarotista y las jugadas del Canciller** (31-12-2026).
+- **La primera partida del autor es con la 42** (31-12-2026). La 44 espera.
 - **La ambición se mide contra el Lenovo** (31-12-2026). Reemplaza la regla de los objetos mínimos.
 - **Un aspecto propio para cada jugador** (31-12-2026).
 - **La Deuda se paga con actos y con Brasa** (31-12-2026). Los actos, sin tope: ayudar a la gente, cuidar un lugar, cumplir un encargo o un trato, reparar una falta. La Brasa, junto al fuego y con tope de 20 al día. Dormir no la baja.
@@ -377,9 +379,9 @@ Aprobada el 29-12-2026.
 
 **Falta:**
 
-- **El Tarotista,** clase 45, ligado a los astros (`code-cinis-tarotista.md`). Propuesto.
-- **El mundo por causas** (`code-cinis-mundo-por-causas.md`). Propuesto.
-- **El ajedrez en los poderes del Canciller.** Propuesto, en el mismo documento del mundo.
+- **El Tarotista,** clase 45, ligado a los astros (`code-cinis-tarotista.md`). Aprobado, por construir.
+- **El mundo por causas** (`code-cinis-mundo-por-causas.md`). Aprobado, por construir.
+- **El ajedrez en los poderes del Canciller.** Aprobado, por construir. Está en el mismo documento del mundo.
 - **Al final, en las texturas:** los espejos y los vidrios se ven como una sola pieza, sin marcar cada bloque.
 
 ### Después de la 16

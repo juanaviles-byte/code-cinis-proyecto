@@ -1,6 +1,6 @@
 # El Tarotista, clase 45
 
-**Propuesta, 31-12-2026.** El nombre es provisorio. No está construido, salvo sus dibujos de corazón, comida, puntero, carta y captura.
+**Aprobado, 31-12-2026.** El nombre es provisorio. No está construido, salvo sus dibujos de corazón, comida, puntero, carta y captura.
 
 **Cambia lo anterior:** era solo un complemento para todas las clases. Ahora también es una clase. El arcano del día sigue siendo de todos.
 
@@ -36,4 +36,4 @@ La Lunaria y la tinta de luna, ya hechas. Con la tinta salen dieciséis cartas e
 
 ## Qué falta
 
-El sí del autor, su libro, su camino para llegar, su instrumento, los sonidos y los textos.
+Su libro, su camino para llegar, su instrumento, los sonidos y los textos.
