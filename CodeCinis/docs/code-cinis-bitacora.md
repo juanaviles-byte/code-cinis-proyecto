@@ -39,6 +39,12 @@
 - **Nadie queda a la deriva:** hay una luz y una flecha hacia lo que sigue, y si alguien se traba sale una pista. Nadie muere y nada se pierde. Todo se puede saltar y repetir, desde el libro, en «Lecciones».
 - **Lo que la lección presta** (armas, comida, cartas) vuelve al terminar.
 - **Un aspecto para cada jugador,** dibujado por el autor. Lo decide el equipo, igual que la clase, y los demás también lo ven. En el libro, en «Tu personaje», se puede volver al de la cuenta.
+- **El duelo de cartas, con reglas más claras,** entre dos personas y contra el libro:
+  - Al pelear, cada criatura le quita a la otra su golpe en vida. Cae la que llega a cero; lo que sobra del ataque lo recibe el rival. Antes caía entera la de menos golpe, tuviera la vida que tuviera.
+  - Se ponen todas las criaturas que alcancen con la Brasa y los lugares libres. Antes era una por turno.
+  - Unir dos es siempre una elección: se ve cómo quedaría y se confirma.
+  - Quien parte ya no lleva ventaja: 54 de cada 100 en 3.000 partidas simuladas.
+- **El duelo de grimorios entre dos personas** ya funciona. Estaba apagado.
 - **Tres arreglos:** el JAR que se compila en el Lenovo ya entrega las clases (antes solo lo hacía el que traía la pantalla de pruebas); a los honguitos de la 41 ya se les puede dar de comer, que antes no respondían al apuntarles; y el caldero también se revuelve con el instrumento de la clase en la mano.
 
 ### Lo que trae la 15
@@ -184,6 +190,7 @@ Contiene a la 12.3 y a la 12.4. Informe en `entrega-12.5\code\HECHO.md`.
 - **Para aprender, dos mundos por equipo** (31-12-2026): uno de la clase de cada uno, guiado, y otro con todas las mecánicas, con puertas. Todo explicado claro, con ejemplos.
 - **Las cartas y los arcanos también son para el segundo jugador** (31-12-2026).
 - **Un aspecto propio para cada jugador** (31-12-2026).
+- **En el duelo de cartas, la vida manda y unir es opcional** (31-12-2026). Cada jugador decide si une o si pone más cartas.
 - **Todo se puede completar solo con Minecraft, el mando y Code Cinis.**
 
 ### Mods
@@ -334,6 +341,13 @@ Aprobada el 29-12-2026.
 6. **Jugar:** el autor, con el mando y con sonido. El segundo jugador, desde cero.
 7. **Lo reservado:** se escribe en un chat aparte y entra cerrado.
 8. **Ajustar lo que salga de jugar:** dificultad de los enemigos, largo de los caminos, qué tan seguido aparece un portador y qué tan raros son los edificios del pulso.
+
+### La siguiente, pedida por el autor el 31-12-2026
+
+- **El grimorio afuera no ilumina todo.** De noche y con la luz del mundo encendida, al sacarlo se aclara la escena entera. Tiene fotos.
+- **Agua, cielos y nubes que respondan a la luz.** Hoy el agua se ve de un azul parejo y se le nota la trama; bajo el agua, el azul tapa todo.
+- **El clima cambia de a poco:** la lluvia empieza y termina gradual, con su cielo y su luz.
+- **Al final, en las texturas:** los espejos y los vidrios se ven como una sola pieza, sin marcar cada bloque.
 
 ### Después de la 16
 

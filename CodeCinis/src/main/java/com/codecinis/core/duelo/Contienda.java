@@ -4,7 +4,9 @@ import com.codecinis.core.duelo.Naipes.*;
 import java.util.*;
 
 /**
- * El duelo de invocadores. Por turnos: robar, preparar, combatir y cerrar. Una invocacion por turno, un escenario para los dos, y
+ * El duelo de invocadores. Por turnos: robar, preparar, combatir y cerrar. Se invoca mientras alcancen la Brasa y el lugar; unir dos
+ * criaturas es siempre una eleccion, una vez por turno. Al pelear, cada una le quita a la otra su golpe en aguante: cae la que llega a
+ * cero, y lo que sobra de quien ataca lo recibe el rival. Un escenario para los dos, y
  * quien recibe una jugada puede contestar una vez con un pacto o un conjuro rapido. Con la misma semilla y las mismas jugadas da
  * siempre el mismo final. Sin Minecraft: contra el libro corre aqui, y entre dos personas puede correr en el servidor sin cambiar nada.
  */
@@ -61,7 +63,7 @@ public final class Contienda {
             for (int i = 0; i < l.mazo.size(); i++) if (l.mazo.get(i).es(Tipo.SUELO)) { if (i > 6) l.mazo.add(1 + e.al(6), l.mazo.remove(i)); break; }
         }
         e.toca = e.primero = e.al(2);
-        for (int p = 0; p < 2; p++) for (int i = 0; i < MANO + (p == e.primero ? 0 : 1) && !e.j[p].mazo.isEmpty(); i++) e.j[p].mano.add(e.j[p].mazo.remove(0));
+        for (int p = 0; p < 2; p++) for (int i = 0; i < MANO && !e.j[p].mazo.isEmpty(); i++) e.j[p].mano.add(e.j[p].mazo.remove(0));
         return e;
     }
     /** Empieza la partida: abre el primer turno. */
@@ -105,7 +107,7 @@ public final class Contienda {
     private void deCarta(int p, Carta k, List<Accion> r) {
         Lado q = j[p], o = j[1 - p];
         switch (k.n.tipo()) {
-            case CRIATURA -> { for (int i = 0; i < ZONAS; i++) if (q.zona[i] == null) { if (!q.invoco) { r.add(new Accion(Que.INVOCA, k.id, i, p, i, false)); r.add(new Accion(Que.INVOCA, k.id, i, p, i, true)); } } else if (!q.fundio && q.zona[i].funde < 2) r.add(new Accion(Que.FUNDE, k.id, i, p, i, false)); }
+            case CRIATURA -> { for (int i = 0; i < ZONAS; i++) if (q.zona[i] == null) { r.add(new Accion(Que.INVOCA, k.id, i, p, i, false)); r.add(new Accion(Que.INVOCA, k.id, i, p, i, true)); } else if (!q.fundio && q.zona[i].funde < 2) r.add(new Accion(Que.FUNDE, k.id, i, p, i, false)); }
             case SUELO -> { if (!suelo.equals(k.n.id())) r.add(new Accion(Que.ESCENARIO, k.id, -1, p, -1, false)); }
             case COSA -> { for (int i = 0; i < ZONAS; i++) if (q.zona[i] != null) r.add(new Accion(Que.COSA, k.id, i, p, i, false)); }
             case PACTO -> { if (q.pactos.size() < PACTOS) r.add(new Accion(Que.PACTO, k.id, -1, p, -1, false)); }
@@ -183,14 +185,13 @@ public final class Contienda {
         else {
             int g = golpeDe(p, i) + (tiene(x, "vigilia") ? 1 : 0) + y.marca, h = golpeDe(r, z); di("ataca", p, i, r, z, g, x.f);
             if (y.guardia) { quita(r, z, Math.max(1, g - (tiene(y, "temple") ? 1 : 0)), p, i); if (j[r].zona[z] == y && tiene(y, "temple") && j[p].zona[i] == x) quita(p, i, 1, r, z); }
-            else if (g > h) { int d = g - h; if (vence(r, z, p, i)) vida(r, -d); }
-            else if (g < h) { int d = h - g; if (vence(p, i, r, z)) vida(p, -d); }
-            else if (g > 0) { vence(r, z, p, i); if (j[p].zona[i] == x) vence(p, i, r, z); }
+            else { // Las dos se pegan a la vez: a cada una le baja el aguante lo que golpea la otra.
+                int queda = y.a; boolean cubre = y.manto; quita(r, z, g, p, i); if (h > 0 && !tiene(x, "sombras") && j[p].zona[i] == x) quita(p, i, h, r, z);
+                if (!cubre && j[r].zona[z] != y && g > queda) vida(r, queda - g);
+            }
         }
         if (j[p].zona[i] == x) { if (tiene(x, "oficio")) vida(r, -1); }
     }
-    /** Pierde el choque. Falso si algo la protegio. */
-    private boolean vence(int p, int z, int por, int de) { Ser x = j[p].zona[z]; if (x.manto) { x.manto = false; di("manto", p, z, p, z, 0, null); return false; } return cae(p, z, false, por, de); }
     /** Baja su aguante; si llega a cero, cae. */
     private void quita(int p, int z, int n, int por, int de) { Ser x = j[p].zona[z]; if (x == null || n <= 0) return; if (x.manto) { x.manto = false; di("manto", p, z, p, z, 0, null); return; } x.a -= n; di("dano", p, z, p, z, n, null); if (x.a <= 0) cae(p, z, false, por, de); }
     /** Verdadero si de verdad cayo. */
@@ -230,7 +231,7 @@ public final class Contienda {
     // ------------------------------------------------------------------ el turno
 
     private void abre() {
-        turno++; combate = false; Lado q = j[toca]; q.turnos++; q.brasa = Math.min(TOPE, q.turnos + 1); q.nuevos = 0; q.invoco = q.fundio = q.ofrecio = false; j[0].contesto = j[1].contesto = false; di("turno", toca, -1, toca, -1, turno, null);
+        turno++; combate = false; Lado q = j[toca]; q.turnos++; q.brasa = Math.min(TOPE, q.turnos + 1 + (turno == 2 ? 1 : 0)); /* quien va segundo parte con una mas */ q.nuevos = 0; q.invoco = q.fundio = q.ofrecio = false; j[0].contesto = j[1].contesto = false; di("turno", toca, -1, toca, -1, turno, null);
         if (turno > ULTIMO) { juzga(); return; } if (turno > 1) roba(toca, 1);
         for (int i = 0; i < ZONAS; i++) { Ser x = q.zona[i]; if (x == null) continue; x.ataques = 0; x.movio = false; x.turnos++; if (tiene(x, "naturaleza") && x.a < x.m && !suelo.equals("desierto")) { x.a = Math.min(x.m, x.a + 2); di("brota", toca, i, toca, i, 2, null); } if (x.turnos % 2 == 0 && x.crece < 3) { x.crece++; mas(x, 1, 1); di("crece", toca, i, toca, i, x.crece, null); } }
         if (suelo.equals("lava")) for (int i = 0; i < ZONAS; i++) if (q.zona[i] != null && !conviene("lava", q.zona[i].t)) quita(toca, i, 1, -1, -1); if (suelo.equals("aldea") && q.vida < j[1 - toca].vida) vida(toca, 1); juzga();
@@ -268,7 +269,7 @@ public final class Contienda {
         for (int i = 0; i < ZONAS; i++) v += peso(p, i) - peso(1 - p, i); int gs = 0, fr = 0; for (int i = 0; i < ZONAS; i++) if (o.zona[i] != null) gs += golpeDe(1 - p, i); if (cuantas(p) == 0) fr = gs; return v - (fr >= m.vida ? 30 : fr * .5);
     }
     private static double vale(int v) { return v > 8 ? v * .55 : v * 1.1 - 4.4; }
-    private double peso(int p, int i) { Ser x = j[p].zona[i]; if (x == null) return 0; int g = golpeDe(p, i), mx = 0; for (int z = 0; z < ZONAS; z++) if (j[1 - p].zona[z] != null) mx = Math.max(mx, golpeDe(1 - p, z)); double v = 1.2 + g * 1.05 + Math.min(x.a, 9) * .55 + x.t.size() * .35 + (x.manto ? 1 : 0) - x.marca * .6 - (x.quieta ? 1 : 0) + (x.mayor ? .5 : 0); if (!x.guardia && mx > g) v -= 1.3 + (mx - g) * .55; if (x.guardia) v -= g * .35; if (suelo.equals("lava") && !conviene("lava", x.t)) v -= .8; return v; }
+    private double peso(int p, int i) { Ser x = j[p].zona[i]; if (x == null) return 0; int g = golpeDe(p, i), mx = 0; for (int z = 0; z < ZONAS; z++) if (j[1 - p].zona[z] != null) mx = Math.max(mx, golpeDe(1 - p, z)); double v = 1.2 + g * 1.05 + Math.min(x.a, 9) * .55 + x.t.size() * .35 + (x.manto ? 1 : 0) - x.marca * .6 - (x.quieta ? 1 : 0) + (x.mayor ? .5 : 0); if (!x.guardia && mx >= x.a) v -= 1.3 + g * .35; if (x.guardia) v -= g * .35; if (suelo.equals("lava") && !conviene("lava", x.t)) v -= .8; return v; }
     /** La proxima jugada del libro. No mira la mano, el mazo ni los pactos del otro. Nivel 0, 1 o 2. */
     public Accion piensa(int p, int nivel) {
         List<Accion> l = puede(p); if (l.isEmpty()) return null; if (l.size() == 1) return l.get(0); double ruido = nivel == 0 ? 2.6 : nivel == 1 ? .9 : .1; Contienda ve = copia(); ve.fuera = fuera; ve.j[1 - p].mano.clear(); ve.j[1 - p].pactos.clear(); ve.muda = true; Random q = new Random(s ^ turno * 31L ^ j[p].mano.size() * 7L ^ l.size());

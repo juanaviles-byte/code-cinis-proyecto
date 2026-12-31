@@ -38,7 +38,7 @@ import org.jetbrains.annotations.Nullable;
  */
 public final class Encuentros {
     static final String GUARDA = "portadores"; private static final int CADA = 100, DIAS = 2, DE_DOS = 2, CERCA = 10;
-    /** Se encienden cuando estan probados. Apagados, la rueda los muestra como que falta. */ public static final boolean DE_A_DOS = true, PERSONAS = false;
+    /** Se encienden cuando estan probados. Apagados, la rueda los muestra como que falta. */ public static final boolean DE_A_DOS = true, PERSONAS = true, /* dos personas juntas contra portadores: falta probarlo */ PAREJA = false;
     /** En las pruebas: esa clase aparece ya, sin mirar el dia ni el lugar. */ public static int prueba = -1;
     private record Pide(UUID de, int ser, int hasta) { } private static final Map<UUID, Pide> ACOMPANA = new HashMap<>();
     private Encuentros() { }
@@ -97,7 +97,7 @@ public final class Encuentros {
         int c = trato(p, q); CompoundTag t = lee(p), cs = t.getCompound("c"), u = cs.getCompound("" + q.clase()); u.putInt("veces", Math.min(99, u.getInt("veces") + 1)); u.putInt("trato", c); u.putInt("nivel", q.nivel()); cs.put("" + q.clase(), u); t.put("c", cs); Hilo.guarda(p, GUARDA, t); if (u.getInt("veces") == 1) Memoria.confirma(p, "portador_conocido", q, "" + q.clase()); q.reta = c < 0; di(p, c < 0 ? "llega.rival" : c > 0 ? "llega.amigo" : "llega.neutral", q.getName()); p.playNotifySound(c < 0 ? SoundEvents.BELL_BLOCK : SoundEvents.AMETHYST_BLOCK_CHIME, SoundSource.NEUTRAL, .8F, c < 0 ? .7F : 1.1F);
     }
     @Nullable private static Portador companero(ServerPlayer p) { for (Portador q : p.serverLevel().getEntitiesOfClass(Portador.class, p.getBoundingBox().inflate(24), x -> p.getUUID().equals(x.sigue) && x.isAlive())) return q; return null; }
-    @Nullable private static ServerPlayer otraPersona(ServerPlayer p) { if (PERSONAS) for (ServerPlayer o : p.serverLevel().players()) if (o != p && o.distanceToSqr(p) < 16 * 16 && Combate.falta(o) == null) return o; return null; }
+    @Nullable private static ServerPlayer otraPersona(ServerPlayer p) { if (PAREJA) for (ServerPlayer o : p.serverLevel().players()) if (o != p && o.distanceToSqr(p) < 16 * 16 && Combate.falta(o) == null) return o; return null; }
     private static boolean sirveDeDos(ServerPlayer p) { return DE_A_DOS && (vencidos(p) >= DE_DOS || Combate.rango(p) > 0); }
 
     private static void haz(ServerPlayer p, CompoundTag q) {
