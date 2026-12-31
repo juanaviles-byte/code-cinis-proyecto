@@ -231,7 +231,7 @@ Lo anotado antes sobre Intro en la rueda no era un error de Intro: la rueda abr�
 
 En `C:\dev\prueba-16\apartado` quedaron también la 17.0 de `d1080ab` y su registro.
 
-## Publicada: la 17.0, 31-12-2026, 18:20
+## Publicada: la 17.0, 31-12-2026, 18:14
 El autor dijo «publica».
 
 | Qué | Cómo |
