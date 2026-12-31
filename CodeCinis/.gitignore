@@ -7,3 +7,4 @@ build-armar.log
 *.pem
 *.jks
 *.keystore
+/logs/

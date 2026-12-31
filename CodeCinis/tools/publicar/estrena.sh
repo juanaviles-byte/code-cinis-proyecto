@@ -1,7 +1,7 @@
 #!/bin/bash
 # bash tools/publicar/estrena.sh JAR PRUEBAS.log   (Git Bash, en el PC del autor). Una sola vez: llave nueva, cargador nuevo y la primera version firmada.
 #   JAR          el que esta en el juego: codecinis-15.0.jar
-#   PRUEBAS.log  la salida completa de «gradlew test»
+#   PRUEBAS.log  pruebas.log, el que deja «bash tools/pruebas.sh»
 # NO SUBE NADA. Deja todo en build/publicado. La llave privada queda solo en ~/.codecinis y nunca se muestra.
 cd "$(dirname "$0")/../.." || exit 1; T=tools/publicar; S=${SALIDA:-build/publicado}; DIR=${DIRECCION:-https://raw.githubusercontent.com/juanaviles-byte/code-cinis/main/versiones/}
 [ -r "$1" ] && [ -r "$2" ] || { sed -n 2,5p "$0" | cut -c3-; exit 2; }

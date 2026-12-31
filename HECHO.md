@@ -42,9 +42,10 @@ Con la calidad en **Alta**, cambiando solo la luz con el medidor:
 **Queda en Máxima:** lo más lento pasó de 100 en todos los lugares, aunque en el hongal por muy poco. **Vista en 20, por decisión del autor** (el perfil traía 16). Tope de 140 y sincronía, repuestos. Si aparecen tirones, primero se baja la vista a 16.
 
 ## Lo que falló y cómo se resolvió
-1. **Gradle no partía desde la app de Claude:** «Unable to establish loopback connection». Java no puede usar ahí la carpeta temporal de `AppData`. Se arregla solo para esa orden, con una carpeta que exista fuera de `AppData`: `export JAVA_TOOL_OPTIONS='-Djdk.net.unixdomain.tmpdir=C:/dev/tmp-java'`.
-2. **`estrena.sh` se cayó leyendo `pruebas.log`** (`MalformedInputException`): en Windows el registro sale en CP1252 y el publicador lee UTF-8. Se convirtió una copia: `iconv -f CP1252 -t UTF-8 pruebas.log > pruebas-utf8.log`. Va a repetirse en cada versión mientras no se arregle. La llave no se rehízo.
-3. **`python3` en Windows es un acceso directo a la tienda,** y `armar.sh` lo prefiere. Se usó un `python3` propio delante en el PATH, sin cambiar el proyecto.
+Los tres quedaron corregidos en los scripts el 31-12-2026. Se comprobó compilando, corriendo las pruebas y firmando en seco con una llave desechable. No cambia el juego ni lo publicado.
+1. **Gradle no partía desde la app de Claude:** «Unable to establish loopback connection». Java no puede usar ahí la carpeta temporal de `AppData`. `tools/entorno.sh` la cambia a `~/.gradle`, solo para esa orden. Lo cargan `armar.sh` y `tools/pruebas.sh`; `./gradlew` a solas, no.
+2. **`estrena.sh` se cayó leyendo `pruebas.log`** (`MalformedInputException`): en Windows el registro sale en CP1252 y el publicador lee UTF-8. Ahora `publica.sh` convierte una copia cuando hace falta. La llave no se rehízo.
+3. **`python3` en Windows es un acceso directo a la tienda,** y `armar.sh` lo prefiere. Ahora se prueba cada Python y se usa el primero que de verdad funciona.
 
 ## Para mirar
 - **El mundo «Prueba» tiene hoy otra clase, no la del autor.** El mundo trae la suya y ya la entregó una vez; el cambio es de antes de poner el cargador. Lo más probable es que se haya cambiado en la sala, pero no hay registro que lo pruebe. No se tocó.
