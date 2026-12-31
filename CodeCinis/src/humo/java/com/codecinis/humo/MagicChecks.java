@@ -295,7 +295,7 @@ public final class MagicChecks {
             test.data().setEmber(0, now);
             cast(test);
             fly(test);
-            check(zombie.getHealth() == 16, "Si alcanza a un enemigo sale entera: quedó con " + zombie.getHealth());
+            check(zombie.getHealth() == 16, "Si alcanza a un enemigo sale entera: quedó con " + zombie.getHealth() + "; zombi a " + zombie.position().subtract(test.spot) + ", vivo " + zombie.isAlive() + ", chispas " + sparks(test).size() + ", en pelea " + com.codecinis.magic.Fights.inFight(test.player) + ", Brasa " + test.data().emberAt(test.level.getGameTime()) + ", Deuda " + test.data().debt() + ", cerca " + test.level.getEntities(test.player, new net.minecraft.world.phys.AABB(test.spot, test.spot).inflate(3, 8, 3)).stream().map(e -> EntityType.getKey(e.getType()).getPath() + "@" + e.position().subtract(test.spot)).toList());
             check(test.data().debt() == 5, "La diferencia debía pasar a Deuda: " + test.data().debt());
 
             // Si falla, no suma nada.
@@ -322,9 +322,10 @@ public final class MagicChecks {
             zombie.setPos(test.spot.add(0, 6, 0));
             cast(test);
             check(sparks(test).isEmpty() && test.data().debt() == 20, "Con 20 de Deuda en la pelea, el libro debía negarse");
-            int day = (int) (test.level.getServer().overworld().getDayTime() / 24000L);
-            check(test.book().spellDebt(day) == 20 && test.book().debtFrom(com.codecinis.core.DebtOrigin.HECHIZOS) == 20,
-                    "La Deuda debía recordar que nació de hechizos");
+            // El día es el de la memoria del mundo, el mismo con que la pelea anota.
+            int day = com.codecinis.memoria.Memoria.dia(test.level.getServer());
+            check(test.book().spellDebt(day) == 20, "La Deuda de hechizos de hoy debía ser 20: " + test.book().spellDebt(day));
+            check(test.book().debtFrom(com.codecinis.core.DebtOrigin.HECHIZOS) == 20, "La Deuda debía recordar que nació de hechizos: " + test.book().debtFrom(com.codecinis.core.DebtOrigin.HECHIZOS));
             zombie.discard();
         }
         helper.succeed();
@@ -351,7 +352,7 @@ public final class MagicChecks {
     }
 
     @GameTest(template = "vacio")
-    public static void juntoAUnaFogataLaBrasaVuelveAlDoble(GameTestHelper helper) {
+    public static void juntoAUnaFogataLaBrasaVuelveCincoVecesMasRapido(GameTestHelper helper) {
         try (TestPlayer test = new TestPlayer(helper)) {
             BlockPos fire = BlockPos.containing(test.spot).offset(2, 0, 0);
             BlockState before = test.level.getBlockState(fire);
@@ -365,7 +366,8 @@ public final class MagicChecks {
                     MinecraftForge.EVENT_BUS.post(new TickEvent.PlayerTickEvent(TickEvent.Phase.END, test.player));
                 }
                 boolean lit = state.is(Blocks.CAMPFIRE) && state.getValue(BlockStateProperties.LIT);
-                check(test.data().emberAt(now) == (lit ? 2 : 0), "Seis segundos junto a " + state + " sumaron " + test.data().emberAt(now));
+                // Aquí el reloj del mundo no corre: solo cuenta lo que da el fuego, cuatro segundos de más por cada uno. Son 480 tics, a 60 por punto.
+                check(test.data().emberAt(now) == (lit ? 8 : 0), "Seis segundos junto a " + state + " sumaron " + test.data().emberAt(now));
             }
             test.level.setBlockAndUpdate(fire, before);
         }

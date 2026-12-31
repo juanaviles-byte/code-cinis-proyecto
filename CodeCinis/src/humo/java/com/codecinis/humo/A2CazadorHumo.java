@@ -116,6 +116,8 @@ public final class A2CazadorHumo {
         h.runAfterDelay(110, () -> {
             h.assertTrue(campo(j.suyo, "bestia") == w, "no la encontró sola");
             w.setHealth(10);
+            // Comparten solo si ella está a ocho bloques o menos. En cinco segundos puede haberse ido a pasear: se la trae al lado.
+            w.moveTo(p.getX() + 1, p.getY(), p.getZ(), w.getYRot(), w.getXRot());
             ItemStack pan = new ItemStack(Items.BREAD);
             net.minecraftforge.event.ForgeEventFactory.onItemUseFinish(p, pan, 0, pan);
             h.assertTrue(j.vivo.necesidad() < 40 && j.vivo.animo() != 3 && w.getHealth() == 14, "comer juntos no la calmó: " + j.vivo.necesidad() + ", vida " + w.getHealth() + ", a " + Math.sqrt(w.distanceToSqr(p)) + " bloques, viva " + w.isAlive() + ", en " + w.blockPosition() + ", él en " + p.blockPosition());

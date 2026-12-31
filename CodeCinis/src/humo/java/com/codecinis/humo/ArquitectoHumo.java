@@ -30,6 +30,18 @@ public final class ArquitectoHumo {
     private static final int N = 3;
     private static void suelo(GameTestHelper h, ServerPlayer p, double x, double z) { mira(p, punto(h, x + .5, PISO, z + .5)); }
 
+    /** Si el libro ofrece ese conjuro ahora: lo que pide antes de lanzarlo. */
+    private static boolean alcanza(ServerPlayer p, int cual) {
+        try {
+            var m = com.codecinis.viva.ClaseViva.class.getDeclaredMethod("conjuros");
+            m.setAccessible(true);
+            var c = ((com.codecinis.viva.Conjuro[]) m.invoke(j(p).clase))[cual];
+            return c.alcanza() == null || c.alcanza().alcanza(j(p));
+        } catch (ReflectiveOperationException e) {
+            throw new IllegalStateException(e);
+        }
+    }
+
     @GameTest(template = "sima", batch = "arquitecto", timeoutTicks = 200)
     public static void arquitectoCierraYRigeLaLey(GameTestHelper h) {
         ServerPlayer p = con(h, N);
@@ -43,6 +55,9 @@ public final class ArquitectoHumo {
         igual(h, q.getHealth(), 100 - j(p).n("cierra", 5), "cerrar la figura");
         h.assertTrue(Estados.de(q) == Estado.SENALADO && !q.isOnFire(), "no quedó señalado, o siguió ardiendo donde nada arde");
         h.assertTrue(j(p).vivo.recuerda(Hecho.PROPIO_A) == 1, "no lo cuenta");
+        // Con alguien a la vista, la primera vez El Ojo lo lee; otra vez, borra lo trazado.
+        ordena(p);
+        h.assertTrue(Boton.ORDENA.puede(Vivas.puede(j(p))) != Boton.Puede.FALTA, "leer con El Ojo borró el sello");
         ordena(p);
         h.assertTrue(Boton.ORDENA.puede(Vivas.puede(j(p))) == Boton.Puede.FALTA, "borrar no borró");
         fin(h, p);
@@ -99,20 +114,14 @@ public final class ArquitectoHumo {
     public static void arquitectoSusDosConjuros(GameTestHelper h) {
         ServerPlayer p = con(h, N);
         h.assertTrue(pagina(p, 806) && pagina(p, 807), "no tiene sus páginas");
+        // Sus dos páginas son ahora El Hilo y el Sello del Demonio. El Hilo pide un enemigo en la mira.
         mira(p, punto(h, 6.5, PISO + 1.6, 12));
-        h.assertTrue(conjuro(p, 0, 1), "Línea recta no salió");
-        Arrow a = new Arrow(EntityType.ARROW, h.getLevel());
-        a.setPos(punto(h, 6.5, PISO + 1.2, 12));
-        a.setDeltaMovement(0, .05, -.8);
-        h.getLevel().addFreshEntity(a);
-        h.runAfterDelay(8, () -> h.assertTrue(a.getDeltaMovement().z > 0 && a.getOwner() == p, "la flecha no volvió: " + a.getDeltaMovement()));
-        for (int[] c : new int[][] {{4, 5}, {9, 5}, {4, 10}, {9, 10}}) h.setBlock(new BlockPos(c[0], PISO, c[1]), Blocks.GOLD_BLOCK);
-        h.runAfterDelay(12, () -> {
-            mira(p, Vec3.atCenterOf(h.absolutePos(new BlockPos(9, PISO, 10))));
-            p.setSecondsOnFire(50);
-            h.assertTrue(conjuro(p, 1, 1), "Cuatro esquinas no salió");
-            h.assertTrue(!p.isOnFire() && p.hasEffect(MobEffects.SLOW_FALLING), "adentro no hay calma");
-            fin(h, p);
-        });
+        h.assertTrue(!alcanza(p, 0), "El Hilo se ofrece sin nadie a quien engañar");
+        Mob q = enemigo(h, 6, 9, 100);
+        mira(p, q);
+        h.assertTrue(alcanza(p, 0) && conjuro(p, 0, 1), "El Hilo no salió");
+        // El Sello no sella nada si nadie de una aldea aceptó antes un trato.
+        h.assertTrue(!conjuro(p, 1, 1), "el Sello salió sin trato que sellar");
+        fin(h, p);
     }
 }

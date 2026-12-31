@@ -30,8 +30,9 @@ public final class HablaChecks {
         return FixedNumbers.LINES.of(key).orElseThrow();
     }
 
+    /** El día de la memoria del mundo, el mismo que usa la mente del libro: nunca retrocede, aunque otra prueba atrase el reloj. */
     private static int hoy(TestPlayer test) {
-        return (int) (test.level.getServer().overworld().getDayTime() / 24000L);
+        return com.codecinis.memoria.Memoria.dia(test.level.getServer());
     }
 
     @GameTest(template = "vacio")
