@@ -51,7 +51,7 @@ public final class Traje {
     /** Con qué se viste, para decirlo. */
     public static Component material(int clase) { String[] c = CON.get(clase); if (c == null) return Component.empty(); return c[0].startsWith("#") ? Component.translatable("codecinis.traje.con." + clase) : BuiltInRegistries.ITEM.get(new ResourceLocation(c[0])).getDescription(); }
     /** De qué clase es ese objeto de la mano, o −1. */
-    private static int dueno(ItemStack s) { if (s.getItem() instanceof Manos.Pulso q) return q.clase; for (int c : CON.keySet()) if (c < 25 && Manos.suyo(c).is(s.getItem())) return c; return -1; }
+    private static int dueno(ItemStack s) { if (s.getItem() instanceof Manos.Pulso q) return q.clase; for (int c : CON.keySet()) if ((c < 25 || c == 45) && Manos.suyo(c).is(s.getItem())) return c; return -1; }
     private static boolean pieza(ItemStack s) { return s.getItem() instanceof ArmorItem a && a.getEquipmentSlot().getType() == EquipmentSlot.Type.ARMOR; }
 
     /** Una armadura, el objeto de la clase, que vuelve, y dos de su material. Con tijeras en vez de eso, se le quita. */

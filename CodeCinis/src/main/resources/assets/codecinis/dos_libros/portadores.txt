@@ -25,3 +25,4 @@
 23|4|6|noche,ruina/noche,pantano|1.25|MARCA:16:0:100:18:300:plazo|Plazo|Golpéalo tres veces antes de que se cumpla.|De noche, en ruinas y pantanos.|Le pone hora a un golpe. No se esquiva: se rompe pegándole tres veces.
 24|1|7|pantano/cueva|1.02|CIRCULO:12:3.8:32:5:210:repite=3+debil=60|Niebla|Sal rápido: mientras respires, pegas menos.|En pantanos y cuevas.|Deja niebla donde estás. Adentro pegas menos: sácalo de ahí.
 43|4|5|montana,dia/desierto|1.32|SI:0:0:36:0:260:escudo=15+fuerza=80|Piel de metal|Córtalo mientras se arma.|En montañas y desiertos.|Se arma una piel de metal encima. Interrúmpelo mientras las placas se cierran.
+45|1|8|llano,noche/loma,noche/montana,noche|1.02|CIRCULO:13:3.2:34:6:220:lento=30+debil=40|Figura cerrada|Sal del dibujo antes de que se cierre.|De noche, en llanos, lomas y montañas.|Clava sus cartas alrededor tuyo y después las une. No te quedes en el centro.

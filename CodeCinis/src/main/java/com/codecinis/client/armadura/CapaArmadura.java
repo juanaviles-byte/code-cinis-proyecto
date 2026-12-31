@@ -48,7 +48,7 @@ if (p.isLocalPlayer()) return ClientStory.archetype(); int v = VistaViva.clase(p
 
     @Override public void render(PoseStack pila, MultiBufferSource b, int luz, AbstractClientPlayer p, float paso, float cuanto, float parcial, float edad, float cabeza, float mira) {
         if (p.isInvisible() || p.isSpectator()) return; Placas.adorna(pila, getParentModel(), p, b, luz); Minecraft m = Minecraft.getInstance(); if (p != m.player && m.gameRenderer.getMainCamera().getPosition().distanceToSqr(p.position()) > com.codecinis.client.calidad.Topes.lejos2(40)) return; int clase = clase(p); if (!Vetas.hay(clase)) return;
-        if (VistaIngeniero.escondida(p)) Placas.pinta(pila, getParentModel(), VistaIngeniero.guardada(), b, luz, clase, edad, 1, true); if (clase < 42 || clase == 43 && !VistaIngeniero.cubre(p)) Placas.traje(pila, getParentModel(), p, clase, b, luz);
+        if (VistaIngeniero.escondida(p)) Placas.pinta(pila, getParentModel(), VistaIngeniero.guardada(), b, luz, clase, edad, 1, true); if (clase < 42 || clase == 45 || clase == 43 && !VistaIngeniero.cubre(p)) Placas.traje(pila, getParentModel(), p, clase, b, luz);
         for (EquipmentSlot q : LUGAR) {
             ItemStack s = p.getItemBySlot(q); if (!(s.getItem() instanceof ArmorItem a) || a.getEquipmentSlot() != q) continue; boolean bajo = q == EquipmentSlot.LEGS; HumanoidModel<AbstractClientPlayer> w = bajo ? dentro : fuera; getParentModel().copyPropertiesTo(w); w.setAllVisible(false);
             switch (q) { case HEAD -> w.head.visible = w.hat.visible = true; case CHEST -> w.body.visible = w.rightArm.visible = w.leftArm.visible = true; case LEGS -> w.body.visible = w.rightLeg.visible = w.leftLeg.visible = true; default -> w.rightLeg.visible = w.leftLeg.visible = true; }

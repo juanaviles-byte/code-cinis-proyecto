@@ -1,0 +1,47 @@
+{
+ "recetas": [
+  {
+   "nombre": "pinta",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:paper",
+     "cuantos": 3,
+     "dice": "Pon el papel"
+    },
+    {
+     "gesto": "PON",
+     "que": "codecinis:tinta_de_luna",
+     "dice": "Ahora la tinta de luna"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 32,
+     "margen": 9,
+     "dice": "Dibuja: mantén y suelta cuando brille"
+    }
+   ],
+   "sale": "codecinis:carta_en_blanco",
+   "cuantos": 12,
+   "raroDeCada100": 8,
+   "raro": "codecinis:tinta_de_luna"
+  },
+  {
+   "nombre": "muele",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "codecinis:lunaria",
+     "dice": "Pon la lunaria"
+    },
+    {
+     "gesto": "TOCA",
+     "veces": 3,
+     "dice": "Muélela: tres toques"
+    }
+   ],
+   "sale": "codecinis:tinta_de_luna",
+   "cuantos": 2
+  }
+ ]
+}

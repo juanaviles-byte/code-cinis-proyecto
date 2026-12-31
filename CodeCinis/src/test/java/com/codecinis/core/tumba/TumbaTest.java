@@ -49,7 +49,7 @@ class TumbaTest {
     @Test void cadaClaseTieneSuTumbaYNingunaSeRepite() {
         Set<String> vistos = new HashSet<>();
         for (int n = 0; n < ids.size(); n++) assertTrue(vistos.add(ve(n, -1, 0, true).ficha().modelo()), ids.get(n));
-        assertEquals(27, LISTA.values().stream().filter(f -> !APARTE.contains(f.id())).count());
+        assertEquals(28, LISTA.values().stream().filter(f -> !APARTE.contains(f.id())).count());
     }
 
     @Test void laMarcaVaYVuelveIgual() {

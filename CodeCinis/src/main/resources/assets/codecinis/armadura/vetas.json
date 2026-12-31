@@ -1,266 +1,272 @@
 {
-"0": {
-"dib": "halo",
-"a": "C9A24A",
-"b": "FFF0B0",
-"brilla": true
-},
-"1": {
-"dib": "sombra",
-"a": "2A0A10",
-"b": "B3262E",
-"brilla": false
-},
-"2": {
-"dib": "rios",
-"a": "B5532A",
-"b": "FFB23E",
-"brilla": true
-},
-"3": {
-"dib": "plano",
-"a": "1C5A5E",
-"b": "CB9B54",
-"brilla": false
-},
-"4": {
-"dib": "cuatro",
-"a": "F07A2C",
-"b": "9FE0F5",
-"brilla": true
-},
-"5": {
-"dib": "tajos",
-"a": "6B737A",
-"b": "FFB070",
-"brilla": false
-},
-"6": {
-"dib": "astros",
-"a": "7FB8DC",
-"b": "FFFFFF",
-"brilla": true
-},
-"7": {
-"dib": "tejas",
-"a": "5A4632",
-"b": "9BE08A",
-"brilla": false
-},
-"8": {
-"dib": "sombra",
-"a": "20262D",
-"b": "A7B4BE",
-"brilla": false
-},
-"9": {
-"dib": "grietas",
-"a": "D9A93A",
-"b": "FFF2C4",
-"brilla": true
-},
-"10": {
-"dib": "mitad",
-"a": "141A33",
-"b": "FFFBE8",
-"brilla": false
-},
-"11": {
-"dib": "raices",
-"a": "3E6334",
-"b": "F28C28",
-"brilla": true
-},
-"12": {
-"dib": "ojivas",
-"a": "F2C84B",
-"b": "FFF3C4",
-"brilla": true
-},
-"13": {
-"dib": "rayo",
-"a": "E08E4F",
-"b": "FFFFFF",
-"brilla": true
-},
-"14": {
-"dib": "escamas",
-"a": "2F4A36",
-"b": "DDE6E2",
-"brilla": false
-},
-"15": {
-"dib": "alba",
-"a": "F2B93B",
-"b": "FFF6DC",
-"brilla": true
-},
-"16": {
-"dib": "cadena",
-"a": "3A3D44",
-"b": "C9A24A",
-"brilla": false
-},
-"17": {
-"dib": "olas",
-"a": "4F8FBF",
-"b": "EAF4FA",
-"brilla": false
-},
-"18": {
-"dib": "sello",
-"a": "4C6E70",
-"b": "B9FFE9",
-"brilla": true
-},
-"19": {
-"dib": "grietas",
-"a": "E07A45",
-"b": "FFE08A",
-"brilla": true
-},
-"20": {
-"dib": "costura",
-"a": "8A4B2F",
-"b": "D9D2BE",
-"brilla": false
-},
-"21": {
-"dib": "brasas",
-"a": "C27A48",
-"b": "FFB040",
-"brilla": true
-},
-"22": {
-"dib": "esporas",
-"a": "6F9A4B",
-"b": "F3EBD3",
-"brilla": false
-},
-"23": {
-"dib": "tinta",
-"a": "17181C",
-"b": "E03040",
-"brilla": false
-},
-"24": {
-"dib": "humo",
-"a": "5F6F6C",
-"b": "E9E2B0",
-"brilla": false
-},
-"25": {
-"dib": "ojivas",
-"a": "7A1F2A",
-"b": "FFD08A",
-"brilla": true
-},
-"26": {
-"dib": "halo",
-"a": "3A3F50",
-"b": "D0D8F0",
-"brilla": false
-},
-"27": {
-"dib": "sello",
-"a": "C8D8E8",
-"b": "FFFFFF",
-"brilla": true
-},
-"28": {
-"dib": "circuito",
-"a": "3E6A66",
-"b": "8AFFE0",
-"brilla": true
-},
-"29": {
-"dib": "astros",
-"a": "4F6E8A",
-"b": "BFFFF0",
-"brilla": true
-},
-"30": {
-"dib": "humo",
-"a": "2B3A44",
-"b": "8FE0D0",
-"brilla": false
-},
-"31": {
-"dib": "rayo",
-"a": "4A5A8A",
-"b": "CFE0FF",
-"brilla": true
-},
-"32": {
-"dib": "cadena",
-"a": "4A3A2A",
-"b": "E0B060",
-"brilla": false
-},
-"33": {
-"dib": "alba",
-"a": "8AA0B8",
-"b": "FFFFFF",
-"brilla": true
-},
-"34": {
-"dib": "mitad",
-"a": "2A2A3A",
-"b": "E8D8B0",
-"brilla": false
-},
-"35": {
-"dib": "raices",
-"a": "5A7A3A",
-"b": "E0FF9A",
-"brilla": false
-},
-"36": {
-"dib": "costura",
-"a": "8A2A4A",
-"b": "FFC0D0",
-"brilla": false
-},
-"37": {
-"dib": "rios",
-"a": "3A6A2A",
-"b": "B0FF60",
-"brilla": true
-},
-"38": {
-"dib": "tejas",
-"a": "4A4A52",
-"b": "FF9A3C",
-"brilla": false
-},
-"39": {
-"dib": "brasas",
-"a": "2A2A2A",
-"b": "FF5030",
-"brilla": true
-},
-"41": {
-"dib": "esporas",
-"a": "D8B070",
-"b": "F6E0B0",
-"brilla": true
-},
-"42": {
-"dib": "grietas",
-"a": "5A2A9A",
-"b": "C08AFF",
-"brilla": true
-},
-"43": {
-"dib": "circuito",
-"a": "7A4A2A",
-"b": "FFC850",
-"brilla": true
-},
-"44": {
-"dib": "circuito",
-"a": "5A6470",
-"b": "A8F0FF",
-"brilla": true
-}
+ "0": {
+  "dib": "halo",
+  "a": "C9A24A",
+  "b": "FFF0B0",
+  "brilla": true
+ },
+ "1": {
+  "dib": "sombra",
+  "a": "2A0A10",
+  "b": "B3262E",
+  "brilla": false
+ },
+ "2": {
+  "dib": "rios",
+  "a": "B5532A",
+  "b": "FFB23E",
+  "brilla": true
+ },
+ "3": {
+  "dib": "plano",
+  "a": "1C5A5E",
+  "b": "CB9B54",
+  "brilla": false
+ },
+ "4": {
+  "dib": "cuatro",
+  "a": "F07A2C",
+  "b": "9FE0F5",
+  "brilla": true
+ },
+ "5": {
+  "dib": "tajos",
+  "a": "6B737A",
+  "b": "FFB070",
+  "brilla": false
+ },
+ "6": {
+  "dib": "astros",
+  "a": "7FB8DC",
+  "b": "FFFFFF",
+  "brilla": true
+ },
+ "7": {
+  "dib": "tejas",
+  "a": "5A4632",
+  "b": "9BE08A",
+  "brilla": false
+ },
+ "8": {
+  "dib": "sombra",
+  "a": "20262D",
+  "b": "A7B4BE",
+  "brilla": false
+ },
+ "9": {
+  "dib": "grietas",
+  "a": "D9A93A",
+  "b": "FFF2C4",
+  "brilla": true
+ },
+ "10": {
+  "dib": "mitad",
+  "a": "141A33",
+  "b": "FFFBE8",
+  "brilla": false
+ },
+ "11": {
+  "dib": "raices",
+  "a": "3E6334",
+  "b": "F28C28",
+  "brilla": true
+ },
+ "12": {
+  "dib": "ojivas",
+  "a": "F2C84B",
+  "b": "FFF3C4",
+  "brilla": true
+ },
+ "13": {
+  "dib": "rayo",
+  "a": "E08E4F",
+  "b": "FFFFFF",
+  "brilla": true
+ },
+ "14": {
+  "dib": "escamas",
+  "a": "2F4A36",
+  "b": "DDE6E2",
+  "brilla": false
+ },
+ "15": {
+  "dib": "alba",
+  "a": "F2B93B",
+  "b": "FFF6DC",
+  "brilla": true
+ },
+ "16": {
+  "dib": "cadena",
+  "a": "3A3D44",
+  "b": "C9A24A",
+  "brilla": false
+ },
+ "17": {
+  "dib": "olas",
+  "a": "4F8FBF",
+  "b": "EAF4FA",
+  "brilla": false
+ },
+ "18": {
+  "dib": "sello",
+  "a": "4C6E70",
+  "b": "B9FFE9",
+  "brilla": true
+ },
+ "19": {
+  "dib": "grietas",
+  "a": "E07A45",
+  "b": "FFE08A",
+  "brilla": true
+ },
+ "20": {
+  "dib": "costura",
+  "a": "8A4B2F",
+  "b": "D9D2BE",
+  "brilla": false
+ },
+ "21": {
+  "dib": "brasas",
+  "a": "C27A48",
+  "b": "FFB040",
+  "brilla": true
+ },
+ "22": {
+  "dib": "esporas",
+  "a": "6F9A4B",
+  "b": "F3EBD3",
+  "brilla": false
+ },
+ "23": {
+  "dib": "tinta",
+  "a": "17181C",
+  "b": "E03040",
+  "brilla": false
+ },
+ "24": {
+  "dib": "humo",
+  "a": "5F6F6C",
+  "b": "E9E2B0",
+  "brilla": false
+ },
+ "25": {
+  "dib": "ojivas",
+  "a": "7A1F2A",
+  "b": "FFD08A",
+  "brilla": true
+ },
+ "26": {
+  "dib": "halo",
+  "a": "3A3F50",
+  "b": "D0D8F0",
+  "brilla": false
+ },
+ "27": {
+  "dib": "sello",
+  "a": "C8D8E8",
+  "b": "FFFFFF",
+  "brilla": true
+ },
+ "28": {
+  "dib": "circuito",
+  "a": "3E6A66",
+  "b": "8AFFE0",
+  "brilla": true
+ },
+ "29": {
+  "dib": "astros",
+  "a": "4F6E8A",
+  "b": "BFFFF0",
+  "brilla": true
+ },
+ "30": {
+  "dib": "humo",
+  "a": "2B3A44",
+  "b": "8FE0D0",
+  "brilla": false
+ },
+ "31": {
+  "dib": "rayo",
+  "a": "4A5A8A",
+  "b": "CFE0FF",
+  "brilla": true
+ },
+ "32": {
+  "dib": "cadena",
+  "a": "4A3A2A",
+  "b": "E0B060",
+  "brilla": false
+ },
+ "33": {
+  "dib": "alba",
+  "a": "8AA0B8",
+  "b": "FFFFFF",
+  "brilla": true
+ },
+ "34": {
+  "dib": "mitad",
+  "a": "2A2A3A",
+  "b": "E8D8B0",
+  "brilla": false
+ },
+ "35": {
+  "dib": "raices",
+  "a": "5A7A3A",
+  "b": "E0FF9A",
+  "brilla": false
+ },
+ "36": {
+  "dib": "costura",
+  "a": "8A2A4A",
+  "b": "FFC0D0",
+  "brilla": false
+ },
+ "37": {
+  "dib": "rios",
+  "a": "3A6A2A",
+  "b": "B0FF60",
+  "brilla": true
+ },
+ "38": {
+  "dib": "tejas",
+  "a": "4A4A52",
+  "b": "FF9A3C",
+  "brilla": false
+ },
+ "39": {
+  "dib": "brasas",
+  "a": "2A2A2A",
+  "b": "FF5030",
+  "brilla": true
+ },
+ "41": {
+  "dib": "esporas",
+  "a": "D8B070",
+  "b": "F6E0B0",
+  "brilla": true
+ },
+ "42": {
+  "dib": "grietas",
+  "a": "5A2A9A",
+  "b": "C08AFF",
+  "brilla": true
+ },
+ "43": {
+  "dib": "circuito",
+  "a": "7A4A2A",
+  "b": "FFC850",
+  "brilla": true
+ },
+ "44": {
+  "dib": "circuito",
+  "a": "5A6470",
+  "b": "A8F0FF",
+  "brilla": true
+ },
+ "45": {
+  "dib": "humo",
+  "a": "8AB4F0",
+  "b": "FFF6CC",
+  "brilla": true
+ }
 }

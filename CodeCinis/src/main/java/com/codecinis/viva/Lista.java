@@ -47,11 +47,13 @@ public enum Lista {
     PAGINA_36(36, "Página cerrada XV", Pillar.VIRTUD, Pillar.OFICIO),
     PAGINA_37(37, "Página cerrada XVI", Pillar.CORRUPCION, Pillar.OFICIO),
     PAGINA_38(38, "Página cerrada XVII", Pillar.OFICIO, Pillar.TEMPLE),
-    PAGINA_39(39, "Página cerrada XVIII", Pillar.CORRUPCION, Pillar.TEMPLE);
+    PAGINA_39(39, "Página cerrada XVIII", Pillar.CORRUPCION, Pillar.TEMPLE),
+    /** Su numero no es su lugar en la lista: del 40 al 44 son de otras bases. Por eso siempre se busca con {@link #de}. */
+    TAROTISTA(45, "Tarotista", Pillar.SOMBRAS, Pillar.ALQUIMIA);
 
     /** Las que no se nombran: comparten trato, brebaje y gusto de metales con una visible de su pilar. */
     private static final int[] HERMANA = {16, 0, 15, 16, 3, 8, 4, 14, 9, 6, 18, 3, 20, 7, 19};
-    public static int hermana(int clase) { return clase >= 25 && clase < 40 ? HERMANA[clase - 25] : clase; }
+    public static int hermana(int clase) { return clase == 45 ? 24 : clase >= 25 && clase < 40 ? HERMANA[clase - 25] : clase; }
     public static boolean cerrada(int clase) { return clase >= 25 && clase < 40; }
 
     public final int numero;
@@ -68,7 +70,7 @@ public enum Lista {
     }
 
     @Nullable
-    public static Lista de(int numero) { return numero >= 0 && numero < values().length ? values()[numero] : null; }
+    public static Lista de(int numero) { return numero >= 0 && numero < 40 ? values()[numero] : numero == 45 ? TAROTISTA : null; }
 
     /** {@code MONARCA_DEL_ABISMO} es {@code MonarcaDelAbismo}. */
     String junto() {

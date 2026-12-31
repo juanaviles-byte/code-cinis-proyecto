@@ -68,7 +68,7 @@ public final class Combate {
     static int magias(ServerPlayer p) { CodeCinisPlayerData d = datos(p); int n = 0; if (d != null && d.archetype() >= 0) for (Pillar x : Pillar.values()) if (d.hasPillar(x)) n |= x.bit(); return n; }
     static int rango(ServerPlayer p) { CodeCinisPlayerData d = datos(p); return d == null ? 0 : d.tier(); }
     /** Lo que otro puede saber de la clase de alguien: las que van por numero no se dicen. */
-    private static int visible(int clase) { return clase >= 0 && clase < 25 || clase == 43 ? clase : -1; }
+    private static int visible(int clase) { return clase >= 0 && clase < 25 || clase == 43 || clase == 45 ? clase : -1; }
 
     /** Quien responde por ese ser: el mismo, o el dueno de lo que alguien puso a pelear. */
     @Nullable private static UUID dueno(@Nullable Entity e) { return e == null ? null : EN.containsKey(e.getUUID()) ? e.getUUID() : e instanceof OwnableEntity o ? o.getOwnerUUID() : e instanceof net.minecraft.world.entity.projectile.Projectile t && t.getOwner() != null ? t.getOwner().getUUID() : e.getUUID(); }

@@ -232,5 +232,14 @@
   "otra": "Fabrica algo y dáselo a otro.",
   "a": "",
   "b": ""
+ },
+ "tarotista": {
+  "clase": 45,
+  "nota": "Lee el cielo y pelea de lejos.",
+  "vive": "De noche y bajo el cielo, vence a 3 enemigos, en 2 días.",
+  "acto": "De noche, vence a un enemigo desde lejos.",
+  "otra": "De noche, deja ir a un enemigo que ya habías herido.",
+  "a": "Une tres estrellas y cierra una figura",
+  "b": "Vence a uno con una carta"
  }
 }

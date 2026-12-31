@@ -336,6 +336,14 @@
    "dano": 1.27,
    "aguante": 1.05,
    "hechos": 6
+  },
+  "tarotista": {
+   "nivel": "D",
+   "camino": "cercano",
+   "fuerza": 98,
+   "dano": 0.93,
+   "aguante": 1.05,
+   "hechos": 3
   }
  }
 }

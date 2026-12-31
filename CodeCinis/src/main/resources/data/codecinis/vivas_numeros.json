@@ -78,5 +78,15 @@
   "cierra": 5,
   "sello": 240,
   "ley": 3
+ },
+ "tarotista": {
+  "golpe": 4.0,
+  "cada": 14,
+  "especial": 8.0,
+  "descansa": 100,
+  "derecha": 120,
+  "invierte": 100,
+  "presta": 60,
+  "tirada": 400
  }
 }

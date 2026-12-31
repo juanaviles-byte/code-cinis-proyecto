@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "lo_tiene": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "codecinis:lunaria"
+      ]
+     }
+    ]
+   }
+  },
+  "tiene_la_receta": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipe": "codecinis:tarotista"
+   }
+  }
+ },
+ "requirements": [
+  [
+   "lo_tiene",
+   "tiene_la_receta"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "codecinis:tarotista"
+  ]
+ },
+ "sends_telemetry_event": false
+}

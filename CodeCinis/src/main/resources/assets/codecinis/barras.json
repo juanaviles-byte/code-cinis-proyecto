@@ -514,6 +514,18 @@
    "rango": null,
    "adorno": null,
    "mala_senda": null
+  },
+  "tarotista": {
+   "nombre": "Tarotista",
+   "dibujo": "tarotista",
+   "pilares": [
+    "sombras",
+    "alquimia"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
   }
  }
 }

@@ -25,3 +25,4 @@
 23|llamado|Firma un lugar con plazo|A la hora fijada, el pacto lo cobra allá|Plazos y contratos, con hora
 24|brote|Deja niebla en un frasco enterrado|Respira la niebla y sale en la otra|Se empaña donde hay peligro
 43|puerta|Arma una baliza con dos aros de metal|Los aros giran y la piel lo protege al pasar|Mesa de clavijas que toma el relieve
+45|salto|Clava una carta y la deja como marca|Va de una estrella a la siguiente|Un cielo dibujado, con una estrella por lugar

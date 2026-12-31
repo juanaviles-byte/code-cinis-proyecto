@@ -1,0 +1,80 @@
+{
+  "clase": 45,
+  "dificultad": 1,
+  "pilares": [
+    "sombras",
+    "alquimia"
+  ],
+  "habitos": [
+    "NOCHE",
+    "ESTUDIO",
+    "BUSCA"
+  ],
+  "eje": 4,
+  "oferta": "Miras para arriba antes de decidir. Yo también. Hagamos algo con eso.",
+  "frase": "El cielo no manda. Propone.",
+  "objeto": "Las Tres a la Vista",
+  "lugar": "Un claro desde donde se vea todo el cielo",
+  "vivencia": {
+    "hecho": "VENCE",
+    "veces": 3,
+    "dias": 2,
+    "cuando": [
+      "noche",
+      "a_cielo_abierto"
+    ]
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "TOCA",
+        "que": "#minecraft:candles",
+        "veces": 3,
+        "dice": "Toca tres velas: son tres estrellas"
+      },
+      {
+        "gesto": "ESPERA",
+        "ticks": 80,
+        "margen": 24,
+        "dice": "Mira cómo se acomodan"
+      },
+      {
+        "gesto": "MANTEN",
+        "ticks": 24,
+        "dice": "Únelas"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "VENCE",
+    "veces": 1,
+    "cuando": [
+      "noche",
+      "lejos"
+    ]
+  },
+  "otra": {
+    "hecho": "PERDONA",
+    "veces": 1,
+    "cuando": [
+      "noche"
+    ]
+  },
+  "eco": {
+    "dice": "De noche, bajo el cielo abierto, corres un poco más.",
+    "hecho": "CORRE",
+    "cuando": [
+      "noche",
+      "a_cielo_abierto"
+    ],
+    "efecto": "rapidez",
+    "cuanto": 1,
+    "descanso": 600
+  },
+  "despide": "Guardaré las cartas boca abajo. Por si vuelves.",
+  "recibe": "Corta el mazo. No importa dónde: importa que seas tú."
+}

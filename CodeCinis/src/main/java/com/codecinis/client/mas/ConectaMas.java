@@ -31,7 +31,7 @@ public final class ConectaMas {
         com.codecinis.manos.Pestana.esconde = s -> net.minecraft.client.Minecraft.getInstance().screen instanceof net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen && com.codecinis.client.ClientSecrets.hidesItem(net.minecraft.core.registries.BuiltInRegistries.ITEM.getKey(s.getItem()));
         Hilo.escucha("abre", t -> { String c = t.getString("cual"); if (c.equals("rueda_cuerpo")) Capitulos.rueda(); else BookScreen.capitulo(c, c.equals("novedades") || c.equals("mazo") ? "" : c); });
         com.codecinis.client.bloques.ConectaBloques.conecta(bus); com.codecinis.client.luces.Luces.conecta(bus); com.codecinis.client.vivo.Vivo.conecta(bus);
-        com.codecinis.client.duelo.Invitaciones.conecta(); com.codecinis.client.lugares.VistaLugares.conecta(bus); Pixeles.conecta(); Atrapa.conecta(); Hilo.escucha("cruce", t -> { cruce = t; cruceEdad = 0; });
+        com.codecinis.client.duelo.Invitaciones.conecta(); com.codecinis.client.lugares.VistaLugares.conecta(bus); Pixeles.conecta(); Atrapa.conecta(); com.codecinis.client.tarot.VistaTarot.conecta(); Hilo.escucha("cruce", t -> { cruce = t; cruceEdad = 0; });
         bus.addListener((net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent e) -> { if (net.minecraftforge.fml.ModList.get().isLoaded("curios")) e.enqueueWork(MazoEnCadera::conecta); });
         com.codecinis.client.libros.OtrosLibros.conecta(bus); com.codecinis.client.memoria.VistaMemoria.conecta(bus); com.codecinis.client.grimorios.VistaGrimorios.conecta(bus); com.codecinis.client.vacio.VistaVacio.conecta(bus); com.codecinis.client.pulso.VistaPulso.conecta(bus);
         com.codecinis.client.aprende.VistaAprende.conecta(bus); com.codecinis.client.aspecto.Aspecto.conecta();

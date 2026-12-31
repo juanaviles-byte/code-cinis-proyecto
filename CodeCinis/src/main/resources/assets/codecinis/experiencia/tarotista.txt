@@ -1,0 +1,5 @@
+# Tarotista: estrellas que se unen
+id tarotista
+material experiencia gas color=1d2850,3f5696,8ab4f0,fff6cc
+gesto apaga
+numero ecc964

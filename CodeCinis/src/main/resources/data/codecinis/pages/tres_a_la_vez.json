@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:tres_a_la_vez",
+  "index": 890,
+  "type": "conjuro",
+  "pillar": "sombras",
+  "margin": "lejos",
+  "cost": 12,
+  "effect": "codecinis:tres_a_la_vez",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

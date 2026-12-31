@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:estrella_que_guia",
+  "index": 891,
+  "type": "conjuro",
+  "pillar": "alquimia",
+  "margin": "lejos",
+  "cost": 6,
+  "effect": "codecinis:estrella_que_guia",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

@@ -23,7 +23,8 @@
   "artillero_de_forja": 21,
   "boticario_del_alba": 22,
   "segador_del_pacto": 23,
-  "destilador_sombrio": 24
+  "destilador_sombrio": 24,
+  "tarotista": 45
  },
  "encaje": {
   "heraldo_de_los_dioses": [
@@ -103,6 +104,12 @@
    0,
    0,
    0
+  ],
+  "tarotista": [
+   0,
+   0,
+   0,
+   0.8
   ]
  },
  "cosas": {

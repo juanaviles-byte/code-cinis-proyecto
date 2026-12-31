@@ -49,5 +49,5 @@ public final class Naipes {
     }
 
     /** El mazo que le toca a esa clase. Quien no tiene uno propio juega con Raiz. */
-    public static String deClase(int numero) { return numero >= 0 && numero < DE_CLASE.length ? DE_CLASE[numero] : numero == 43 || numero == 44 ? "ingeniero" : "raiz"; }
+    public static String deClase(int numero) { return numero >= 0 && numero < DE_CLASE.length ? DE_CLASE[numero] : numero == 45 ? DE_CLASE[24] : numero == 43 || numero == 44 ? "ingeniero" : "raiz"; }
 }
