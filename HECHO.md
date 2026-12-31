@@ -62,23 +62,47 @@ Los tres quedaron corregidos en los scripts el 31-12-2026. Se comprobó compilan
 - El segundo jugador: tiene que instalar una vez a mano `instalar-codecinis.zip`.
 - La tablet: no se tocó.
 
-# La 16.9, de prueba, 31-12-2026
+# La 17, 31-12-2026
 
-**Es una prueba: no se publicó ni se firmó.** Se jugó solo en la copia `C:\dev\prueba-16`, en un mundo nuevo, «Prueba 16.9». El juego del autor, sus mundos y su configuración no se tocaron.
+**Es una prueba: no se publicó ni se firmó.** Primero se jugó la 16.9 y después la 17.0 completa, que la reemplaza. Las dos solo en la copia `C:\dev\prueba-16`, en mundos nuevos con la misma semilla: «Prueba 16.9» y «Prueba 17». El juego del autor, sus mundos y su configuración no se tocaron.
 
 ## Lo que quedó
 | Qué | Cómo |
 | --- | --- |
-| Rama | `la-17`. Se jugó el JAR armado en `18623f8`, antes de que llegaran la clase 45 y lo demás de la dirección |
+| Rama | `la-17`. La 16.9 se jugó armada en `18623f8`. La 17.0, armada en `271de16`, y al final con el arreglo del aviso tapado |
 | Compilar | `armar.sh` termina en LISTO |
-| Pruebas sin juego | Con lo último de la rama pasan 270 de 285 (en `18623f8`, 265 de 280). Las 15 que fallan son las de los seis grupos de `conocidas.txt` |
-| Pruebas del servidor | En `18623f8`, 532 de 533; la que fallaba estaba vieja y se puso al día. Con lo último de la rama, 535 de 538: dos fallan por la clase 45 y una falló por azar (repetida sola, pasa). Ver abajo |
-| Instalada | Solo en la copia: la 16.0 de la copia se apartó en `apartado/mods-16.0` y se puso `codecinis-16.9.jar`. Al terminar se repuso la 16.0 y la 16.9 quedó apartada, sin borrar |
-| Juego del autor | Sin cambios: sigue con el cargador y la 16.0 activa, la misma del segundo jugador; la 15.0 quedó guardada. La 16.9 nunca se puso ahí |
-| Registro | Sin errores de `codecinis` ni de la luz en NVIDIA. Lo único de `codecinis` es el aviso esperado de que sobra un JAR en `mods` |
+| Pruebas sin juego | 17.0: pasan 279 de 294. Las 15 que fallan son las de los seis grupos de `conocidas.txt`. Antes de sumar las 5 pruebas nuevas, 274 de 289. En la 16.9, 265 de 280 |
+| Pruebas del servidor | 17.0: pasan las 538, ninguna falló. Son las 537 de la rama y la del atril. En la 16.9, 532 de 533: la que fallaba estaba vieja y se puso al día |
+| Instalada | Solo en la copia. Al terminar se repuso ahí la 16.0. La 16.9 y la 17.0 quedaron apartadas, sin borrar |
+| Juego del autor | Sin cambios: sigue con el cargador y la 16.0 activa, la misma del segundo jugador; la 15.0 quedó guardada. Ni la 16.9 ni la 17.0 se pusieron ahí |
+| Registro | Sin errores de `codecinis` ni de la luz en NVIDIA, en las dos. Lo único de `codecinis` es el aviso esperado de que sobra un JAR en `mods` |
 
 ## Lo revisado
-Todo con teclado y ratón, manejando la ventana desde Code. **El mando físico no se pudo apretar.**
+Todo con teclado y ratón, manejando la ventana desde Code. **El mando físico no se pudo apretar, y no hubo segundo jugador.** Se llegó a los lugares con comandos, no a pie.
+
+### En la 17.0
+| Qué | Resultado |
+| --- | --- |
+| Atril del mundo de prueba | Bien: ya no ofrece la clase 0, que está en suspensión. La 45 sale por su nombre |
+| La 45 | Bien. Lanza cartas; al unir 3, 4 y 5 salen «La Lanza», «La Casa» y «La Corona». L2 a un enemigo da una carta («Fuerza, al revés»), al aire hace la tirada y a un amigo le presta una («Le prestaste El Velo»). La cruceta izquierda dice lo de tu casa y la derecha muestra el cielo. Las tres cartas no tapan los corazones ni la barra |
+| La 3: unir puntos | Bien. En recta, «Torre: por aquí no se pasa». En diagonal, «Alfil: entra por el costado». En L, «Caballo: saltas». Largo, de 8, «Dama: pega más. Que no te toquen». El segundo punto tiene que quedar a su alcance: de lejos no se marca |
+| La 3: edicto | Cuatro puntos cerrados sobre un enemigo: «Ley: aquí nada arde» y «Mate: no tiene salida». **«Jaque» no se llegó a ver** |
+| La 3: enroque | Bien. Agachado y con una vaca: «Enroque con Vaca», y cambian de lugar |
+| La 3: tablero grande | En Tu clase, Acuerdos: salen los pares con sus casillas. Se puede Apartar o Acercar, una vez por día («Ya moviste hoy»). Al acercar un par varios días quedó con la marca roja de choque |
+| Atrapar con carta, con la 3 | Bien: «Carta nueva: Vaca», y el puntero muestra las esquinas de carta sobre la vaca |
+| Un asunto | A los 3 días: «Tarotista viene a pedirte algo». L2 y «Lo que vino a pedir» abren el globo, que dice qué pide: 2 lunaria o 4 velas. Ver abajo las salidas |
+| Vidrio y vidrio de color | Bien. Una pared grande se ve como un solo paño, con marco alrededor. Al quitar un bloque del medio, el hueco queda con su marco |
+| Paneles | Se unen, pero ver «Para mirar» |
+
+**Las salidas del asunto.** Los días se adelantaron con comandos y lo que pedían se dio con comandos: no se jugó de corrido.
+- **Oír al otro:** jugada. «Lo llama. Después, háblale», y llegó el otro portador. Al hablarle, el globo dice lo que pide cada uno.
+- **Repartir entre los dos:** jugada. Sin oír al otro, «Primero hay que oír a los dos». Sin lo suficiente, «Te falta la mitad de lo de alguno». Con todo, «La mitad para cada uno. Quedan en paz»: se llevaron la mitad de cada cosa (de 4 velas quedaron 2, de 10 vidrios quedaron 5) y cada uno dejó un regalo.
+- **Ahora no:** jugada. Cierra el globo y el asunto sigue abierto.
+- **Darle la razón:** solo se vio ofrecida. Sin lo que pide, «Todavía no tienes lo que pide»; con ello, el globo dice «Le entregas lo que pide. El otro lo va a recordar». No se eligió.
+- **Pelear a su lado:** no salió. Es de las crisis, y no hubo ninguna.
+
+### Solo en la 16.9
+No se repitieron en la 17.0.
 
 | Qué | Resultado |
 | --- | --- |
@@ -88,7 +112,7 @@ Todo con teclado y ratón, manejando la ventana desde Code. **El mando físico n
 | Cambio de clase | En el atril del mundo de prueba. La barra cambia al tiro; los corazones, de a poco: las dos últimas piezas se ven gastadas y lo que se pierde vuelve con la forma nueva. No se esperó el día entero |
 | Globo del aldeano | Agachado y con la mano libre: el globo sale chico, sobre la cabeza, y la cara queda a la vista |
 | Mesa de viaje | Abre, fabricó tablones de un tronco y devolvió al inventario el tronco que quedó adentro al cerrar |
-| Las seis vetas | Están las seis en terreno nuevo y se picaron una de cada una; todas sueltan lo suyo. Se buscaron leyendo el mundo guardado (3233 trozos) y se llegó con comandos, no a pie |
+| Las seis vetas | Están las seis en terreno nuevo y se picaron una de cada una; todas sueltan lo suyo. Se buscaron leyendo el mundo guardado (3233 trozos) |
 | Noche con el libro afuera | En el hongal: el libro no aclara la noche |
 | El mar | Desde arriba se ve hasta el fondo; buceando, bien |
 | Lluvia entera | Llega de a poco, en medio minuto, y se va de a poco, en un minuto |
@@ -96,31 +120,49 @@ Todo con teclado y ratón, manejando la ventana desde Code. **El mando físico n
 Vetas contadas en esos 3233 trozos: glosita 31.058, cinisita 26.659, umbrío 16.794, ámbar de raíz 11.968, lunaria 4.537 y vigilita 1.267. La vigilita sale solo en montaña alta (entre 83 y 179): en la sabana donde se empieza no hay ninguna.
 
 ## Medidas
-Las mismas condiciones de la 15: NVIDIA, ventana maximizada (1920x1009), vista 20, simulación 8, sin tope ni sincronía, 4 GB, `/codecinis_luz mide`, 5 segundos cada una. **Otro mundo y otros lugares que en la 15,** y con la app de Claude abierta. La copia carga 44 mods.
+Las mismas condiciones de la 15: NVIDIA, ventana maximizada (1920x1009), vista 20, simulación 8, sin tope ni sincronía, 4 GB, `/codecinis_luz mide`, 5 segundos cada una. **Otro mundo y otros lugares que en la 15,** y con la app de Claude abierta. La copia carga 44 mods. Cada casilla: cuadros por segundo, y lo más lento (uno de cada cien cuadros).
 
 Con la calidad en **Máxima**:
 
-| Lugar | Quieto | Lo más lento | Caminando | Lo más lento | La 15, quieto |
-| --- | --- | --- | --- | --- | --- |
-| Aldea de llanura, día | 188 | 10,28 ms (97) | 160 | 15,71 ms (64) | 246, 9,24 ms (108) |
-| Hongal, noche | 221 | 9,92 ms (101) | 237 | 8,68 ms (115) | 228, 9,79 ms (102) |
-| Costa honda, día | 344 | 6,33 ms (158) | 347 | 7,25 ms (138) | sin medir |
-| Captura de cerca, en la costa | 300 | 7,09 ms (141) | | | sin medir |
+| Lugar | 16.9, en la mañana | 17.0, en la tarde | La 15 |
+| --- | --- | --- | --- |
+| Aldea de llanura, día, quieto | 188 · 10,28 ms (97) | 187 · 14,98 ms (67) | 246 · 9,24 ms (108) |
+| Aldea, caminando | 160 · 15,71 ms (64) | 158 · 16,50 ms (61) | |
+| Hongal, noche, quieto | 221 · 9,92 ms (101) | 174 · 15,06 ms (66) | 228 · 9,79 ms (102) |
+| Hongal, caminando de lado | 237 · 8,68 ms (115) | 154 · 15,63 ms (64) | |
+| Costa honda, día, quieto | 344 · 6,33 ms (158) | 247 · 10,54 ms (95) | sin medir |
+| Costa, entrando al agua | 347 · 7,25 ms (138) | 214 · 12,48 ms (80) | sin medir |
+| Captura de cerca, en la costa | 300 · 7,09 ms (141) | 191 · 12,81 ms (78) | sin medir |
 
-- **El hongal quedó igual que en la 15.** La costa y la captura van sobradas.
-- **La aldea bajó,** y lo más lento quedó bajo 100. No es la luz: en la misma vista, Normal dio 205 y Alta 190, y la luz en Máxima cuesta lo mismo que antes, 0,62 ms. La aldea de este mundo es otra y la 16.9 le suma 6 edificios. Para comparar de verdad hay que medir la 16.0 en esta misma aldea; no se hizo.
-- Caminando en la aldea se cruzó una calle y se terminó frente a una puerta; en el hongal se caminó de lado sobre un hongo; en la costa se entró al agua.
-- La luz en Máxima costó entre 0,46 y 0,81 ms por cuadro.
+En esa tabla la 17.0 parece más lenta en el hongal, la costa y la captura. **No es la 17.0: es la tarde.** Para saberlo se midieron las dos en la tarde, una tras otra, recién abiertas, en el mismo punto y sin nada compilando:
+
+| Lugar, quieto, en Máxima | 16.9 | 17.0 |
+| --- | --- | --- |
+| Hongal, noche | 172 · 14,93 ms (67) | 174 · 15,06 ms (66) |
+| Costa honda, día | 210 · 12,29 ms (81) | 192 · 12,50 ms (80), con una vaca al frente. Media hora antes, 247 |
+
+- **La 17.0 cuesta lo mismo que la 16.9.** En el hongal dan igual. En la costa la diferencia es menor que lo que cambia la misma versión de una abierta a otra.
+- **En la tarde el Lenovo dio menos con las dos,** y lo más lento quedó entre 60 y 95 por segundo, bajo los 100 de la 15. No se buscó la causa. El equipo estaba enchufado, con el plan de energía «Equilibrado», la app de Claude abierta y varias horas de trabajo encima.
+- **No es la luz.** En Máxima costó entre 0,45 y 0,81 ms por cuadro, lo mismo en las dos y a toda hora.
+- **La aldea** dio lo mismo en las dos (188 y 187), y menos que en la 15 (246). La aldea de este mundo es otra y la 17 le suma edificios. Para comparar de verdad hay que medir la 16.0 en esta misma aldea; no se hizo.
+- Con la calidad más baja, en la tarde: aldea 171 en Normal y 190 en Alta; hongal 185 y 162; costa 213 y 190. De Normal a Máxima cambia poco.
+- Caminando: en la aldea se cruzó una calle; en el hongal se caminó de lado sobre un hongo, y en la 17.0 el personaje se cayó y terminó frente a un muro; en la costa se entró al agua. La captura de la 17.0 cayó justo al empezar la medida en Máxima.
 
 ## Lo que falló y cómo se resolvió
 1. **Una prueba del servidor estaba vieja:** `chispaVuelaDoceBloques` esperaba la Chispa de antes. En la 17 vuela más rápido y cruza su alcance en 8 ticks. Se puso al día la prueba; el juego no cambió.
-2. **El atril del mundo de prueba ofrecía la clase 0, que está en suspensión.** En `mas/DesdeCero`, «ninguna clase nombrada» se guarda como 0, que también es el número de una clase, y por eso se saltaba el filtro de `activas.txt`. Corregido, con su prueba del servidor, `elAtrilOfreceSoloLasQueEstanEnJuego`: falla sin el arreglo («el atril ofrece la clase 0») y pasa con él. **No se alcanzó a mirar en el juego después de corregir:** la pantalla del computador se bloqueó.
-3. **Dos pruebas del servidor fallan con la clase 45.** Es de lo que sube la dirección: se anota y no se tocó.
-   - `sonidosdecadaclase`: «tarotista: L2 a un enemigo contestó 0 y negó 0».
-   - `rev_todas_con_todas`: «de 0 a 45 la base se confundió», y lo mismo desde cada una de las demás clases.
-4. **`botanicorenuevoysitios` falló una vez** («renuevo dejó 4», pide 5). Repetida sola pasó: es azar de la prueba.
+2. **El atril del mundo de prueba ofrecía la clase 0, que está en suspensión.** En `mas/DesdeCero`, «ninguna clase nombrada» se guarda como 0, que también es el número de una clase, y por eso se saltaba el filtro de `activas.txt`. Corregido, con su prueba del servidor, `elAtrilOfreceSoloLasQueEstanEnJuego`: falla sin el arreglo («el atril ofrece la clase 0») y pasa con él. En la 17.0 se miró en el juego: ya no la ofrece.
+3. **El aviso de lo que pasó con un portador no se alcanzaba a leer.** Al cerrar la conversación, la pista «Clic dcho.: hablarle» volvía a salir en menos de un segundo y tapaba «llegó. Háblale» o «quedaron en paz». La cuenta de «lo estás mirando» bajaba mientras la conversación estaba abierta, y al cerrarla empezaba de nuevo. Pasaba cuando la conversación duraba más que lo que se le miró antes, o sea, casi siempre. Corregido en `Portadores.mirada`, con sus pruebas, `MiradaTest`: dos fallan sin el arreglo y las cinco pasan con él. Se miró en el juego: la pista sale la primera vez que se le mira y, después de una conversación de 7 segundos, no vuelve. Si se deja de mirarlo y se vuelve, sale otra vez, como antes.
+4. **A media rama (`c601865`) fallaban dos pruebas del servidor con la clase 45,** `sonidosdecadaclase` y `rev_todas_con_todas`, y `botanicorenuevoysitios` falló una vez por azar. Con la 17.0 completa pasan las tres. No se tocó nada.
 
 ## Para mirar: es de diseño y no se cambió
+De la 17.0:
+- **Los paneles de vidrio** se unen, pero una pared de paneles vista de frente casi no se ve: solo una línea arriba y otra abajo, sin marco a los costados. El hueco de un panel quitado sí queda con su marco.
+- **Un segundo asunto no llegó** en unos 25 días adelantados con comandos, ni acercando piezas en el tablero. Por el código es azar, y después de un trato la tensión del par queda en un cuarto.
+- **En la rueda del portador,** con Intro no se eligió el gesto marcado: se abrió el libro en «Portadores». Con el ratón, bien. No se repitió para estar seguro.
+- **El segundo clic derecho con el sello** a un bloque lejano abre «el plano» («Un hueco al oeste…», «Todo calza: no hay huecos cerca»). Puede ser lo esperado.
+- **Sobre un piso de piedra lisa recién puesto** aparecieron brotes de plantas. No se buscó la causa.
+
+De la 16.9, sin mirar de nuevo:
 - **La pista sale dos veces,** abajo a la izquierda y a la derecha: «Habla con el animal», «Elige el metal que vas a cargar».
 - **Con una carta en la mano,** frente a un aldeano la pista dice «Saludar», pero actúa la carta; frente a un animal dice «Habla con el animal».
 - **El mismo animal se puede atrapar varias veces seguidas.**
@@ -133,12 +175,16 @@ Con la calidad en **Máxima**:
 
 ## Sin probar
 - **El mando físico.** Nada de la lista se revisó con el mando.
+- **Dos jugadores.**
+- **Un asunto jugado de corrido,** sin adelantar los días. «Darle la razón» y «Pelear a su lado» hasta el final. Una crisis y los siete días que la siguen.
+- «Jaque» en un edicto.
+- En la 17.0: la Chispa, el globo del aldeano, la mesa de viaje, las vetas, la noche con el libro, el mar buceando y la lluvia. Se vieron solo en la 16.9.
+- Atrapar con carta con la 42 y la 19 en la 17.0.
 - Encontrar las vetas explorando a pie.
 - El cambio de corazones durante el día de juego completo.
 - Que el libro no ofrezca las clases en suspensión, que no aparezcan sus portadores y que sus instrumentos no salgan en JEI.
-- Lo que la dirección subió después a la rama: se compiló y se corrieron las pruebas, pero no se jugó.
-- El atril, en el juego, después del arreglo.
-- Medir la 16.0 en los mismos lugares de este mundo.
+- Medir la 16.0 en los mismos lugares de estos mundos.
 
 ## Lo que quedó en el Lenovo, sin borrar
-- `C:\dev\prueba-16`: la copia de prueba, con el mundo «Prueba 16.9». En esa copia «Agacharse» quedó en Alternar y el salto automático encendido. En `apartado` están la 16.9 que se jugó y la 16.9 con el arreglo.
+- `C:\dev\prueba-16`: la copia de prueba, de nuevo con la 16.0, y con los mundos «Prueba 16.9» y «Prueba 17». En esa copia «Agacharse» quedó en Alternar y el salto automático encendido.
+- En `C:\dev\prueba-16\apartado`: la 16.9 que se jugó y la 16.9 con el arreglo del atril; la 17.0 de `271de16` y la 17.0 con el arreglo del aviso; y los registros de las dos medidas de la tarde.
