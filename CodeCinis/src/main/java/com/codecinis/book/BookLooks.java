@@ -63,6 +63,11 @@ public final class BookLooks {
         refresh(player);
     }
 
+    /** Tiene el libro afuera. */
+    public static boolean abierto(ServerPlayer player) {
+        return ACTIVE.getOrDefault(player.getUUID(), false);
+    }
+
     /** Lo que se ve ahora del libro de ese jugador, según el servidor. */
     public static Look of(ServerPlayer player) {
         CodeCinisPlayerData data = player.getCapability(PlayerDataEvents.DATA).orElse(null);

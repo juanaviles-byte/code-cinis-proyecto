@@ -84,7 +84,7 @@ public final class Lugares extends SavedData {
     }
     @SubscribeEvent(priority = EventPriority.LOWEST) public static void alAbonar(BonemealEvent e) { if (!e.isCanceled() && e.getEntity() instanceof ServerPlayer p && vale(p)) cuida(p, e.getPos(), 1); }
     @SubscribeEvent(priority = EventPriority.LOWEST) public static void alCriar(BabyEntitySpawnEvent e) { if (!e.isCanceled() && e.getCausedByPlayer() instanceof ServerPlayer p && vale(p)) cuida(p, e.getParentA().blockPosition(), 3); }
-    private static void cuida(ServerPlayer p, BlockPos b, int v) { Lugares u = de(p.server); Zona z = u.zona(clave(p.level(), b)); if (z.cuida(dia(p.server), b.getX(), b.getY(), b.getZ(), v)) { if (z.cansada(dia(p.server))) com.codecinis.maestro.Red.devuelve(p, clave(p.level(), b)); dice(p, z.etapa == Zona.NADA ? "cuidado" : "cuidado." + Zona.ETAPA[z.etapa]); cuenta(p); } u.setDirty(); }
+    private static void cuida(ServerPlayer p, BlockPos b, int v) { Lugares u = de(p.server); Zona z = u.zona(clave(p.level(), b)); if (z.cuida(dia(p.server), b.getX(), b.getY(), b.getZ(), v)) { if (z.cansada(dia(p.server))) com.codecinis.maestro.Red.devuelve(p, clave(p.level(), b)); dice(p, z.etapa == Zona.NADA ? "cuidado" : "cuidado." + Zona.ETAPA[z.etapa]); cuenta(p); com.codecinis.magic.Pago.acto(p, com.codecinis.magic.Pago.CUIDADO); } u.setDirty(); }
     static void dice(ServerPlayer p, String c) { avisa(p, "codecinis.lugares." + c); }
     /** Una linea propia, mas arriba que la del juego: con el libro en la mano, abajo hay otras cosas. */ public static void avisa(ServerPlayer p, String clave) { CompoundTag t = new CompoundTag(); t.putString("que", "dice"); t.putString("c", clave); Hilo.a(p, QUE, t); }
 

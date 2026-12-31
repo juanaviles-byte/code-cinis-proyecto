@@ -50,7 +50,7 @@ final class PaginaAhora {
         return l;
     }
     private static List<Renglon> hoy() {
-        List<Renglon> l = new ArrayList<>(); l.add(renglon("codecinis.today.ember", ClientBook.ember()).titulo()); if (ClientBook.state().debt() > 0) l.add(renglon("codecinis.today.debt", ClientBook.state().debt()).titulo());
+        List<Renglon> l = new ArrayList<>(); l.add(renglon("codecinis.today.ember", ClientBook.ember()).titulo()); if (ClientBook.state().debt() > 0) l.add(renglon("codecinis.today.debt", ClientBook.state().debt()).color(EMBER).dice("codecinis.today.debt.dice"));
         l.add(renglon("codecinis.today.said").titulo()); for (String s : ClientVoice.today()) l.add(tal(s)); if (ClientVoice.today().isEmpty()) l.add(renglon(T + "calla").color(FADED).dice("codecinis.book.first_note")); return l;
     }
 

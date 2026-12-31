@@ -55,6 +55,7 @@ public final class Fights {
     public static void onLogout(PlayerEvent.PlayerLoggedOutEvent event) {
         STATE.remove(event.getEntity().getUUID());
         Spells.forget(event.getEntity().getUUID());
+        Pago.olvida(event.getEntity().getUUID());
     }
 
     /** Hubo un golpe: la pelea sigue, o empieza una nueva con su cuenta en cero. */

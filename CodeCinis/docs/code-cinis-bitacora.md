@@ -1,6 +1,6 @@
 # Code Cinis: bitácora
 
-**Número 144, 31-12-2026. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
+**Número 145, 31-12-2026. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
 
 - **Las reglas del juego y de trabajo** están en el manifiesto. Aquí no se repiten.
 - **El detalle de cada cosa** está en su documento, que se nombra entre paréntesis.
@@ -190,6 +190,7 @@ Contiene a la 12.3 y a la 12.4. Informe en `entrega-12.5\code\HECHO.md`.
 - **Para aprender, dos mundos por equipo** (31-12-2026): uno de la clase de cada uno, guiado, y otro con todas las mecánicas, con puertas. Todo explicado claro, con ejemplos.
 - **Las cartas y los arcanos también son para el segundo jugador** (31-12-2026).
 - **Un aspecto propio para cada jugador** (31-12-2026).
+- **La Deuda se paga con actos y con Brasa** (31-12-2026). Los actos, sin tope: ayudar a la gente, cuidar un lugar, cumplir un encargo o un trato, reparar una falta. La Brasa, junto al fuego y con tope de 20 al día. Dormir no la baja.
 - **En el duelo de cartas, la vida manda y unir es opcional** (31-12-2026). Cada jugador decide si une o si pone más cartas.
 - **Todo se puede completar solo con Minecraft, el mando y Code Cinis.**
 
@@ -336,7 +337,6 @@ Aprobada el 29-12-2026.
 1. **Unir la 16 en el Lenovo,** con los arreglos que Code tenga de la 15, probarla y publicarla.
 2. **El evaluador la revisa.** Después, el paquete completo para el segundo jugador.
 3. **El autor hace sus dos mundos para aprender** y dice qué no se entiende.
-4. **Decidir cómo se paga la Deuda.** Hoy en el juego solo sube: no hay ninguna forma de bajarla.
 5. **La tableta, al final,** todo de una vez. Se firma de nuevo y se instala desde cero, después de la 15.
 6. **Jugar:** el autor, con el mando y con sonido. El segundo jugador, desde cero.
 7. **Lo reservado:** se escribe en un chat aparte y entra cerrado.
@@ -344,6 +344,7 @@ Aprobada el 29-12-2026.
 
 ### La siguiente, pedida por el autor el 31-12-2026
 
+- **Pagar la Deuda,** con actos y con Brasa. Hecho en la nube, rama `la-17`.
 - **El grimorio afuera no ilumina todo.** De noche y con la luz del mundo encendida, al sacarlo se aclara la escena entera. Tiene fotos.
 - **Agua, cielos y nubes que respondan a la luz.** Hoy el agua se ve de un azul parejo y se le nota la trama; bajo el agua, el azul tapa todo.
 - **El clima cambia de a poco:** la lluvia empieza y termina gradual, con su cielo y su luz.

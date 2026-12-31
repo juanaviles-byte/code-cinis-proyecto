@@ -138,7 +138,8 @@ final class Lecciones {
             .mira(90, s -> { long t = s.t(); if (t == 1) { s.brasa(40); s.chispa(); blanco(s, ZOMBI, 7, 0); } apunta(s); if (t == 30 || t == 50 || t == 70) com.codecinis.magic.Spells.cast(s.p); })
             .haz(1, s -> { s.limpia(); s.chispa(); s.brasa(30); blanco(s, ZOMBI, 7, 0); }, s -> queHaya(s, ZOMBI, 7, 0), s -> paso(s.va("conjuro") > 0 && s.brasa() < 18))
             .haz(1, s -> { s.limpia(); s.pone(s.bloque(2, 2, 0), FOGATA); s.brasa(4); }, s -> paso(s.brasa() >= 24))
-            .usa(1, s -> { s.chispa(); s.brasa(0); s.frena(s.enemigo(ZOMBI, 7, 0, false)); }, s -> { if (s.brasa() > 6) s.brasa(0); if (s.vivos() == 0) s.frena(s.enemigo(ZOMBI, 7, 0, false)); }, s -> Math.max(s.va("debe"), paso(s.va("conjuro") >= 4))),
+            .usa(1, s -> { s.chispa(); s.brasa(0); s.frena(s.enemigo(ZOMBI, 7, 0, false)); }, s -> { if (s.brasa() > 6) s.brasa(0); if (s.vivos() == 0) s.frena(s.enemigo(ZOMBI, 7, 0, false)); }, s -> Math.max(s.va("debe"), paso(s.va("conjuro") >= 4)))
+            .haz(3, s -> { s.limpia(); s.pone(s.bloque(2, 2, 0), FOGATA); s.brasa(60); Practica.debe(s.p, 3); }, s -> s.va("paga")).que(),
         new Leccion("caminos").que()
             .haz(1, s -> { }, s -> s.ve("pagina:caminos"))
             .haz(1, s -> { }, s -> s.ve("pagina:guia")),

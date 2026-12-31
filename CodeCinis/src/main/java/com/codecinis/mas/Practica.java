@@ -31,6 +31,8 @@ public final class Practica {
     public static ItemStack carta(int n) { return new ItemStack(Registro.CARTA.get(), n); }
     public static int cartas(ServerPlayer p) { CompoundTag h = Hilo.lee(p, "cartas").getCompound("hay"); int n = 0; for (String k : h.getAllKeys()) n += h.getInt(k); return n; }
     public static int enMazo(ServerPlayer p) { return Hilo.lee(p, "cartas").getList("saco", Tag.TAG_STRING).size(); }
+    /** Una Deuda chica para aprender a pagarla, y el dia sin gastar. */
+    public static void debe(ServerPlayer p, int n) { p.getCapability(com.codecinis.core.PlayerDataEvents.DATA).ifPresent(d -> d.setDebt(n, d.debtExpiry())); var todo = com.codecinis.core.CodeCinisColecciones.get(p.server); var e = todo.of(p.getUUID()); int hoy = com.codecinis.memoria.Memoria.dia(p.server); e.addPaidDebt(hoy, -e.paidDebt(hoy)); todo.setDirty(); com.codecinis.book.BookSync.send(p); }
     public static int duelos(ServerPlayer p) { CompoundTag t = Hilo.lee(p, "cartas"); return t.getInt("ganados") + t.getInt("perdidos"); }
     public static Block altar() { return Registro.ALTAR.get(); }
     public static Block mesa() { return Registro.MESA.get(); }

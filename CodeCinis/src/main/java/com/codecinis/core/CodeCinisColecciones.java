@@ -141,6 +141,9 @@ public final class CodeCinisColecciones extends SavedData {
         /** Deuda nacida de hechizos: el día del mundo y cuánto va ese día. */
         private int spellDebtDay;
         private int spellDebtToday;
+        /** Deuda pagada con Brasa, y en qué día. */
+        private int paidDay;
+        private int paidToday;
         /** El último día del mundo en que Brote hizo crecer un cultivo, más uno. Cero: nunca. */
         private int sproutDay;
         /** De dónde viene la Deuda que hay: {@link DebtOrigin}, un byte cada uno. */
@@ -182,8 +185,8 @@ public final class CodeCinisColecciones extends SavedData {
             if (uses.length > 0) {
                 tag.putByteArray("us", uses.clone());
             }
-            if (spellDebtToday > 0) {
-                tag.putIntArray("dd", new int[] {spellDebtDay, spellDebtToday});
+            if (spellDebtToday > 0 || paidToday > 0) {
+                tag.putIntArray("dd", new int[] {spellDebtDay, spellDebtToday, paidDay, paidToday});
             }
             putTrimmed(tag, "do", debtOrigins);
             if (sproutDay != 0) {
@@ -230,9 +233,13 @@ public final class CodeCinisColecciones extends SavedData {
             byte[] uses = tag.getByteArray("us");
             entry.uses = Arrays.copyOf(uses, uses.length / 3 * 3);
             int[] spellDebt = tag.getIntArray("dd");
-            if (spellDebt.length == 2) {
+            if (spellDebt.length >= 2) {
                 entry.spellDebtDay = spellDebt[0];
                 entry.spellDebtToday = Math.max(0, spellDebt[1]);
+            }
+            if (spellDebt.length >= 4) {
+                entry.paidDay = spellDebt[2];
+                entry.paidToday = Math.max(0, spellDebt[3]);
             }
             copy(tag.getByteArray("do"), entry.debtOrigins);
             entry.sproutDay = tag.getInt("bd");
@@ -326,6 +333,16 @@ public final class CodeCinisColecciones extends SavedData {
         /** Deuda nacida de hechizos en ese día del mundo. */
         public int spellDebt(int day) {
             return day == spellDebtDay ? spellDebtToday : 0;
+        }
+
+        /** Deuda pagada con Brasa en ese día del mundo. */
+        public int paidDebt(int day) {
+            return day == paidDay ? paidToday : 0;
+        }
+
+        public void addPaidDebt(int day, int amount) {
+            paidToday = Math.max(0, paidDebt(day) + amount);
+            paidDay = day;
         }
 
         public void addSpellDebt(int day, int amount) {

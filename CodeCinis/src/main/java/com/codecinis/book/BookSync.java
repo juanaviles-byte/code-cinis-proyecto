@@ -109,11 +109,14 @@ public final class BookSync {
 
     private static void recoverEmber(ServerPlayer player, CodeCinisPlayerData data) {
         long now = player.level().getGameTime();
-        if (data.emberAt(now) >= CodeCinisPlayerData.MAX_EMBER) {
+        boolean paga = com.codecinis.magic.Pago.quiere(player, data);
+        if (!paga && data.emberAt(now) >= CodeCinisPlayerData.MAX_EMBER) {
             return;
         }
         BlockPos fire = nearFire(player);
-        if (fire != null) {
+        if (fire != null && paga && com.codecinis.magic.Pago.segundo(player, data, fire)) {
+            send(player);
+        } else if (fire != null && data.emberAt(now) < CodeCinisPlayerData.MAX_EMBER) {
             // Al lado del fuego la Brasa vuelve cinco veces mas rapido, y se ve de donde viene.
             data.warm(CHECK_EVERY * 4, now);
             if (player.level() instanceof net.minecraft.server.level.ServerLevel l) {

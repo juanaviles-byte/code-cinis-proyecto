@@ -54,6 +54,7 @@ El Code Cinis es el libro mismo, y es la guía del jugador.
 ### Brasa y Deuda
 - **La Brasa** es lo que gastan los poderes. Va de 0 a 100, sube sola y más rápido junto al fuego.
 - **La Deuda** nace solo cuando se recibe algo que importa. Sin Brasa y fuera de una pelea, el conjuro sale débil y no suma. En una pelea, suma si alcanza a un enemigo: hasta 20 por pelea y 40 por día.
+- **Cómo se paga:** con actos y con Brasa, y de ninguna otra manera. Los actos no tienen tope: cuidar un lugar baja 4; ayudar de verdad a alguien, 5; cumplir un encargo o un trato, 6; reparar una falta, 8. Con Brasa, agachado y quieto junto al fuego y con el libro guardado: 4 de Brasa por cada punto, hasta 20 al día, la mitad de lo que se puede contraer.
 - Tener mucha Deuda nunca es un mérito. Importa cómo se contrajo y cómo se pagó.
 
 ---
