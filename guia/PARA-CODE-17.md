@@ -22,7 +22,7 @@
 - **Vidrios unidos:** `client/bloques/VidrioUnido`. Envuelve los modelos de vidrios y paneles, y funciona con Embeddium.
 
 ## Lo comprobado en la nube
-Compila. Sin juego pasan 274 de 289; las 15 que fallan son las conocidas. **`runGameTestServer` se corrió dos veces: 536 de 537.** Cada vez falló una distinta, `jueznopierdenada` y `copiacomeyseretira`, así que parecen pruebas que a veces fallan. Dime si allá pasa lo mismo.
+Compila. Sin juego pasan 274 de 289; las 15 que fallan son las conocidas. **`runGameTestServer` se corrió dos veces: 536 de 537.** Cada vez falló una distinta, `jueznopierdenada` y `copiacomeyseretira`, así que parecen pruebas que a veces fallan. En tu 16.9 pasaron las 533, así que dime si con la 17.0 vuelve a fallar alguna.
 
 Se vio en el juego, con tarjeta simulada: un asunto con sus dos lados y su duelo, la 45 completa (cartas, figuras de cuatro y cinco, tirada, cielo, inventario, portador y duelo), las piezas, jaque, mate y tablero grande de la 3, y las paredes de vidrio.
 
