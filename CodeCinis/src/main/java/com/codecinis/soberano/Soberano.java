@@ -552,7 +552,7 @@ public final class Soberano {
         Boolean duelo = com.codecinis.grimorios.Combate.rival(q, dueno); if (duelo != null) return duelo;
         return q instanceof LivingEntity v && v.isAlive() && q != dueno && !(q instanceof Corrupto) && !(q instanceof net.minecraft.world.entity.player.Player)
                 && !(q instanceof net.minecraft.world.entity.npc.AbstractVillager) && !(q instanceof OwnableEntity o && o.getOwnerUUID() != null)
-                && (q instanceof Enemy || q instanceof Mob m && m.getTarget() == dueno && dueno != null);
+                && (q instanceof Enemy || com.codecinis.canciller.Tropa.contra(q) || q instanceof Mob m && m.getTarget() == dueno && dueno != null);
     }
 
     static List<LivingEntity> cerca(Entity p, double r) {

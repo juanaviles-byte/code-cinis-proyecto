@@ -335,7 +335,7 @@ public final class Maestro {
         return q instanceof LivingEntity v && v.isAlive() && q != dueno && !(q instanceof Player) && !(q instanceof Esbirro) && !(q instanceof Corrupto)
                 && !(q instanceof AbstractVillager) && !(q instanceof IronGolem) && !(q instanceof SnowGolem)
                 && !(q instanceof OwnableEntity o && o.getOwnerUUID() != null) && !(dueno != null && q.isAlliedTo(dueno))
-                && (q instanceof Enemy || q instanceof Mob m && dueno != null && m.getTarget() == dueno);
+                && (q instanceof Enemy || com.codecinis.canciller.Tropa.contra(q) || q instanceof Mob m && dueno != null && m.getTarget() == dueno);
     }
 
     /** Los que solo pelean si los molestan, como un enderman: los esbirros no empiezan. */

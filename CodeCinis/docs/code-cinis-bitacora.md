@@ -1,6 +1,6 @@
 # Code Cinis: bitácora
 
-**Número 152, 31-12-2026. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
+**Número 153, 31-12-2026. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
 
 - **Las reglas del juego y de trabajo** están en el manifiesto. Aquí no se repiten.
 - **El detalle de cada cosa** está en su documento, que se nombra entre paréntesis.
@@ -22,9 +22,11 @@
 
 **La 15.1** la hizo Code y quedó publicada el 31-12-2026 a las 04:22. Arregla cuatro cosas: quien entra a la partida de otro ya ve sus conjuros en el libro; el juego no se cierra al entrar con gráficos AMD; las clases se entregan en el JAR que se compila en el Lenovo; y L2 y R2 no quedan pegados.
 
-**La 16** está hecha y probada en la nube con los 34 mods. Falta unirla en el Lenovo, probarla ahí y publicarla. Fuentes: rama `tutoriales`.
+**La 16** quedó instalada y publicada el 31-12-2026.
 
-**La 17** está en camino, en la rama `la-17`. Listo y probado en la nube: Chispa nueva, el impacto en el terreno, el globo de diálogo, la luz del grimorio, el agua, el cielo, las nubes y el clima.
+**La 17** quedó revisada por Code en el Lenovo, firmada y publicada el 31-12-2026 a las 18:14. Fuentes: rama `la-17`, confirmación `d1080ab`.
+
+**La 17.1** trae la mesa de mando del Canciller. Está construida y probada en la nube, sin publicar. Fuentes: rama `mesa`.
 
 ### El equipo
 
@@ -346,7 +348,7 @@ Aprobada el 29-12-2026.
 
 ### Ahora
 
-1. **Probar la 16 en el Lenovo y publicarla.** Ya trae adentro la 15.1.
+1. **Probar la 17.1 en el Lenovo,** con la mesa de mando.
 2. **El evaluador la revisa.** Después, el paquete completo para el segundo jugador.
 3. **El autor hace sus dos mundos para aprender** y dice qué no se entiende.
 5. **La tableta, al final,** todo de una vez. Se firma de nuevo y se instala desde cero, después de la 15.
@@ -387,7 +389,7 @@ Aprobada el 29-12-2026.
 - **De cada animal, un retrato por jugador.** Antes se podía atrapar el mismo muchas veces.
 - **Quien viene a pedir algo espera** hasta cinco días más si no ha podido llegar, y avisa que te anda buscando.
 
-Code la revisó en el Lenovo, y lo que anotó ya está corregido.
+Code la revisó en el Lenovo, y lo que anotó ya está corregido. **La 17.0 está publicada** desde el 31-12-2026.
 
 **Falta:** el mando, jugar de a dos y una crisis completa.
 
@@ -395,5 +397,5 @@ Code la revisó en el Lenovo, y lo que anotó ya está corregido.
 
 Orden que dio el autor el 31-12-2026.
 
-1. **El Canciller que comanda desde el tablero.** El diseño está propuesto y falta que el autor elija.
+1. **El Canciller que comanda desde el tablero.** Construido, sin publicar: va en la 17.1 (`code-cinis-mesa-de-mando.md`). Se manda en la mesa y, si hay alguien cerca, la gente se mueve de verdad. La gente sale de la aldea, nadie muere, y las bandas vienen por causas. **Falta:** el mando, medir en un equipo chico y ajustar la dificultad jugando.
 2. **Los gremios,** con comercio y guerras entre ellos.

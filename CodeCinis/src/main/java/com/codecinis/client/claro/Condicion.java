@@ -78,7 +78,7 @@ public final class Condicion {
     }
 
     public static boolean enemigo(Entity q) {
-        return com.codecinis.client.grimorios.VistaGrimorios.rival(q) || q instanceof Enemy && q instanceof LivingEntity v && v.isAlive() && !(q instanceof Corrupto) && !(q instanceof OwnableEntity o && o.getOwnerUUID() != null);
+        return com.codecinis.client.grimorios.VistaGrimorios.rival(q) || com.codecinis.canciller.Tropa.contra(q) && q.isAlive() || q instanceof Enemy && q instanceof LivingEntity v && v.isAlive() && !(q instanceof Corrupto) && !(q instanceof OwnableEntity o && o.getOwnerUUID() != null);
     }
 
     /** A quién se apunta: el que está en la mira o, si no hay, el más cercano a ella dentro del cono y a la vista. */

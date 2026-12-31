@@ -26,7 +26,7 @@ final class Campo {
     int bx(int x, int y) { Direction d = hacia.getClockWise(); return centro.getX() + d.getStepX() * (x - 4) * LADO + hacia.getStepX() * y * LADO; }
     int bz(int x, int y) { Direction d = hacia.getClockWise(); return centro.getZ() + d.getStepZ() * (x - 4) * LADO + hacia.getStepZ() * y * LADO; }
     /** Donde pararse en esa casilla, si ese trozo esta cargado. */
-    Vec3 pie(ServerLevel l, int x, int y) { int a = bx(x, y), c = bz(x, y); BlockPos m = null; double de = 99; for (int i = -2; i <= 2; i++) for (int k = -2; k <= 2; k++) { BlockPos q = Gente.suelo(l, a + i, c + k); if (q == null || !Gente.pisa(l, q)) continue; double v = Math.abs(i) + Math.abs(k) + techo(l, q) * 9; if (v < de) { de = v; m = q; } } if (m == null) m = Gente.suelo(l, a, c); return m == null ? null : Vec3.atBottomCenterOf(m); }
+    Vec3 pie(ServerLevel l, int x, int y) { int a = bx(x, y), c = bz(x, y); BlockPos m = null; double de = 1e9; for (int i = -5; i <= 5; i++) for (int k = -5; k <= 5; k++) { BlockPos q = Gente.suelo(l, a + i, c + k); if (q == null || !Gente.pisa(l, q)) continue; /* en la calle y no arriba de una casa */ double v = Math.abs(i) + Math.abs(k) + techo(l, q) * 12 + q.getY() * 2.5; if (v < de) { de = v; m = q; } } if (m == null) m = Gente.suelo(l, a, c); return m == null ? null : Vec3.atBottomCenterOf(m); }
     private static int techo(ServerLevel l, BlockPos b) { return casa(l.getBlockState(b.below())) ? 1 : 0; }
     static boolean casa(BlockState s) { return s.is(BlockTags.PLANKS) || s.is(BlockTags.STAIRS) || s.is(BlockTags.SLABS) || s.is(BlockTags.WOOL) || s.is(BlockTags.TERRACOTTA) || s.is(BlockTags.TRAPDOORS); }
 
