@@ -78,9 +78,9 @@ public final class MagicChecks {
                 top = Math.max(top, spark.getY());
                 ticks++;
             }
-            // Va a 3 bloques por tick y no se frena: doce bloques justos, en cuatro ticks.
+            // Desde la 17 va a un bloque y medio por tick, para que se alcance a ver volar, y no se frena: doce bloques justos, en ocho ticks.
             check(top - from >= 11.9 && top - from <= 12.1, "Voló " + (top - from) + " bloques");
-            check(ticks == 4, "Debía cruzar su alcance en 4 ticks y tardó " + ticks);
+            check(ticks == 8, "Debía cruzar su alcance en 8 ticks y tardó " + ticks);
             check(test.data().ember() == 95, "Debía gastar 5 y quedan " + test.data().ember());
         }
         helper.succeed();
