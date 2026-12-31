@@ -41,6 +41,7 @@ public final class Causas {
     public static List<Integer> son() { return TODAS.keySet().stream().filter(Activas::es).toList(); }
     public double afin(int clase) { return afin.getOrDefault(clase, 0.0); }
     public int dia() { return dia; }
+    /** Lo que se hizo hace poco con eso: hoy entero, y los dias anteriores cada vez menos. */ public double reciente(Eje e) { return hoy[e.ordinal()] + cerca[e.ordinal()]; }
 
     /** Alguien hizo algo. En un dia cuenta hasta un tope: repetir lo mismo no mueve el mundo. */
     public void acto(Eje e, double cuanto) { hoy[e.ordinal()] = Math.max(-POR_DIA, Math.min(POR_DIA, hoy[e.ordinal()] + cuanto)); }

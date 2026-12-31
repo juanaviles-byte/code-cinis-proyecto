@@ -3,7 +3,7 @@
  "partes": {
   "vecino": {"pide": ["vigila", "avisa", "precio"], "da": ["cubre", "paga", "cuida"], "repara": "pan"},
   "jefe": {"pide": ["sale_carga", "sale_guardia", "espera_carga"], "da": ["escolta", "cubre_paso", "nada"], "repara": "pan"},
-  "pueblo": {"pide": ["obra_agua", "obra_comida", "obra_abrigo", "obra_seguridad", "obra_animo", "provisiones"], "da": ["trae", "vela", "ley"], "repara": "pan"}
+  "pueblo": {"pide": ["obra_agua", "obra_comida", "obra_abrigo", "obra_seguridad", "obra_animo", "provisiones", "leva"], "da": ["trae", "vela", "ley"], "repara": "pan"}
  },
  "pide": {
   "vigila": {"hace": "vigila", "pesa": 2, "plazo": 1, "choca": ["cubre"]},
@@ -15,6 +15,7 @@
   "obra_seguridad": {"hace": "obra", "cosa": 3, "pesa": 2, "plazo": 3},
   "obra_animo": {"hace": "obra", "cosa": 4, "pesa": 2, "plazo": 3},
   "provisiones": {"hace": "provee", "pesa": 3, "plazo": 3},
+  "leva": {"hace": "leva", "pesa": 3, "plazo": 4},
   "sale_carga": {"hace": "episodio", "pesa": 0, "plazo": 0},
   "sale_guardia": {"hace": "episodio", "pesa": 0, "plazo": 0},
   "espera_carga": {"hace": "episodio", "pesa": 0, "plazo": 0}
