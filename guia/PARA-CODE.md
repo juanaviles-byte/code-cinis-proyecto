@@ -30,7 +30,7 @@ El autor ya lo instaló con `INSTALAR.cmd`. Con el juego abierto y con su permis
 
 ## Parte 4. La llave nueva y la primera versión firmada
 **Solo si las partes 2 y 3 salieron bien.** El autor ya aprobó hacer una llave nueva.
-1. En `CodeCinis`: `bash tools/pruebas.sh`, que deja `pruebas.log`. Termina en error mientras haya fallas, aunque sean conocidas. Hoy pasan 242 de 257; las otras son de seis grupos conocidos, en `tools/publicar/conocidas.txt`.
+1. En `CodeCinis`: `bash tools/pruebas.sh`, que deja `pruebas.log`. Termina en error mientras haya fallas, aunque sean conocidas. Hoy pasan 246 de 261; las otras son de seis grupos conocidos, en `tools/publicar/conocidas.txt`.
 2. `bash tools/publicar/estrena.sh RUTA/mods/codecinis-15.0.jar pruebas.log`, con el JAR **que está en el juego**. Crea la llave en `~/.codecinis`, un cargador que la reconoce y `build/publicado`. **Nunca abras, muestres ni copies la llave privada.**
 3. **Pídele al autor que copie `.codecinis` a un pendrive.** No sigas hasta que diga que lo hizo.
 4. Sube `build/publicado` a `versiones/` del espacio público `juanaviles-byte/code-cinis`, en dos envíos: primero el JAR y `.gitattributes`; después, solo `indice-pruebas.txt`. `instalar-codecinis.zip` no se sube. La carpeta `pruebas/` de antes se deja como está.

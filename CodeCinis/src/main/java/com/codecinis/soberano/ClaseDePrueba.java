@@ -13,7 +13,8 @@ import net.minecraft.server.level.ServerPlayer;
 
 /**
  * Entrar y salir de la clase nueva desde el Muestrario, solo para probarla. Al entrar se guarda una copia de lo que el
- * jugador era; al salir se le devuelve tal cual, sin dejar rastro de la prueba. Sin el Muestrario en el JAR no hace nada.
+ * jugador era; al salir se le devuelve tal cual, sin dejar rastro de la prueba. Sin el Muestrario en el JAR, {@link #prueba} no hace nada.
+ * Lo demás SÍ funciona siempre: por aquí pasan también las clases de verdad (el mundo que ya trae una, la sala y los caminos).
  */
 public final class ClaseDePrueba {
     /** El número fijo de la clase. */
@@ -173,7 +174,7 @@ public final class ClaseDePrueba {
             StoryNetwork.sendClass(jugador);
             BookSync.send(jugador);
         }
-        if (!CON_MUESTRARIO || datos == null || datos.archetype() != NUMERO) {
+        if (datos == null || datos.archetype() != NUMERO) {
             return;
         }
         CodeCinisColecciones.Entry libro = CodeCinisColecciones.get(jugador.server).of(jugador.getUUID());
@@ -192,6 +193,11 @@ public final class ClaseDePrueba {
             return;
         }
         BookSync.send(jugador);
+    }
+
+    /** Lo que pide el Muestrario por la red. Es la única puerta que se cierra en un JAR sin él: ahí nadie puede pedirse una clase. */
+    public static boolean prueba(ServerPlayer jugador, int numero) {
+        return CON_MUESTRARIO && cambia(jugador, numero);
     }
 
     /** Si no la lleva, entra; si la lleva, vuelve a lo que era. Falso si no hizo nada. */
@@ -221,7 +227,7 @@ public final class ClaseDePrueba {
 
     private static boolean entraODeja(ServerPlayer jugador, int numero) {
         CodeCinisPlayerData datos = jugador.getCapability(PlayerDataEvents.DATA).orElse(null);
-        if (!CON_MUESTRARIO || datos == null) {
+        if (datos == null) {
             return false;
         }
         if (numero == Maestro.NUMERO && datos.archetype() != numero && !Maestro.encendida()) {

@@ -36,7 +36,7 @@ public final class BookNetwork {
          * página más 1.024 veces la de enfrente. Sin el muestrario en el JAR, el servidor no hace nada.
          */
         TRY_PAGE,
-        /** Solo para pruebas, desde el muestrario: entra a una clase de prueba o vuelve a lo que era. Valor 1: el Ingeniero. */
+        /** Solo para pruebas, desde el muestrario: entra a una clase de prueba o vuelve a lo que era. Valor 1: el Ingeniero. Sin él, no hace nada. */
         TRY_CLASS
     }
 
@@ -263,7 +263,7 @@ public final class BookNetwork {
             }
             case TALK -> com.codecinis.mind.Mente.charla(player, value);
             case TRY_PAGE -> Spells.tryPage(player, value % 1024, value / 1024);
-            case TRY_CLASS -> com.codecinis.soberano.ClaseDePrueba.cambia(player,
+            case TRY_CLASS -> com.codecinis.soberano.ClaseDePrueba.prueba(player,
                     value >= 100 ? value - 100 : value == 2 ? com.codecinis.maestro.Maestro.NUMERO : value == 1 ? com.codecinis.soberano.ClaseDePrueba.INGENIERO
                             : com.codecinis.soberano.ClaseDePrueba.NUMERO);
         }

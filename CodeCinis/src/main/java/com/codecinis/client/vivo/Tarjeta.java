@@ -1,6 +1,7 @@
 package com.codecinis.client.vivo;
 
 import com.codecinis.core.vivo.Hojas;
+import com.mojang.blaze3d.platform.GlStateManager;
 import java.nio.*;
 import java.util.*;
 import org.lwjgl.PointerBuffer;
@@ -9,7 +10,8 @@ import org.lwjgl.system.MemoryUtil;
 
 /**
  * Lo unico que habla con la tarjeta: dos programas y tres montones de cuadrados. Cada trozo de mundo se manda una vez, cuando cambia; por
- * cuadro solo viajan los numeros de {@link #V}. No usa nada de Minecraft, para poder mirarlo en la mesa sin abrir el juego.
+ * cuadro solo viajan los numeros de {@link #V}. De Minecraft solo usa el GlStateManager que manda
+ * los textos: les pone el cero final que LWJGL no pone, y sin el que el controlador de AMD cierra el juego (MC-223021).
  */
 public final class Tarjeta {
     public static final int MOTAS = 0, CUERPOS = 1, SUELOS = 2, PLANTAS = 3; static final int PLANA = 32, NUMEROS = 90;
@@ -36,7 +38,7 @@ public final class Tarjeta {
         orden = GL15C.glGenBuffers(); GL30C.glBindVertexArray(0); IntBuffer i = MemoryUtil.memAllocInt(PLANA * 6); for (int q = 0; q < PLANA; q++) i.put(q * 4).put(q * 4 + 1).put(q * 4 + 2).put(q * 4).put(q * 4 + 2).put(q * 4 + 3); i.flip(); GL15C.glBindBuffer(GL15C.GL_ARRAY_BUFFER, orden); GL15C.glBufferData(GL15C.GL_ARRAY_BUFFER, i, GL15C.GL_STATIC_DRAW); MemoryUtil.memFree(i);
         montones[MOTAS] = new Monton(cabenMotas); montones[CUERPOS] = new Monton(cabenCuerpos); montones[SUELOS] = new Monton(cabenSuelos); montones[PLANTAS] = new Monton(Math.max(PLANA, cabenPlantas)); GL15C.glBindBuffer(GL15C.GL_ARRAY_BUFFER, 0);
     }
-    private static int pieza(int tipo, String s) { int i = GL20C.glCreateShader(tipo); GL20C.glShaderSource(i, s); GL20C.glCompileShader(i); if (GL20C.glGetShaderi(i, GL20C.GL_COMPILE_STATUS) == 0) { String q = GL20C.glGetShaderInfoLog(i); GL20C.glDeleteShader(i); throw new IllegalStateException(q); } return i; }
+    private static int pieza(int tipo, String s) { int i = GL20C.glCreateShader(tipo); GlStateManager.glShaderSource(i, List.of(s)); GL20C.glCompileShader(i); if (GL20C.glGetShaderi(i, GL20C.GL_COMPILE_STATUS) == 0) { String q = GL20C.glGetShaderInfoLog(i); GL20C.glDeleteShader(i); throw new IllegalStateException(q); } return i; }
     private static int arma(String comun, String v, String f) {
         int a = pieza(GL20C.GL_VERTEX_SHADER, comun + v), b = pieza(GL20C.GL_FRAGMENT_SHADER, "#version 150\n" + f), p = GL20C.glCreateProgram(); GL20C.glAttachShader(p, a); GL20C.glAttachShader(p, b); String[] q = {"Sitio", "Tinta", "Dato", "Mas"}; for (int i = 0; i < 4; i++) GL20C.glBindAttribLocation(p, i, q[i]); GL30C.glBindFragDataLocation(p, 0, "sale"); GL20C.glLinkProgram(p); GL20C.glDeleteShader(a); GL20C.glDeleteShader(b);
         if (GL20C.glGetProgrami(p, GL20C.GL_LINK_STATUS) == 0) { String e = GL20C.glGetProgramInfoLog(p); GL20C.glDeleteProgram(p); throw new IllegalStateException(e); } GL20C.glUseProgram(p); int c = GL20C.glGetUniformLocation(p, "Claro"), l = GL20C.glGetUniformLocation(p, "Lamina"); if (c >= 0) GL20C.glUniform1i(c, 0); if (l >= 0) GL20C.glUniform1i(l, 1); GL20C.glUseProgram(0); return p;
