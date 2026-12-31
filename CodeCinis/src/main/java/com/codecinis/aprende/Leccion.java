@@ -20,6 +20,7 @@ public final class Leccion {
 
     Leccion que() { pasos.add(new Paso(Fase.QUE, 0, 30, NADA, NADA, s -> 0)); return this; }
     Leccion que(Consumer<Ses> abre) { pasos.add(new Paso(Fase.QUE, 0, 30, abre, NADA, s -> 0)); return this; }
+    Leccion que(Consumer<Ses> abre, Consumer<Ses> cada) { pasos.add(new Paso(Fase.QUE, 0, 30, abre, cada, s -> 0)); return this; }
     Leccion mira(int dura, Consumer<Ses> cada) { pasos.add(new Paso(Fase.MIRA, 0, dura, NADA, cada, s -> 0)); return this; }
     Leccion haz(int meta, Consumer<Ses> abre, ToIntFunction<Ses> va) { pasos.add(new Paso(Fase.HAZ, meta, 0, abre, NADA, va)); return this; }
     Leccion haz(int meta, Consumer<Ses> abre, Consumer<Ses> cada, ToIntFunction<Ses> va) { pasos.add(new Paso(Fase.HAZ, meta, 0, abre, cada, va)); return this; }

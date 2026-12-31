@@ -69,6 +69,7 @@ public final class Ses {
     public void lleno() { p.setHealth(p.getMaxHealth()); p.getFoodData().setFoodLevel(20); p.getFoodData().setSaturation(5); p.clearFire(); brasa(100); }
     /** La mano libre: con el instrumento de su clase o sin nada. */
     public void manoLibre() { Inventory i = p.getInventory(); for (int k = 0; k < 9; k++) if (Manos.libre(i.getItem(k))) { elige(k); return; } }
+    /** Nada en la mano, ni siquiera el instrumento. */ public void manoVacia() { for (int k = 0; k < 9; k++) if (p.getInventory().getItem(k).isEmpty()) { elige(k); return; } }
     public void enMano(net.minecraft.world.item.Item que) { Inventory i = p.getInventory(); for (int k = 0; k < 9; k++) if (i.getItem(k).is(que)) { elige(k); return; }
         /* si la barra esta llena, cambia de lugar con algo que no sea su instrumento */ for (int k = 9; k < i.items.size(); k++) if (i.getItem(k).is(que)) for (int d = 8; d >= 0; d--) if (!Manos.es(i.getItem(d))) { ItemStack x = i.getItem(d); i.setItem(d, i.getItem(k)); i.setItem(k, x); p.containerMenu.broadcastChanges(); elige(d); return; } }
     private void elige(int k) { p.getInventory().selected = k; p.connection.send(new ClientboundSetCarriedItemPacket(k)); }

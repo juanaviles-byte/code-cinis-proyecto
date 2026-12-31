@@ -112,17 +112,20 @@ final class Lecciones {
             .usa(10, s -> { }, s -> { conBrasa(s); oleada(s, 10, ZOMBI, EntityType.SKELETON, EntityType.SPIDER); }, s -> s.va("vence")).alFinal(s -> Leccion42.vuelve(s.p))
     );
     private static void conCorrupto(Ses s) { if (s.t() % 40 == 20 && Leccion42.corte(s.p) == 0) { Leccion42.descansa(s.p); Leccion42.llama(s.p); } }
-    private static void herido(Ses s, EntityType<? extends Mob> t) { LivingEntity q = s.enemigo(t, 4, 0, true); q.setHealth(q.getMaxHealth() * .35F); }
+    private static void herido(Ses s, EntityType<? extends Mob> t) { LivingEntity q = s.enemigo(t, 4, 0, true); q.setHealth(q.getMaxHealth() * .3F); }
 
     static List<Leccion> deClase(int clase) { return clase == 42 ? SIMA : HONGOS; }
 
     // ------------------------------------------------------------------ las mecanicas
 
     private static Item cosa(String id) { return BuiltInRegistries.ITEM.get(new ResourceLocation(id)); }
-    private static Villager vecino(Ses s, VillagerProfession q, double f, double r) { Villager v = EntityType.VILLAGER.create(s.l()); v.setVillagerData(v.getVillagerData().setProfession(q).setLevel(2)); v.setVillagerXp(10); s.pone(v, f, r); quieto(v, net.minecraft.world.entity.ai.attributes.Attributes.MOVEMENT_SPEED, 0); quieto(v, net.minecraft.world.entity.ai.attributes.Attributes.KNOCKBACK_RESISTANCE, 1); return v; }
+    private static Villager vecino(Ses s, VillagerProfession q, double f, double r) { s.guarda.put("oficio", q); Villager v = EntityType.VILLAGER.create(s.l()); v.setVillagerData(v.getVillagerData().setProfession(q).setLevel(2)); v.setVillagerXp(10); s.pone(v, f, r); planta(v); return v; }
+    private static void planta(Villager v) { quieto(v, net.minecraft.world.entity.ai.attributes.Attributes.MOVEMENT_SPEED, 0); quieto(v, net.minecraft.world.entity.ai.attributes.Attributes.KNOCKBACK_RESISTANCE, 1); }
     private static void quieto(LivingEntity q, net.minecraft.world.entity.ai.attributes.Attribute a, double v) { var x = q.getAttribute(a); if (x != null) x.setBaseValue(v); }
-    /** Que no lo empujen fuera de su jardin. */ private static void enCasa(Ses s) { Villager v = elVecino(s); if (v == null) return; Vec3 c = s.en(3, 0); if (v.position().distanceTo(c) > .8) v.teleportTo(c.x, c.y, c.z); }
-    private static Villager elVecino(Ses s) { for (Entity e : s.seres) if (e instanceof Villager v) return v; return null; }
+    /** Que no lo empujen fuera de su jardin. */ private static void enCasa(Ses s) { Villager v = elVecino(s); if (v == null) v = adopta(s); if (v == null) { if (s.t() % 20 == 10 && s.guarda.get("oficio") instanceof VillagerProfession o) vecino(s, o, 3, 0); return; } Vec3 c = s.en(3, 0); if (v.position().distanceTo(c) > .8) v.teleportTo(c.x, c.y, c.z); }
+    private static Villager elVecino(Ses s) { for (Entity e : s.seres) if (e instanceof Villager v && !v.isRemoved()) return v; return null; }
+    /** Otro mod cambia a los aldeanos por los suyos al aparecer: el que quedo en su lugar es el vecino de esta leccion. */
+    private static Villager adopta(Ses s) { for (Villager v : s.l().getEntitiesOfClass(Villager.class, new net.minecraft.world.phys.AABB(BlockPos.containing(s.centro)).inflate(16))) { v.getPersistentData().putBoolean(Ses.DE_PRACTICA, true); s.seres.add(v); planta(v); return v; } return null; }
     private static final BlockState FOGATA = Blocks.CAMPFIRE.defaultBlockState();
 
     private static void olla(Ses s) { s.pone(s.bloque(3, 0, 0), FOGATA); s.pone(s.bloque(3, 0, 1), Blocks.WATER_CAULDRON.defaultBlockState().setValue(LayeredCauldronBlock.LEVEL, 3)); Practica.vacia(s.l(), s.bloque(3, 0, 1)); }
@@ -133,17 +136,17 @@ final class Lecciones {
         libro(),
         new Leccion("brasa").que()
             .mira(90, s -> { long t = s.t(); if (t == 1) { s.brasa(40); s.chispa(); blanco(s, ZOMBI, 7, 0); } apunta(s); if (t == 30 || t == 50 || t == 70) com.codecinis.magic.Spells.cast(s.p); })
-            .haz(1, s -> { s.limpia(); s.chispa(); s.brasa(30); blanco(s, ZOMBI, 7, 0); }, s -> queHaya(s, ZOMBI, 7, 0), s -> paso(s.brasa() < 12))
+            .haz(1, s -> { s.limpia(); s.chispa(); s.brasa(30); blanco(s, ZOMBI, 7, 0); }, s -> queHaya(s, ZOMBI, 7, 0), s -> paso(s.va("conjuro") > 0 && s.brasa() < 18))
             .haz(1, s -> { s.limpia(); s.pone(s.bloque(2, 2, 0), FOGATA); s.brasa(4); }, s -> paso(s.brasa() >= 24))
             .usa(1, s -> { s.chispa(); s.brasa(0); s.frena(s.enemigo(ZOMBI, 7, 0, false)); }, s -> { if (s.brasa() > 6) s.brasa(0); if (s.vivos() == 0) s.frena(s.enemigo(ZOMBI, 7, 0, false)); }, s -> Math.max(s.va("debe"), paso(s.va("conjuro") >= 4))),
         new Leccion("caminos").que()
             .haz(1, s -> { }, s -> s.ve("pagina:caminos"))
             .haz(1, s -> { }, s -> s.ve("pagina:guia")),
-        new Leccion("gente").que(s -> vecino(s, VillagerProfession.FARMER, 3, 0))
-            .haz(1, s -> s.manoLibre(), Lecciones::enCasa, s -> s.va("habla"))
+        new Leccion("gente").que(s -> vecino(s, VillagerProfession.FARMER, 3, 0), Lecciones::enCasa)
+            .haz(1, s -> s.manoVacia(), Lecciones::enCasa, s -> s.va("habla"))
             .haz(1, s -> { }, Lecciones::enCasa, s -> s.va("pregunta"))
             .que(),
-        new Leccion("herrero").que(s -> vecino(s, VillagerProfession.WEAPONSMITH, 3, 0))
+        new Leccion("herrero").que(s -> vecino(s, VillagerProfession.WEAPONSMITH, 3, 0), Lecciones::enCasa)
             .haz(1, s -> { s.ten(espada()); s.ten(new ItemStack(Items.IRON_INGOT, 8)); s.ten(new ItemStack(Items.EMERALD, 8)); s.enMano(Items.IRON_SWORD); }, Lecciones::enCasa, s -> s.va("herrero"))
             .usa(1, s -> s.frena(s.enemigo(ZOMBI, 8, 2, false)), s -> s.va("vence")),
         new Leccion("yunque").que(s -> s.pone(s.bloque(3, 0, 0), Blocks.ANVIL.defaultBlockState()))

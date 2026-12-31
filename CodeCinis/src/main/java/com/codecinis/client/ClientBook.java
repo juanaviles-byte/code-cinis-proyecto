@@ -93,6 +93,7 @@ public final class ClientBook {
         LiveBook.tick(player);
     }
 
+    /** Lo guarda si estaba afuera. */ public static void guarda() { LocalPlayer p = net.minecraft.client.Minecraft.getInstance().player; if (active && p != null) toggle(p); }
     static void toggle(LocalPlayer player) {
         resumeLeft = 0;
         carried = CodeCinisItem.isCarriedBy(player);

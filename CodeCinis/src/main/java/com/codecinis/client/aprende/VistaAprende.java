@@ -26,7 +26,7 @@ public final class VistaAprende {
     public static void conecta(IEventBus bus) {
         Hilo.escucha("aprende", t -> {
             if (!t.getString("que").equals("va")) { avisa = t.getString("que").equals("todo") ? I18n.get(T + "todo." + (va == null ? "clase" : va.getString("mundo"))) : I18n.get(T + "hecha", I18n.get(T + "l." + t.getString("id"))); aviso = t.getString("que").equals("todo") ? 400 : 70; return; }
-            String antes = clave(va); va = t; if (!clave(va).equals(antes)) { desde = tic; dije = ""; }
+            String antes = clave(va); va = t; if (!clave(va).equals(antes)) { desde = tic; dije = ""; /* cada leccion parte con las manos libres */ if (va.contains("lec") && va.getInt("paso") == 0) ClientBook.guarda(); }
         });
         bus.addListener((RegisterGuiOverlaysEvent e) -> e.registerAbove(VanillaGuiOverlay.CHAT_PANEL.id(), "lecciones", (gui, g, parcial, w, h) -> { if (Minecraft.getInstance().screen == null && !Minecraft.getInstance().options.hideGui) dibuja(g, w, h, false); }));
         MinecraftForge.EVENT_BUS.register(VistaAprende.class); Mundos.conecta();
@@ -39,6 +39,7 @@ public final class VistaAprende {
     @SubscribeEvent public static void alPasar(TickEvent.ClientTickEvent e) {
         if (e.phase != TickEvent.Phase.END || va == null || Minecraft.getInstance().player == null) return; tic++; if (aviso > 0) aviso--; noPregunta(); if (va.contains("lec")) Claro.calla();
         List<String> ve = new ArrayList<>(); if (ClientBook.isActive()) ve.add("libro"); if (Minecraft.getInstance().screen instanceof BookScreen) ve.add("pagina:" + Cuaderno.leyendo());
+        if (tic % 10 == 0 && va.contains("lec") && !va.getBoolean("listo") && Minecraft.getInstance().screen instanceof BookScreen) { CompoundTag q = new CompoundTag(); q.putString("hace", "revisa"); Hilo.pide("aprende", q); }
         String d = ve.toString(); if (d.equals(dije)) return; dije = d; CompoundTag t = new CompoundTag(); t.putString("hace", "ve"); ListTag l = new ListTag(); ve.forEach(x -> l.add(StringTag.valueOf(x))); t.put("ve", l); Hilo.pide("aprende", t);
     }
     /** Otro mod pregunta por la ropa de los aldeanos la primera vez que se entra a un mundo. Aqui se elige sola, para llegar directo a la leccion. */

@@ -1,6 +1,6 @@
 # Code Cinis: bitácora
 
-**Número 143, 30-12-2026. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
+**Número 144, 31-12-2026. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
 
 - **Las reglas del juego y de trabajo** están en el manifiesto. Aquí no se repiten.
 - **El detalle de cada cosa** está en su documento, que se nombra entre paréntesis.
@@ -18,7 +18,9 @@
 
 **La 14** está probada en la nube. No se instala aparte: va adentro de la 15. Mientras tanto se juega con la 13.1.
 
-**La 15** se hizo el 30-12-2026 con cinco especialistas y está probada en la nube con los 34 mods. **Se instala en el Lenovo,** para probar ahí la luz, los dibujos y el mundo vivo.
+**La 15** se hizo el 30-12-2026 con cinco especialistas y está probada en la nube con los 34 mods. **Instalada en el Lenovo, firmada y publicada el 31-12-2026.** En Máxima: aldea 246 cuadros, hongal 228, cueva 446, Nether 371, con el jugador quieto.
+
+**La 16** está hecha y probada en la nube con los 34 mods. Falta unirla en el Lenovo, probarla ahí y publicarla. Fuentes: rama `tutoriales`.
 
 ### El equipo
 
@@ -27,6 +29,17 @@
 - **Un Git nuevo y privado, con todo:** `code-cinis-proyecto`. Trae el mod entero en la 15, la guía, y lo de la tablet, el teléfono y el mando. No se hace público nunca.
 - **Una llave nueva,** creada en el Lenovo y con copia en un pendrive. Las versiones nuevas van en `versiones/` del espacio público. El segundo jugador instala una vez a mano.
 - **Ya no rigen** el perfil liviano, el tope de 3 GB para el juego ni trabajar con una sola cosa abierta.
+
+### Lo que trae la 16
+
+- **Dos mundos para aprender,** que aparecen solos en la lista la primera vez que se abre el juego. No reemplazan ni tocan ningún otro mundo, y si se borran no vuelven.
+  - **«Tu clase»:** un recorrido guiado. Qué clase enseña lo decide el equipo: la 42 en el del autor, la 41 en el del segundo jugador.
+  - **«Mecánicas»:** una sala con dieciséis puertas, una por mecánica. Se entra a la que se quiera.
+- **Cada lección va siempre igual:** qué es, míralo, hazlo tú, úsalo. Dice el botón exacto, del teclado o del mando, según lo que se esté usando.
+- **Nadie queda a la deriva:** hay una luz y una flecha hacia lo que sigue, y si alguien se traba sale una pista. Nadie muere y nada se pierde. Todo se puede saltar y repetir, desde el libro, en «Lecciones».
+- **Lo que la lección presta** (armas, comida, cartas) vuelve al terminar.
+- **Un aspecto para cada jugador,** dibujado por el autor. Lo decide el equipo, igual que la clase, y los demás también lo ven. En el libro, en «Tu personaje», se puede volver al de la cuenta.
+- **Dos arreglos:** a los honguitos de la 41 ya se les puede dar de comer, que antes no respondían al apuntarles; y el caldero también se revuelve con el instrumento de la clase en la mano.
 
 ### Lo que trae la 15
 
@@ -151,6 +164,7 @@ Contiene a la 12.3 y a la 12.4. Informe en `entrega-12.5\code\HECHO.md`.
 
 - **Con el mando en la mano:** el gesto entero, L2 y R2 con el objeto de la clase, ordenar y marcar la carga, entregar un encargo, la elección de la máscara y la página Caminos.
 - **En el computador del autor:** tiros de arco, un camino con escudo, la máscara, los objetos de la 25 a la 44, los trajes de la 42, 43 y 44, y las tareas de la gente un día entero.
+- **Lo de la 16:** las lecciones con una persona de verdad, con el mando, y los dos aspectos con los dos jugadores juntos.
 - **Lo de la 14:** la luz en una tarjeta de verdad, y el Canciller un día entero.
 - **Lo de la 15:** el mundo vivo en una tarjeta de verdad, varios días seguidos en una misma aldea, y las ocho formas de ayudar de principio a fin.
 - **Lo de la 13:** los caminos escondidos día a día, los portadores y los gestos del pulso con el mando.
@@ -167,6 +181,9 @@ Contiene a la 12.3 y a la 12.4. Informe en `entrega-12.5\code\HECHO.md`.
 - **Las partidas traen la clase puesta solo en estas primeras versiones,** para probar y aprender. **En el mundo final se parte sin clase.**
 - **El altar se guarda como carta:** se imprime con el libro en una carta en blanco, y con esa misma carta se vuelve a poner. Reemplaza recogerlo con pico.
 - **Dos mundos base,** supervivencia individual: «Prueba» y «Para comenzar». Van los dos en el mismo ZIP. En el equipo del autor dan la 42; en el del segundo jugador, la 41.
+- **Para aprender, dos mundos por equipo** (31-12-2026): uno de la clase de cada uno, guiado, y otro con todas las mecánicas, con puertas. Todo explicado claro, con ejemplos.
+- **Las cartas y los arcanos también son para el segundo jugador** (31-12-2026).
+- **Un aspecto propio para cada jugador** (31-12-2026).
 - **Todo se puede completar solo con Minecraft, el mando y Code Cinis.**
 
 ### Mods
@@ -309,18 +326,17 @@ Aprobada el 29-12-2026.
 
 ### Ahora
 
-1. **La auditoría del Lenovo:** qué trae y qué conviene ajustar (`AUDITAR.cmd`). Pendiente.
-2. **Instalar el juego desde cero,** con la 15 adentro (`GUIA-LENOVO.md`).
-3. **Code rearma el proyecto,** lo compila y mide (`PARA-CODE.md`).
-4. **La llave nueva** y la primera versión firmada. Después, el paquete para el segundo jugador.
+1. **Unir la 16 en el Lenovo,** con los arreglos que Code tenga de la 15, probarla y publicarla.
+2. **El evaluador la revisa.** Después, el paquete completo para el segundo jugador.
+3. **El autor hace sus dos mundos para aprender** y dice qué no se entiende.
+4. **Decidir cómo se paga la Deuda.** Hoy en el juego solo sube: no hay ninguna forma de bajarla.
 5. **La tableta, al final,** todo de una vez. Se firma de nuevo y se instala desde cero, después de la 15.
 6. **Jugar:** el autor, con el mando y con sonido. El segundo jugador, desde cero.
 7. **Lo reservado:** se escribe en un chat aparte y entra cerrado.
 8. **Ajustar lo que salga de jugar:** dificultad de los enemigos, largo de los caminos, qué tan seguido aparece un portador y qué tan raros son los edificios del pulso.
 
-### Después de la 15
+### Después de la 16
 
-- **Elegir la calidad del Lenovo** con las medidas: cuadros, temperatura y memoria. Con eso se decide si queda en Alta o en Máxima.
 - **El equipo del segundo jugador:** falta saber qué tarjeta tiene para armar su perfil.
 - **Comercio entre pueblos y encargos entre pueblos,** sobre lo que a cada aldea le falta y le sobra.
 - **Su camino:** la oferta, la bienvenida y la despedida las escribe el chat de historias.

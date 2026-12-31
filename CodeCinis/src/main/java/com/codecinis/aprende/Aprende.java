@@ -46,6 +46,7 @@ public final class Aprende extends SavedData {
             Ses s = DE.get(p.getUUID()); if (s == null) return;
             switch (t.getString("hace")) {
                 case "ve" -> { s.ve.clear(); for (Tag x : t.getList("ve", Tag.TAG_STRING)) { s.ve.add(x.getAsString()); /* con el libro de paginas abierto el juego esta en pausa: se anota ahora */ if (x.getAsString().startsWith("pagina:")) s.suma("ve:" + x.getAsString(), 1); } }
+                /* con el libro abierto no pasan los ticks: su juego pide que se mire si ya esta */ case "revisa" -> { if (s.lec != null && p.isAlive()) { revisa(s); cuenta(s); } }
                 case "va" -> { Leccion l = s.m.busca(s, t.getString("id")); if (l != null) { p.closeContainer(); empieza(s, l, true); } }
                 case "salta" -> { Leccion l = s.m.busca(s, t.getString("id")); if (l != null) { if (s.lec == l) deja(s); marca(s, l); cuenta(s); } }
                 case "otra" -> { if (s.lec != null) empieza(s, s.lec, true); }
@@ -97,12 +98,13 @@ public final class Aprende extends SavedData {
         if (s.listo) { if (ahora >= s.listoEn) sigue(s); return; }
         q.cada().accept(s);
         if (q.meta() == 0) { if (s.t() >= q.dura() && confirma(s)) sigue(s); else if (s.t() == q.dura()) cuenta(s); }
-        else {
-            int va = Math.min(q.meta(), q.va().applyAsInt(s));
-            if (va >= q.meta()) { s.listo = true; s.listoEn = ahora + FESTEJA; p.playNotifySound(SoundEvents.AMETHYST_BLOCK_CHIME, SoundSource.PLAYERS, 1, 1.2F); brillo(s.l(), p.position().add(0, 1, 0), 0); }
-        }
+        else revisa(s);
         if (p.tickCount % 4 == 0) cuenta(s);
         if (p.tickCount % 100 == 0 && p.getHealth() < p.getMaxHealth()) p.heal(2);
+    }
+    private static void revisa(Ses s) {
+        Leccion.Paso q = s.lec.pasos.get(s.paso); if (s.listo || q.meta() == 0 || Math.min(q.meta(), q.va().applyAsInt(s)) < q.meta()) return;
+        s.listo = true; s.listoEn = s.l().getGameTime() + FESTEJA; s.p.playNotifySound(SoundEvents.AMETHYST_BLOCK_CHIME, SoundSource.PLAYERS, 1, 1.2F); brillo(s.l(), s.p.position().add(0, 1, 0), 0);
     }
     /** Entre una y otra: una luz donde sigue y, al llegar, empieza. */
     private static void camina(Ses s) {

@@ -231,7 +231,9 @@ public final class Esbirro extends PathfinderMob {
     /** No estorba: ni empuja, ni tapa la mira de quien juega. Las flechas sí le llegan. */
     @Override public boolean isPushable() { return false; }
     @Override protected void pushEntities() { }
-    @Override public boolean isPickable() { return false; }
+    @Override public boolean isPickable() { return level().isClientSide && estado() == DE_PIE && SE_TOCA.getAsBoolean(); }
+    /** Con comida o un brebaje en la mano, el que juega si le puede apuntar: es para darselo. Lo contesta su propio juego. */
+    public static java.util.function.BooleanSupplier SE_TOCA = () -> false;
     @Override public boolean canBeHitByProjectile() { return isAlive() && estado() == DE_PIE; }
     /** No come de la barra: el hambre que pega un monstruo no le hace nada y solo dejaría puntos girando. */
     @Override public boolean canBeAffected(net.minecraft.world.effect.MobEffectInstance e) { return e.getEffect() != net.minecraft.world.effect.MobEffects.HUNGER && super.canBeAffected(e); }
