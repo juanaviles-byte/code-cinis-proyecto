@@ -81,7 +81,8 @@ public final class SonidosHumo {
             h.assertTrue(lista.has(c.id().getPath()), "falta en sounds.json: " + c.id());
             var tres = lista.getAsJsonObject(c.id().getPath()).getAsJsonArray("sounds");
             h.assertTrue(tres.size() == 3, k + " no trae tres versiones");
-            for (var a : tres) h.assertTrue(Sonidos.class.getResource("/assets/codecinis/sounds/" + a.getAsString().substring(10) + ".ogg") != null, "falta el archivo " + a);
+            // Una versión puede venir sola o con su tono: {"name": ..., "pitch": ...}.
+            for (var a : tres) h.assertTrue(Sonidos.class.getResource("/assets/codecinis/sounds/" + (a.isJsonObject() ? a.getAsJsonObject().get("name") : a).getAsString().substring(10) + ".ogg") != null, "falta el archivo " + a);
         }
         System.out.println("DICE claves " + Sonidos.claves().size() + ", capas propias " + propias + ", de Minecraft " + ajenas);
         h.succeed();
@@ -107,7 +108,7 @@ public final class SonidosHumo {
     public static void sonidosDeCadaClase(GameTestHelper h) {
         Oye yo = entra(h, 6, 5), otro = entra(h, 3, 3);
         List<Lista> cuales = Vivas.elegibles();
-        List<String> bien = new ArrayList<>(), mudos = new ArrayList<>();
+        List<String> bien = new ArrayList<>(), mudos = new ArrayList<>(), sinVoz = new ArrayList<>();
         int paso = 45;
         for (int i = 0; i < cuales.size(); i++) {
             Lista x = cuales.get(i);
@@ -142,14 +143,16 @@ public final class SonidosHumo {
                 List<String> a = yo.oido(), b = otro.oido();
                 int l2 = cuenta(a, "clase." + n + ".l2"), no = 0, fuera = 0;
                 for (String m : new String[] {"espera", "brasa", "objeto"}) { no += cuenta(a, "clase." + n + "." + m); fuera += cuenta(b, "clase." + n + "." + m); }
-                h.assertTrue(l2 + no == 1, n + ": L2 a un enemigo contestó " + l2 + " y negó " + no + ": " + a);
+                // Una clase suena solo si existe su clave: la que todavía no tiene sonidos propios hace lo suyo callada, y se anota.
+                if (Sonidos.hay("clase." + n + ".l2")) h.assertTrue(l2 + no == 1, n + ": L2 a un enemigo contestó " + l2 + " y negó " + no + ": " + a);
+                else { sinVoz.add(n); h.assertTrue(l2 == 0 && no <= 1, n + ": no tiene sonido de L2 y sonó: " + a); }
                 h.assertTrue(cuenta(b, "clase." + n + ".l2") == l2, n + ": el de al lado no oyó lo mismo");
                 h.assertTrue(fuera == 0, n + ": un aviso le llegó a otro: " + b);
                 q[0].discard();
             });
         }
         h.runAfterDelay(cuales.size() * paso + 5, () -> {
-            System.out.println("DICE golpes que suenan una vez: " + bien.size() + " de " + cuales.size() + " " + bien + "; sin golpe a esa distancia: " + mudos);
+            System.out.println("DICE golpes que suenan una vez: " + bien.size() + " de " + cuales.size() + " " + bien + "; sin golpe a esa distancia: " + mudos + "; sin sonido propio de L2: " + sinVoz.size());
             h.assertTrue(bien.size() >= cuales.size() / 2, "muchas mudas: " + mudos);
             h.getLevel().getServer().getPlayerList().remove(otro.p);
             fin(h, yo.p);

@@ -299,7 +299,8 @@ public final class IngenieroHumo {
         h.assertFalse(p.hasCorrectToolForDrops(Blocks.OBSIDIAN.defaultBlockState()), "saca obsidiana");
         h.assertTrue(p.getDigSpeed(Blocks.DIRT.defaultBlockState(), x) == 1, "la tierra debía seguir igual");
         h.assertTrue(p.gameMode.destroyBlock(x), "no rompió");
-        int n = 0;
+        // El libro recoge lo que su portador saca: va directo al inventario. Se cuenta ahí y en el suelo.
+        int n = p.getInventory().countItem(Items.COBBLESTONE);
         for (ItemEntity e : h.getLevel().getEntitiesOfClass(ItemEntity.class, new AABB(x).inflate(2))) if (e.getItem().is(Items.COBBLESTONE)) n += e.getItem().getCount();
         h.assertTrue(n == 1, "sacó " + n);
         Ingeniero.pide(p, Accion.ARMA);

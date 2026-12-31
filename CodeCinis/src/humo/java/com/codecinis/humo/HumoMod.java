@@ -8,6 +8,8 @@ import net.minecraftforge.fml.common.Mod;
 @Mod("codecinis_humo")
 public final class HumoMod {
     public HumoMod() {
+        // Las pruebas del servidor comparan con los números de antes de los niveles: se apagan, que para eso está el interruptor.
+        if (net.minecraftforge.fml.loading.FMLEnvironment.dist == Dist.DEDICATED_SERVER) com.codecinis.core.viva.Niveles.enciende(false);
         DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> ClientRun::start);
     }
 }

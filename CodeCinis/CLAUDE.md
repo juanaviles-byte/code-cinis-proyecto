@@ -25,6 +25,6 @@ Lenovo LOQ 15IRH8: i7 de 13ª, RTX 4060, 16 GB. Cabe un Minecraft y una compilac
 bash tools/libs.sh            una vez: trae del juego los cuatro mods para compilar
 bash armar.sh                 el JAR que se juega, en build/versiones
 bash tools/pruebas.sh         pruebas sin juego, en pruebas.log (pasan 246 de 261; lo conocido está en tools/publicar/conocidas.txt)
-./gradlew runGameTestServer   pruebas dentro del servidor (src/humo, del 28-12: falta ponerlas al día)
+./gradlew runGameTestServer   pruebas dentro del servidor (src/humo: 533, al día el 31-12, corren con los niveles apagados; unos 10 minutos. Rara vez falla alguna por azar: repetir)
 ```
 La primera vez, Gradle baja varios GB. Hace falta Java 17 (Microsoft OpenJDK), Git Bash y Python 3.

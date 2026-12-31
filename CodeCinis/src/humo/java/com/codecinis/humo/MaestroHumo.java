@@ -240,16 +240,38 @@ public final class MaestroHumo {
         });
     }
 
-    @GameTest(template = SALA, batch = "a", timeoutTicks = 1200)
-    public static void seAlejaElJugador(GameTestHelper h) {
+    /** Quien se queda, se queda: ni la distancia ni nada lo trae de vuelta hasta que lo llamen. */
+    @GameTest(template = SALA, batch = "a", timeoutTicks = 200)
+    public static void quienEsperaSeQuedaAunqueSeAleje(GameTestHelper h) {
         ServerPlayer[] u = maestro(h);
         ServerPlayer p = u[0];
         p.getInventory().clearContent();
         p.setXRot(89);
         p.setYRot(0);
-        // Mirando el suelo le manda esperar, y se va lejos.
+        // Mirando el suelo le manda esperar, y se va más lejos de lo que antes lo traía de vuelta.
         Maestro.pide(p, Accion.ORDENA);
         h.assertTrue(Maestro.colonia(p).todos().get(0).orden == Ficha.ESPERA, "no se quedó a esperar");
+        BlockPos b = h.absolutePos(new BlockPos(6, PISO, 6)).offset(0, 60, 0);
+        for (int x = -2; x <= 2; x++) for (int z = -2; z <= 2; z++) h.getLevel().setBlockAndUpdate(b.offset(x, -1, z), Blocks.STONE.defaultBlockState());
+        p.teleportTo(h.getLevel(), b.getX() + .5, b.getY(), b.getZ() + .5, 0, 0);
+        p.setOnGround(true);
+        h.runAfterDelay(80, () -> {
+            son(h, p, 1, 1, "lejos");
+            h.assertTrue(Maestro.colonia(p).todos().get(0).orden == Ficha.ESPERA, "dejó de esperar");
+            h.assertTrue(cuerpos(p).get(0).distanceTo(p) > 48, "lo trajo la distancia: está a " + cuerpos(p).get(0).distanceTo(p));
+            for (int x = -2; x <= 2; x++) for (int z = -2; z <= 2; z++) h.getLevel().setBlockAndUpdate(b.offset(x, -1, z), Blocks.AIR.defaultBlockState());
+            pone(h, p, 6, 6);
+            fin(h, u);
+        });
+    }
+
+    @GameTest(template = SALA, batch = "a", timeoutTicks = 1200)
+    public static void seAlejaElJugador(GameTestHelper h) {
+        ServerPlayer[] u = maestro(h);
+        ServerPlayer p = u[0];
+        p.getInventory().clearContent();
+        // El que lo sigue va con él. Al que se le mandó esperar no lo trae la distancia: eso lo mira quienEsperaSeQuedaAunqueSeAleje.
+        h.assertTrue(Maestro.colonia(p).todos().get(0).orden != Ficha.ESPERA, "partió esperando");
         BlockPos b = h.absolutePos(new BlockPos(6, PISO, 6)).offset(0, 60, 900);
         for (int x = -4; x <= 4; x++) for (int z = -4; z <= 4; z++) h.getLevel().setBlockAndUpdate(b.offset(x, -1, z), Blocks.STONE.defaultBlockState());
         p.teleportTo(h.getLevel(), b.getX() + .5, b.getY(), b.getZ() + .5, 0, 0);
@@ -417,7 +439,10 @@ public final class MaestroHumo {
         h.assertTrue(Math.abs(q.getHealth() - 96) < .01, "pegó antes de tiempo");
         for (int i = 1; i < 9; i++) h.runAfterDelay(i * 14, () -> Maestro.pide(p, Accion.ATACA));
         h.runAfterDelay(9 * 14, () -> {
-            h.assertTrue(Math.abs(q.getHealth() - 64) < .01, "nueve golpes no hicieron 36: " + q.getHealth());
+            // Cada espora que ya lleva suma un 8 % al golpe: 4 × (9 + 0,08 × (0+1+2+3+4+5+6+6+6)) = 46,56.
+            float debia = 0;
+            for (int k = 0; k < 9; k++) debia += 4 * (1 + .08F * Math.min(k, 6));
+            h.assertTrue(Math.abs(q.getHealth() - (100 - debia)) < .01, "nueve golpes no hicieron " + debia + ": " + q.getHealth());
             h.assertTrue(esporas(q) == 6, "hay " + esporas(q) + " esporas y no 6");
             q.discard();
             fin(h, u);

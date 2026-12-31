@@ -200,10 +200,15 @@ public final class RevisorHumo {
 
     private static int tareas(ServerPlayer p) { Object a = campo(Vivas.de(p), Portador.class, "agenda"); return ((List<?>) campo(a, a.getClass(), "tareas")).size(); }
 
-    /** Los seres de la sala que no estaban, sin contar lo que se recoge ni la experiencia. */
+    /** Los seres de la sala que no estaban, sin contar lo que se recoge, la experiencia ni el cuerpo que deja un vencido: ese queda un rato en el suelo. */
     private static String nuevos(GameTestHelper h, Set<Entity> estaban) {
         StringBuilder s = new StringBuilder();
-        for (Entity e : sala(h, Entity.class)) if (!estaban.contains(e) && !ajeno(e) && !(e instanceof ItemEntity) && !(e instanceof ExperienceOrb) && !(e instanceof ServerPlayer)) s.append(EntityType.getKey(e.getType())).append(' ');
+        for (Entity e : sala(h, Entity.class)) if (!estaban.contains(e) && !ajeno(e) && !(e instanceof ItemEntity) && !(e instanceof ExperienceOrb) && !(e instanceof com.codecinis.mas.Cadaver) && !(e instanceof ServerPlayer)) {
+            s.append(EntityType.getKey(e.getType())).append(' ');
+            // De dónde salió: sirve para saber si es de esta sala o se coló de otra prueba.
+            BlockPos o = h.absolutePos(BlockPos.ZERO);
+            System.out.println("NUEVO " + EntityType.getKey(e.getType()) + " en " + String.format(Locale.ROOT, "%.1f %.1f %.1f", e.getX() - o.getX(), e.getY() - o.getY(), e.getZ() - o.getZ()) + " edad " + e.tickCount + (e instanceof LivingEntity v ? " vida " + v.getHealth() + "/" + v.getMaxHealth() : "") + " marcas " + e.getTags() + " datos " + e.getPersistentData().getAllKeys() + (e instanceof Mob m ? " nace " + m.getSpawnType() + " blanco " + (m.getTarget() == null ? null : m.getTarget().getName().getString()) + " sinIA " + m.isNoAi() : ""));
+        }
         return s.toString();
     }
 
