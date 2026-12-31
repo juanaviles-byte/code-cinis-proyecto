@@ -1,5 +1,5 @@
 // Lo que saben todos los pasos. Java llena U una vez por cuadro, en este mismo orden (Mundo.java).
-uniform vec4 U[65];
+uniform vec4 U[67];
 #define INVERSA   mat4(U[0], U[1], U[2], U[3])
 #define DIRECTA   mat4(U[4], U[5], U[6], U[7])
 #define CAMARA    U[8].xyz      // x y z del ojo; x y z van modulo 128, que es el lado del relieve
@@ -7,7 +7,8 @@ uniform vec4 U[65];
 #define PANTALLA  U[9]          // ancho, alto, 1/ancho, 1/alto
 #define HAY_MAPA  U[10].x
 #define HONDO_YO  U[10].y       // cuan bajo tierra esta el ojo
-#define NADIE_VE  U[10].z       // ceguera u oscuridad: la niebla propia se aparta
+#define NADIE_VE  min(U[10].z, 1.0) // ceguera u oscuridad: la niebla propia se aparta
+#define EN_AGUA   step(1.5, U[10].z)
 #define ASTRO     U[11].xyz     // hacia el sol o la luna
 #define SOMBRA    U[11].w
 #define COLOR_ASTRO U[12].rgb
@@ -24,6 +25,11 @@ uniform vec4 U[65];
 #define LUGAR(i)  U[57 + (i) * 2] // x, z, radio y altura de un lugar que no esta sano, desde el ojo
 #define CUAL(i)   U[58 + (i) * 2] // como estaba, como esta, por donde va el cambio y cuanto pesa
 #define NUBES     U[10].w       // desde esta altura lo que hay son nubes: cuentan como cielo
+#define CIELO     U[65].rgb     // el color del cielo arriba, ahora
+#define LLUEVE    U[65].w
+#define DISCO     vec3(U[66].xy, 0.0) // donde se ve de verdad el sol o la luna; ASTRO va ladeado para que se lea la sombra
+#define DE_NOCHE  U[66].z
+#define BAJO      U[66].w       // 1 con el astro cerca del horizonte
 const vec3 LUMA = vec3(.2126, .7152, .0722);
 
 vec3 desde(vec2 q, float d) { vec4 p = INVERSA * vec4(vec3(q, d) * 2.0 - 1.0, 1.0); return p.xyz / p.w; }

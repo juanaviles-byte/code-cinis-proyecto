@@ -49,7 +49,7 @@ public final class RegistroMaestro {
         modBus.addListener((EntityAttributeCreationEvent e) -> e.put(ESBIRRO.get(), Esbirro.atributos().build()));
         RedMaestro.registra();
         MinecraftForge.EVENT_BUS.register(Maestro.class);
-        MinecraftForge.EVENT_BUS.register(Red.class); MinecraftForge.EVENT_BUS.register(com.codecinis.terreno.Impacto.class);
+        MinecraftForge.EVENT_BUS.register(Red.class); MinecraftForge.EVENT_BUS.register(com.codecinis.terreno.Impacto.class); MinecraftForge.EVENT_BUS.register(com.codecinis.clima.Clima.class);
         Red.conecta();
         MinecraftForge.EVENT_BUS.register(HongosGrandes.class); HongosGrandes.conecta();
         DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> () -> com.codecinis.client.maestro.ConectaMaestro.conecta(modBus));

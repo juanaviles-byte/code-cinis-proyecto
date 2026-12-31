@@ -1,6 +1,6 @@
 # Code Cinis: bitácora
 
-**Número 146, 31-12-2026. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
+**Número 147, 31-12-2026. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
 
 - **Las reglas del juego y de trabajo** están en el manifiesto. Aquí no se repiten.
 - **El detalle de cada cosa** está en su documento, que se nombra entre paréntesis.
@@ -24,7 +24,7 @@
 
 **La 16** está hecha y probada en la nube con los 34 mods. Falta unirla en el Lenovo, probarla ahí y publicarla. Fuentes: rama `tutoriales`.
 
-**La 17** está en camino, en la rama `la-17`. Listo y probado en la nube: Chispa nueva, el impacto en el terreno y el globo de diálogo.
+**La 17** está en camino, en la rama `la-17`. Listo y probado en la nube: Chispa nueva, el impacto en el terreno, el globo de diálogo, la luz del grimorio, el agua, el cielo, las nubes y el clima.
 
 ### El equipo
 
@@ -357,12 +357,13 @@ Aprobada el 29-12-2026.
 - **Solo en terreno natural.** Nunca en construcciones, aldeas, caminos, junto al agua ni sobre una cueva. No suelta bloques.
 - **Conversar abre un globo chico sobre la cabeza** de quien habla, sin oscurecer la pantalla. Muy cerca, va al lado de la cara.
 
+- **El grimorio afuera solo entibia lo que está al lado.** Antes su luz llegaba a 8 bloques y de noche parecía encender todo.
+- **El agua refleja el cielo,** las orillas y el sol o la luna, con olas y brillo en cuadritos. Se ve el fondo de cerca. Su color ya no es azul eléctrico y el dibujo perdió la trama. Adentro se distingue el fondo, con luz que baila de día, y oscurece con la hondura y de noche.
+- **Cielo y nubes responden a la hora y a la lluvia:** resplandor alrededor del sol y la luna, nubes entibiadas por donde les da el sol, y atardecer y amanecer con su color.
+- **La lluvia llega en cerca de un minuto y se va en algo más,** con su cielo, su luz y su sonido. Las gotas son gris frío, no azules.
+
 **Falta:**
 
-
-- **El grimorio afuera no ilumina todo.** De noche y con la luz del mundo encendida, al sacarlo se aclara la escena entera. Tiene fotos.
-- **Agua, cielos y nubes que respondan a la luz.** Hoy el agua se ve de un azul parejo y se le nota la trama; bajo el agua, el azul tapa todo.
-- **El clima cambia de a poco:** la lluvia empieza y termina gradual, con su cielo y su luz.
 - **Al final, en las texturas:** los espejos y los vidrios se ven como una sola pieza, sin marcar cada bloque.
 
 ### Después de la 16

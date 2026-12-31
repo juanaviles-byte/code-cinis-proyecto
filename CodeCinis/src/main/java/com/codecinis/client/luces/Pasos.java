@@ -25,7 +25,7 @@ final class Pasos {
     private static final int NIVELES = 5;
     private static Programa claro, baja, sube, sombra, rayos, alto, maximo; private static int vao; private static boolean roto; /** Solo para medir el procesador: da todas las ordenes menos la de pintar. */ static boolean seco;
     private static Lienzo sale, sombras, rayo; private static final Lienzo[] cadena = new Lienzo[NIVELES]; private static int ancho, alta; private static boolean conMaximo;
-    static final FloatBuffer U = MemoryUtil.memAllocFloat(65 * 4);
+    static final FloatBuffer U = MemoryUtil.memAllocFloat(67 * 4);
     private Pasos() { }
     static boolean roto() { return roto; }
 

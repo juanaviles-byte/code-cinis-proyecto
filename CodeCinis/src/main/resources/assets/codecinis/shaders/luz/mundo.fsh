@@ -1,5 +1,7 @@
 // El paso final, a pantalla completa. Sale en un lienzo aparte: nunca se lee y se escribe el mismo.
 in vec2 uv; out vec4 sale; uniform sampler2D Color; uniform sampler2D Brillo;
+// Manchas de cuadritos: olas, nubes y charcos.
+float mancha(vec2 p) { vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f); return mix(mix(azar2(i), azar2(i + vec2(1, 0)), f.x), mix(azar2(i + vec2(0, 1)), azar2(i + vec2(1, 1)), f.x), f.y); }
 #ifdef MAXIMO
 uniform sampler2D Sombra; uniform sampler2D Rayos;
 
@@ -9,14 +11,19 @@ vec2 sombra(ivec2 p, float yo) {
     for (int i = 0; i < 4; i++) { ivec2 o = ivec2(i & 1, i >> 1), q = clamp(b + o, ivec2(0), m); float z = length(punto(q * 2)); vec2 g = mix(1.0 - f, f, vec2(o)); float w = (g.x * g.y + .02) / (.001 + abs(z - yo) / yo * 40.0); t += texelFetch(Sombra, q, 0).rg * w; s += w; }
     return t / s;
 }
-// Charcos: manchas de cuadritos, quietas, que crecen con la lluvia y se achican al secarse.
-float mancha(vec2 p) { vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f); return mix(mix(azar2(i), azar2(i + vec2(1, 0)), f.x), mix(azar2(i + vec2(0, 1)), azar2(i + vec2(1, 1)), f.x), f.y); }
 vec3 refleja(vec3 S, vec3 R, vec3 cielo) {
     mat4 D = DIRECTA; float a = .35, t = .3;
     for (int i = 0; i < 12; i++) { vec3 q = S + R * t; vec4 h = D * vec4(q, 1.0); if (h.w <= .05) break; vec2 s = h.xy / h.w * .5 + .5; if (s.x <= .001 || s.y <= .001 || s.x >= .999 || s.y >= .999) break; float d = textureLod(Hondo, s, 0.0).r; if (d < 1.0) { float ve = length(desde(s, d)), yo = length(q); if (yo > ve && yo - ve < a * 1.6 + .3) { vec3 c = textureLod(Color, s, 0.0).rgb; vec2 b = smoothstep(vec2(0), vec2(.1), s) * smoothstep(vec2(0), vec2(.1), 1.0 - s); return mix(cielo, c * c, b.x * b.y); } } t += a; a *= 1.45; }
     return cielo;
 }
 #endif
+// El cielo hacia un lado: claro abajo, su color arriba, y encendido alrededor del astro. Con lluvia todo eso se apaga.
+vec3 aire(vec3 R, float duro) {
+    float g = max(dot(R, DISCO), 0.0), k = 1.0 - LLUEVE; vec3 c = mix(NIEBLA.rgb * 1.05, CIELO, smoothstep(-.02, .45, R.y)); float g4 = g * g; g4 *= g4;
+    return c + COLOR_ASTRO * k * mix(1.0, .10, DE_NOCHE) * (g4 * g4 * .10 + g4 * .08 * BAJO * exp(-abs(R.y) * 4.0) + pow(g, 64.0) * .20 * duro);
+}
+// Las olas: dos capas que se cruzan, en pixeles del mundo. Devuelve hacia donde mira el agua ahi.
+vec3 ola(vec2 w, float fuerza) { float t = TIEMPO * (1.0 - ESTADO.w * .8); vec2 a = w * .55 + vec2(t * .30, t * .12), b = w * 1.6 - vec2(t * .22, t * .38); float e = .35; vec2 d = vec2(mancha(a + vec2(e, 0)) - mancha(a - vec2(e, 0)), mancha(a + vec2(0, e)) - mancha(a - vec2(0, e))) + .6 * vec2(mancha(b + vec2(e, 0)) - mancha(b - vec2(e, 0)), mancha(b + vec2(0, e)) - mancha(b - vec2(0, e))); return normalize(vec3(-d.x * fuerza, 1.0, -d.y * fuerza)); }
 // Como esta el lugar de este punto: cansado, corrupto, con vida, y el borde por donde pasa el cambio. Es la misma cuenta de shaders/vivo.
 vec3 pesa(float k) { return k < .5 ? vec3(0) : k < 1.5 ? vec3(1, 0, 0) : k < 2.5 ? vec3(0, 1, 0) : k < 3.5 ? vec3(0, 0, 1) : k < 4.5 ? vec3(.10, 0, .45) : vec3(.62, 0, 0); }
 float ola2(vec2 p) { vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f); return mix(mix(azar2(i), azar2(i + vec2(1, 0)), f.x), mix(azar2(i + vec2(0, 1)), azar2(i + vec2(1, 1)), f.x), f.y); }
@@ -43,8 +50,6 @@ void main() {
         // Sol y luna: lo que alumbran entibia, lo que tapan se enfria.
         float da = deBloque(N) ? smoothstep(-.02, .16, dot(N, ASTRO)) : 1.0, luz = s.g * da; vec3 sombraC = mix(vec3(.50, .58, .74), vec3(.62, .66, .74), step(.5, ESTADO.x));
         c *= mix(vec3(1), mix(sombraC, vec3(1) + COLOR_ASTRO * .30, luz), SOMBRA * aire * e);
-        // El agua a cielo abierto devuelve lo que tiene encima, en ondas de a pixel.
-        if (e > 0.0 && N.y > .9 && lejos < 56.0) { vec4 m = columna(W); if (m.a < -1500.0 && abs(W.y - m.r) < .3) { vec2 z = floor(W.xz * 8.0) / 8.0; float o = TIEMPO * (1.0 - ESTADO.w * .8); vec3 M = normalize(vec3((mancha(z * 1.7 + o * .5) - .5) * .07, 1.0, (mancha(z * 1.7 - o * .4 + 31.0) - .5) * .07)); float f = pow(1.0 - max(dot(-V, N), 0.0), 3.0); c = mix(c, refleja(S + N * .03, reflect(V, M), NIEBLA.rgb * 1.1), (.10 + .75 * f) * e * (1.0 - smoothstep(40.0, 56.0, lejos))); } }
         if (ESTADO.x > .01 && e > 0.0) { // Solo se moja lo que ve el cielo y mira hacia arriba.
             vec4 m = columna(W); float alto = m.a < -900.0 ? m.r : m.g; mojado = m.a < -1500.0 ? 0.0 : ESTADO.x * e * smoothstep(-1.1, -.9, W.y - alto) * (deBloque(N) ? step(.5, N.y) : .35) * (m.a > -900.0 ? .45 : 1.0);
             float q = mancha(W.xz * .55) * .65 + mancha(W.xz * 1.9 + 7.0) * .35, charco = deBloque(N) && m.a > -1500.0 ? step(.70 - .14 * ESTADO.x, q) * step(.05, mojado) * step(c0.g, max(c0.r, c0.b) * 1.08) : 0.0; // En el pasto no se hacen charcos.
@@ -53,6 +58,34 @@ void main() {
         }
     }
 #endif
+    // El agua a cielo abierto devuelve el cielo que tiene encima; de cerca se ve el fondo, de lejos manda el reflejo.
+    if (!cielo && N.y > .9 && EN_AGUA < .5 && HAY_MAPA > 0.0) {
+        vec3 W = S + CAMARA; float e = enMapa(S); vec4 m = columna(W);
+        if (e > 0.0 && m.a < -1500.0 && abs(W.y - m.r) < .3) {
+            vec2 z = (floor(W.xz * 8.0) + .5) / 8.0; float cerca = 1.0 - smoothstep(14.0, 50.0, lejos); vec3 M = ola(z, mix(.10, .30, cerca) * (1.0 + LLUEVE * .8)), R = reflect(V, M); R.y = abs(R.y) + .01; R = normalize(R);
+            float f = pow(1.0 - clamp(dot(-V, M), 0.0, 1.0), 4.0); vec3 arriba = aire(R, 0.0);
+#ifdef MAXIMO
+            arriba = refleja(S + vec3(0, .03, 0), R, arriba);
+#endif
+            c *= .86 + .28 * mancha(z * .11 + TIEMPO * .015); c = mix(c, vec3(dot(c, LUMA)) * vec3(.75, .95, 1.15), .55 * DE_NOCHE) * (1.0 - .30 * DE_NOCHE); // de noche el agua es oscura, no azul
+            c = mix(c, arriba, (.07 + .68 * f) * e);
+            // El brillo del sol o de la luna, en cuadritos sueltos que titilan.
+            vec3 Q = reflect(V, ola(z, .55)); float b = pow(max(dot(Q, DISCO), 0.0), 40.0), t = floor(TIEMPO * mix(5.0, 1.0, ESTADO.w)); b = step(.62, b * (.12 + 1.0 * azar(vec3(floor(z * 8.0), t)))); c += COLOR_ASTRO * b * mix(.75, .22, DE_NOCHE) * (1.0 - LLUEVE) * step(.01, SOMBRA) * e;
+            // Donde cae una gota.
+            c += (CIELO + .02) * step(.985, azar(vec3(floor(W.xz * 8.0), floor(TIEMPO * 7.0) + 3.0))) * LLUEVE * .5 * cerca * e;
+        }
+    }
+    // Con la cabeza adentro: la luz de arriba baila en el fondo, y se pierde con la hondura.
+    if (!cielo && EN_AGUA > .5 && HAY_MAPA > 0.0) {
+        vec3 W = S + CAMARA; vec4 m = columna(W); if (m.a < -1500.0 && W.y < m.r + .1) { vec2 z = floor((W.xz + W.y * .35) * 16.0) / 16.0; float t = TIEMPO * .35 * (1.0 - ESTADO.w * .8), k = abs(mancha(z * .9 + t) - mancha(z * .9 - t + 9.0)), r = 1.0 - smoothstep(.0, .13, k); r = floor(r * 3.0 + .5) / 3.0; c *= 1.0 + r * (.35 + .65 * step(.5, N.y)) * .85 * SOMBRA * mix(1.0, .5, DE_NOCHE) * exp(-(m.r - W.y) * .10) * enMapa(S) * (1.0 - smoothstep(10.0, 28.0, lejos)); }
+    }
+    // Las nubes: la cara que mira al sol se entibia, la panza se enfria, y a contraluz se les enciende el borde.
+    if (cielo && d < 1.0 && P.y + CAMARA.y > NUBES) {
+        vec3 M = cara(p, P); vec2 w = floor((P.xz + CAMARA.xz) / 2.0); float g = max(dot(V, DISCO), 0.0), arriba = step(.5, M.y), abajo = step(.5, -M.y), l = clamp(dot(M, DISCO) * .5 + .5, 0.0, 1.0), k = 1.0 - LLUEVE; l = mix(l, .25, abajo); l = floor(l * 4.0 + tr) / 4.0; l *= .82 + .30 * mancha(w * .16 + TIEMPO * .01);
+        c = mix(c, vec3(dot(c, LUMA)), .45 * (1.0 - BAJO)); c *= mix(mix(vec3(.98, 1.05, 1.18), vec3(.66, .70, .76), max(LLUEVE, DE_NOCHE)), vec3(1.28) + COLOR_ASTRO * .16 * k, l); c += COLOR_ASTRO * k * mix(1.0, .12, DE_NOCHE) * (pow(g, 10.0) * .30 + BAJO * g * g * .10 * (1.0 - arriba)); c = mix(c, aire(normalize(vec3(V.x, max(V.y, .02), V.z)), 0.0), smoothstep(90.0, 260.0, lejos) * .75);
+    } else if (cielo && EN_AGUA < .5 && HAY_MAPA > 0.0) { // El cielo limpio: el resplandor alrededor del astro, en escalones con trama.
+        float g = max(dot(V, DISCO), 0.0), k = (1.0 - LLUEVE) * step(-.05, V.y) * (1.0 - HONDO_YO), g2 = g * g, h = g2 * g2 * g2 * .11 + g2 * g2 * .09 * BAJO * exp(-abs(V.y) * 3.5) + pow(g, 48.0) * .16; h = floor(h * 40.0 + tr) / 40.0; c += COLOR_ASTRO * h * k * mix(1.0, .16, DE_NOCHE);
+    }
     // Focos: la forja, el altar, la Brasa del libro, un conjuro. Escalones de un pixel, con trama, y nunca por la espalda de una cara.
     if (!cielo) {
         vec3 suma = vec3(0); float esc = azar(grano); int n = int(PRESENCIA.w + .5);

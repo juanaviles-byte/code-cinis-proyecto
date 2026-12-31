@@ -38,7 +38,7 @@ public final class ConectaBloques {
         bus.addListener((FMLClientSetupEvent e) -> e.enqueueWork(ConectaBloques::rompen));
         MinecraftForge.EVENT_BUS.register(Vida.class); MinecraftForge.EVENT_BUS.register(Venas.class); MinecraftForge.EVENT_BUS.register(Huellas.class);
         MinecraftForge.EVENT_BUS.addListener((ClientPlayerNetworkEvent.LoggingIn e) -> cuenta());
-        MinecraftForge.EVENT_BUS.register(com.codecinis.client.fx.Semilla.class); Hilo.escucha("terreno", ConectaBloques::golpe);
+        MinecraftForge.EVENT_BUS.register(com.codecinis.client.fx.Semilla.class); MinecraftForge.EVENT_BUS.register(com.codecinis.client.clima.Aguas.class); Hilo.escucha("terreno", ConectaBloques::golpe);
         Hilo.escucha("recoge", t -> { if (Minecraft.getInstance().level != null) Vida.recoge(BlockPos.of(t.getLong("p")), t.getInt("q")); });
     }
 
