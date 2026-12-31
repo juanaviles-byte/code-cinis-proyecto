@@ -95,7 +95,7 @@ public final class VistaGrimorios {
 
     private static RuedaDeGestos.Gesto g(String c, Item i, int cuantos, boolean puede, Runnable haz) { return new RuedaDeGestos.Gesto("codecinis.portador.rueda." + c, new ItemStack(i, cuantos), 0, () -> puede, haz); }
     private static void rueda(CompoundTag t) {
-        int s = t.getInt("ser"), c = t.getInt("clase"), tr = t.getInt("trato"); boolean dos = t.getBoolean("dos"); List<RuedaDeGestos.Gesto> l = new ArrayList<>();
+        int s = t.getInt("ser"), c = t.getInt("clase"), tr = t.getInt("trato"); boolean dos = t.getBoolean("dos"); List<RuedaDeGestos.Gesto> l = new ArrayList<>(); if (t.getBoolean("asunto")) l.add(g("asunto", Items.PAPER, 1, true, () -> pide("asunto", s)));
         l.add(g(t.getBoolean("reta") ? "acepta" : "uno", Items.WRITABLE_BOOK, 1, true, () -> pide("uno", s))); l.add(g(dos ? "dos" : "dos.falta", Items.BOOK, 2, dos, () -> pide("dos", s))); l.add(g(!dos ? "pareja.falta" : t.getBoolean("con") ? "pareja" : "pareja.sola", Items.KNOWLEDGE_BOOK, 2, dos && t.getBoolean("con"), () -> pide("pareja", s)));
         if (t.getBoolean("mio")) l.add(g("deja", Items.LEATHER_BOOTS, 1, true, () -> pide("deja", s))); else if (tr > 0) l.add(g(t.getBoolean("otro") ? "sigue.otro" : "sigue", Items.LEATHER_BOOTS, 1, !t.getBoolean("otro"), () -> pide("sigue", s)));
         l.add(g("mira", Items.SPYGLASS, 1, true, () -> { PaginaPortadores.primero = c; BookScreen.capitulo("portadores", ""); })); di(tr("trato." + (tr < 0 ? "rival" : tr > 0 ? "amigo" : "neutral"), Portador.titulo(c), Component.translatable("codecinis.clases.rango." + t.getInt("nivel"))), 100, primero(c) | 0x404040); RuedaDeGestos.abre("codecinis.portador.rueda", segundo(c), l);
@@ -142,7 +142,7 @@ public final class VistaGrimorios {
     }
     /** Hay un portador conocido a la vista: es lo primero que conviene hacer. */
     public static com.codecinis.client.mas.Cuaderno.Renglon ahora() { CompoundTag cs = visto.getCompound("c"); for (String k : cs.getAllKeys()) if (cs.getCompound(k).getBoolean("cerca")) return com.codecinis.client.mas.Cuaderno.renglon("codecinis.guia.cerca", Portador.titulo(Integer.parseInt(k))).dice("codecinis.guia.cerca.dice"); return null; }
-    @SubscribeEvent public static void sale(ClientPlayerNetworkEvent.LoggingOut e) { if (campo != null) campo.suelta(); campo = null; SON.clear(); AVISOS.clear(); lado = -1; linea = tarde = null; queda = acompana = 0; visto = new CompoundTag(); }
+    @SubscribeEvent public static void sale(ClientPlayerNetworkEvent.LoggingOut e) { if (campo != null) campo.suelta(); campo = null; SON.clear(); AVISOS.clear(); lado = -1; linea = tarde = null; queda = acompana = 0; visto = new CompoundTag(); VistaAsunto.sale(); }
     /** Para medir: milesimas por cuadro de todo lo del suelo. */
     public static String costo() { String s = String.format(Locale.ROOT, "%.3f ms en %d cuadros", Campo.nanos / 1e6 / Math.max(1, Campo.cuadros), Campo.cuadros); Campo.nanos = 0; Campo.cuadros = 0; return s; }
     public static String estado() { return "duelo " + (campo != null) + " lado " + lado + " barras " + Arrays.toString(barra) + " avisos " + AVISOS.stream().map(a -> a.g.clave() + " " + a.edad + "/" + a.dura + " " + a.celdas().size()).toList() + " dice " + (linea == null ? "" : linea.getString()); }

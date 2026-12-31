@@ -36,7 +36,7 @@ public final class Emisores {
     private static boolean persona(@Nullable Entity e) { return e instanceof ServerPlayer p && !(p instanceof net.minecraftforge.common.util.FakePlayer) && !p.isSpectator(); }
 
     /** Lo llama el libro cuando un conjuro salio de verdad. Sin pilar escrito en la pagina, vale el de su clase. */
-    public static void conjuro(ServerPlayer p, Optional<Pillar> pagina, int clase, float fuerza) { Lista c = Lista.de(clase); Pillar q = pagina.orElse(c == null ? Pillar.OFICIO : c.primero); ServerLevel l = p.serverLevel(); Vec3 v = p.position().add(p.getLookAngle().multiply(1, 0, 1).normalize().scale(2.5)); Senales.emite(l, Senal.Que.CONJURO, null, BlockPos.containing(v.x, p.getY() - .2, v.z), fuerza, q.getSerializedName(), p); }
+    public static void conjuro(ServerPlayer p, Optional<Pillar> pagina, int clase, float fuerza) { Lista c = Lista.de(clase); Pillar q = pagina.orElse(c == null ? Pillar.OFICIO : c.primero); com.codecinis.mundo.Mundo.conjuro(p, q); ServerLevel l = p.serverLevel(); Vec3 v = p.position().add(p.getLookAngle().multiply(1, 0, 1).normalize().scale(2.5)); Senales.emite(l, Senal.Que.CONJURO, null, BlockPos.containing(v.x, p.getY() - .2, v.z), fuerza, q.getSerializedName(), p); }
 
     @SubscribeEvent(priority = EventPriority.LOWEST) public static void alPicar(BlockEvent.BreakEvent e) {
         if (e.isCanceled() || !persona(e.getPlayer()) || !(e.getLevel() instanceof ServerLevel l)) return; BlockState s = e.getState(); BlockPos b = e.getPos(); ServerPlayer p = (ServerPlayer) e.getPlayer();

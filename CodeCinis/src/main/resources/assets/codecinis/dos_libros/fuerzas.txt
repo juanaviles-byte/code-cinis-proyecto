@@ -1,0 +1,9 @@
+# Lo que cuida cada clase en juego, y que pide cuando viene. clase|tierra|gente|ley|secreto|fragua|pide (una de estas cosas)|lo que deja
+3|0|.4|1|-.6|0|codecinis:glosita*2/minecraft:paper*8|codecinis:peon_de_glosita
+11|1|0|0|0|-.6|codecinis:ambar_de_raiz*2/minecraft:bone_meal*10|codecinis:resina_cocida
+14|.4|0|-.5|.8|0|codecinis:umbrio*1/minecraft:leather*4|codecinis:pano_umbrio
+16|0|-.4|.5|0|.3|codecinis:umbrio*2/minecraft:gold_ingot*2|codecinis:pano_umbrio
+18|0|.6|.9|-.9|0|codecinis:vigilita*2/minecraft:glass*10|codecinis:vidrio_de_vigilia
+19|-.6|0|0|0|1|codecinis:cinisita*2/minecraft:coal*10|codecinis:barra_templada
+22|.6|1|0|0|0|codecinis:ambar_de_raiz*1/minecraft:honey_bottle*2|codecinis:resina_cocida
+45|0|.3|-.6|.6|0|codecinis:lunaria*2/minecraft:candle*4|codecinis:tinta_de_luna

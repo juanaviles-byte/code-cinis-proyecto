@@ -39,7 +39,7 @@ import org.jetbrains.annotations.Nullable;
 public final class Combate {
     public static final ResourceKey<DamageType> DANO = ResourceKey.create(Registries.DAMAGE_TYPE, ResourceLocation.fromNamespaceAndPath(CodeCinis.ID, "duelo"));
     static final String QUE = "portador"; private static final int CRUCE = 30;
-    private static final Map<UUID, Duelo> EN = new HashMap<>(); private static final List<Duelo> TODOS = new ArrayList<>();
+    static final Map<UUID, Duelo> EN = new HashMap<>(); private static final List<Duelo> TODOS = new ArrayList<>();
     private Combate() { }
 
     /** Lo que alguien tenia al empezar, para devolverselo. */

@@ -17,7 +17,7 @@ import net.minecraft.world.item.*;
 final class PaginaPortadores {
     /** El que se estaba mirando: va primero. */ static int primero = -1;
     private PaginaPortadores() { }
-    static void suma() { Cuaderno.suma("portadores", () -> true, PaginaPortadores::renglones, () -> VistaGrimorios.pide("ve", -1)); }
+    static void suma() { VistaAsunto.conecta(); Cuaderno.suma("portadores", () -> true, PaginaPortadores::renglones, () -> VistaGrimorios.pide("ve", -1)); }
     private static List<Integer> conocidos() { List<Integer> l = new ArrayList<>(); for (String k : VistaGrimorios.visto.getCompound("c").getAllKeys()) if (Portadores.TODOS.containsKey(Integer.parseInt(k))) l.add(Integer.parseInt(k)); l.sort(Comparator.comparing((Integer c) -> c != primero).thenComparing(c -> c)); return l; }
     private static List<Renglon> renglones() {
         List<Renglon> l = new ArrayList<>(); CompoundTag cs = VistaGrimorios.visto.getCompound("c"); String p = "codecinis.portador.";

@@ -42,7 +42,7 @@ public final class Encuentros {
     /** En las pruebas: esa clase aparece ya, sin mirar el dia ni el lugar. */ public static int prueba = -1;
     private record Pide(UUID de, int ser, int hasta) { } private static final Map<UUID, Pide> ACOMPANA = new HashMap<>();
     private Encuentros() { }
-    static void conecta() { Hilo.atiende(Combate.QUE, Encuentros::haz); }
+    static void conecta() { Hilo.atiende(Combate.QUE, Encuentros::haz); Asuntos.conecta(); }
     private static void di(ServerPlayer p, String c, Object... con) { p.displayClientMessage(Component.translatable("codecinis.portador." + c, con), true); }
     static CompoundTag lee(ServerPlayer p) { return Hilo.lee(p, GUARDA); }
     public static int vencidos(ServerPlayer p) { return lee(p).getInt("v"); }
@@ -57,11 +57,14 @@ public final class Encuentros {
     private static void intenta(ServerPlayer p) {
         ServerLevel l = p.serverLevel(); if (l.dimension() != Level.OVERWORLD || p.isSpectator() || Combate.jugando(p.getUUID())) return; CompoundTag t = lee(p); int dia = Memoria.dia(p.server); if (prueba < 0 && t.contains("ultimo") && dia - t.getInt("ultimo") < DIAS || prueba < 0 && !t.contains("ultimo") && dia < 1) return;
         // La medianoche no es hora de llegar a la puerta de nadie: si duerme o pelea, otro dia.
-        if (p.isSleeping() || Combate.falta(p) != null) return; int v = t.getInt("v"), r = Combate.rango(p), c = prueba >= 0 ? prueba : cual(p, l, Fuerza.techo(r, v)); if (c < 0 || hay(p.server, c)) return;
-        Vec3 en = donde(p, l, prueba >= 0); if (en == null) return; int desde = Portadores.TODOS.get(c).desde(); Portador q = Portador.de(l, c, Fuerza.nivel(r, v, Math.max(0, desde - 1), p.getRandom().nextFloat())); q.moveTo(en.x, en.y, en.z, p.getRandom().nextFloat() * 360, 0); q.setOnGround(true);
-        var camino = q.getNavigation().createPath(p.blockPosition(), 2); if (camino == null || !camino.canReach()) return; q.busca = p.getUUID(); q.seVa = dia + 1; if (!l.addFreshEntity(q)) return; prueba = -1; t.putInt("ultimo", dia); Hilo.guarda(p, GUARDA, t); l.playSound(null, en.x, en.y, en.z, SoundEvents.BOOK_PAGE_TURN, SoundSource.NEUTRAL, 1.6F, .8F);
+        if (p.isSleeping() || Combate.falta(p) != null) return; int v = t.getInt("v"), r = Combate.rango(p), c = prueba >= 0 ? prueba : cual(p, l, Fuerza.techo(r, v)); if (c < 0 || hay(p.server, c)) return; boolean yaSea = prueba >= 0; if (!trae(p, l, c, yaSea, dia + 1)) return; prueba = -1; t.putInt("ultimo", dia); Hilo.guarda(p, GUARDA, t);
     }
-    private static boolean hay(MinecraftServer s, int clase) { UUID u = Portador.numero(clase); for (ServerLevel l : s.getAllLevels()) if (l.getEntity(u) != null) return true; return false; }
+    /** Llega caminando desde fuera de la vista. Falso si no hay por donde. */
+    static boolean trae(ServerPlayer p, ServerLevel l, int c, boolean yaSea, int hasta) {
+        int v = vencidos(p), r = Combate.rango(p); Vec3 en = donde(p, l, yaSea); if (en == null) return false; int desde = Portadores.TODOS.get(c).desde(); Portador q = Portador.de(l, c, Fuerza.nivel(r, v, Math.max(0, desde - 1), p.getRandom().nextFloat())); q.moveTo(en.x, en.y, en.z, p.getRandom().nextFloat() * 360, 0); q.setOnGround(true);
+        var camino = q.getNavigation().createPath(p.blockPosition(), 2); if (camino == null || !camino.canReach()) return false; q.busca = p.getUUID(); q.seVa = hasta; if (!l.addFreshEntity(q)) return false; l.playSound(null, en.x, en.y, en.z, SoundEvents.BOOK_PAGE_TURN, SoundSource.NEUTRAL, 1.6F, .8F); return true;
+    }
+    static boolean hay(MinecraftServer s, int clase) { return esta(s, clase) != null; } @Nullable static Portador esta(MinecraftServer s, int clase) { UUID u = Portador.numero(clase); for (ServerLevel l : s.getAllLevels()) if (l.getEntity(u) instanceof Portador q) return q; return null; }
 
     /** Las clases que calzan con este lugar y esta hora, y una al azar. −1 si ninguna. */
     private static int cual(ServerPlayer p, ServerLevel l, int techo) {
@@ -90,11 +93,11 @@ public final class Encuentros {
 
     /** −1 rival, 0 neutral, 1 amigo. Primero las magias; despues, lo que recuerda. */
     static int trato(ServerPlayer p, Portador q) {
-        int n = Portadores.trato(Combate.magias(p), Portador.magias(q.clase())) * 25, r = Memoria.lazo(q, p, Memoria.Faceta.CONFIANZA) + Memoria.lazo(q, p, Memoria.Faceta.RESPETO) / 2 - Memoria.lazo(q, p, Memoria.Faceta.TEMOR) / 2; n += r; return n >= 25 ? 1 : n <= -25 ? -1 : 0;
+        int n = Portadores.trato(Combate.magias(p), Portador.magias(q.clase())) * 25, r = Memoria.lazo(q, p, Memoria.Faceta.CONFIANZA) + Memoria.lazo(q, p, Memoria.Faceta.RESPETO) / 2 - Memoria.lazo(q, p, Memoria.Faceta.TEMOR) / 2; n += r + (int) (com.codecinis.mundo.Mundo.de(p.server).c.afin(q.clase()) / 2); return n >= 25 ? 1 : n <= -25 ? -1 : 0;
     }
     /** Llego hasta quien venia a ver. */
     static void llega(Portador q, ServerPlayer p) {
-        int c = trato(p, q); CompoundTag t = lee(p), cs = t.getCompound("c"), u = cs.getCompound("" + q.clase()); u.putInt("veces", Math.min(99, u.getInt("veces") + 1)); u.putInt("trato", c); u.putInt("nivel", q.nivel()); cs.put("" + q.clase(), u); t.put("c", cs); Hilo.guarda(p, GUARDA, t); if (u.getInt("veces") == 1) Memoria.confirma(p, "portador_conocido", q, "" + q.clase()); q.reta = c < 0; di(p, c < 0 ? "llega.rival" : c > 0 ? "llega.amigo" : "llega.neutral", q.getName()); p.playNotifySound(c < 0 ? SoundEvents.BELL_BLOCK : SoundEvents.AMETHYST_BLOCK_CHIME, SoundSource.NEUTRAL, .8F, c < 0 ? .7F : 1.1F);
+        int c = trato(p, q); CompoundTag t = lee(p), cs = t.getCompound("c"), u = cs.getCompound("" + q.clase()); u.putInt("veces", Math.min(99, u.getInt("veces") + 1)); u.putInt("trato", c); u.putInt("nivel", q.nivel()); cs.put("" + q.clase(), u); t.put("c", cs); Hilo.guarda(p, GUARDA, t); if (u.getInt("veces") == 1) Memoria.confirma(p, "portador_conocido", q, "" + q.clase()); boolean trae = Asuntos.tiene(p.server, q.clase()); q.reta = c < 0 && !trae; di(p, trae ? "llega.asunto" : c < 0 ? "llega.rival" : c > 0 ? "llega.amigo" : "llega.neutral", q.getName()); p.playNotifySound(c < 0 ? SoundEvents.BELL_BLOCK : SoundEvents.AMETHYST_BLOCK_CHIME, SoundSource.NEUTRAL, .8F, c < 0 ? .7F : 1.1F);
     }
     @Nullable private static Portador companero(ServerPlayer p) { for (Portador q : p.serverLevel().getEntitiesOfClass(Portador.class, p.getBoundingBox().inflate(24), x -> p.getUUID().equals(x.sigue) && x.isAlive())) return q; return null; }
     @Nullable private static ServerPlayer otraPersona(ServerPlayer p) { if (PAREJA) for (ServerPlayer o : p.serverLevel().players()) if (o != p && o.distanceToSqr(p) < 16 * 16 && Combate.falta(o) == null) return o; return null; }
@@ -103,9 +106,10 @@ public final class Encuentros {
     private static void haz(ServerPlayer p, CompoundTag q) {
         String h = q.getString("hace"); if (h.equals("ve")) { cuenta(p); return; } if (h.equals("acompana")) { acepta(p); return; } if (!(p.level().getEntity(q.getInt("ser")) instanceof Portador s) || !s.isAlive() || Combate.jugando(s.getUUID()) || Combate.jugando(p.getUUID())) return; if (s.distanceToSqr(p) > CERCA * CERCA) { di(p, "no.lejos", s.getName()); return; } int c = trato(p, s);
         switch (h) {
-            case "habla" -> { if (s.hace() == Portador.RODILLAS) return; s.espera(400); s.getLookControl().setLookAt(p, 60, 60); CompoundTag t = new CompoundTag(); t.putString("que", "rueda"); t.putInt("ser", s.getId()); t.putInt("clase", s.clase()); t.putInt("nivel", s.nivel()); t.putInt("trato", c); t.putBoolean("reta", s.reta); t.putBoolean("dos", sirveDeDos(p)); t.putBoolean("con", companero(p) != null && companero(p) != s || otraPersona(p) != null); t.putBoolean("mio", p.getUUID().equals(s.sigue)); t.putBoolean("otro", companero(p) != null); Hilo.a(p, Combate.QUE, t); }
+            case "habla" -> { if (s.hace() == Portador.RODILLAS) return; s.espera(400); s.getLookControl().setLookAt(p, 60, 60); CompoundTag t = new CompoundTag(); t.putString("que", "rueda"); t.putInt("ser", s.getId()); t.putInt("clase", s.clase()); t.putInt("nivel", s.nivel()); t.putInt("trato", c); t.putBoolean("asunto", Asuntos.tiene(p.server, s.clase())); t.putBoolean("reta", s.reta); t.putBoolean("dos", sirveDeDos(p)); t.putBoolean("con", companero(p) != null && companero(p) != s || otraPersona(p) != null); t.putBoolean("mio", p.getUUID().equals(s.sigue)); t.putBoolean("otro", companero(p) != null); Hilo.a(p, Combate.QUE, t); }
             case "sigue" -> { if (c > 0 && companero(p) == null) { s.sigue = p.getUUID(); s.busca = null; if (!s.tratado) { s.tratado = true; s.seVa = Memoria.dia(p.server) + 2; } di(p, "sigue", s.getName()); s.playSound(SoundEvents.BOOK_PAGE_TURN, 1, 1.2F); } }
             case "deja" -> { if (p.getUUID().equals(s.sigue)) { s.sigue = null; di(p, "deja", s.getName()); } }
+            case "asunto" -> Asuntos.habla(p, s); case "a.da", "a.oye", "a.reparte", "a.lado" -> Asuntos.haz(p, s, h.substring(2));
             case "uno", "dos", "pareja" -> { if (s.hace() == Portador.RODILLAS) return; String f = Combate.falta(p); if (f != null) { di(p, "no." + f); return; } reta(p, s, h); }
             default -> { }
         }
@@ -121,7 +125,11 @@ public final class Encuentros {
     }
     /** El rival llama a alguien que se lleve bien con el, de una clase que ya pueda salir. Llega para el duelo y despues se va. */
     @Nullable private static Portador llama(ServerPlayer p, Portador s) {
-        ServerLevel l = p.serverLevel(); int techo = Math.max(1, Fuerza.techo(Combate.rango(p), vencidos(p))), n = 0, c = -1; for (Portadores.Ficha f : Portadores.TODOS.values()) { if (f.desde() > techo || !com.codecinis.core.Activas.es(f.clase()) || f.clase() == s.clase() || hay(p.server, f.clase())) continue; int w = 2 + Portadores.trato(Portador.magias(f.clase()), Portador.magias(s.clase())); if (w <= 1) continue; n += w; if (p.getRandom().nextInt(n) < w) c = f.clase(); } if (c < 0) return null;
+        ServerLevel l = p.serverLevel(); int techo = Math.max(1, Fuerza.techo(Combate.rango(p), vencidos(p))), n = 0, c = -1; for (Portadores.Ficha f : Portadores.TODOS.values()) { if (f.desde() > techo || !com.codecinis.core.Activas.es(f.clase()) || f.clase() == s.clase() || hay(p.server, f.clase())) continue; int w = 2 + Portadores.trato(Portador.magias(f.clase()), Portador.magias(s.clase())); if (w <= 1) continue; n += w; if (p.getRandom().nextInt(n) < w) c = f.clase(); } return c < 0 ? null : alLado(p, s, c);
+    }
+    /** Esa clase aparece junto a el. */
+    @Nullable static Portador alLado(ServerPlayer p, Portador s, int c) {
+        ServerLevel l = p.serverLevel();
         Vec3 v = s.position().subtract(p.position()).multiply(1, 0, 1).normalize(); for (int i = 0; i < 16; i++) { double a = Math.PI / 2 * (i % 2 == 0 ? 1 : -1) + (i / 2) * .25, d = 3 + i % 4; double x = s.getX() + (v.x * Math.cos(a) - v.z * Math.sin(a)) * d, z = s.getZ() + (v.x * Math.sin(a) + v.z * Math.cos(a)) * d; for (int y = 2; y >= -2; y--) if (cabe(l, x, s.getBlockY() + y, z)) { Portador q = Portador.de(l, c, s.nivel()); q.moveTo(x, s.getBlockY() + y, z, s.getYRot(), 0); q.seVa = Memoria.dia(p.server); if (!l.addFreshEntity(q)) return null; pixeles(l, q.position().add(0, 1, 0), 40, c); CompoundTag t = lee(p), cs = t.getCompound("c"), u = cs.getCompound("" + c); u.putInt("veces", Math.min(99, u.getInt("veces") + 1)); u.putInt("trato", trato(p, q)); u.putInt("nivel", q.nivel()); cs.put("" + c, u); t.put("c", cs); Hilo.guarda(p, GUARDA, t); return q; } } return null;
     }
 
@@ -130,7 +138,7 @@ public final class Encuentros {
     static void termina(Duelo d) {
         List<Portador> portan = new ArrayList<>(); Combate.cada(d, q -> { if (q.ser instanceof Portador p) portan.add(p); }); int hoy = Memoria.dia(d.l.getServer());
         for (Portador s : portan) { s.reta = false; s.tratado = true; if (s.seVa > hoy) s.seVa = Math.max(s.seVa, hoy + 1); s.descansa(70); }
-        if (d.gana == -2) return; Combate.cada(d, q -> {
+        Asuntos.termina(d); if (d.gana == -2) return; Combate.cada(d, q -> {
             if (!(q.ser instanceof ServerPlayer p) || p.isRemoved()) return; boolean gano = q.lado == d.gana, igual = d.gana == -1; CompoundTag t = lee(p), cs = t.getCompound("c"); List<Integer> vencio = new ArrayList<>();
             Combate.cada(d, o -> { if (!(o.ser instanceof Portador s)) return; if (o.lado == q.lado) { Memoria.cambia(s, p, Memoria.Faceta.CONFIANZA, gano ? 6 : 3, 0); return; } CompoundTag u = cs.getCompound("" + s.clase()); String c = igual ? "e" : gano ? "g" : "p"; u.putInt(c, Math.min(999, u.getInt(c) + 1)); u.putString("fin", c); u.putInt("nivel", s.nivel()); cs.put("" + s.clase(), u); long h = Memoria.confirma(p, igual ? "duelo_empatado" : gano ? "duelo_ganado" : "duelo_perdido", s, "" + s.clase()); Memoria.cambia(s, p, Memoria.Faceta.RESPETO, gano ? 10 : 5, h); Memoria.cambia(s, p, Memoria.Faceta.CONFIANZA, 3, h); if (gano) vencio.add(s.clase()); });
             t.put("c", cs); if (!vencio.isEmpty()) t.putInt("v", Math.min(9999, t.getInt("v") + 1)); boolean premio = !vencio.isEmpty() && t.getInt("premio") != hoy + 1; if (premio) t.putInt("premio", hoy + 1); Hilo.guarda(p, GUARDA, t); if (premio) premia(p, vencio.get(p.getRandom().nextInt(vencio.size()))); cuenta(p);

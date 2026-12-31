@@ -52,7 +52,7 @@ public final class Memoria {
     public static long confirma(ServerPlayer quien, String tipo, @Nullable Entity sujeto, String dato, List<? extends Entity> testigos) { return confirma(quien, tipo, sujeto, dato, testigos, Lugares.clave(quien.level(), quien.blockPosition())); }
     static long confirma(ServerPlayer quien, String tipo, @Nullable Entity sujeto, String dato, List<? extends Entity> testigos, String zona) {
         Cronica c = de(quien.server); int hoy = dia(quien.server); Tipo t = TIPOS.getOrDefault(tipo, COMUN); boolean intimo = (t.marcas & INTIMO) != 0; llama(c, quien); List<Entity> ven = new ArrayList<>(); if (!intimo) { if (sujeto != null && sujeto != quien && sujeto instanceof LivingEntity) ven.add(sujeto); for (Entity e : testigos) if (e != quien && !ven.contains(e)) ven.add(e); } if (sujeto != null) llama(c, sujeto); for (Entity e : ven) llama(c, e);
-        long n = c.confirma(hoy, tipo, quien.getUUID(), sujeto == null ? List.of() : List.of(sujeto.getUUID()), zona, dato == null ? "" : dato, 0, t.marcas, ven.stream().map(Entity::getUUID).toList()); if (n == 0) return 0; com.codecinis.logros.Logros.hecho(quien, tipo);
+        long n = c.confirma(hoy, tipo, quien.getUUID(), sujeto == null ? List.of() : List.of(sujeto.getUUID()), zona, dato == null ? "" : dato, 0, t.marcas, ven.stream().map(Entity::getUUID).toList()); if (n == 0) return 0; com.codecinis.logros.Logros.hecho(quien, tipo); com.codecinis.mundo.Mundo.hecho(quien, tipo);
         for (Entity e : ven) if (e instanceof AbstractVillager) for (int i = 0; i + 1 < t.vecinos.length; i += 2) c.siente(e.getUUID(), quien.getUUID(), t.vecinos[i], t.vecinos[i + 1], n, hoy);
         Hecho h = c.hecho(n); anota(c, quien.getUUID(), h, "t", null, hoy); for (Entity e : ven) if (e instanceof ServerPlayer p) anota(c, p.getUUID(), h, p == sujeto ? "s" : "o", null, hoy); return n;
     }
@@ -79,6 +79,7 @@ public final class Memoria {
     public static int lazo(Entity de, ServerPlayer hacia, Faceta f) { return de(hacia.server).lazo(de.getUUID(), hacia.getUUID(), f.ordinal()); }
     /** Un mismo hecho mueve cada faceta una vez. Con {@code causa} 0 no hay quien lo cuide: usalo solo si ya lo cuidas tu. */
     public static void cambia(Entity de, ServerPlayer hacia, Faceta f, int cuanto, long causa) { Cronica c = de(hacia.server); llama(c, de); c.siente(de.getUUID(), hacia.getUUID(), f.ordinal(), cuanto, causa, dia(hacia.server)); }
+    /** Lo mismo, de alguien que quiza no este. */ public static void cambia(UUID de, ServerPlayer hacia, Faceta f, int cuanto) { de(hacia.server).siente(de, hacia.getUUID(), f.ordinal(), cuanto, 0, dia(hacia.server)); }
     /** Verdadero una sola vez por regla, hecho y persona, aunque se cierre el juego en medio. Preguntalo antes de dar algo. */
     public static boolean unaVez(ServerPlayer p, String regla, long hecho) { return de(p.server).efecto(regla, hecho, p.getUUID()); }
 
