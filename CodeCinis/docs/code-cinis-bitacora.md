@@ -1,6 +1,6 @@
 # Code Cinis: bitácora
 
-**Número 151, 31-12-2026. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
+**Número 152, 31-12-2026. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
 
 - **Las reglas del juego y de trabajo** están en el manifiesto. Aquí no se repiten.
 - **El detalle de cada cosa** está en su documento, que se nombra entre paréntesis.
@@ -197,6 +197,8 @@ Contiene a la 12.3 y a la 12.4. Informe en `entrega-12.5\code\HECHO.md`.
 - **Unas pocas clases en juego, las demás en suspensión** (31-12-2026). Es a mediano plazo. El autor decide cuáles entran después; la dirección no las reparte en fases.
 - **El Tarotista también es una clase** (31-12-2026). Cambia lo anterior, donde era solo un complemento. Los arcanos siguen siendo de todos.
 - **El mundo por causas, el Tarotista y las jugadas del Canciller** (31-12-2026).
+- **La dinámica propia del Canciller es mandar desde un tablero** (31-12-2026): ahí estudia la situación y comanda ejércitos. Ninguna otra clase lo hace.
+- **Cada clase construye a su manera** (31-12-2026). El jugador diseña y su clase levanta la obra con su propio modo. Después, lo construido toma el carácter de esa clase.
 - **La primera partida del autor es con la 42** (31-12-2026). La 44 espera.
 - **La ambición se mide contra el Lenovo** (31-12-2026). Reemplaza la regla de los objetos mínimos.
 - **Un aspecto propio para cada jugador** (31-12-2026).
@@ -269,7 +271,7 @@ Aprobado el 30-12-2026.
 - **Las tres variantes del Canciller** y sus tratos con la aldea.
 - **El puente que se deja pasar no vuelve a ocurrir** en esa aldea.
 - **El micelio es un ejemplo:** la misma vida vale para todos los biomas y todas las clases.
-- **El comercio y los encargos entre pueblos** van después.
+- **El comercio entre pueblos** entra junto con los gremios (31-12-2026). Antes iba después.
 
 ### La memoria del mundo
 
@@ -318,7 +320,7 @@ Aprobada el 29-12-2026.
 - **Nhoruun, el que Queda,** está fuera de las nueve, no persigue a nadie y puede contactar una vez (`code-cinis-el-que-queda.md`).
 - **Nueve firmas,** una por deidad, sobre el nivel S. **La senda de quien rompe sus pactos** termina en el lugar del heraldo anterior.
 - **Dos miedos que nunca se mezclan:** la carne, en la magia del pulso; el vacío, en Nhoruun y las Vislumbres.
-- **Gremios** con sedes que crecen (`code-cinis-gremios.md`). Sus encargos van por nuestro propio sistema.
+- **Gremios** con sedes que crecen (`code-cinis-gremios.md`). Sus encargos van por nuestro propio sistema. **Entre ellos hay comercio y también guerras** (31-12-2026).
 - **Aldeas:** 29 tipos como tope y un jefe por aldea (`code-cinis-aldeas.md`, `code-cinis-jefes-de-aldea.md`).
 
 ### Tableta y teléfono
@@ -382,4 +384,16 @@ Aprobada el 29-12-2026.
 - **Las jugadas del Canciller:** la forma en que une dos puntos dice qué pieza mueve. Jaque, mate, enroque y un tablero grande con las tensiones del mundo.
 - **Vidrios y paneles unidos:** se ven como una sola pieza, con el marco solo en el borde.
 
-**Falta:** probarla en el Lenovo, con el mando y de a dos.
+- **De cada animal, un retrato por jugador.** Antes se podía atrapar el mismo muchas veces.
+- **Quien viene a pedir algo espera** hasta cinco días más si no ha podido llegar, y avisa que te anda buscando.
+
+Code la revisó en el Lenovo, y lo que anotó ya está corregido.
+
+**Falta:** el mando, jugar de a dos y una crisis completa.
+
+### Después, en este orden
+
+Orden que dio el autor el 31-12-2026.
+
+1. **El Canciller que comanda desde el tablero.** El diseño está propuesto y falta que el autor elija.
+2. **Los gremios,** con comercio y guerras entre ellos.

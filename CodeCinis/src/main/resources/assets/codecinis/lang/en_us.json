@@ -8028,5 +8028,12 @@
   "codecinis.mundo.tablero.puede": "You may move one piece a day: pull them apart or bring them closer.",
   "codecinis.mundo.tablero.manana": "You already moved today.",
   "codecinis.mundo.tablero.aparta": "Pull apart",
-  "codecinis.mundo.tablero.acerca": "Bring closer"
+  "codecinis.mundo.tablero.acerca": "Bring closer",
+  "codecinis.cartas.ya": "You already have this one's portrait",
+  "codecinis.mira.atrapa": "Catch it with the card",
+  "codecinis.mira.atrapa.no": "It won't fit in a card",
+  "codecinis.mira.atrapa.fuerte": "Too strong: weaken it",
+  "codecinis.mira.atrapa.asustada": "It's scared: wait",
+  "codecinis.mira.atrapa.ya": "You have its portrait",
+  "codecinis.mundo.busca": "Someone is looking for you. Wait in the open"
 }

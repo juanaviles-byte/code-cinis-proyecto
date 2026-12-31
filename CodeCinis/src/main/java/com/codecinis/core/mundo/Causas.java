@@ -20,10 +20,10 @@ public final class Causas {
     }
     /** Pedido, disputa, crisis: nunca una sin la anterior. */
     public static final int PEDIDO = 0, DISPUTA = 1, CRISIS = 2; private static final int[] DURA = {2, 4, 7};
-    private static final double POR_DIA = 6, TOPE = 60, ENFRIA = .93; private static final int AIRE = 2, DESCANSA = 12;
+    private static final double POR_DIA = 6, TOPE = 60, ENFRIA = .93; private static final int AIRE = 2, DESCANSA = 12, PACIENCIA = 5;
 
     /** Lo que esta pasando ahora. {@code a} viene primero. {@code causa}: que lo provoco, para poder decirlo. */
-    public static final class Asunto { public final int a, b, grado, desde, hasta; public final String causa; Asunto(int a, int b, int grado, int desde, int hasta, String causa) { this.a = a; this.b = b; this.grado = grado; this.desde = desde; this.hasta = hasta; this.causa = causa; } public boolean es(int c) { return c == a || c == b; } public int otro(int c) { return c == a ? b : a; } }
+    public static final class Asunto { public final int a, b, grado, desde; public int hasta; public final String causa; Asunto(int a, int b, int grado, int desde, int hasta, String causa) { this.a = a; this.b = b; this.grado = grado; this.desde = desde; this.hasta = hasta; this.causa = causa; } public boolean es(int c) { return c == a || c == b; } public int otro(int c) { return c == a ? b : a; } }
     /** Como termino. {@code gana} −1: hubo trato. {@code solo}: nadie se metio y se arreglo sin los jugadores. */
     public record Fin(Asunto de, int gana, boolean solo) { }
     /** Una tension, para quien sabe leerla: que tan probable es que hoy pase algo entre esos dos, de 0 a 1. */
@@ -71,6 +71,8 @@ public final class Causas {
         // Los demas miran: los amigos del que perdio se tensan con el que gano.
         for (int c : son()) if (c != gana && c != pierde && trato(c, pierde) > 0) { p(c, gana)[0] = Math.min(TOPE, p(c, gana)[0] + 5 * new double[] {.4, 1, 1.8}[x.grado]); eco.put(k(c, gana), "eco." + gana + "." + pierde); } if (x.grado == CRISIS) { huella = gana; huellaHasta = dia + 7; } return new Fin(x, gana, solo);
     }
+    /** Todavia nadie vino a contarlo: espera un dia mas, sin pasar de lo que se le puede esperar. Falso si ya se espero bastante. */
+    public boolean espera(int cual) { Asunto x = abierto; if (x == null || cual < x.hasta) return true; if (x.hasta - x.desde >= DURA[x.grado] + PACIENCIA) return false; x.hasta = cual + 1; return true; }
     private static double corta(double v, double t) { return Math.max(-t, Math.min(t, v)); }
 
     /** Las tensiones que hoy pueden volverse algo, de la mas probable a la menos. */

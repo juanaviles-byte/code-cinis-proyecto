@@ -20,7 +20,8 @@ public final class RuedaDeGestos extends Screen implements ArcaneBridge.RoleScre
     /** @param clave texto del nombre; el de abajo es la misma con «.dice» */
     public record Gesto(String clave, ItemStack icono, int brasa, BooleanSupplier puede, Runnable haz) { }
 
-    private static final java.util.Map<String, Integer> RECUERDA = new java.util.HashMap<>();
+    /** Lo que se eligio la ultima vez, por su nombre: la misma rueda no siempre trae las mismas opciones en el mismo orden. */
+    private static final java.util.Map<String, String> RECUERDA = new java.util.HashMap<>();
     private final List<Gesto> gestos;
     private final String clave;
     private final int color;
@@ -36,7 +37,8 @@ public final class RuedaDeGestos extends Screen implements ArcaneBridge.RoleScre
         this.clave = clave;
         this.color = 0xFF000000 | color;
         this.gestos = gestos;
-        cual = Math.min(gestos.size() - 1, RECUERDA.getOrDefault(clave, 0));
+        String era = RECUERDA.getOrDefault(clave, "");
+        for (int i = 0; i < gestos.size(); i++) if (gestos.get(i).clave.equals(era)) cual = i;
     }
 
     public static void abre(String clave, int color, List<Gesto> gestos) {
@@ -163,8 +165,8 @@ public final class RuedaDeGestos extends Screen implements ArcaneBridge.RoleScre
     }
 
     private void confirma() {
-        RECUERDA.put(clave, cual);
         Gesto q = gestos.get(cual);
+        RECUERDA.put(clave, q.clave);
         onClose();
         q.haz.run();
     }
@@ -188,7 +190,7 @@ public final class RuedaDeGestos extends Screen implements ArcaneBridge.RoleScre
             case GLFW.GLFW_KEY_RIGHT, GLFW.GLFW_KEY_D -> "derecha";
             case GLFW.GLFW_KEY_UP, GLFW.GLFW_KEY_W -> "arriba";
             case GLFW.GLFW_KEY_DOWN, GLFW.GLFW_KEY_S -> "abajo";
-            case GLFW.GLFW_KEY_ENTER, GLFW.GLFW_KEY_SPACE -> "aceptar";
+            case GLFW.GLFW_KEY_ENTER, GLFW.GLFW_KEY_KP_ENTER, GLFW.GLFW_KEY_SPACE -> "aceptar";
             default -> null;
         };
         if (papel != null) { pressRole(papel); return true; }

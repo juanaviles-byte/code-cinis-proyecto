@@ -55,3 +55,21 @@ Se vio en el juego, con tarjeta simulada: un asunto con sus dos lados y su duelo
 
 ## Lo que no se toca
 Los mundos del autor, su configuración, AV, las llaves y el historial. El Git del proyecto sigue privado. Lo reservado no se cuenta en el informe.
+
+## Después de la primera revisión en el Lenovo (31-12-2026, tarde)
+
+Corregido lo que quedó anotado en `HECHO.md`. Sigue siendo la 17.0.
+
+| Qué | Cómo quedó | Cómo mirarlo |
+| --- | --- | --- |
+| Un pedido se cerraba antes de que alguien llegara a contarlo | Espera hasta cinco días más si nadie ha podido llegar, y avisa «Alguien te anda buscando» | En terreno abierto, `time add 1d` cada 20 segundos o más |
+| Si quien venía ya andaba cerca, no se acercaba | Se acerca él mismo | Difícil de provocar: basta con que no falte nadie |
+| Paneles sin marco en las puntas | La punta que termina en el aire lleva marco | Una pared suelta de paneles |
+| La rueda recordaba el lugar, no la opción | Recuerda la opción. El Intro del teclado numérico también elige | Rueda de un portador, con y sin pedido |
+| La pista salía dos veces | Si ya está abajo a la derecha, no sale a la izquierda | Mirar un animal con la 42 y el metal con la 19 |
+| Con una carta en la mano, la pista mentía | Dice lo que hará la carta, o por qué no se puede | Vaca, aldeano y un enemigo fuerte |
+| El mismo animal se atrapaba varias veces | Un retrato de cada animal por jugador; la carta no se gasta | Dos veces la misma vaca |
+| La clase puesta salía «Página cerrada» en el atril | Dice «Tu clase» | Atril del mundo de prueba |
+| Manchas verdes bajo tierra | Era la luz del liquen encima de la visión nocturna: con ella puesta, las luces bajan a un quinto | Cueva con liquen, con y sin el efecto |
+
+**Sin tocar:** los brotes sobre un piso de piedra nuevo y el horizonte curvo desde muy alto.

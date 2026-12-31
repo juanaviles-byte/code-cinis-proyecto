@@ -57,8 +57,8 @@ public final class Mundo {
     /** Si se durmio varias noches seguidas o se adelanto la hora, pasan de a uno, con tope. */
     public static void dia(MinecraftServer s, Datos d, int hasta) {
         if (d.c.dia() < 0) { d.c.pasa(hasta, new Random()); d.setDirty(); return; } Random r = new Random(s.overworld().getSeed() * 31 + hasta * 7919L + s.overworld().random.nextInt());
-        for (int x = Math.max(d.c.dia() + 1, hasta - 6); x <= hasta; x++) { Asunto antes = d.c.abierto; Fin f = d.c.pasa(x, r); if (f != null) termino(s, d, f, null); if (d.c.abierto != antes) { d.oidos.clear(); d.vino = -1; } }
-        d.setDirty(); if (d.c.huella >= 0) for (ServerPlayer p : s.getPlayerList().getPlayers()) regala(p, d.c.huella); cuenta(s);
+        boolean nuevo = false; for (int x = Math.max(d.c.dia() + 1, hasta - 6); x <= hasta; x++) { Asunto antes = d.c.abierto; /* si nadie alcanzo a venir a contarlo, no se cierra a escondidas */ if (antes != null && d.vino < 0) d.c.espera(x); Fin f = d.c.pasa(x, r); if (f != null) termino(s, d, f, null); if (d.c.abierto != antes) { d.oidos.clear(); d.vino = -1; nuevo = d.c.abierto != null; } }
+        d.setDirty(); if (d.c.huella >= 0) for (ServerPlayer p : s.getPlayerList().getPlayers()) regala(p, d.c.huella); /* arriba de un arbol o encerrado nadie llega: al menos se sabe */ if (nuevo && d.c.abierto != null) for (ServerPlayer p : s.getPlayerList().getPlayers()) p.displayClientMessage(Component.translatable("codecinis.mundo.busca"), true); cuenta(s);
     }
     /** Se acabo: queda escrito y todos lo saben. {@code quien}: el que decidio, o nulo si nadie. */
     public static void termino(MinecraftServer s, Datos d, Fin f, @org.jetbrains.annotations.Nullable ServerPlayer quien) {

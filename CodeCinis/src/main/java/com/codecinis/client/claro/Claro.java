@@ -265,7 +265,7 @@ public final class Claro {
             clase = ClientStory.archetype();
             if (!primera && lleva && Ajustes.pistas() && Condicion.falta(p, "sin_clase", 0) != null) di("Clase nueva. {panel} Mira qué puedes hacer", 200);
         }
-        if (pista != null && (ticks >= pistaHasta || m.screen != null)) quita();
+        if (pista != null && (ticks >= pistaHasta || m.screen != null || pistaDe != null && Mira.dice(pistaDe))) quita();
         if (ticks % CADA == 2 && pista == null && m.screen == null && lleva && Ajustes.pistas() && !(activo && (enPelea() || recien())) && !BookLine.busy()) busca(p);
     }
 
@@ -287,7 +287,7 @@ public final class Claro {
 
     private static boolean busca(LocalPlayer p, List<Fichas.Boton> l) {
         for (Fichas.Boton b : l) {
-            if (!b.pista() || Ajustes.sabe(b.id()) || ticks < NO_ANTES.getOrDefault(b.id(), 0) || !vale(p, b)) continue;
+            if (!b.pista() || Ajustes.sabe(b.id()) || ticks < NO_ANTES.getOrDefault(b.id(), 0) || !vale(p, b) || Mira.dice(b)) continue;
             di((b.agachado() ? "{agachado} + " : "") + "{" + b.nombre() + "} " + Botones.dice(b), SE_VE);
             pistaDe = b;
             NO_ANTES.put(b.id(), ticks + SE_VE + ESPERA);

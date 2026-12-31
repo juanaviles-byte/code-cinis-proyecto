@@ -33,4 +33,9 @@ class CausasTest {
     }
     @Test void repetirNoMueveMasQueElTope() { Causas a = nuevo(), b = nuevo(); a.acto(Eje.FRAGUA, 6); for (int i = 0; i < 500; i++) b.acto(Eje.FRAGUA, 1); assertEquals(a.guarda(), b.guarda()); }
     @Test void cadaClaseEnJuegoTieneLoSuyo() { for (int n : com.codecinis.core.Activas.SON) if (Lista.de(n) != null && !Lista.cerrada(n)) { assertTrue(TODAS.containsKey(n), "falta " + n); assertTrue(TODAS.get(n).pide().size() >= 2, n + " deja a alguien sin salida"); } }
+    /** Mientras nadie venga a contarlo, un pedido no se cierra a escondidas; pero tampoco espera para siempre. */
+    @Test void unPedidoEsperaAQuienLoCuente() {
+        Causas c = nuevo(); Random r = new Random(4); int d = 0; while (c.abierto == null && d < 400) { c.acto(Eje.SECRETO, 5); c.acto(Eje.LEY, -4); c.pasa(d++, r); } Asunto x = c.abierto; assertNotNull(x); int hasta = x.hasta, dias = 0; while (c.abierto == x && dias < 60) { c.espera(d); c.pasa(d++, r); dias++; }
+        assertTrue(d - 1 >= hasta + 4, "se cerro antes de que alguien pudiera venir"); assertTrue(dias < 20, "espero para siempre");
+    }
 }

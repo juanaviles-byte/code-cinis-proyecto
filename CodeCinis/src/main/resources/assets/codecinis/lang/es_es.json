@@ -8028,5 +8028,12 @@
   "codecinis.mundo.tablero.puede": "Puedes mover una pieza al día: apartarlas o acercarlas.",
   "codecinis.mundo.tablero.manana": "Ya moviste hoy.",
   "codecinis.mundo.tablero.aparta": "Apartar",
-  "codecinis.mundo.tablero.acerca": "Acercar"
+  "codecinis.mundo.tablero.acerca": "Acercar",
+  "codecinis.cartas.ya": "De este ya tienes el retrato",
+  "codecinis.mira.atrapa": "Atrapar con la carta",
+  "codecinis.mira.atrapa.no": "No cabe en una carta",
+  "codecinis.mira.atrapa.fuerte": "Está fuerte: debilítalo",
+  "codecinis.mira.atrapa.asustada": "Está asustado: espera",
+  "codecinis.mira.atrapa.ya": "Ya tienes su retrato",
+  "codecinis.mundo.busca": "Alguien te anda buscando. Espéralo en un lugar abierto"
 }
