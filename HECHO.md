@@ -188,3 +188,58 @@ De la 16.9, sin mirar de nuevo:
 ## Lo que quedó en el Lenovo, sin borrar
 - `C:\dev\prueba-16`: la copia de prueba, de nuevo con la 16.0, y con los mundos «Prueba 16.9» y «Prueba 17». En esa copia «Agacharse» quedó en Alternar y el salto automático encendido.
 - En `C:\dev\prueba-16\apartado`: la 16.9 que se jugó y la 16.9 con el arreglo del atril; la 17.0 de `271de16` y la 17.0 con el arreglo del aviso; y los registros de las dos medidas de la tarde.
+
+## Segunda revisión: lo corregido en `d1080ab`, 31-12-2026, tarde
+Sigue siendo la 17.0 y sigue sin publicarse ni firmarse. Se jugó solo en la copia, en «Prueba 17», con teclado y ratón. Al terminar se repuso la 16.0 en la copia.
+
+| Qué | Cómo |
+| --- | --- |
+| Compilar | `armar.sh` termina en LISTO |
+| Pruebas sin juego | Pasan 280 de 295. Las 15 que fallan son las mismas de `conocidas.txt` |
+| Pruebas del servidor | Pasan las 538, ninguna falló |
+| `rev_costo_maestro_del_crisol` | Pasó. Aquí esa clase pesa 6,9 microsegundos por tick, y en las dos corridas anteriores 8,4 y 10,0. El límite es 250 |
+| Registro | Sin errores de `codecinis` ni de la luz |
+
+La prueba del costo mide tiempo de reloj. En el Lenovo queda unas 25 veces bajo el límite; en una máquina lenta u ocupada puede fallar sin que el juego haya cambiado.
+
+### Lo que se miró
+| Qué | Resultado |
+| --- | --- |
+| Rueda de un portador, sin pedido | Bien. Trae cuatro gestos: Desafiar, Contra dos, Dos contra dos y Cómo pelea. Al abrirla de nuevo queda marcado el último que se eligió; se probó con tres distintos |
+| Intro en la rueda | Bien. Elige el gesto marcado: sobre «Cómo pelea» abrió el libro en ese portador, y sobre «Desafiar» empezó el duelo. Sobre un gesto que todavía no se puede, como «Contra dos», solo cierra la rueda |
+| Rueda con pedido | Bien. Trae seis gestos y quedó marcado «Desafiar», el último elegido, aunque ahora está en otro lugar. Intro sobre «Lo que vino a pedir» abrió el globo |
+| Atril | Bien. La clase puesta dice «Tu clase»; se probó con la 42. Sigue sin ofrecer la clase 0 |
+| La pista sale una vez | Bien. Con la 42, «Habla con el animal»; con la 19, «Elige el metal que vas a cargar» |
+| La pista con una carta en la mano | Bien. Vaca: «Atrapar con la carta». Aldeano: «No cabe en una carta». Enemigo entero: «Está fuerte: debilítalo»; debilitado: «Atrapar con la carta» |
+| Un retrato por animal | Bien. La primera vez, «Otra carta: Vaca», y se gasta una carta. Después la pista dice «Ya tienes su retrato» y, si se usa igual, «De este ya tienes el retrato»: la carta no se gasta |
+| Un pedido que espera | A los 10 días adelantados se abrió uno y el portador llegó cuando el personaje salió a campo abierto. Dentro de la plaza cercada de la sala no llegó en un minuto |
+| «Darle la razón» | Jugada por primera vez. Se llevó los 10 polvos de hueso y dijo «Botánico de Ceniza se va conforme. Caballero de la Deuda lo va a recordar». El aviso se lee: la pista de hablarle ya no lo tapa |
+| Paneles | Bien. La pared suelta de paneles lleva marco en las puntas |
+
+Lo anotado antes sobre Intro en la rueda no era un error de Intro: la rueda abría marcada en el lugar de la vez anterior, y en ese lugar había otro gesto.
+
+### Para mirar: no se cambió
+- **El globo del pedido habló de un asunto que no se vio:** «Le dieron la razón a Botánico de Ceniza, y no a Guardia del Sello Vivo. No se olvidó». Ese asunto se había abierto y cerrado en la revisión anterior, sin que nadie llegara a contarlo. Puede ser resto de antes de la corrección.
+- **«Todavía está fuerte. Déjala en 7 de vida o menos»** sale en femenino para un Disecado.
+- **«Alguien te anda buscando» no se alcanzó a ver.** Se miró la pantalla un segundo después de cada día adelantado. Que el pedido se abrió se supo leyendo el archivo del mundo.
+
+### Sin probar
+- El Intro del teclado numérico: desde Code no se pudo apretar.
+- Las manchas verdes bajo tierra con visión nocturna.
+- Que se acerque solo quien ya andaba cerca.
+- El mando físico y dos jugadores, igual que antes.
+
+En `C:\dev\prueba-16\apartado` quedaron también la 17.0 de `d1080ab` y su registro.
+
+## Publicada: la 17.0, 31-12-2026, 18:14
+El autor dijo «publica».
+
+| Qué | Cómo |
+| --- | --- |
+| JAR | El mismo que se probó, de `d1080ab`: `codecinis-17.0.jar`, huella `a2afc87a…d82b91` |
+| Firma | `publica.sh` con `pruebas.log` (295 pruebas, las 15 fallas conocidas) y las notas de `tools/publicar/notas.txt` |
+| Datos | `datos=4`. La 16.0 llevaba 3. Subió porque la 17 guarda cosas nuevas en los mundos: los asuntos entre libros y los retratos. Con eso el juego copia lo nuestro antes de abrir cada mundo |
+| Parche | Desde la 16.0: 2,5 MB en vez de 23 |
+| Publicado | `versiones/` de `juanaviles-byte/code-cinis`, en dos envíos: primero el JAR y el parche (`3afdfa3`), después el índice (`c3a0ecd`). El JAR y el parche bajados de GitHub tienen la misma huella que los firmados |
+
+`main` de este Git privado sigue en la 16: la 17 está en `la-17`.
