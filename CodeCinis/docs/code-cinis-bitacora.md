@@ -39,7 +39,7 @@
 - **Nadie queda a la deriva:** hay una luz y una flecha hacia lo que sigue, y si alguien se traba sale una pista. Nadie muere y nada se pierde. Todo se puede saltar y repetir, desde el libro, en «Lecciones».
 - **Lo que la lección presta** (armas, comida, cartas) vuelve al terminar.
 - **Un aspecto para cada jugador,** dibujado por el autor. Lo decide el equipo, igual que la clase, y los demás también lo ven. En el libro, en «Tu personaje», se puede volver al de la cuenta.
-- **Dos arreglos:** a los honguitos de la 41 ya se les puede dar de comer, que antes no respondían al apuntarles; y el caldero también se revuelve con el instrumento de la clase en la mano.
+- **Tres arreglos:** el JAR que se compila en el Lenovo ya entrega las clases (antes solo lo hacía el que traía la pantalla de pruebas); a los honguitos de la 41 ya se les puede dar de comer, que antes no respondían al apuntarles; y el caldero también se revuelve con el instrumento de la clase en la mano.
 
 ### Lo que trae la 15
 
