@@ -263,7 +263,7 @@ public final class BookNetwork {
             }
             case TALK -> com.codecinis.mind.Mente.charla(player, value);
             case TRY_PAGE -> Spells.tryPage(player, value % 1024, value / 1024);
-            case TRY_CLASS -> com.codecinis.soberano.ClaseDePrueba.cambia(player,
+            case TRY_CLASS -> com.codecinis.soberano.ClaseDePrueba.prueba(player,
                     value >= 100 ? value - 100 : value == 2 ? com.codecinis.maestro.Maestro.NUMERO : value == 1 ? com.codecinis.soberano.ClaseDePrueba.INGENIERO
                             : com.codecinis.soberano.ClaseDePrueba.NUMERO);
         }
