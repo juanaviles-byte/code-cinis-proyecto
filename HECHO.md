@@ -230,3 +230,16 @@ Lo anotado antes sobre Intro en la rueda no era un error de Intro: la rueda abr�
 - El mando físico y dos jugadores, igual que antes.
 
 En `C:\dev\prueba-16\apartado` quedaron también la 17.0 de `d1080ab` y su registro.
+
+## Publicada: la 17.0, 31-12-2026, 18:20
+El autor dijo «publica».
+
+| Qué | Cómo |
+| --- | --- |
+| JAR | El mismo que se probó, de `d1080ab`: `codecinis-17.0.jar`, huella `a2afc87a…d82b91` |
+| Firma | `publica.sh` con `pruebas.log` (295 pruebas, las 15 fallas conocidas) y las notas de `tools/publicar/notas.txt` |
+| Datos | `datos=4`. La 16.0 llevaba 3. Subió porque la 17 guarda cosas nuevas en los mundos: los asuntos entre libros y los retratos. Con eso el juego copia lo nuestro antes de abrir cada mundo |
+| Parche | Desde la 16.0: 2,5 MB en vez de 23 |
+| Publicado | `versiones/` de `juanaviles-byte/code-cinis`, en dos envíos: primero el JAR y el parche (`3afdfa3`), después el índice (`c3a0ecd`). El JAR y el parche bajados de GitHub tienen la misma huella que los firmados |
+
+`main` de este Git privado sigue en la 16: la 17 está en `la-17`.
