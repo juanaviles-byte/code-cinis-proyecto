@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:acoso",
+ "index": 864,
+ "type": "conjuro",
+ "pillar": "oficio",
+ "margin": "lejos",
+ "cost": 10,
+ "effect": "codecinis:acoso",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

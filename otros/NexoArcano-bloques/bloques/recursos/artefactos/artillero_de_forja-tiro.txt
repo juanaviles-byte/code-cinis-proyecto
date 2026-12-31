@@ -1,0 +1,44 @@
+# Ficha común: vale para la versión base (libro) y la cúbica (Bloques).
+id artillero_de_forja-tiro
+nombre Tiro armado
+clase artillero_de_forja
+pilares oficio alquimia
+pedido tiro | propuesta: el juego todavía no lo tiene | tres bytes: cápsula (0 maciza, 1 punta, 2 racimo), presión (0 baja, 1 media, 2 alta) y golpe hacia atrás (0 suave, 1 medio, 2 firme)
+
+[gesto] igual en las dos
+Llevar una cápsula dentro del tubo, girar la llave hasta la presión que se quiera, correr el resorte y cerrar. El orden no importa. También sirve tocar cada cosa.
+No usa ninguno de los siete gestos comunes: su acción es armar.
+Se puede deshacer: la cápsula se cambia o se saca, la llave baja igual que sube, y el tubo se abre hasta 1,4 segundos después de cerrarlo. Repetirlo no da nada.
+
+[estados] iguales en las dos
+quieto            el cañón abierto muestra su tubo vacío; las tres cápsulas esperan en su tabla
+tomado            la pólvora cae en la cámara y el vapor llena el tubo según la presión; se enciende una ventana por cada punto
+listo             la tapa cierra el tubo; todavía se puede abrir
+aceptado          el cañón retrocede contra su resorte y sale vapor por los costados
+faltan materiales el fuego se apaga, el vapor gotea, moja la pólvora y la aguja cae
+aquí no se puede  el tubo se abre, la cápsula salta afuera y la llave suelta el vapor
+mala senda        el hollín tapa el tubo desde la cámara y sale humo negro
+después del «no»  la cápsula, la presión y el resorte vuelven a como estaban
+
+[materia viva] recursos/materia/artillero_de_forja.txt
+suelta     pólvora, chispas, vapor y verdín
+reacciona  el agua que gotea moja la pólvora y la vuelve barro gris
+deja       nada: todo se deshace solo
+barrido    borde al rojo que deja limaduras de cobre
+
+[diseño base] base/nexo/motor/TiroBase.java
+Un cañón redondo de cobre verdoso sobre cureña de madera, abierto por el frente. Arriba, medidor y llave; atrás, un resorte de verdad; las tres ventanas van en la tapa.
+colores cobre 5aa890 7cc4aa · latón d8a850 · rojo c83a1c ff8a28 · madera 523822 6a4a2e
+Por ahora muestra los estados con la cápsula maciza; falta unirlo al dedo.
+
+[diseño cúbico] src/nexo/bloques/TiroBloques.java
+El mismo cañón en cubos, visto de costado. La tapa se abre hacia abajo y las tres ventanas quedan siempre a la vista, arriba.
+colores cobre 4a8e7a 8cd4b8 · latón b88434 fce094 · rojo d04a28 ffb040 · hierro 3c3a40 c0c0ca
+
+[en el juego] propuesta, sin construir
+El arma queda armada con esa cápsula, esa presión y ese golpe, y pierde vapor por los costados hasta que se use.
+Cuánto alcanza, cuánto daña y cuánto empuja lo decide el juego.
+
+[peso de dibujo] medido en el PC
+cúbico  18 llamadas y unos 6.830 triángulos en toda la pantalla; 3.564 son del cañón, sus cápsulas y sus mandos. Un cuadro en uso tarda entre 0,45 y 0,8 ms
+base    hasta 7.980 triángulos del artefacto, sumados a los del libro

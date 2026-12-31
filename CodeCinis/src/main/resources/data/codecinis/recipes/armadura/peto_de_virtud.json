@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "equipment", "pattern": ["X X", "XPX", "XXX"], "key": {"X": {"item": "minecraft:iron_ingot"}, "P": {"tag": "minecraft:candles"}}, "result": {"item": "codecinis:peto_de_virtud"}}

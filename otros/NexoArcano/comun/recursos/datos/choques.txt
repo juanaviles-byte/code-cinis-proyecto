@@ -1,0 +1,20 @@
+# uno|otro|sale|qué se ve
+ceniza|agua|barro|La ceniza se empapa
+ceniza|brasa|rescoldo|El calor se esconde debajo
+ceniza|savia|costra|Fragua en un momento
+ceniza|espora|brote|Asoma algo verde
+brasa|agua|vaho|Silba y sube
+brasa|nieve|vaho|La derrite y sube
+brasa|madera|fuego|Prende
+brasa|savia|fuego|El fuego corre por ella
+brasa|espora|destello|Revienta y empuja
+vaho|hielo|agua|Gotea
+vaho|ceniza|barro|La humedece
+vaho|espora|nube|Se la lleva hacia arriba
+espora|tierra|hongo|Prende y crece
+espora|madera|hongo|Se agarra al tronco
+espora|cadáver|hongo|Se alimenta
+savia|agua|ambar|Se endurece
+savia|espora|espora|La savia se gasta y queda espora
+rescoldo|agua|vaho|Se apaga silbando
+barro|brasa|costra|Se cuece

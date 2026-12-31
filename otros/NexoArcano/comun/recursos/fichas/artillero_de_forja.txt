@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id artillero_de_forja
+nombre Artillero de Forja
+pilares oficio alquimia
+frase Arma el tiro antes de querer tirarlo. Y afírmate, que también patea hacia acá.
+artefacto Tiro armado
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 1c1512 30241e 3c9a40 ff8a1c a0ec70
+brasa apagada 45423f 5d5a57 3a3735 4c4845 605b57
+brasa mala 0c0a0a 181414 241210 3a1a16 5c2820

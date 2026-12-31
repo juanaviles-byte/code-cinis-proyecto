@@ -1,0 +1,596 @@
+{
+ "recetas": [
+  {
+   "nombre": "pluma_hierro",
+   "modo": 0,
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:feather",
+     "cuantos": 0,
+     "dice": "Estampa la pluma"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:iron_ingot",
+     "dice": "Pon el lingote elegido"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:coals",
+     "dice": "Dale fuego con carbón"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 38,
+     "margen": 7,
+     "dice": "Mantén R2: vierte, y suelta al llenarse"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Rompe el molde con R2"
+    }
+   ],
+   "sale": "minecraft:iron_ingot",
+   "raroDeCada100": 6,
+   "raro": "minecraft:amethyst_shard"
+  },
+  {
+   "nombre": "pluma_cobre",
+   "modo": 1,
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:feather",
+     "cuantos": 0,
+     "dice": "Estampa la pluma"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:copper_ingot",
+     "dice": "Pon el lingote elegido"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:coals",
+     "dice": "Dale fuego con carbón"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 28,
+     "margen": 7,
+     "dice": "Mantén R2: vierte, y suelta al llenarse"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Rompe el molde con R2"
+    }
+   ],
+   "sale": "minecraft:copper_ingot",
+   "raroDeCada100": 6,
+   "raro": "minecraft:amethyst_shard"
+  },
+  {
+   "nombre": "pluma_oro",
+   "modo": 2,
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:feather",
+     "cuantos": 0,
+     "dice": "Estampa la pluma"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:gold_ingot",
+     "dice": "Pon el lingote elegido"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:coals",
+     "dice": "Dale fuego con carbón"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 18,
+     "margen": 7,
+     "dice": "Mantén R2: vierte, y suelta al llenarse"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Rompe el molde con R2"
+    }
+   ],
+   "sale": "minecraft:gold_ingot",
+   "raroDeCada100": 6,
+   "raro": "minecraft:amethyst_shard"
+  },
+  {
+   "nombre": "pluma_netherita",
+   "modo": 3,
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:feather",
+     "cuantos": 0,
+     "dice": "Estampa la pluma"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:netherite_scrap",
+     "dice": "Pon el lingote elegido"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:coals",
+     "dice": "Dale fuego con carbón"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 48,
+     "margen": 7,
+     "dice": "Mantén R2: vierte, y suelta al llenarse"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Rompe el molde con R2"
+    }
+   ],
+   "sale": "minecraft:netherite_scrap",
+   "raroDeCada100": 6,
+   "raro": "minecraft:amethyst_shard"
+  },
+  {
+   "nombre": "flor_hierro",
+   "modo": 0,
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "#minecraft:flowers",
+     "cuantos": 0,
+     "dice": "Estampa la flor"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:iron_ingot",
+     "dice": "Pon el lingote elegido"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:coals",
+     "dice": "Dale fuego con carbón"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 38,
+     "margen": 7,
+     "dice": "Mantén R2: vierte, y suelta al llenarse"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Rompe el molde con R2"
+    }
+   ],
+   "sale": "minecraft:iron_ingot",
+   "raroDeCada100": 6,
+   "raro": "minecraft:amethyst_shard"
+  },
+  {
+   "nombre": "flor_cobre",
+   "modo": 1,
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "#minecraft:flowers",
+     "cuantos": 0,
+     "dice": "Estampa la flor"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:copper_ingot",
+     "dice": "Pon el lingote elegido"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:coals",
+     "dice": "Dale fuego con carbón"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 28,
+     "margen": 7,
+     "dice": "Mantén R2: vierte, y suelta al llenarse"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Rompe el molde con R2"
+    }
+   ],
+   "sale": "minecraft:copper_ingot",
+   "raroDeCada100": 6,
+   "raro": "minecraft:amethyst_shard"
+  },
+  {
+   "nombre": "flor_oro",
+   "modo": 2,
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "#minecraft:flowers",
+     "cuantos": 0,
+     "dice": "Estampa la flor"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:gold_ingot",
+     "dice": "Pon el lingote elegido"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:coals",
+     "dice": "Dale fuego con carbón"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 18,
+     "margen": 7,
+     "dice": "Mantén R2: vierte, y suelta al llenarse"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Rompe el molde con R2"
+    }
+   ],
+   "sale": "minecraft:gold_ingot",
+   "raroDeCada100": 6,
+   "raro": "minecraft:amethyst_shard"
+  },
+  {
+   "nombre": "flor_netherita",
+   "modo": 3,
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "#minecraft:flowers",
+     "cuantos": 0,
+     "dice": "Estampa la flor"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:netherite_scrap",
+     "dice": "Pon el lingote elegido"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:coals",
+     "dice": "Dale fuego con carbón"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 48,
+     "margen": 7,
+     "dice": "Mantén R2: vierte, y suelta al llenarse"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Rompe el molde con R2"
+    }
+   ],
+   "sale": "minecraft:netherite_scrap",
+   "raroDeCada100": 6,
+   "raro": "minecraft:amethyst_shard"
+  },
+  {
+   "nombre": "hueso_hierro",
+   "modo": 0,
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:bone",
+     "cuantos": 0,
+     "dice": "Estampa el hueso"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:iron_ingot",
+     "dice": "Pon el lingote elegido"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:coals",
+     "dice": "Dale fuego con carbón"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 38,
+     "margen": 7,
+     "dice": "Mantén R2: vierte, y suelta al llenarse"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Rompe el molde con R2"
+    }
+   ],
+   "sale": "minecraft:iron_ingot",
+   "raroDeCada100": 6,
+   "raro": "minecraft:amethyst_shard"
+  },
+  {
+   "nombre": "hueso_cobre",
+   "modo": 1,
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:bone",
+     "cuantos": 0,
+     "dice": "Estampa el hueso"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:copper_ingot",
+     "dice": "Pon el lingote elegido"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:coals",
+     "dice": "Dale fuego con carbón"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 28,
+     "margen": 7,
+     "dice": "Mantén R2: vierte, y suelta al llenarse"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Rompe el molde con R2"
+    }
+   ],
+   "sale": "minecraft:copper_ingot",
+   "raroDeCada100": 6,
+   "raro": "minecraft:amethyst_shard"
+  },
+  {
+   "nombre": "hueso_oro",
+   "modo": 2,
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:bone",
+     "cuantos": 0,
+     "dice": "Estampa el hueso"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:gold_ingot",
+     "dice": "Pon el lingote elegido"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:coals",
+     "dice": "Dale fuego con carbón"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 18,
+     "margen": 7,
+     "dice": "Mantén R2: vierte, y suelta al llenarse"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Rompe el molde con R2"
+    }
+   ],
+   "sale": "minecraft:gold_ingot",
+   "raroDeCada100": 6,
+   "raro": "minecraft:amethyst_shard"
+  },
+  {
+   "nombre": "hueso_netherita",
+   "modo": 3,
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:bone",
+     "cuantos": 0,
+     "dice": "Estampa el hueso"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:netherite_scrap",
+     "dice": "Pon el lingote elegido"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:coals",
+     "dice": "Dale fuego con carbón"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 48,
+     "margen": 7,
+     "dice": "Mantén R2: vierte, y suelta al llenarse"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Rompe el molde con R2"
+    }
+   ],
+   "sale": "minecraft:netherite_scrap",
+   "raroDeCada100": 6,
+   "raro": "minecraft:amethyst_shard"
+  },
+  {
+   "nombre": "flecha_hierro",
+   "modo": 0,
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:arrow",
+     "cuantos": 0,
+     "dice": "Estampa la flecha"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:iron_ingot",
+     "dice": "Pon el lingote elegido"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:coals",
+     "dice": "Dale fuego con carbón"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 38,
+     "margen": 7,
+     "dice": "Mantén R2: vierte, y suelta al llenarse"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Rompe el molde con R2"
+    }
+   ],
+   "sale": "minecraft:iron_ingot",
+   "raroDeCada100": 6,
+   "raro": "minecraft:amethyst_shard"
+  },
+  {
+   "nombre": "flecha_cobre",
+   "modo": 1,
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:arrow",
+     "cuantos": 0,
+     "dice": "Estampa la flecha"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:copper_ingot",
+     "dice": "Pon el lingote elegido"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:coals",
+     "dice": "Dale fuego con carbón"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 28,
+     "margen": 7,
+     "dice": "Mantén R2: vierte, y suelta al llenarse"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Rompe el molde con R2"
+    }
+   ],
+   "sale": "minecraft:copper_ingot",
+   "raroDeCada100": 6,
+   "raro": "minecraft:amethyst_shard"
+  },
+  {
+   "nombre": "flecha_oro",
+   "modo": 2,
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:arrow",
+     "cuantos": 0,
+     "dice": "Estampa la flecha"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:gold_ingot",
+     "dice": "Pon el lingote elegido"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:coals",
+     "dice": "Dale fuego con carbón"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 18,
+     "margen": 7,
+     "dice": "Mantén R2: vierte, y suelta al llenarse"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Rompe el molde con R2"
+    }
+   ],
+   "sale": "minecraft:gold_ingot",
+   "raroDeCada100": 6,
+   "raro": "minecraft:amethyst_shard"
+  },
+  {
+   "nombre": "flecha_netherita",
+   "modo": 3,
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:arrow",
+     "cuantos": 0,
+     "dice": "Estampa la flecha"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:netherite_scrap",
+     "dice": "Pon el lingote elegido"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:coals",
+     "dice": "Dale fuego con carbón"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 48,
+     "margen": 7,
+     "dice": "Mantén R2: vierte, y suelta al llenarse"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Rompe el molde con R2"
+    }
+   ],
+   "sale": "minecraft:netherite_scrap",
+   "raroDeCada100": 6,
+   "raro": "minecraft:amethyst_shard"
+  }
+ ]
+}

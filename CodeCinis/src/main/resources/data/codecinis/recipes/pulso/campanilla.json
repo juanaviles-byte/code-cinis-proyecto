@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "misc", "pattern": [" H ", "C C", " C "], "key": {"C": {"item": "minecraft:copper_ingot"}, "H": {"item": "codecinis:hilo_rojo"}}, "result": {"item": "codecinis:campanilla", "count": 1}}

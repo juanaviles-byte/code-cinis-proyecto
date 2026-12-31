@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:decantar",
+  "index": 849,
+  "type": "conjuro",
+  "pillar": "sombras",
+  "margin": "lejos",
+  "cost": 10,
+  "effect": "codecinis:decantar",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

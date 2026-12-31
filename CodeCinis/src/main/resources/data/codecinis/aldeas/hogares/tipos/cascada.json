@@ -1,0 +1,23 @@
+{
+ "maderas": ["spruce", "oak", "dark_oak"],
+ "colores": ["green white", "cyan white", "lime light_blue", "light_blue green", "brown green", "white cyan", "green lime"],
+ "cosas": {
+  "mesa": ["{m}_slab[type=top] ~2", "mossy_stone_brick_slab[type=top]", "mossy_cobblestone_slab[type=top]", "{m}_trapdoor[half=top,open=false]"],
+  "velador": ["mossy_cobblestone", "moss_block", "{m}_planks", "mossy_stone_bricks"],
+  "silla": ["{m}_stairs[half=bottom] ~2", "mossy_stone_brick_stairs[half=bottom]", "mossy_cobblestone_stairs[half=bottom]"],
+  "taburete": ["{m}_slab[type=bottom]", "moss_block"],
+  "barrica": ["decorated_pot ~3", "barrel[facing=up]", "barrel", "farmersdelight:wooden_basket"],
+  "saco": ["moss_block ~2", "clay ~2", "hay_block"],
+  "poste": ["mossy_cobblestone_wall", "{m}_fence ~2"],
+  "ladrillo": ["mossy_cobblestone ~2", "mossy_stone_bricks ~2", "stone_bricks"],
+  "alfombra": ["moss_carpet", "{c}_carpet ~2"],
+  "luz_mesa": ["{c}_candle[candles=3,lit=true]", "lantern ~2"],
+  "maceta": ["potted_azalea_bush", "potted_fern", "potted_lily_of_the_valley", "potted_blue_orchid"],
+  "planta": ["potted_azalea_bush ~2", "moss_block", "potted_fern"],
+  "comida": ["marco[facing=up]|item:cooked_salmon", "marco[facing=up]|item:glow_berries", "marco[facing=up]|item:bread", "marco[facing=up]|item:cooked_cod", "marco[facing=up]|item:bowl"],
+  "colgado": ["marco|item:fishing_rod", "marco|item:clay_ball", "marco|item:glow_berries", "marco|item:salmon", "marco|item:glass_bottle"],
+  "recuerdo": ["moss_block", "mossy_stone_bricks", "potted_azalea_bush"]
+ },
+ "puede": ["dark_oak_*", "stripped_dark_oak_*", "mossy_*", "moss_block", "moss_carpet", "clay", "azalea", "flowering_azalea", "glow_lichen", "hanging_roots", "big_dripleaf", "small_dripleaf", "*_froglight", "vine", "terracotta"],
+ "jamas": ["*sandstone*", "sand", "potted_cactus", "*ice", "snow*", "*copper*", "*blackstone*", "anvil", "*_mushroom_block", "mushroom_stem", "shroomlight", "coal_block", "raw_*", "melon", "honey*", "bee*", "*coral*"]
+}

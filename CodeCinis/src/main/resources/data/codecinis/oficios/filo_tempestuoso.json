@@ -1,0 +1,36 @@
+{
+  "recetas": [
+    {
+      "nombre": "nudo",
+      "pasos": [
+        {
+          "gesto": "PON",
+          "que": "minecraft:copper_ingot",
+          "cuantos": 2,
+          "dice": "Enrolla el cobre"
+        },
+        {
+          "gesto": "GOLPEA",
+          "veces": 3,
+          "ticks": 20,
+          "margen": 7,
+          "dice": "Tres golpes, uno por segundo"
+        },
+        {
+          "gesto": "ESPERA",
+          "ticks": 60,
+          "margen": 30,
+          "dice": "Cuenta tres segundos y tócalo: pica"
+        },
+        {
+          "gesto": "MANTEN",
+          "ticks": 40,
+          "margen": 10,
+          "dice": "Mantén dos segundos y suelta con el trueno"
+        }
+      ],
+      "sale": "minecraft:copper_ingot",
+      "cuantos": 1
+    }
+  ]
+}

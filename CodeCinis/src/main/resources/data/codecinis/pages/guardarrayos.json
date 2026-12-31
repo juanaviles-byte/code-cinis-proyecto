@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:guardarrayos",
+  "index": 827,
+  "type": "conjuro",
+  "pillar": "alquimia",
+  "margin": "lejos",
+  "cost": 8,
+  "effect": "codecinis:guardarrayos",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

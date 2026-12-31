@@ -1,0 +1,6 @@
+# id|nombre|como se usa
+puerta|Puerta|Dejas una puerta en cada lugar. Quien te acompaña también puede pasar.
+brote|Brote|Plantas algo. Hay que esperar un poco antes de usarlo.
+rastro|Rastro|Solo une lugares que recorriste a pie.
+salto|Salto corto|Vas de marca en marca, en varios saltos.
+llamado|Llamado|Algo o alguien te lleva. Vas solo.

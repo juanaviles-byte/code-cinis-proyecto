@@ -1,0 +1,24 @@
+{
+ "name": "codecinis:aldea/gente_taiga",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 9,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "minecraft:village/taiga/villagers/unemployed",
+    "processors": "minecraft:empty",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "minecraft:village/taiga/villagers/baby",
+    "processors": "minecraft:empty",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "codecinis:matanza_sin_motivo",
+  "fact": "mata_animal_manso",
+  "when": {
+    "has": ["lleva_comida"],
+    "lacks": ["despues.recoge_carne"]
+  },
+  "wait": 60,
+  "meaning": "crueldad",
+  "axes": { "compasion": -10, "naturaleza": -8 },
+  "trust": -2,
+  "weight": 45
+}

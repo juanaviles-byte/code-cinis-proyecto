@@ -1,0 +1,5 @@
+# Gran Alquimista: sustancias que se mezclan solas
+id gran_alquimista
+material experiencia liquido color=ff7a1c,9a4ae0
+gesto sube
+numero fdba4d

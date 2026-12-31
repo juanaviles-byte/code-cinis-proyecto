@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:chispa",
+  "index": 0,
+  "type": "conjuro",
+  "margin": "lejos",
+  "cost": 5,
+  "effect": "codecinis:chispa",
+  "readings": {
+    "virtud": { "color": "#F6E2A0", "effect": "alumbra" },
+    "sombras": { "color": "#3A2F4D", "effect": "no_delata" }
+  },
+  "sources": [
+    { "from": "hoguera", "mark": "hollin" }
+  ]
+}

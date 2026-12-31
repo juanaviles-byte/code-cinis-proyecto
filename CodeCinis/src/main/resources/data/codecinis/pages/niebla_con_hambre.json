@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:niebla_con_hambre",
+  "index": 848,
+  "type": "conjuro",
+  "pillar": "sombras",
+  "margin": "lejos",
+  "cost": 10,
+  "effect": "codecinis:niebla_con_hambre",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

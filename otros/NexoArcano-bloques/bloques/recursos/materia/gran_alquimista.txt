@@ -1,0 +1,31 @@
+# La materia del Gran Alquimista: cuatro sustancias y lo que nace al juntar dos. Los colores son los mismos de la Mezcla del libro.
+material sustancia0 liquido color=ff7a1c,f0731a,ff7a1c,de6a18 cresta=ffb682 densidad=10 reparte=48
+material sustancia1 liquido color=58c832,53bc2f,58c832,4dae2c cresta=a3e18e densidad=10 reparte=48
+material sustancia2 liquido color=9a4ae0,9146d3,9a4ae0,8640c3 cresta=c79bee densidad=10 reparte=48
+material sustancia3 liquido color=3cb4ea,38a9dc,3cb4ea,349dcc cresta=94d6f3 densidad=10 reparte=48
+material mezcla01 liquido color=f2c230,e6b82e,f2c230,d7ad2b cresta=f8dd8d densidad=10 reparte=48
+material aura01 gas color=f2c230,f8dd8d,c29b2690 vida=46 lento=.45
+material mezcla02 liquido color=e83a5c,dc3757,e83a5c,ce3452 cresta=f293a5 densidad=10 reparte=48
+material aura02 gas color=e83a5c,f293a5,ba2e4a90 vida=46 lento=.45
+material mezcla03 liquido color=f6e2b0,ead7a7,f6e2b0,dbc99d cresta=faefd4 densidad=10 reparte=48
+material aura03 gas color=f6e2b0,faefd4,c5b58d90 vida=46 lento=.45
+material mezcla12 liquido color=8a7a3a,837437,8a7a3a,7b6d34 cresta=bfb693 densidad=10 reparte=48
+material aura12 gas color=8a7a3a,bfb693,6e622e90 vida=46 lento=.45
+material mezcla13 liquido color=2ad8a4,28cd9c,2ad8a4,25c092 cresta=8aeacd densidad=10 reparte=48
+material aura13 gas color=2ad8a4,8aeacd,22ad8390 vida=46 lento=.45
+material mezcla23 liquido color=5668f2,5263e6,5668f2,4d5dd7 cresta=a2acf8 densidad=10 reparte=48
+material aura23 gas color=5668f2,a2acf8,4553c290 vida=46 lento=.45
+reaccion sustancia0 sustancia1 -> mezcla01 mezcla01 .03
+reaccion sustancia0 sustancia2 -> mezcla02 mezcla02 .03
+reaccion sustancia0 sustancia3 -> mezcla03 mezcla03 .03
+reaccion sustancia1 sustancia2 -> mezcla12 mezcla12 .03
+reaccion sustancia1 sustancia3 -> mezcla13 mezcla13 .03
+reaccion sustancia2 sustancia3 -> mezcla23 mezcla23 .03
+# Cuando faltan materiales, la mezcla se vuelve este polvo sin vida.
+material polvo_gris polvo color=6f6a66,7d7873,625d59,858079 cresta=9a958f densidad=14 resbala=.3
+material rescoldo solido color=ff8a24,e2480b,8a2408,ffb52e brota=fuego:.14
+
+# El barrido: cobre encendido que deja cardenillo.
+material barrido_vivo fuego color=fff0a0,ffb040,e0701c,8a3c18 vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=c87a4a,a05a34,3e8a6a,56a884 densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

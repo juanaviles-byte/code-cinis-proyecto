@@ -1,0 +1,5 @@
+# metal que corre y se junta
+id artifice_del_azogue
+material experiencia polvo color=626b78,b2bcc7,6cd0ec,d8faff
+gesto sube
+numero b0f2ff

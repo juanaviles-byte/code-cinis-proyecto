@@ -1,0 +1,46 @@
+# Ficha común: vale para la versión base (libro) y la cúbica (Bloques).
+id boticario_del_alba-incienso
+nombre Cajonera de hierbas
+clase boticario_del_alba
+pilares virtud alquimia
+pedido incienso | propuesta: el juego todavía no lo tiene | tres bytes: mal (0 veneno, 1 herida, 2 miedo) y dos hierbas distintas (0 romero, 1 lavanda, 2 manzanilla, 3 salvia, 4 caléndula, 5 rosa), en el orden en que cayeron
+
+[gesto] igual en las dos
+Elegir el mal, sacar dos hierbas de los cajones y sostener el dedo sobre el incensario hasta que prenda. Tocar un cajón echa su hierba; también se puede llevar con el dedo.
+Usa el gesto común «encender»: soltar antes, o alejar el dedo, lo enfría.
+Se puede deshacer: tocar un cajón abierto guarda su hierba, y el incensario se apaga con un toque hasta 1,4 segundos después de prender. Repetirlo no da nada.
+
+[estados] iguales en las dos
+quieto            los seis cajones cerrados y el incensario abierto, casi quieto
+tomado            el cajón se abre, su hierba vuela y se amontona en el incensario
+listo             la tapa baja, el oro alumbra y el humo empieza su dibujo; todavía se puede apagar
+aceptado          el humo termina su dibujo y el incensario se mece encendido
+faltan materiales las hierbas se vuelven polvo gris, el incensario se vuelca y se vacía
+aquí no se puede  la tapa se cierra, la cadena sube el incensario y los cajones se cierran con sus hierbas
+mala senda        las hierbas y sus cajones se pudren, y un humo morado y pesado cae y se amontona abajo
+después del «no»  el mal y las dos hierbas siguen elegidos
+
+[humo] un dibujo por cada mal
+veneno serpiente · herida espiral que se cierra · miedo corazón doble
+
+[materia viva] recursos/materia/boticario_del_alba.txt
+suelta     hojas del color de cada hierba, chispas, polen y humo rosado
+reacciona  el humo del dibujo se deshace en humo suelto; el moho crece en lo que toca
+deja       nada: todo se deshace solo
+barrido    borde de luz rosada que deja pétalos
+
+[diseño base] base/nexo/motor/InciensoBase.java
+Un mueble de madera clara con seis cajones pintados con su hierba y, a su lado, un incensario de oro redondo que cuelga de un soporte.
+colores madera c08a5c d8a878 · oro e0a840 · humo ffd8e0 f090b0
+Por ahora muestra los estados con manzanilla, rosa y el mal del miedo; falta unirlo al dedo.
+
+[diseño cúbico] src/nexo/bloques/InciensoBloques.java
+El mismo mueble en cubos, con cada hierba pintada en su cajón. El incensario cuelga del techo de la ventana y el humo ocupa la pared libre.
+colores madera 8a5c3c d8a878 · oro c88c30 e8b850 · humo f8b0c4 ffeef0
+
+[en el juego] propuesta, sin construir
+El incensario encendido calma ese mal a quien esté cerca mientras dure el humo. Qué tanto y por cuánto tiempo lo decide el juego.
+
+[peso de dibujo] medido en el PC
+cúbico  16 llamadas y unos 12.270 triángulos en toda la pantalla; 6.820 son del mueble, las hierbas y el incensario. Un cuadro en uso tarda entre 0,25 y 0,65 ms
+base    hasta 9.450 triángulos del artefacto, sumados a los del libro

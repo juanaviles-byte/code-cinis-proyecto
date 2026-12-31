@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:puente_de_hueso",
+  "index": 841,
+  "type": "conjuro",
+  "pillar": "sombras",
+  "margin": "lejos",
+  "cost": 10,
+  "effect": "codecinis:puente_de_hueso",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

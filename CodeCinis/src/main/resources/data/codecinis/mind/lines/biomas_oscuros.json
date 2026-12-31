@@ -1,0 +1,30 @@
+{
+  "id": "codecinis:biomas_oscuros",
+  "lines": [
+    {"key": "lugar_hilvan_cerrado", "stage": "cerrado", "order": 21, "moment": "entra_a_un_bioma", "when": {"has": ["bioma.haunted_forest"]}, "text": "Telarañas. Límpiate antes de tocarme."},
+    {"key": "lugar_hilvan_a_reganadientes", "stage": "a_reganadientes", "order": 21, "moment": "se_queda_en_un_bioma", "when": {"has": ["bioma.haunted_forest"]}, "text": "Las telarañas se cortan con espada, no con la cara. Lo digo por mi lomo, que viene detrás."},
+    {"key": "lugar_hilvan_mentor", "age": "mentor", "moment": "entra_a_un_bioma", "when": {"has": ["bioma.haunted_forest"]}, "text": "Aquí se ve poco y se oye menos. Busca un tronco caído, siéntate y cuenta hasta veinte. Después caminas."},
+    {"key": "lugar_hilvan_companero", "age": "companero", "moment": "se_queda_en_un_bioma", "when": {"has": ["bioma.haunted_forest"]}, "text": "Llevamos rato aquí y nadie nos ha preguntado nada. Voy entendiendo a la gente que vuelve."},
+    {"key": "lugar_hilvan_confidente", "age": "confidente", "moment": "entra_a_un_bioma", "when": {"has": ["bioma.haunted_forest"]}, "text": "Si un día necesitas que nadie te encuentre, vengamos aquí. Yo sé callar. Practico mientras hablas tú."},
+    {"key": "lugar_apretado_atento", "stage": "atento", "order": 21, "moment": "entra_a_un_bioma", "when": {"has": ["bioma.deep_dark_forest"]}, "text": "Poca luz y mucho tronco. Voy a contar cuántas veces chocas."},
+    {"key": "lugar_apretado_a_reganadientes", "stage": "a_reganadientes", "order": 22, "moment": "se_queda_en_un_bioma", "when": {"has": ["bioma.deep_dark_forest"]}, "text": "Deja una marca en cada tronco que pases. No es ayuda. Me aburre ver el mismo árbol tres veces."},
+    {"key": "lugar_apretado_mentor", "age": "mentor", "moment": "entra_a_un_bioma", "when": {"has": ["bioma.deep_dark_forest"]}, "text": "Cuando no veas el cielo, mira el suelo: donde hay flores, cae sol. Por ahí se sale."},
+    {"key": "lugar_apretado_companero", "age": "companero", "moment": "entra_a_un_bioma", "when": {"has": ["bioma.deep_dark_forest"]}, "text": "Cabemos justo. Tú de lado y yo cerrado. Que nadie engorde hasta salir."},
+    {"key": "lugar_apretado_comico", "age": "comico", "moment": "se_queda_en_un_bioma", "when": {"has": ["bioma.deep_dark_forest"]}, "text": "Un hongo de techo, un tronco de mesa y nadie que cobre arriendo. No lo cuentes, que llega gente."},
+    {"key": "lugar_tizne_cerrado", "stage": "cerrado", "order": 22, "moment": "entra_a_un_bioma", "when": {"has": ["bioma.burnt_forest"]}, "text": "Todo quemado. Yo no fui."},
+    {"key": "lugar_tizne_a_reganadientes", "stage": "a_reganadientes", "order": 23, "moment": "entra_a_un_bioma", "when": {"has": ["bioma.burnt_forest"]}, "text": "Deja la yesca guardada. No es desconfianza. Es que soy de papel y este lugar tiene antecedentes."},
+    {"key": "lugar_tizne_mentor", "age": "mentor", "moment": "se_queda_en_un_bioma", "when": {"has": ["bioma.burnt_forest"]}, "text": "El liquen llegó primero, sin que lo llamaran. Si traes semillas, este es buen lugar para gastarlas."},
+    {"key": "lugar_tizne_companero", "age": "companero", "moment": "entra_a_un_bioma", "when": {"has": ["bioma.burnt_forest"]}, "text": "Negro arriba, negro abajo y un helecho al medio, como si nada. Seamos el helecho."},
+    {"key": "lugar_tizne_igual", "age": "igual", "moment": "se_queda_en_un_bioma", "when": {"has": ["bioma.burnt_forest"]}, "text": "Antes habría dicho algo triste. Planta uno, si quieres. Yo anoto dónde."},
+    {"key": "lugar_betarragas_atento", "stage": "atento", "order": 22, "moment": "entra_a_un_bioma", "when": {"has": ["bioma.haunted_lakes"]}, "text": "Agua roja. No preguntes. Yo tampoco iba a preguntar."},
+    {"key": "lugar_betarragas_a_reganadientes", "stage": "a_reganadientes", "order": 24, "moment": "se_queda_en_un_bioma", "when": {"has": ["bioma.haunted_lakes"]}, "text": "No tomes de esa agua. Debe estar buenísima. Es que después me toca a mí explicar el color."},
+    {"key": "lugar_betarragas_mentor", "age": "mentor", "moment": "entra_a_un_bioma", "when": {"has": ["bioma.haunted_lakes"]}, "text": "Si ves una luz azul entre los árboles, úsala. Nadie sabe quién la cuelga, pero alumbra igual."},
+    {"key": "lugar_betarragas_companero", "age": "companero", "moment": "se_queda_en_un_bioma", "when": {"has": ["bioma.haunted_lakes"]}, "text": "Se me cayó una coma al lago. Si aparece en la otra orilla, es mía."},
+    {"key": "lugar_betarragas_confidente", "age": "confidente", "moment": "entra_a_un_bioma", "when": {"has": ["bioma.haunted_lakes"]}, "text": "Trae un día algo que no quieras olvidar y lo miramos aquí. No hay que tirarlo. Con mirarlo basta."},
+    {"key": "lugar_remojo_cerrado", "stage": "cerrado", "order": 23, "moment": "entra_a_un_bioma", "when": {"has": ["bioma.marshlands"]}, "text": "Barro. Súbeme un poco."},
+    {"key": "lugar_remojo_a_reganadientes", "stage": "a_reganadientes", "order": 25, "moment": "se_queda_en_un_bioma", "when": {"has": ["bioma.marshlands"]}, "text": "Pisa donde haya pasto. No te enseño a caminar. Defiendo mis esquinas."},
+    {"key": "lugar_remojo_mentor", "age": "mentor", "moment": "entra_a_un_bioma", "when": {"has": ["bioma.marshlands"]}, "text": "Despacio. Al barro no se le gana. Se le llega al otro lado."},
+    {"key": "lugar_remojo_companero", "age": "companero", "moment": "se_queda_en_un_bioma", "when": {"has": ["bioma.marshlands"]}, "text": "Vamos lento, vamos con barro y vamos juntos. He leído viajes peores con mejor camino."},
+    {"key": "lugar_remojo_igual", "age": "igual", "moment": "entra_a_un_bioma", "when": {"has": ["bioma.marshlands"]}, "text": "Barro otra vez. Tú adelante y yo arriba. Ya ni lo conversamos."}
+  ]
+}

@@ -1,0 +1,74 @@
+{
+ "recetas": [
+  {
+   "nombre": "tiende_luz",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:torch",
+     "dice": "Pon la carnada"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:string",
+     "cuantos": 2,
+     "dice": "Ahora hilo, y queda tendida"
+    }
+   ],
+   "sale": "minecraft:string"
+  },
+  {
+   "nombre": "tiende_ruido",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:feather",
+     "dice": "Pon la carnada"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:string",
+     "cuantos": 2,
+     "dice": "Ahora hilo, y queda tendida"
+    }
+   ],
+   "sale": "minecraft:string"
+  },
+  {
+   "nombre": "tiende_muda",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "#minecraft:wool",
+     "dice": "Pon la carnada"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:string",
+     "cuantos": 2,
+     "dice": "Ahora hilo, y queda tendida"
+    }
+   ],
+   "sale": "minecraft:string"
+  },
+  {
+   "nombre": "estruja",
+   "pasos": [
+    {
+     "gesto": "TOCA",
+     "veces": 1,
+     "dice": "Toca la red"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 32,
+     "margen": 9,
+     "dice": "Estruja: mantén R2 y suelta cuando gotee grueso"
+    }
+   ],
+   "sale": "minecraft:string",
+   "raroDeCada100": 8,
+   "raro": "minecraft:phantom_membrane"
+  }
+ ]
+}

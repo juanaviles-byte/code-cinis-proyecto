@@ -1,0 +1,30 @@
+package nexo.nuevo;
+
+import java.util.*;
+
+/** Va poniendo cosas de arriba hacia abajo en una columna. Se escribe entera en cada cuadro, así nunca queda algo viejo a la vista. */
+public final class Hoja {
+    static final class Zona { float x, y, w, h; Runnable que; } final List<Zona> zonas = new ArrayList<>(); private final Map<String, String[]> cortes = new HashMap<>();
+    public Pincel p; public Estilo e; /** Un centímetro. */ public float u; public float x, y, w; private float techo, piso; /** Zona que el dedo aprieta ahora. */ float dedoX = -1, dedoY = -1;
+    void empieza(Pincel p, Estilo e, float u) { this.p = p; this.e = e; this.u = u; zonas.clear(); techo = -1e9f; piso = 1e9f; } void ventana(float a, float b) { techo = a; piso = b; } void en(float x, float y, float w) { this.x = x; this.y = y; this.w = w; }
+    private float px() { return Math.max(1, Math.round(u * (e.cubos ? .055f : .03f))); } boolean seVe(float a, float h) { return a + h > techo && a < piso; }
+    public void zona(float a, float b, float c, float d, Runnable r) { float t = Math.max(b, techo), f = Math.min(b + d, piso); if (f - t < u * .2f) return; Zona z = new Zona(); z.x = a; z.y = t; z.w = c; z.h = f - t; z.que = r; zonas.add(z); } boolean aprieta(float a, float b, float c, float d) { return dedoX >= a && dedoX < a + c && dedoY >= b && dedoY < b + d && dedoY >= techo && dedoY < piso; }
+    public void baja(float cm) { y += cm * u; }
+    public void letras(String t, float a, float base, float alto, int color) { if (seVe(base - alto, alto * 1.3f)) p.texto(t, a, base, alto, color); }
+    public void centro(String t, float cx, float base, float alto, int color) { letras(t, cx - p.ancho(t, alto) / 2, base, alto, color); }
+    public String[] cortar(String t, float ancho, float alto) { String k = Math.round(ancho) + "·" + Math.round(alto * 10) + "·" + t; String[] r = cortes.get(k); if (r != null) return r; if (cortes.size() > 900) cortes.clear(); List<String> l = new ArrayList<>(); String s = ""; for (String q : t.split(" ")) { String n = s.isEmpty() ? q : s + " " + q; if (!s.isEmpty() && p.ancho(n, alto) > ancho) { l.add(s); s = q; } else s = n; } l.add(s); r = l.toArray(new String[0]); cortes.put(k, r); return r; }
+    public void parrafo(String t, float cm, int color) { if (t.isEmpty()) return; float a = cm * u; for (String s : cortar(t, w, a)) { letras(s, x, y + a * .82f, a, color); y += a * 1.12f; } }
+    public void titulo(String t) { parrafo(t, .70f, e.acento); baja(.10f); } public void subtitulo(String t) { baja(.18f); parrafo(t, .54f, e.acento); baja(.04f); } public void texto(String t) { parrafo(t, .50f, e.tinta); } public void suave(String t) { parrafo(t, .46f, e.suave); }
+    /** Nombre a la izquierda y valor a la derecha; si no caben juntos, el valor baja. */
+    public void dato(String n, String v) { if (v.isEmpty()) return; float a = .48f * u; if (p.ancho(n, a) + p.ancho(v, a) + .4f * u > w) { parrafo(n, .46f, e.suave); parrafo(v, .48f, e.tinta); return; } letras(n, x, y + a * .82f, a, e.suave); letras(v, x + w - p.ancho(v, a), y + a * .82f, a, e.tinta); y += a * 1.2f; }
+    public void linea() { baja(.12f); if (seVe(y, 2)) p.caja(x, y, w, px(), Granos.mezcla(e.papelD, e.tinta, .28f)); baja(.16f); }
+    /** Un recuadro: hundido como una casilla o en relieve como un botón. */
+    public void cuadro(float a, float b, float c, float d, int color, boolean hundido) { if (!seVe(b, d)) return; float q = px(); int claro = Granos.luz(color, hundido ? .55f : 1.45f), osc = Granos.luz(color, hundido ? 1.35f : .52f); if (!hundido) { p.caja(a - q, b, c + 2 * q, d, Granos.luz(color, .30f)); p.caja(a, b - q, c, d + 2 * q, Granos.luz(color, .30f)); } p.caja(a, b, c, d, color); p.caja(a, b, c, q, claro); p.caja(a, b, q, d, claro); p.caja(a, b + d - q, c, q, osc); p.caja(a + c - q, b, q, d, osc); }
+    public void boton(String t, Runnable r) { boton(t, x, w, r, true); y += 1.34f * u; }
+    public void boton(String t, float a, float c, Runnable r, boolean activo) { float d = 1.12f * u, l = .52f * u; boolean ap = activo && aprieta(a, y, c, d); cuadro(a, y, c, d, ap ? Granos.luz(e.boton, .75f) : activo ? e.boton : Granos.mezcla(e.boton, e.papelD, .55f), ap); while (p.ancho(t, l) > c - .3f * u && l > .3f * u) l *= .94f; float g = px(); centro(t, a + c / 2 + g, y + d / 2 + l * .32f + g, l, 0xa0000000); centro(t, a + c / 2, y + d / 2 + l * .32f, l, e.letraBoton); if (activo) zona(a, y, c, d, r); }
+    /** Un renglón que se elige. Al lado puede ir un dato corto. */
+    public void fila(String t, String dato, boolean elegida, int pinta, Runnable r) { float d = 1.06f * u, l = .50f * u; if (elegida || aprieta(x, y, w, d)) cuadro(x, y, w, d, Granos.mezcla(e.papelD, e.hilo, .30f), false); else if (e.cubos) cuadro(x, y, w, d, Granos.luz(e.papelD, .82f), true); else if (seVe(y, d)) p.caja(x, y + d - px(), w, px(), Granos.mezcla(e.papelD, e.tinta, .20f)); float s = 0; if (pinta != 0) { s = .62f * u; cuadro(x + .16f * u, y + (d - .5f * u) / 2, .5f * u, .5f * u, pinta | 0xff000000, false); } float q = dato.isEmpty() ? 0 : p.ancho(dato, l) + .3f * u; float k = l; while (p.ancho(t, k) > w - s - q - .4f * u && k > .34f * u) k *= .95f; letras(t, x + s + .2f * u, y + d / 2 + k * .32f, k, e.tinta); if (q > 0) letras(dato, x + w - q + .1f * u, y + d / 2 + l * .32f, l, e.suave); if (r != null) zona(x, y, w, d, r); y += d + .08f * u; }
+    /** Puntos llenos y vacíos: confianza, trato o paso. */
+    public void puntos(String n, int van, int de) { float a = .48f * u, l = .34f * u; letras(n, x, y + a * .82f, a, e.suave); for (int i = 0; i < de; i++) cuadro(x + w - (de - i) * .5f * u, y + .03f * u, l, l, i < van ? e.hilo : Granos.mezcla(e.papelD, e.tinta, .25f), i >= van); y += a * 1.25f; }
+    public void barra(float parte, int color) { float d = .34f * u; cuadro(x, y, w, d, Granos.mezcla(e.papelD, e.tinta, .55f), true); if (seVe(y, d) && parte > 0) p.caja(x + px(), y + px(), (w - 2 * px()) * Math.min(1, parte), d - 2 * px(), color | 0xff000000); y += d + .14f * u; }
+}

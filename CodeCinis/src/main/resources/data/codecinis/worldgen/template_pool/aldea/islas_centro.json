@@ -1,0 +1,33 @@
+{
+ "name": "codecinis:aldea/islas_centro",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "codecinis:aldea/islas/grande_2",
+    "processors": "minecraft:empty",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "codecinis:aldea/islas/escuela_2",
+    "processors": "minecraft:empty",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "codecinis:aldea/islas/taberna_2",
+    "processors": "minecraft:empty",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

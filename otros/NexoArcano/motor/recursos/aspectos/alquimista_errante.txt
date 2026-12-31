@@ -1,0 +1,326 @@
+# Híbrida. Imagen: 07, libro 3. Pieza grande: lámina 6, libro 3. Lleva la manta enrollada; sin tejidos en las esquinas.
+gesto cinturon
+signos tubos
+papel ecdfc0 f2e6ca
+tinta 24160a 24160a
+cuero 8c5a30
+metal d08656
+canto c8b48a
+brasa viva roca=2a2618 calor=1
+brasa apagada roca=5e5a56 calor=0.05
+brasa mala roca=161412 calor=0.03
+chispas c0f070 f4ffb0
+flota polvo 12 c8a468 9ae860
+pagina Lleva cada frasco a su lugar: el primero irá primero a la mano. | Cierra la hebilla. Si dudas, ábrela enseguida.
+arbol 5e3c1e 9ae83a b8763e f0ffa8
+senda a47e46 c8a468 74482a 32261a
+marca 5.75 .14 6.4 3.4
+# tapa cerrada: cuero claro, dos correas con hebilla, la manta enrollada arriba y cuatro frascos colgados del canto
+tapa cuero 8 0.02 0 15.6 0.12 20.6 a8703c
+tapa cuero 1.2 0.09 -4 1.8 0.12 2.2 86552c
+tapa cuero 6.4 0.09 -3.6 3 0.12 1.8 ae7440
+tapa cuero 11.8 0.09 -4.6 2.4 0.12 2.2 86552c
+tapa cuero 6.2 0.09 1.4 2.2 0.12 2.4 86552c
+tapa cuero 11.8 0.09 5.4 2.6 0.12 2 ae7440
+tapa cuero 12.4 0.09 9 2.4 0.12 1.6 86552c
+tapa cuero 1.2 0.09 6.4 1.8 0.12 2.6 ae7440
+tapa cuero 2.9 0.2 0 1.9 0.34 20.6 4a2a18
+tapa cuero 2.18 0.36 0 0.14 0.1 20.4 8a6238
+tapa cuero 3.62 0.36 0 0.14 0.1 20.4 8a6238
+tapa cuero 2.9 0.36 3.6 0.4 0.1 0.4 20110a
+tapa cuero 2.9 0.36 5.2 0.4 0.1 0.4 20110a
+tapa cuero 2.9 0.36 6.8 0.4 0.1 0.4 20110a
+tapa cuero 2.9 0.38 2.2 2.5 0.2 0.7 6a3e22
+tapa metal 1.55 0.42 -1.2 0.6 0.6 3.3 d08656
+tapa metal 4.25 0.42 -1.2 0.6 0.6 3.3 d08656
+tapa metal 2.9 0.42 -2.55 2.2 0.6 0.6 eeb088
+tapa metal 2.9 0.42 0.15 2.2 0.6 0.6 eeb088
+tapa metal 2.9 0.62 -1 0.36 0.24 2.6 eeb088
+tapa cuero 8.6 0.2 0 1.9 0.34 20.6 4a2a18
+tapa cuero 7.88 0.36 0 0.14 0.1 20.4 8a6238
+tapa cuero 9.32 0.36 0 0.14 0.1 20.4 8a6238
+tapa cuero 8.6 0.36 3.6 0.4 0.1 0.4 20110a
+tapa cuero 8.6 0.36 5.2 0.4 0.1 0.4 20110a
+tapa cuero 8.6 0.36 6.8 0.4 0.1 0.4 20110a
+tapa cuero 8.6 0.38 2.2 2.5 0.2 0.7 6a3e22
+tapa metal 7.25 0.42 -1.2 0.6 0.6 3.3 d08656
+tapa metal 9.95 0.42 -1.2 0.6 0.6 3.3 d08656
+tapa metal 8.6 0.42 -2.55 2.2 0.6 0.6 eeb088
+tapa metal 8.6 0.42 0.15 2.2 0.6 0.6 eeb088
+tapa metal 8.6 0.62 -1 0.36 0.24 2.6 eeb088
+tapa cuero 6.6 1.5 -8.7 12.4 2.2 3.7 c8b48a
+tapa cuero 6.6 1.8 -8.7 12.4 3 2.7 dccba4
+tapa cuero 6.6 2 -8.7 12.4 3.4 1.5 ecdfc0
+tapa cuero 0.36 1.8 -8.7 0.2 2.1 2.1 9a8458
+tapa cuero 0.3 1.8 -8.7 0.2 1.2 1.2 ecdfc0
+tapa cuero 12.84 1.8 -8.7 0.2 2.1 2.1 9a8458
+tapa cuero 12.9 1.8 -8.7 0.2 1.2 1.2 ecdfc0
+tapa cuero 6.6 1.9 -7.02 12.3 0.7 0.2 9a8458
+tapa cuero 2.9 1.6 -8.7 1.7 2.4 4 4a2a18
+tapa cuero 2.9 1.9 -8.7 1.7 3.2 3 5a341e
+tapa cuero 2.9 2.1 -8.7 1.7 3.5 1.7 6a3e22
+tapa cuero 8.6 1.6 -8.7 1.7 2.4 4 4a2a18
+tapa cuero 8.6 1.9 -8.7 1.7 3.2 3 5a341e
+tapa cuero 8.6 2.1 -8.7 1.7 3.5 1.7 6a3e22
+tapa cuero 14.9 0.3 0 0.8 0.3 20.4 4a2a18
+tapa cuero 14.9 0.9 -4.9 2.1 1.7 1.5 6cc82a 0.4
+tapa cuero 14.9 0.9 -5.8 1.3 1.2 0.5 6cc82a 0.3
+tapa cuero 14.9 0.9 -6.25 1.1 1.1 0.6 e0b880
+tapa cuero 14.4 1.75 -5 0.45 0.16 0.8 d8ff9a 0.9
+tapa cuero 14.9 1.1 -4.65 2.3 1.6 0.35 6a3e22
+tapa cuero 14.9 0.9 -2.35 2.1 1.7 1.5 2f7ae0 0.4
+tapa cuero 14.9 0.9 -3.25 1.3 1.2 0.5 2f7ae0 0.3
+tapa cuero 14.9 0.9 -3.7 1.1 1.1 0.6 e0b880
+tapa cuero 14.4 1.75 -2.45 0.45 0.16 0.8 b4dcff 0.9
+tapa cuero 14.9 1.1 -2.1 2.3 1.6 0.35 6a3e22
+tapa cuero 14.9 0.9 3.4 2.1 1.7 1.5 f0b820 0.4
+tapa cuero 14.9 0.9 2.5 1.3 1.2 0.5 f0b820 0.3
+tapa cuero 14.9 0.9 2.05 1.1 1.1 0.6 e0b880
+tapa cuero 14.4 1.75 3.3 0.45 0.16 0.8 fff0a0 0.9
+tapa cuero 14.9 1.1 3.65 2.3 1.6 0.35 6a3e22
+tapa cuero 14.9 0.9 6.6 2.1 1.7 1.5 dc3a34 0.4
+tapa cuero 14.9 0.9 5.7 1.3 1.2 0.5 dc3a34 0.3
+tapa cuero 14.9 0.9 5.25 1.1 1.1 0.6 e0b880
+tapa cuero 14.4 1.75 6.5 0.45 0.16 0.8 ffc0ac 0.9
+tapa cuero 14.9 1.1 6.85 2.3 1.6 0.35 6a3e22
+# abierto: la manta queda enrollada sobre la cabeza del lomo, con sus dos correas
+grupo 1 0 1.7 .65 .3
+pieza manta 1 0 0.4 0 5 0.6 1.05 b09a6c
+pieza manta 1 0 0.55 -0.03 5 0.66 0.78 d2c096
+pieza manta 1 0 0.65 -0.08 5 0.66 0.42 ecdfc0
+pieza manta 1 -2.52 0.5 0 0.12 0.55 0.66 8a744a
+pieza manta 1 -2.56 0.52 0 0.12 0.3 0.32 ecdfc0
+pieza manta 1 -0.95 0.47 0.02 0.6 0.66 1.14 4a2a18
+pieza manta 1 -0.95 0.7 -0.05 0.6 0.66 0.6 6a3e22
+pieza manta 1 -0.95 0.3 0.95 0.42 0.24 1.1 4a2a18
+pieza manta 1 -1.25 0.42 0.95 0.14 0.26 0.62 eeb088
+pieza manta 1 -0.95 0.42 0.665 0.6 0.26 0.14 eeb088
+pieza manta 1 -0.65 0.42 0.95 0.14 0.26 0.62 eeb088
+pieza manta 1 -0.95 0.42 1.235 0.6 0.26 0.14 eeb088
+pieza manta 1 2.52 0.5 0 0.12 0.55 0.66 8a744a
+pieza manta 1 2.56 0.52 0 0.12 0.3 0.32 ecdfc0
+pieza manta 1 0.95 0.47 0.02 0.6 0.66 1.14 4a2a18
+pieza manta 1 0.95 0.7 -0.05 0.6 0.66 0.6 6a3e22
+pieza manta 1 0.95 0.3 0.95 0.42 0.24 1.1 4a2a18
+pieza manta 1 0.65 0.42 0.95 0.14 0.26 0.62 eeb088
+pieza manta 1 0.95 0.42 0.665 0.6 0.26 0.14 eeb088
+pieza manta 1 1.25 0.42 0.95 0.14 0.26 0.62 eeb088
+pieza manta 1 0.95 0.42 1.235 0.6 0.26 0.14 eeb088
+# dibujo vivo: un frasco colgado del bastón, con su líquido verde que late, y la senda por delante
+color m 8c5a30 0 .7 0
+color n b8763e 0 .8 0
+color o 5a3620 0 .5 0
+color k d08656 .1 .9 0
+color c 4a2a18 0 .4 0
+color q e0b880 .05 .9 0
+color r b08450 0 .7 0
+color v 7fa8a0 .1 .9 0
+color g d8ead8 .15 .3 0
+color w ffffff .8 1 0
+color z c8f070 .7 .6 2
+color l 6ccc22 .6 .6 2
+color d 48a018 .45 .5 2
+color b f0ffa8 1 .9 2
+color f 7ad82a .7 .6 1
+color t b8905a 0 .05 0
+color u 946c3a 0 .15 0
+dibujo
+.....................nmmm.......
+....................nnmoo.......
+....................nmo.o.......
+....................nmoc....f...
+...................nmo.c........
+...................nmo.c........
+..................nmo.ccc.......
+.................nmo..qqr.......
+.................nmo..qqr....f..
+................nmo..vvvvv......
+...............nmo...vggbv......
+...............nmf...vgggv......
+..............nmo....vbggv......
+.............nmo....vgggggv.....
+.............ooo..vvggggbggvv...
+............kkk..vgwgggggggggv..
+...........ooo..vzwzzzzzzzzzzzv.
+...........kkk..vlwllllbllllddv.
+..........nmo...vlwllllllbllddv.
+..........nmo...vlllllblllllddv.
+.........nmo....vllllbllllllddv.
+........nmo......vllllllllbddv..
+........noo.......vvdddbdddvv...
+.......nmo..........vvvvvvv.....
+......nmo.......................
+......nmo............uttu.......
+.....nmo.........uttttu......u..
+....nmo........utttu............
+....nmo.....u....utttttttu......
+...nmo................utttttu...
+...nmo.........utttttttttu......
+.........uttttttttu.........u...
+fin
+# ==== objetos y tapa abierta (los escribe herramientas/vestir.py) ====
+cubierta cuero 6a4426 6a4426
+farol a8f050
+eje 0 3.2 0 2 .42
+# Guía: un farol de viaje con un frasco de luz verde adentro
+ficha farol 6 0 0.2 0
+objeto farol metal torno d08656 0 0 0 0 0 12 3.9 0 3.9 0.9 3.3 1.3 0 1.3
+objeto farol metal caja d08656 0 -3 4.6 1.2 0.6 6.8 0.6
+objeto farol metal caja d08656 0 3 4.6 1.2 0.6 6.8 0.6
+objeto farol metal caja d08656 0 -2 4.6 -2.4 0.6 6.8 0.6
+objeto farol metal caja d08656 0 2 4.6 -2.4 0.6 6.8 0.6
+objeto farol llama torno 7ad82a 0.75 0 0 0 0 16 1.4 1.4 2.2 2.2 2.4 3.5 1.9 4.8 0.9 5.5 0.85 6.3
+objeto farol madera torno f0d09c 0 0 0 0 0 10 1.15 6.2 1.25 7.3 0 7.4
+objeto farol llama caja f0ffa8 1 -0.7 3.7 2.05 0.8 1.5 0.5
+objeto farol llama caja f0ffa8 1 0.8 2.7 2.2 0.55 0.55 0.4
+objeto farol cuero torno b8763e 0 0 0 0 0 12 4.3 7.8 4.3 8.4 1.7 10.4 0 10.5
+objeto farol metal aro eeb088 0 0 7.9 0 4.15 4.15 0.32 1
+objeto farol metal torno d08656 0 0 0 0 0 10 1.3 10.2 1.1 11.1 0 11.2
+objeto farol metal aro eeb088 0 0 12.3 0 1.4 1.4 0.34 0
+# Misión: la brújula de viaje, con su tapa abierta
+ficha brujula 1.9 0 0.19 42
+objeto brujula metal torno d08656 0 0 0 0 0 24 0 0 3.6 0 3.9 0.5 3.8 1.4 3.3 1.5 3.2 1
+objeto brujula luz torno f2e6c4 0 0 0 0 0 24 3.25 1.1 0 1.1
+objeto brujula luz caja 6a3e22 0 0 1.17 -2.6 0.4 0.12 0.9 0.03 1 0
+objeto brujula luz caja 6a3e22 0 2.6 1.17 -0 0.4 0.12 0.9 0.03 1 -90
+objeto brujula luz caja 6a3e22 0 0 1.17 2.6 0.4 0.12 0.9 0.03 1 -180
+objeto brujula luz caja 6a3e22 0 -2.6 1.17 0 0.4 0.12 0.9 0.03 1 -270
+objeto brujula gira caja 4fae1c 0.35 0 1.6 -0.25 1.25 0.3 0.52 0.04
+objeto brujula gira caja b05030 0.1 0 1.6 0.25 1.15 0.3 0.44 0.04
+objeto brujula gira caja 4fae1c 0.35 0 1.6 -0.75 1.03 0.3 0.52 0.04
+objeto brujula gira caja b05030 0.1 0 1.6 0.67 0.93 0.3 0.44 0.04
+objeto brujula gira caja 4fae1c 0.35 0 1.6 -1.25 0.81 0.3 0.52 0.04
+objeto brujula gira caja b05030 0.1 0 1.6 1.09 0.71 0.3 0.44 0.04
+objeto brujula gira caja 4fae1c 0.35 0 1.6 -1.75 0.59 0.3 0.52 0.04
+objeto brujula gira caja b05030 0.1 0 1.6 1.51 0.49 0.3 0.44 0.04
+objeto brujula gira caja 4fae1c 0.35 0 1.6 -2.25 0.37 0.3 0.52 0.04
+objeto brujula gira caja b05030 0.1 0 1.6 1.93 0.27 0.3 0.44 0.04
+objeto brujula gira torno eeb088 0 0 0 0 0 10 0.55 1.4 0.55 2 0 2.1
+objeto brujula metal caja eeb088 0 0 1.3 -3.9 2.6 0.8 0.8
+objeto brujula metal torno d08656 0 0 3.7 -4.1 1 24 0 -0.5 3.1 -0.5 3.3 0 3.1 0.5 2.7 0.5 2.6 0.2
+objeto brujula cuero torno b8763e 0 0 3.7 -4.1 1 24 2.7 0.25 0 0.25
+objeto brujula luz torno 7ad82a 0.55 0 3.3 -3.9 1 12 1.3 0.1 1.15 0.4 0 0.5
+objeto brujula luz caja 7ad82a 0.55 0 4.7 -3.7 0.8 1.2 0.4
+objeto brujula madera caja f0d09c 0 0 5.5 -3.7 1.1 0.6 0.5
+# Dibujar: un tintero de corcho y una pluma de ave a franjas
+ficha tintero 5.8 -0.6 0.2 0
+objeto tintero madera torno dcae74 0 0 0 0 0 14 0 0 3 0 3.2 0.5 3.6 4.2 3.4 4.8 2.3 4.8
+objeto tintero cuero torno 4a2a18 0 0 0 0 0 14 3.35 1.5 3.65 1.6 3.75 2.8 3.5 2.9
+objeto tintero metal caja eeb088 0 0 2.2 3.65 1.9 1.9 0.4
+objeto tintero cuero caja 4a2a18 0 0 2.2 3.85 0.9 0.9 0.2
+objeto tintero luz torno 7ad82a 0.6 0 0 0 0 16 2.45 4.85 0 4.95
+objeto tintero madera caja 8e6236 0 -1.7 3.8 3.05 0.7 0.45 0.3
+objeto tintero madera caja 8e6236 0 1.6 3.6 3.15 0.7 0.45 0.3
+objeto tintero madera caja 8e6236 0 -2 0.9 2.6 0.7 0.45 0.3
+objeto tintero madera caja 8e6236 0 1.2 0.8 3 0.7 0.45 0.3
+objeto tintero papel tubo f0e4c8 0 0.24 0.3 4.8 0.3 1 8 -0.1 2.2 11 -0.5 3.6 13.4 -0.9
+objeto tintero luz caja f8ecd0 0.15 0.52 7.9 -0.2 1.14 1.3 0.3 0.06 2 -52
+objeto tintero luz caja f8ecd0 0.15 1.48 7.5 -0.2 1.14 1.3 0.3 0.06 2 -4
+objeto tintero luz caja cf9450 0.15 0.44 8.83 -0.32 1.9 1.3 0.3 0.06 2 -52
+objeto tintero luz caja cf9450 0.15 2.04 8.43 -0.32 1.9 1.3 0.3 0.06 2 -4
+objeto tintero luz caja f8ecd0 0.15 0.6 9.77 -0.43 2.38 1.3 0.3 0.06 2 -52
+objeto tintero luz caja f8ecd0 0.15 2.6 9.37 -0.43 2.38 1.3 0.3 0.06 2 -4
+objeto tintero luz caja cf9450 0.15 0.98 10.7 -0.55 2.47 1.3 0.3 0.06 2 -52
+objeto tintero luz caja cf9450 0.15 3.06 10.3 -0.55 2.47 1.3 0.3 0.06 2 -4
+objeto tintero luz caja f8ecd0 0.15 1.52 11.63 -0.67 2.28 1.3 0.3 0.06 2 -52
+objeto tintero luz caja f8ecd0 0.15 3.44 11.23 -0.67 2.28 1.3 0.3 0.06 2 -4
+objeto tintero luz caja cf9450 0.15 2.21 12.57 -0.78 1.8 1.3 0.3 0.06 2 -52
+objeto tintero luz caja cf9450 0.15 3.73 12.17 -0.78 1.8 1.3 0.3 0.06 2 -4
+objeto tintero luz caja 7ad82a 0.3 3.06 13.5 -0.9 1.04 1.3 0.3 0.06 2 -52
+objeto tintero luz caja 7ad82a 0.3 3.94 13.1 -0.9 1.04 1.3 0.3 0.06 2 -4
+# Accesos: la mochila de viaje, con la manta arriba y un frasco a cada lado
+ficha mochila 5 0 0.19 0
+objeto mochila cuero caja b8763e 0 0 3.1 0 6.6 6.2 4 0.4
+objeto mochila cuero caja 8c5a30 0 0 5.1 1.1 6.9 2.9 2.6 0.4
+objeto mochila cuero caja 8c5a30 0 0 1.6 2.2 4.2 2.2 0.9 0.25
+objeto mochila tela torno ecdfc0 0 0 7.9 0.3 2 12 0 -4.3 1.4 -4.3 1.65 -4 1.65 4 1.4 4.3 0 4.3
+objeto mochila tela torno 9a8458 0 -4.35 7.9 0.3 2 12 0 -0.06 0.9 -0.06 0.9 0.06 0 0.06
+objeto mochila cuero caja 4a2a18 0 -1.9 7.9 0.3 0.9 3.6 3.6 0.4
+objeto mochila cuero caja 4a2a18 0 -1.9 4.7 2.45 0.9 3.8 0.35
+objeto mochila metal caja eeb088 0 -1.9 3.7 2.65 1.5 1.4 0.4
+objeto mochila luz torno 6cc82a 0.4 -4.05 0 0.8 0 10 0.8 0.3 1.15 0.7 1.15 2.7 0.5 3.5 0.5 4
+objeto mochila madera torno f0d09c 0 -4.05 0 0.8 0 8 0.7 3.9 0.7 4.8 0 4.8
+objeto mochila tela torno 9a8458 0 4.35 7.9 0.3 2 12 0 -0.06 0.9 -0.06 0.9 0.06 0 0.06
+objeto mochila cuero caja 4a2a18 0 1.9 7.9 0.3 0.9 3.6 3.6 0.4
+objeto mochila cuero caja 4a2a18 0 1.9 4.7 2.45 0.9 3.8 0.35
+objeto mochila metal caja eeb088 0 1.9 3.7 2.65 1.5 1.4 0.4
+objeto mochila luz torno dc3a34 0.4 4.05 0 0.8 0 10 0.8 0.3 1.15 0.7 1.15 2.7 0.5 3.5 0.5 4
+objeto mochila madera torno f0d09c 0 4.05 0 0.8 0 8 0.7 3.9 0.7 4.8 0 4.8
+# PC: un mortero de cobre con su mano que gira
+ficha palanca 4.8 0 0.2 14
+objeto palanca metal torno e09a6c 0 0 0 0 0 16 0 0 3 0 3 0.7 1.8 1.2 1.8 1.7 3.3 2.6 4 4.2 4.2 6 4.5 6.1 4.5 6.8 3.7 6.8 3.3 5
+objeto palanca luz torno 7ad82a 0.6 0 0 0 0 16 3.6 5.8 0 6
+objeto palanca metal aro eeb088 0 0 3.9 0 3.95 3.95 0.3 1
+objeto palanca metal caja eeb088 0 -4.5 5 0 1 1.4 1.5 0.2
+objeto palanca metal caja eeb088 0 4.5 5 0 1 1.4 1.5 0.2
+objeto palanca luz caja f0ffa8 0.9 -1.9 6 1.5 0.7 0.5 0.7
+objeto palanca luz caja f0ffa8 0.9 1.6 6 1.9 0.7 0.5 0.7
+objeto palanca luz caja f0ffa8 0.9 0.2 6 2.6 0.7 0.5 0.7
+objeto palanca giram torno f0d09c 0 0 0 0 0 10 0 0.4 1.3 0.8 1.3 2 0.75 3 0.7 6.6 1.2 7.2 1.35 8.2 0.8 9 0 9.1
+objeto palanca giram torno 4a2a18 0 0 0 0 0 10 0.85 5 0.95 5.1 0.95 6 0.8 6.1
+# Apoyar: un portafrascos de cinturón, con su frasco rojo a mano
+ficha broche 5.2 0 0.2 0
+objeto broche cuero caja 4a2a18 0 0 2.6 -1.4 9.4 2.4 1 0.2
+objeto broche metal caja eeb088 0 -3.95 2.6 -0.8 0.8 3 0.5
+objeto broche metal caja eeb088 0 3.95 2.6 -0.8 0.8 3 0.5
+objeto broche cuero torno b8763e 0 0 0 0 0 14 0 0 2.4 0 2.7 0.5 3.1 4.4 3.1 5.1 2.6 5.1
+objeto broche luz caja ecdfc0 0.1 -2.7 4.5 1.56 0.95 0.28 0.2 0.04 1 -60
+objeto broche luz caja ecdfc0 0.1 -1.56 4.5 2.7 0.95 0.28 0.2 0.04 1 -30
+objeto broche luz caja ecdfc0 0.1 0 4.5 3.12 0.95 0.28 0.2 0.04 1 0
+objeto broche luz caja ecdfc0 0.1 1.56 4.5 2.7 0.95 0.28 0.2 0.04 1 30
+objeto broche luz caja ecdfc0 0.1 2.7 4.5 1.56 0.95 0.28 0.2 0.04 1 60
+objeto broche luz torno dc3a34 0.4 0 0 0 0 14 2.5 4.8 2.6 6 2.2 7.2 1.1 8.2 1 9.4
+objeto broche madera torno f0d09c 0 0 0 0 0 10 1.35 9.2 1.45 10.9 0 11
+objeto broche luz caja ffc0ac 0.9 -1 6.4 2.1 0.8 1.5 0.5
+objeto broche metal caja eeb088 0 -1.1 2.3 3.5 0.6 2.6 0.6
+objeto broche metal caja eeb088 0 0 1.3 3.5 2.8 0.6 0.6
+objeto broche metal caja eeb088 0 1.1 2.3 3.5 0.6 2.6 0.6
+objeto broche metal caja eeb088 0 0 3.3 3.5 2.8 0.6 0.6
+objeto broche cuero caja 4a2a18 0 0 2.2 3.1 1.4 3.8 0.4
+# tapa abierta: correas con hebilla, la cantimplora a un lado y los cuatro frascos al otro
+marco borde/2.4 * cuero caja 4a2a18 0 0 0.07 0.36 2.42 0.16 0.56 0.04
+marco borde/2.4 * luz caja ecdfc0 0 0 0.17 0.44 0.9 0.1 0.16 0.03
+marco columna i cuero caja 4a2a18 0 0 0.1 5.7 1.25 0.24 9.2
+marco columna i luz caja c8b48a 0 -0.5 0.22 5.7 0.09 0.08 9 0.02
+marco columna i luz caja c8b48a 0 0.5 0.22 5.7 0.09 0.08 9 0.02
+marco columna i metal caja eeb088 0 -0.87 0.34 2.6 0.36 0.36 1.9
+marco columna i metal caja eeb088 0 0 0.34 1.83 2.1 0.36 0.36
+marco columna i metal caja eeb088 0 0.87 0.34 2.6 0.36 0.36 1.9
+marco columna i metal caja eeb088 0 0 0.34 3.37 2.1 0.36 0.36
+marco columna i metal caja d08656 0 0 0.5 2.75 0.22 0.2 1.5
+marco columna i cuero caja 6a3e22 0 0 0.3 4.3 1.7 0.4 0.55
+marco columna i cuero torno b8763e 0 0 0 7.5 0 20 1.2 0 1.25 0.5 1.05 0.85 0 0.95
+marco columna i metal aro eeb088 0 0 0.6 7.5 1.17 1.17 0.14 1
+marco columna i metal aro d08656 0 0 0.92 7.5 0.62 0.62 0.1 1
+marco columna i cuero caja 4a2a18 0 0 0.92 7.5 0.3 0.14 2
+marco columna i metal caja d08656 0 0 0.5 6.05 0.7 0.6 0.5
+marco columna i madera caja f0d09c 0 0 0.5 5.6 0.85 0.7 0.5
+marco columna i cuero caja 6a3e22 0 0 0.3 9.7 1.7 0.4 0.45
+marco columna d cuero caja 4a2a18 0 0 0.1 5.7 0.8 0.24 9.2
+marco columna d luz torno 6cc82a 0.4 0 0.55 2.75 1 12 0.4 -1 0.42 -0.75 0.98 -0.35 0.98 0.5 0.7 0.8 0 0.84
+marco columna d madera torno f0d09c 0 0 0.55 2.75 1 8 0 -1.42 0.56 -1.4 0.52 -0.9
+marco columna d luz caja d8ff9a 0.9 -0.4 1.4 2.73 0.24 0.2 0.5 0.05
+marco columna d cuero torno 6a3e22 0 0 0.55 2.75 1 12 0.96 0.1 1.05 0.12 1.03 0.4 0.9 0.42
+marco columna d luz torno 2f7ae0 0.4 0 0.55 5.02 1 12 0.4 -1 0.42 -0.75 0.98 -0.35 0.98 0.5 0.7 0.8 0 0.84
+marco columna d madera torno f0d09c 0 0 0.55 5.02 1 8 0 -1.42 0.56 -1.4 0.52 -0.9
+marco columna d luz caja b4dcff 0.9 -0.4 1.4 5 0.24 0.2 0.5 0.05
+marco columna d cuero torno 6a3e22 0 0 0.55 5.02 1 12 0.96 0.1 1.05 0.12 1.03 0.4 0.9 0.42
+marco columna d luz torno f0b820 0.4 0 0.55 7.29 1 12 0.4 -1 0.42 -0.75 0.98 -0.35 0.98 0.5 0.7 0.8 0 0.84
+marco columna d madera torno f0d09c 0 0 0.55 7.29 1 8 0 -1.42 0.56 -1.4 0.52 -0.9
+marco columna d luz caja fff0a0 0.9 -0.4 1.4 7.27 0.24 0.2 0.5 0.05
+marco columna d cuero torno 6a3e22 0 0 0.55 7.29 1 12 0.96 0.1 1.05 0.12 1.03 0.4 0.9 0.42
+marco columna d luz torno dc3a34 0.4 0 0.55 9.56 1 12 0.4 -1 0.42 -0.75 0.98 -0.35 0.98 0.5 0.7 0.8 0 0.84
+marco columna d madera torno f0d09c 0 0 0.55 9.56 1 8 0 -1.42 0.56 -1.4 0.52 -0.9
+marco columna d luz caja ffc0ac 0.9 -0.4 1.4 9.54 0.24 0.2 0.5 0.05
+marco columna d cuero torno 6a3e22 0 0 0.55 9.56 1 12 0.96 0.1 1.05 0.12 1.03 0.4 0.9 0.42
+marco alta * cuero caja b8763e 0 1.15 0.15 0.5 2.3 0.3 0.9 0.1
+marco alta * cuero caja b8763e 0 0.5 0.15 1 0.95 0.3 0.9 0.1
+marco alta * metal caja eeb088 0 1.11 0.34 0.5 0.17 0.17 0.7
+marco alta * metal caja eeb088 0 1.5 0.34 0.24 0.95 0.17 0.17
+marco alta * metal caja eeb088 0 1.89 0.34 0.5 0.17 0.17 0.7
+marco alta * metal caja eeb088 0 1.5 0.34 0.76 0.95 0.17 0.17
+marco alta * metal caja eeb088 0 0.5 0.32 0.6 0.36 0.25 0.36 0.18
+marco entre * cuero caja 4a2a18 0 0 0.1 -1.2 0.16 0.14 1.4 0.03
+marco entre * madera torno f0d09c 0 0 0.2 0 1 8 0 -0.72 0.17 -0.7 0.17 -0.45
+marco entre * luz torno 7ad82a 0.5 0 0.2 0 1 10 0.14 -0.45 0.15 -0.25 0.36 0.05 0.36 0.4 0.22 0.55 0 0.56
+marco entre * luz caja f0ffa8 0.9 -0.1 0.52 0.15 0.1 0.1 0.26 0.03

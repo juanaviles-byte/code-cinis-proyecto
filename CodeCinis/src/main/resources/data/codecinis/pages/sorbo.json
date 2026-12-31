@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:sorbo",
+  "index": 834,
+  "type": "conjuro",
+  "pillar": "alquimia",
+  "margin": "lejos",
+  "cost": 12,
+  "effect": "codecinis:sorbo",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

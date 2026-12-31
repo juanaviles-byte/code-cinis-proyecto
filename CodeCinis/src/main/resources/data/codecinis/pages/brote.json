@@ -1,0 +1,12 @@
+{
+  "id": "codecinis:brote",
+  "index": 6,
+  "type": "conjuro",
+  "pillar": "oficio",
+  "margin": "ancho",
+  "cost": 10,
+  "effect": "codecinis:brote",
+  "sources": [
+    { "from": "la_colina_sin_flores", "mark": "tierra_humeda" }
+  ]
+}

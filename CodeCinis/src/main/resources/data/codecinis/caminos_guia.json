@@ -1,0 +1,236 @@
+{
+ "heraldo_de_los_dioses": {
+  "clase": 0,
+  "nota": "Acepta encargos en los pueblos y cúmplelos. Protege a quien no se defiende.",
+  "vive": "Entrega 3 encargos de pueblo, en 3 días distintos.",
+  "acto": "Con poca vida, vence a un enemigo que ataca a otro.",
+  "otra": "Lleva un encargo aceptado y deja ir vivo a un enemigo herido.",
+  "a": "Cumple un pedido de tu vela",
+  "b": ""
+ },
+ "monarca_del_abismo": {
+  "clase": 1,
+  "nota": "Pelea de noche y a oscuras, de cerca.",
+  "vive": "De noche, vence 6 enemigos fuertes de especies distintas, en 3 días. Fuerte es el que tiene 15 corazones o más.",
+  "acto": "De noche y con poca vida, vence a 3 enemigos.",
+  "otra": "De noche, deja ir vivo a un enemigo fuerte.",
+  "a": "Pon de pie una sombra",
+  "b": ""
+ },
+ "gran_alquimista": {
+  "clase": 2,
+  "nota": "Mezcla: en un caldero con agua o en un soporte de pociones.",
+  "vive": "Haz 3 mezclas distintas.",
+  "acto": "Saca una mezcla que nunca hayas hecho.",
+  "otra": "Saca una mezcla bajo la lluvia, a cielo abierto.",
+  "a": "Lleva el matraz a buena presión",
+  "b": "Acierta una fórmula completa"
+ },
+ "arquitecto_del_sello": {
+  "clase": 3,
+  "nota": "Comercia, cumple encargos y amanece cerca de una aldea.",
+  "vive": "Cierra 4 tratos distintos, en 2 días: comerciar por cosas distintas, o cumplir el encargo de un pueblo.",
+  "acto": "Cumple un encargo de un pueblo.",
+  "otra": "Vence a 2 enemigos cerca de tu Pedestal.",
+  "a": "Dicta un edicto, o cumple un trato",
+  "b": ""
+ },
+ "senor_de_los_elementos": {
+  "clase": 4,
+  "nota": "Viaja a lugares extremos y pelea con lo que haya.",
+  "vive": "Pisa 6 biomas extremos, en 3 días: helado, desierto, pantano, mar profundo, cumbre o Nether.",
+  "acto": "Vence con 4 elementos: a uno que arde, a uno mojado, a uno sobre nieve y a uno con tormenta o junto a un pararrayos.",
+  "otra": "Con mal tiempo, vence con 2 elementos.",
+  "a": "Haz chocar dos elementos",
+  "b": "Afina una nota"
+ },
+ "campeon_del_codice": {
+  "clase": 5,
+  "nota": "Pelea de cerca y aprende de cada enemigo.",
+  "vive": "Vence a 3 especies distintas.",
+  "acto": "Vence sin que te toque a una especie que ya venciste 3 veces.",
+  "otra": "Vence a una especie que antes te venció a ti.",
+  "a": "Acierta un tajo o un desvío",
+  "b": ""
+ },
+ "vigia_del_horizonte": {
+  "clase": 6,
+  "nota": "Sube alto y quédate mirando. Dispara de lejos.",
+  "vive": "Al amanecer, quédate quieto sobre la altura 110, a cielo abierto.",
+  "acto": "Acierta 3 tiros desde 20 bloques o más.",
+  "otra": "Llega a un bioma que viste antes desde lejos.",
+  "a": "Acierta de lejos y en su momento",
+  "b": "Avista algo nuevo"
+ },
+ "invocador_de_materia": {
+  "clase": 7,
+  "nota": "Pon y rompe piedra. Trabaja con las manos.",
+  "vive": "Rompe 4 materiales distintos que hayas puesto tú.",
+  "acto": "Junto a un gólem, vence a un enemigo que ataca a otro.",
+  "otra": "Vuelve a poner un bloque donde estaba.",
+  "a": "Despierta un bloque",
+  "b": "Abre una grieta en un enemigo"
+ },
+ "sombra_del_umbral": {
+  "clase": 8,
+  "nota": "Anda de noche sin que te vean. Golpea por la espalda.",
+  "vive": "Pasa 2 anocheceres lejos de tu cama, sin que un enemigo te vea.",
+  "acto": "Golpea por la espalda a un enemigo que no te ha visto.",
+  "otra": "Llega al amanecer sin pelear y sin ser visto.",
+  "a": "Entra en la sombra honda",
+  "b": ""
+ },
+ "baluarte_del_temple": {
+  "clase": 9,
+  "nota": "Usa escudo y no retrocedas.",
+  "vive": "Para 12 golpes con el escudo sin moverte del sitio, en 2 días.",
+  "acto": "Con el escudo, para un golpe que te habría vencido.",
+  "otra": "Para 3 golpes con alguien detrás de ti.",
+  "a": "Aguanta y devuelve un golpe",
+  "b": ""
+ },
+ "juez_crepuscular": {
+  "clase": 10,
+  "nota": "Pelea donde termina la luz. A veces, perdona.",
+  "vive": "Vence a 5 enemigos justo en el borde entre luz y sombra, en 2 días.",
+  "acto": "Al atardecer, vence a 2 enemigos.",
+  "otra": "En el borde de la luz, deja ir vivos a 2 enemigos heridos.",
+  "a": "",
+  "b": "Cobra una sentencia"
+ },
+ "botanico_de_ceniza": {
+  "clase": 11,
+  "nota": "Siembra y cuida la tierra. También la quemada.",
+  "vive": "Siembra 3 veces en tierra que ardió, en 2 días. Vale junto a donde encendiste fuego.",
+  "acto": "Espera cerca a que brote algo que sembraste.",
+  "otra": "Quédate junto a lo tuyo cuando deje de llover.",
+  "a": "",
+  "b": "Quema una raíz tuya"
+ },
+ "inquisidor_del_umbral": {
+  "clase": 12,
+  "nota": "Busca cofres perdidos y lugares oscuros.",
+  "vive": "Abre 4 cofres escondidos en lugares distintos, en 2 días.",
+  "acto": "Vence a un enemigo que estaba invisible o que no te había visto.",
+  "otra": "Abre un cofre escondido y ciérralo sin llevarte nada.",
+  "a": "",
+  "b": "Acusa bien, con dos pruebas o más"
+ },
+ "filo_tempestuoso": {
+  "clase": 13,
+  "nota": "Pelea a cielo abierto cuando hay lluvia o truenos.",
+  "vive": "Con mal tiempo y a cielo abierto, vence a 4 enemigos.",
+  "acto": "Da 5 golpes seguidos, sin pausa.",
+  "otra": "Con mal tiempo, protege a alguien.",
+  "a": "",
+  "b": "Suelta una descarga con carga 3 o más"
+ },
+ "cazador_de_sombras": {
+  "clase": 14,
+  "nota": "Pelea junto a un animal tuyo.",
+  "vive": "Con tu animal cerca, vence a 4 enemigos, en 2 días.",
+  "acto": "Con tu animal cerca, vence a uno por la espalda.",
+  "otra": "Cura 2 veces a tu animal.",
+  "a": "",
+  "b": "Cacen una presa entre los dos"
+ },
+ "caballero_del_alba": {
+  "clase": 15,
+  "nota": "Corre hacia quien está en peligro.",
+  "vive": "Protege 4 veces a otro, en 2 días: vence al enemigo que lo ataca.",
+  "acto": "Llega corriendo y protege a alguien.",
+  "otra": "Corre y cura a otro al llegar.",
+  "a": "",
+  "b": "Llega a tiempo"
+ },
+ "caballero_de_la_deuda": {
+  "clase": 16,
+  "nota": "Gasta más Brasa de la que tienes y págalo después.",
+  "vive": "Deja tu Deuda en cero 5 veces, de día, en 3 días.",
+  "acto": "Con Deuda y poca vida, vence a 2 enemigos.",
+  "otra": "Cámbiale algo a un aldeano mientras debes.",
+  "a": "",
+  "b": "Vence a quien te debía"
+ },
+ "alquimista_errante": {
+  "clase": 17,
+  "nota": "Viaja, y mezcla con lo que haya en cada lugar.",
+  "vive": "Llena un frasco con agua en 4 biomas distintos.",
+  "acto": "Haz una mezcla en un bioma donde nunca hayas mezclado.",
+  "otra": "Vuelve al primer bioma y llena un frasco.",
+  "a": "",
+  "b": "Bebe de un lugar que no llevabas"
+ },
+ "guardia_del_sello_vivo": {
+  "clase": 18,
+  "nota": "Cuida una aldea de noche.",
+  "vive": "De noche y cerca de una aldea, vence a 4 enemigos, en 2 días.",
+  "acto": "Llega al amanecer cerca de una aldea sin que hieran a ningún aldeano.",
+  "otra": "Cerca de una aldea, golpea y deja ir vivo a un animal.",
+  "a": "",
+  "b": "Que tu frontera frene a alguien"
+ },
+ "maestro_del_crisol": {
+  "clase": 19,
+  "nota": "Funde metal y fabrica herramientas.",
+  "vive": "Funde 4 metales distintos.",
+  "acto": "Fabrica algo que lleve dos metales.",
+  "otra": "Fabrica algo y que salga raro.",
+  "a": "",
+  "b": "Vence a uno grande y quédate con su cosa"
+ },
+ "nigromante_de_escoria": {
+  "clase": 20,
+  "nota": "Usa tus herramientas hasta que se rompan.",
+  "vive": "Gasta hasta el final 5 herramientas distintas, en 3 días.",
+  "acto": "Vence con una herramienta casi rota.",
+  "otra": "Haz algo con restos y regálalo.",
+  "a": "",
+  "b": "Vence con el último uso de algo"
+ },
+ "artillero_de_forja": {
+  "clase": 21,
+  "nota": "Dispara de lejos y trabaja el metal.",
+  "vive": "Acierta 5 tiros desde 20 bloques o más, en 2 días.",
+  "acto": "Acierta un tiro desde 40 bloques o más.",
+  "otra": "Dispara a 3 bloques o menos y que el golpe te empuje.",
+  "a": "",
+  "b": "Vence con metal pegado al enemigo"
+ },
+ "boticario_del_alba": {
+  "clase": 22,
+  "nota": "Cura a otros: animales, aldeanos o tu compañero.",
+  "vive": "Cura a 3 seres de tipos distintos. A un herido le sirve una manzana, miel o pan en la mano.",
+  "acto": "Cura a alguien al que le queda muy poca vida.",
+  "otra": "Cura a un enemigo.",
+  "a": "Cura a otro",
+  "b": "Vence con un mal devuelto"
+ },
+ "segador_del_pacto": {
+  "clase": 23,
+  "nota": "Acepta encargos y entrégalos el mismo día.",
+  "vive": "Entrega 6 encargos el mismo día que los tomas, en 4 días.",
+  "acto": "Hiere a un enemigo y véncelo antes de 20 segundos. Dos veces.",
+  "otra": "Hiere a un enemigo y deja que se vaya.",
+  "a": "Cumple un plazo",
+  "b": ""
+ },
+ "destilador_sombrio": {
+  "clase": 24,
+  "nota": "Pelea donde cuesta ver y respirar.",
+  "vive": "En la oscuridad y con poco aire, vence a 3 enemigos, en 2 días. Bajo el agua sirve.",
+  "acto": "Vence a un enemigo dentro del humo de una fogata.",
+  "otra": "Corre fuera del humo sin haber herido a nadie.",
+  "a": "Que tu nube muerda a un enemigo",
+  "b": "Vence a uno con la nube"
+ },
+ "ingeniero_de_lo_arcano": {
+  "clase": 43,
+  "nota": "Fabrica herramientas y armaduras, y úsalas.",
+  "vive": "Fabrica 5 piezas distintas, en 3 días.",
+  "acto": "Recibe un golpe llevando una armadura hecha por ti.",
+  "otra": "Fabrica algo y dáselo a otro.",
+  "a": "",
+  "b": ""
+ }
+}

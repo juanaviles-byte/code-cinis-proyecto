@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["PHP", "PPP"], "key": {"P": {"item": "minecraft:smooth_stone"}, "H": {"item": "minecraft:string"}}, "result": {"item": "codecinis:cuenco", "count": 1}}

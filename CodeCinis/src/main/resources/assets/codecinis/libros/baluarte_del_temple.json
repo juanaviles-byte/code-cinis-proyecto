@@ -1,0 +1,141 @@
+{
+ "nombre": "Libro del Baluarte del Temple",
+ "orden": 14,
+ "clase": 9,
+ "tapa_frente": "c0",
+ "tapa_atras": "c0",
+ "lomo": "lomo_c",
+ "costilla": "costilla_c",
+ "esquinas": "esquina_c",
+ "esquinas_lomo": false,
+ "brasa": [
+  "temple"
+ ],
+ "materiales": {
+  "c0": {
+   "colores": [
+    "#38343A",
+    "#322F34",
+    "#464248",
+    "#2E2B30"
+   ]
+  },
+  "c1": {
+   "colores": [
+    "#FFCC3A"
+   ],
+   "patron": "liso",
+   "encendido": [
+    "#FFE089"
+   ]
+  },
+  "c2": {
+   "colores": [
+    "#74482A",
+    "#684126",
+    "#7E5539",
+    "#5F3B22"
+   ]
+  },
+  "c3": {
+   "colores": [
+    "#A29CA6",
+    "#928C95",
+    "#A9A3AC",
+    "#858088"
+   ]
+  },
+  "c4": {
+   "colores": [
+    "#857F8A",
+    "#78727C",
+    "#8E8892",
+    "#6D6871"
+   ]
+  },
+  "c5": {
+   "colores": [
+    "#E8A828",
+    "#D19724",
+    "#EAAE37",
+    "#BE8A21"
+   ]
+  },
+  "lomo_c": {
+   "colores": [
+    "#272429",
+    "#232024",
+    "#2B282C",
+    "#1F1D20"
+   ]
+  },
+  "costilla_c": {
+   "colores": [
+    "#403C42",
+    "#4C484E",
+    "#322F34"
+   ]
+  },
+  "esquina_c": {
+   "colores": [
+    "#E0A020",
+    "#C18A1C",
+    "#E3AA36"
+   ]
+  },
+  "pagina": {
+   "colores": [
+    "#DCD6D0",
+    "#D4CFC9",
+    "#E5E0DC"
+   ]
+  },
+  "mancha": {
+   "colores": [
+    "#BFBAB5"
+   ]
+  },
+  "tinta": {
+   "colores": [
+    "#141014",
+    "#120E12"
+   ],
+   "patron": "ruido",
+   "encendido": [
+    "#FFA040",
+    "#FFE0A0"
+   ]
+  }
+ },
+ "leyenda": {
+  "A": "c0",
+  "B": "c1",
+  "C": "c2",
+  "D": "c3",
+  "E": "c4",
+  "F": "c5"
+ },
+ "portada": [
+  "AAAAAAAAAAAAAAAA",
+  "AFFFFFFFFFFAAAAA",
+  "FFEEDDDDDDFFABAA",
+  "FDDDDDEBEEEFABBA",
+  "FDDDDDBEEEEFAABA",
+  "FEEEEDBDBDDFAABB",
+  "FFDBBEEDBDDFAAAA",
+  "CFDDDBEDDDFFAAAA",
+  "AFDDDDBDDDFAAAAA",
+  "AAFEDDBDDFFAAAAA",
+  "AAFFDDBEFFAAAAAA",
+  "AAAFFDDFFAAAAAAA",
+  "AAAAFEEFFAAAAAAA",
+  "ABAAAFFFAAAAAAAA",
+  "AABAAFFAAAAABAAA",
+  "AAAAAAAAAAABBAAA",
+  "AAAAAAAABBBBAABA",
+  "AAAAAAAAABAAAAAA",
+  "AAAAAAAABBAAAAAA",
+  "AAAAAAAABAAAAAAA"
+ ],
+ "piezas": []
+}

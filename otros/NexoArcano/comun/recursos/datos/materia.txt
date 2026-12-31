@@ -1,0 +1,10 @@
+# id|nombre|estado|cómo se mueve|qué hace
+ceniza|Ceniza|Polvo|Cae, resbala y se amontona|Se la lleva una explosión
+brasa|Brasa|Sólido encendido|Cae rápido y rueda|Enciende lo que toca y se apaga en ceniza
+vaho|Vaho|Gas|Sube y busca la salida|Empuja hacia arriba si hay calor debajo
+espora|Espora|Semilla|Flota y se pega|Brota donde hay humedad
+savia|Savia|Líquido espeso|Baja lento y se estira|Pega a quien la pisa
+barro|Barro|Masa|Cae|Hunde y frena
+rescoldo|Rescoldo|Calor escondido|No se mueve|Enciende lo que tiene encima
+costra|Costra|Piedra|No se mueve|Sostiene
+ambar|Ámbar|Cristal|No se mueve|Guarda lo que atrapó

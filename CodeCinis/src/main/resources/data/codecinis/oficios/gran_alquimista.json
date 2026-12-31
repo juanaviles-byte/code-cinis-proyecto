@@ -1,0 +1,292 @@
+{
+ "recetas": [
+  {
+   "nombre": "con_0",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:sugar",
+     "cuantos": 1,
+     "dice": "Echa la primera sustancia"
+    },
+    {
+     "gesto": "PON",
+     "que": "#codecinis:sustancia",
+     "cuantos": 0,
+     "dice": "Echa la segunda"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Un golpe seco al corcho"
+    }
+   ],
+   "sale": "minecraft:glass_bottle",
+   "cuantos": 1
+  },
+  {
+   "nombre": "con_1",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:redstone",
+     "cuantos": 1,
+     "dice": "Echa la primera sustancia"
+    },
+    {
+     "gesto": "PON",
+     "que": "#codecinis:sustancia",
+     "cuantos": 0,
+     "dice": "Echa la segunda"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Un golpe seco al corcho"
+    }
+   ],
+   "sale": "minecraft:glass_bottle",
+   "cuantos": 1
+  },
+  {
+   "nombre": "con_2",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:glowstone_dust",
+     "cuantos": 1,
+     "dice": "Echa la primera sustancia"
+    },
+    {
+     "gesto": "PON",
+     "que": "#codecinis:sustancia",
+     "cuantos": 0,
+     "dice": "Echa la segunda"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Un golpe seco al corcho"
+    }
+   ],
+   "sale": "minecraft:glass_bottle",
+   "cuantos": 1
+  },
+  {
+   "nombre": "con_3",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:gunpowder",
+     "cuantos": 1,
+     "dice": "Echa la primera sustancia"
+    },
+    {
+     "gesto": "PON",
+     "que": "#codecinis:sustancia",
+     "cuantos": 0,
+     "dice": "Echa la segunda"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Un golpe seco al corcho"
+    }
+   ],
+   "sale": "minecraft:glass_bottle",
+   "cuantos": 1
+  },
+  {
+   "nombre": "con_4",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:slime_ball",
+     "cuantos": 1,
+     "dice": "Echa la primera sustancia"
+    },
+    {
+     "gesto": "PON",
+     "que": "#codecinis:sustancia",
+     "cuantos": 0,
+     "dice": "Echa la segunda"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Un golpe seco al corcho"
+    }
+   ],
+   "sale": "minecraft:glass_bottle",
+   "cuantos": 1
+  },
+  {
+   "nombre": "con_5",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:spider_eye",
+     "cuantos": 1,
+     "dice": "Echa la primera sustancia"
+    },
+    {
+     "gesto": "PON",
+     "que": "#codecinis:sustancia",
+     "cuantos": 0,
+     "dice": "Echa la segunda"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Un golpe seco al corcho"
+    }
+   ],
+   "sale": "minecraft:glass_bottle",
+   "cuantos": 1
+  },
+  {
+   "nombre": "con_6",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:honey_bottle",
+     "cuantos": 1,
+     "dice": "Echa la primera sustancia"
+    },
+    {
+     "gesto": "PON",
+     "que": "#codecinis:sustancia",
+     "cuantos": 0,
+     "dice": "Echa la segunda"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Un golpe seco al corcho"
+    }
+   ],
+   "sale": "minecraft:glass_bottle",
+   "cuantos": 1
+  },
+  {
+   "nombre": "con_7",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:kelp",
+     "cuantos": 1,
+     "dice": "Echa la primera sustancia"
+    },
+    {
+     "gesto": "PON",
+     "que": "#codecinis:sustancia",
+     "cuantos": 0,
+     "dice": "Echa la segunda"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Un golpe seco al corcho"
+    }
+   ],
+   "sale": "minecraft:glass_bottle",
+   "cuantos": 1
+  },
+  {
+   "nombre": "con_8",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:snowball",
+     "cuantos": 1,
+     "dice": "Echa la primera sustancia"
+    },
+    {
+     "gesto": "PON",
+     "que": "#codecinis:sustancia",
+     "cuantos": 0,
+     "dice": "Echa la segunda"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Un golpe seco al corcho"
+    }
+   ],
+   "sale": "minecraft:glass_bottle",
+   "cuantos": 1
+  },
+  {
+   "nombre": "con_9",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:charcoal",
+     "cuantos": 1,
+     "dice": "Echa la primera sustancia"
+    },
+    {
+     "gesto": "PON",
+     "que": "#codecinis:sustancia",
+     "cuantos": 0,
+     "dice": "Echa la segunda"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Un golpe seco al corcho"
+    }
+   ],
+   "sale": "minecraft:glass_bottle",
+   "cuantos": 1
+  },
+  {
+   "nombre": "con_10",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:bone_meal",
+     "cuantos": 1,
+     "dice": "Echa la primera sustancia"
+    },
+    {
+     "gesto": "PON",
+     "que": "#codecinis:sustancia",
+     "cuantos": 0,
+     "dice": "Echa la segunda"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Un golpe seco al corcho"
+    }
+   ],
+   "sale": "minecraft:glass_bottle",
+   "cuantos": 1
+  },
+  {
+   "nombre": "con_11",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:brown_mushroom",
+     "cuantos": 1,
+     "dice": "Echa la primera sustancia"
+    },
+    {
+     "gesto": "PON",
+     "que": "#codecinis:sustancia",
+     "cuantos": 0,
+     "dice": "Echa la segunda"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Un golpe seco al corcho"
+    }
+   ],
+   "sale": "minecraft:glass_bottle",
+   "cuantos": 1
+  }
+ ]
+}

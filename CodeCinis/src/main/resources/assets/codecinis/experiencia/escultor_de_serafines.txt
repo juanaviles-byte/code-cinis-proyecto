@@ -1,0 +1,4 @@
+id escultor_de_serafines
+material experiencia polvo color=a8997c,d9ccae,f3ead6,ffffff
+gesto sube
+numero f3ead6

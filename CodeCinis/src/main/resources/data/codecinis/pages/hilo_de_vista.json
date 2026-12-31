@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:hilo_de_vista",
+ "index": 812,
+ "type": "conjuro",
+ "pillar": "vigilia",
+ "margin": "lejos",
+ "cost": 12,
+ "effect": "codecinis:hilo_de_vista",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

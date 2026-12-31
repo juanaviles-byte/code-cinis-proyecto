@@ -1,0 +1,12 @@
+# La materia del Caballero de la Deuda: hierro al rojo que, al enfriarse, se endurece en esquirlas.
+material esquirla polvo color=5a5c64,45474e,70727a,383a40 densidad=9 resbala=.15
+material hierro polvo color=ffd070,ff8a30,ff5a20,d83010 densidad=9 resbala=.5
+material escoria polvo color=3a2620,4a2e24,2a1c18,5a3426 densidad=7 resbala=.3
+reaccion hierro vacio -> esquirla vacio .05
+reaccion esquirla vacio -> vacio vacio .012
+reaccion escoria vacio -> vacio vacio .02
+
+# El barrido: chispas de forja que dejan escoria.
+material barrido_vivo fuego color=ffe08a,ff8a30,e04010,701808 vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=5a3426,3a2620,70727a,45474e densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

@@ -1,0 +1,11 @@
+{
+  "id": "codecinis:candil",
+  "index": 1,
+  "type": "conjuro",
+  "margin": "doble",
+  "cost": 10,
+  "effect": "codecinis:candil",
+  "sources": [
+    { "from": "hoguera", "mark": "hollin" }
+  ]
+}

@@ -1,0 +1,10 @@
+{ "cambios": [
+  {"que": "perdida", "grupo": "cambio_duelo", "hace": ["apaga", "marchita"]},
+  {"que": "nace", "grupo": "cambio_nace", "hace": ["florece"]},
+  {"que": "animo", "si": "mal", "grupo": "cambio_mal", "hace": ["apaga", "marchita"]},
+  {"que": "animo", "si": "bien", "grupo": "cambio_bien", "hace": ["enciende", "florece"]},
+  {"que": "ayuda", "grupo": "cambio_ayuda", "hace": ["enciende", "florece"]},
+  {"que": "golpe", "grupo": "cambio_golpe", "hace": []},
+  {"que": "familia", "grupo": "cambio_familia", "hace": []},
+  {"que": "rol", "grupo": "oficio_{o}", "hace": []}
+] }

@@ -1,0 +1,5 @@
+# Señor de los Elementos: fuego, hielo, rayo y piedra en capas
+id senor_de_los_elementos
+material experiencia polvo color=f97316,86cdeb,ebdca0,93989f
+gesto sube
+numero c5eefb

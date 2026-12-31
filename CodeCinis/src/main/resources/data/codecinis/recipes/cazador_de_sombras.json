@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "HCH",
+  " H ",
+  "PPP"
+ ],
+ "key": {
+  "H": {
+   "item": "minecraft:string"
+  },
+  "C": {
+   "item": "minecraft:leather"
+  },
+  "P": {
+   "item": "minecraft:cobblestone"
+  }
+ },
+ "result": {
+  "item": "codecinis:cazador_de_sombras"
+ }
+}

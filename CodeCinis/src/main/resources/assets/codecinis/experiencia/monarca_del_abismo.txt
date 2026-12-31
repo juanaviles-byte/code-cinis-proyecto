@@ -1,0 +1,5 @@
+# Monarca del Abismo: sombra viva de los vencidos
+id monarca_del_abismo
+material experiencia gas color=6e1027,a31c3c,d8445f,f9a3ac
+gesto sube
+numero d8445f

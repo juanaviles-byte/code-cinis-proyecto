@@ -1,0 +1,14 @@
+{
+ "replace": false,
+ "values": [
+  "codecinis:aldea_hongal",
+  "codecinis:aldea_copas",
+  "codecinis:aldea_islas",
+  "codecinis:aldea_herreros",
+  "codecinis:aldea_palafitos",
+  "codecinis:aldea_caleta",
+  "codecinis:aldea_cerro",
+  "codecinis:aldea_cascada",
+  "codecinis:aldea_socavon"
+ ]
+}

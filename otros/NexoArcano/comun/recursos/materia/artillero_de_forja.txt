@@ -1,0 +1,20 @@
+# La materia del Artillero de Forja: pólvora que se amontona en la cámara, chispas y vapor que llena el tubo.
+material vapor_tiro gas color=ffffffe0,f0f4f4d0,dce6e4b0,b8c8c470 vida=110 lento=.45
+material polvora polvo color=3a3230,54463c,2a2424,7a5230,e8842c densidad=11 resbala=.6
+material chispa_forja fuego color=fff4c0,ffc050,f07820,a83408 vida=20
+material verdin polvo color=5aa890,7cc8ac,3e806c,c07a4c densidad=9 resbala=.5
+reaccion verdin vacio -> vacio vacio .02
+
+# El vapor que se enfría gotea y moja la pólvora; la mala senda tapa el tubo de hollín.
+material gotera liquido color=8ab8c4,6e9cac,a4ccd4 cresta=dcf0f4 densidad=9 reparte=12
+reaccion gotera polvora -> gotera barrillo .08
+material barrillo polvo color=5c5a58,4a4a4a,6e6c6a densidad=12 resbala=.2
+reaccion barrillo vacio -> vacio vacio .008
+reaccion gotera vacio -> vacio vacio .002
+material hollin polvo color=14100f,241c1a,0c0a0a,3a2c28 densidad=8 resbala=.35
+material humo_tizne gas color=2a2220d0,1c1614b0,3a302c80 vida=80 lento=.4
+
+# El barrido: borde al rojo que deja limaduras de cobre.
+material barrido_vivo fuego color=fff4c0,ffb040,f06a1c,a83408 vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=5aa890,c07a4c,3e806c,54463c densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

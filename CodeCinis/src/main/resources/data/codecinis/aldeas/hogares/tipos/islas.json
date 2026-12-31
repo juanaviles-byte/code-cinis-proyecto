@@ -1,0 +1,20 @@
+{
+ "maderas": ["birch", "spruce", "birch", "oak"],
+ "colores": ["light_blue white", "white yellow", "cyan white", "light_gray white", "light_gray light_blue", "white light_blue", "yellow light_blue"],
+ "cosas": {
+  "taburete": ["{m}_slab[type=bottom]", "white_wool", "{c}_wool"],
+  "velador": ["{m}_planks", "white_wool", "barrel[facing=up]"],
+  "saco": ["white_wool ~2", "dried_kelp_block ~2", "light_gray_wool"],
+  "poste": ["{m}_fence"],
+  "ladrillo": ["cobblestone", "stone_bricks", "calcite", "polished_diorite"],
+  "barrica": ["barrel[facing=up]", "barrel ~2", "farmersdelight:wooden_basket", "farmersdelight:{m}_cabinet"],
+  "luz_techo": ["lantern[hanging=true]"],
+  "maceta": ["potted_azure_bluet", "potted_oxeye_daisy", "potted_white_tulip", "potted_birch_sapling", "potted_cornflower"],
+  "planta": ["potted_birch_sapling", "potted_white_tulip"],
+  "comida": ["marco[facing=up]|item:cooked_cod", "marco[facing=up]|item:dried_kelp", "marco[facing=up]|item:cooked_salmon", "marco[facing=up]|item:bread", "marco[facing=up]|item:glass_bottle"],
+  "colgado": ["marco|item:fishing_rod", "marco|item:string", "marco|item:feather", "marco|item:dried_kelp", "marco|item:spyglass", "marco|item:white_wool"],
+  "recuerdo": ["white_wool", "dried_kelp_block", "potted_birch_sapling"]
+ },
+ "puede": ["birch_*", "stripped_birch_*", "dried_kelp_block", "calcite", "polished_diorite*", "lightning_rod", "scaffolding", "ladder", "glow_lichen"],
+ "jamas": ["*sandstone*", "potted_cactus", "deepslate*", "mud_*", "*_mushroom*", "mushroom_stem", "shroomlight", "*blackstone*", "anvil", "melon", "terracotta", "*_terracotta", "honey*", "bee*"]
+}

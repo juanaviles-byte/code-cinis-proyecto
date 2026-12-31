@@ -1,0 +1,71 @@
+{
+  "clase": 2,
+  "dificultad": 1,
+  "pilares": [
+    "alquimia"
+  ],
+  "habitos": [
+    "MEZCLA",
+    "CONJURO",
+    "FUEGO"
+  ],
+  "eje": 3,
+  "oferta": "Le echaste cosas al agua para ver qué pasaba. Más de una vez. Conozco ese tipo de curiosidad: quema cejas.",
+  "frase": "Todo se puede echar a perder, y a veces lo echado a perder es mejor.",
+  "objeto": "Frasco que no Estalló",
+  "lugar": "El Alambique de Campo: caldero, fuego y pararrayos",
+  "vivencia": {
+    "hecho": "MEZCLA",
+    "veces": 3,
+    "distinto": "receta"
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "PON",
+        "que": "minecraft:glass_bottle",
+        "dice": "Frasco"
+      },
+      {
+        "gesto": "ESPERA",
+        "ticks": 60,
+        "margen": 20,
+        "dice": "Espera el silbido"
+      },
+      {
+        "gesto": "MANTEN",
+        "ticks": 20,
+        "dice": "Destapa a tiempo"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "MEZCLA",
+    "veces": 1,
+    "cuando": [
+      "nuevo"
+    ]
+  },
+  "otra": {
+    "hecho": "MEZCLA",
+    "veces": 1,
+    "cuando": [
+      "mal_tiempo",
+      "a_cielo_abierto"
+    ]
+  },
+  "eco": {
+    "dice": "Un frasco que bebes te avisa antes si te conviene.",
+    "hecho": "COME",
+    "cuando": [],
+    "efecto": "avisa",
+    "cuanto": 1,
+    "descanso": 0
+  },
+  "despide": "Quedó la mancha en la tapa. No sale. No la cobro.",
+  "recibe": "Vienes con las manos limpias. Eso se arregla en una tarde."
+}

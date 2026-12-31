@@ -1,0 +1,17 @@
+{
+ "replace": false,
+ "values": [
+  "minecraft:sugar",
+  "minecraft:redstone",
+  "minecraft:glowstone_dust",
+  "minecraft:gunpowder",
+  "minecraft:slime_ball",
+  "minecraft:spider_eye",
+  "minecraft:honey_bottle",
+  "minecraft:kelp",
+  "minecraft:snowball",
+  "minecraft:charcoal",
+  "minecraft:bone_meal",
+  "minecraft:brown_mushroom"
+ ]
+}

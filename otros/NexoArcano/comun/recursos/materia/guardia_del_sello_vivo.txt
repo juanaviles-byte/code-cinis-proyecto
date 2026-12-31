@@ -1,0 +1,17 @@
+# La materia de la Guardia del Sello Vivo: luz que corre como agua, vapor de luz y virutas de acero.
+material luz_viva liquido color=40e0c0,28b89c,78f4dc cresta=e0fff8 densidad=10 reparte=6
+reaccion luz_viva vacio -> vacio vacio .02
+material destello fuego color=f0fffa,a0ffe8,50e8c8,28a890 vida=22
+material vapor_luz gas color=a0f0e070,70c8b850,40807430 vida=70 lento=.35
+material viruta polvo color=5c6878,8894a4,3a4450 densidad=13 resbala=.6
+reaccion viruta vacio -> vacio vacio .03
+
+# La luz que se ensucia.
+material turbia liquido color=5a0c18,7a1420,38080e cresta=b02838 densidad=12 reparte=2 lento=.7
+reaccion turbia vacio -> vacio vacio .008
+material humo_rojo gas color=6a182890,40101c70,200a1040 vida=70 lento=.5
+
+# El barrido: luz de agua que deja acero.
+material barrido_vivo fuego color=f0fffa,90f8e0,40d8b8,208c78 vida=22 muere=barrido_resto:.35
+material barrido_resto polvo color=3a4450,5c6878,40a890,202830 densidad=9 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

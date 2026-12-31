@@ -1,0 +1,76 @@
+{
+  "clase": 17,
+  "dificultad": 3,
+  "pilares": [
+    "alquimia",
+    "naturaleza"
+  ],
+  "habitos": [
+    "RUMBO",
+    "AGUA",
+    "MEZCLA"
+  ],
+  "eje": 3,
+  "oferta": "Andas de un lado a otro probando el agua, y siempre pones la misma cara. Eso es paladar.",
+  "frase": "Cada lugar tiene un gusto, y la única manera de llevárselo es soplarle un frasco.",
+  "objeto": "Sorbo de Tres Caminos",
+  "lugar": "Una fogata, donde se juntan dos biomas",
+  "vivencia": {
+    "hecho": "BIOMA",
+    "veces": 4,
+    "distinto": "bioma",
+    "cuando": [
+      "toma_agua"
+    ]
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "PON",
+        "que": "#minecraft:sand",
+        "dice": "Arena del lugar"
+      },
+      {
+        "gesto": "ESPERA",
+        "ticks": 80,
+        "margen": 24,
+        "dice": "Hasta que se ponga naranja"
+      },
+      {
+        "gesto": "CAMINA",
+        "veces": 6,
+        "dice": "Sopla andando"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "MEZCLA",
+    "veces": 1,
+    "cuando": [
+      "bioma_nuevo"
+    ]
+  },
+  "otra": {
+    "hecho": "BIOMA",
+    "veces": 1,
+    "cuando": [
+      "vuelve_al_primero"
+    ]
+  },
+  "eco": {
+    "dice": "Beber agua de un bioma nuevo te quita un mal.",
+    "hecho": "COME",
+    "cuando": [
+      "bioma_nuevo"
+    ],
+    "efecto": "limpia",
+    "cuanto": 1,
+    "descanso": 600
+  },
+  "despide": "Dejaste un frasco. No lo voy a abrir. Huele a camino.",
+  "recibe": "No traigas todo. Trae hambre de saber a qué sabe."
+}

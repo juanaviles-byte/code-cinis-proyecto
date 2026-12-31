@@ -1,0 +1,4 @@
+# El barrido del Juez: la línea avanza y deja luz y sombra mezcladas.
+material barrido_vivo fuego color=ffffff,d6efff,a987ff,33244a vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=ffdf9a,e9ddcf,54427a,33244a densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

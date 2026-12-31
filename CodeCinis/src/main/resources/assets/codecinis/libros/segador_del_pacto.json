@@ -1,0 +1,169 @@
+{
+ "nombre": "Libro del Segador del Pacto",
+ "orden": 28,
+ "clase": 23,
+ "tapa_frente": "c0",
+ "tapa_atras": "c0",
+ "lomo": "lomo_c",
+ "costilla": "costilla_c",
+ "esquinas": "esquina_c",
+ "esquinas_lomo": false,
+ "brasa": [
+  "sombras",
+  "corrupcion"
+ ],
+ "materiales": {
+  "c0": {
+   "colores": [
+    "#1D2236",
+    "#1A1F31",
+    "#2D3144",
+    "#181C2C"
+   ]
+  },
+  "c1": {
+   "colores": [
+    "#6A1424",
+    "#5F1220",
+    "#742433",
+    "#57101E"
+   ]
+  },
+  "c2": {
+   "colores": [
+    "#9C9AAA",
+    "#8C8B99",
+    "#A3A1B0",
+    "#807E8B"
+   ]
+  },
+  "c3": {
+   "colores": [
+    "#C6C4D2",
+    "#B2B0BD",
+    "#CAC8D5",
+    "#A2A1AC"
+   ]
+  },
+  "c4": {
+   "colores": [
+    "#6A6878",
+    "#5F5E6C",
+    "#747381",
+    "#575562"
+   ]
+  },
+  "c5": {
+   "colores": [
+    "#0E0F18",
+    "#0D0E16",
+    "#1F2028",
+    "#0B0C14"
+   ]
+  },
+  "c6": {
+   "colores": [
+    "#8A2236",
+    "#7C1F31",
+    "#923144",
+    "#711C2C"
+   ]
+  },
+  "c7": {
+   "colores": [
+    "#D04AFF"
+   ],
+   "patron": "liso",
+   "encendido": [
+    "#E392FF"
+   ]
+  },
+  "c8": {
+   "colores": [
+    "#DDDBE8",
+    "#C7C5D1",
+    "#DFDEEA",
+    "#B5B4BE"
+   ]
+  },
+  "lomo_c": {
+   "colores": [
+    "#191820",
+    "#16161D",
+    "#1B1B23",
+    "#14141A"
+   ]
+  },
+  "costilla_c": {
+   "colores": [
+    "#2D2C36",
+    "#3A3943",
+    "#202029"
+   ]
+  },
+  "esquina_c": {
+   "colores": [
+    "#6A6878",
+    "#5B5967",
+    "#797786"
+   ]
+  },
+  "pagina": {
+   "colores": [
+    "#E6DCC8",
+    "#DED4C1",
+    "#ECE5D6"
+   ]
+  },
+  "mancha": {
+   "colores": [
+    "#C8BFAE"
+   ]
+  },
+  "tinta": {
+   "colores": [
+    "#120A18",
+    "#100915"
+   ],
+   "patron": "ruido",
+   "encendido": [
+    "#FFA040",
+    "#FFE0A0"
+   ]
+  }
+ },
+ "leyenda": {
+  "A": "c0",
+  "B": "c1",
+  "C": "c2",
+  "D": "c3",
+  "E": "c4",
+  "F": "c5",
+  "H": "c6",
+  "I": "c7",
+  "J": "c8"
+ },
+ "portada": [
+  "HBBBAAAAAAABBBHH",
+  "HBBBAAAAAAABBBHH",
+  "BBAAAAAAAAAAABBB",
+  "BBAAAAAAAAAAAABB",
+  "DCCCCDCCCCCCCCCC",
+  "AAAAAAAAAAAAAAAA",
+  "JJJAJJAJJJAAAAAA",
+  "EJJAJJAEJJAAAAAA",
+  "AAAAAAAAAAAAAAAA",
+  "AAAAAAAAAAAAAAAA",
+  "AAAAAAAAAAAAAAAA",
+  "AAAAAAAAAAAAAAAA",
+  "AAAAAAAAAAAAAAAA",
+  "AAAAAAAAAAAAAAAA",
+  "AAAAAAAAAAAAAAAA",
+  "DCCCCDCCCCCCCCCC",
+  "BBAAAAAAAAAAAABB",
+  "BBAAAAAAAAAAABBB",
+  "HBBBAAAAAAABBBHH",
+  "HBBBAAAAAAABBBHH"
+ ],
+ "piezas": []
+}

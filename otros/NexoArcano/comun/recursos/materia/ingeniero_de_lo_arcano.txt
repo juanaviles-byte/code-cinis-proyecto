@@ -1,0 +1,18 @@
+# La materia del Ingeniero: solo hay granos vivos al rojo y al verter. El metal frío es sólido y lo dibuja la mesa.
+material metal_rojo liquido color=ffdc62,ffb83a,ff9a24,ffe88c cresta=fff6cc densidad=30 reparte=12
+material chispa fuego color=fffbe0,ffe27a,ffb52e,e2600b vida=16
+material limadura polvo color=8a4a20,5a5048,c4753b,3e3a3c densidad=12 resbala=.6
+reaccion limadura vacio -> vacio vacio .02
+# El agua del temple.
+material agua liquido color=2c62a8c8,3470bcc8,2a5c9cc8,3a7ac8c8 cresta=9fd8ffe0 densidad=10 reparte=24
+# Forjar, en ámbar: corre como líquido y se asienta.
+material forja_viva liquido color=ff9632,ffb25a,e07a1c,ffd09a densidad=6 reparte=8
+reaccion forja_viva vacio -> vacio vacio .006
+# Faltan materiales: escoria gris. Mala senda: óxido.
+material escoria_gris polvo color=6f7276,7d8084,62656a,85888c densidad=12 resbala=.2
+material oxido polvo color=8a2f18,6a2010,a0421e,4a160a densidad=12 resbala=.3
+material carbon solido color=2a2426,3a2a26,e2480b,ff8a24,1a1416,b83a10
+# El barrido: granos encendidos que dejan limadura.
+material barrido_vivo fuego color=eefccb,b8f07a,86c84a,4c8a2c vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=656d78,c4753b,565d67,8a939e densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

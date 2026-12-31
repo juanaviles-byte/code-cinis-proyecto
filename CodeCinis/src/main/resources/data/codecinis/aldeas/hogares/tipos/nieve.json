@@ -1,0 +1,19 @@
+{
+ "maderas": ["spruce", "spruce", "dark_oak"],
+ "colores": ["white light_gray", "red white", "light_blue white", "cyan light_blue", "brown white", "light_gray red", "orange white"],
+ "cosas": {
+  "fogon": ["campfire[lit=true] ~2", "furnace[lit=true]", "smoker[lit=true]"],
+  "alfombra": ["white_carpet", "brown_carpet", "light_gray_carpet", "{c}_carpet"],
+  "taburete": ["{m}_slab[type=bottom]", "white_wool"],
+  "saco": ["packed_ice", "hay_block ~2", "farmersdelight:potato_crate", "{m}_log[axis=@x] ~2"],
+  "ladrillo": ["stone_bricks ~2", "cobblestone", "polished_andesite"],
+  "maceta": ["potted_spruce_sapling", "potted_fern", "potted_azure_bluet", "potted_white_tulip"],
+  "planta": ["potted_spruce_sapling", "potted_fern"],
+  "luz_mesa": ["{c}_candle[candles=4,lit=true]", "candle[candles=3,lit=true]", "lantern ~2"],
+  "comida": ["marco[facing=up]|item:cooked_cod", "marco[facing=up]|item:baked_potato", "marco[facing=up]|item:rabbit_stew", "marco[facing=up]|item:cooked_salmon", "marco[facing=up]|item:mushroom_stew"],
+  "colgado": ["marco|item:cod", "marco|item:salmon", "marco|item:rabbit_hide", "marco|item:fishing_rod", "marco|item:leather"],
+  "recuerdo": ["packed_ice", "snow_block", "potted_spruce_sapling"]
+ },
+ "puede": ["dark_oak_*", "stripped_dark_oak_*", "packed_ice", "blue_ice", "snow_block", "polished_andesite*", "andesite*", "campfire"],
+ "jamas": ["*sandstone*", "sand", "potted_cactus", "melon", "terracotta", "*_terracotta", "bamboo*", "jungle_*", "*mangrove*", "*_mushroom_block", "shroomlight", "mud_*", "*copper*", "*coral*", "honey*", "bee*"]
+}

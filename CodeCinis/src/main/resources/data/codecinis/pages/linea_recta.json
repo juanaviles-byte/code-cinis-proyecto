@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:linea_recta",
+ "index": 806,
+ "type": "conjuro",
+ "pillar": "vigilia",
+ "margin": "lejos",
+ "cost": 20,
+ "effect": "codecinis:linea_recta",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+# id|titulo|una linea
+libro_nuevo|El libro por pestañas|Ahora, Botones, Tu clase, Mundo, Oficios, Cartas, Conjuros y Ajustes. «Ahora» dice siempre qué puedes hacer.
+mira|Botones según lo que miras|Abajo a la derecha sale qué hace cada botón sobre lo que tienes enfrente. Se va solo.
+huellas|Huellas|Cada suelo guarda tus pasos a su manera. En la nieve y el barro duran más; agachado no dejas ninguna.
+portadores|Portadores|Gente con su propio grimorio aparece donde calza su clase. Se les habla, se les desafía de a uno o de a dos, y pueden acompañarte.
+cronica|La Crónica|El libro anota qué pasó, quién lo contó y qué creía antes. Agachado y con la mano libre, habla con la gente de una aldea.
+altar|El altar en una carta|Usa una carta en blanco sobre el Pedestal, con el libro encima. Entra con su horno, su yunque y su caldero. Esa carta lo pone de nuevo.
+dibujos_objetos|Objetos con dibujo propio|Los 505 objetos que faltaban ya tienen dibujo nuestro, en Normal y en HD: comida, minerales, discos, botes, relojes y mas.
+pulso|Cuatro edificios raros|Aparecen en terreno que todavía no pisas. Son chicos y están lejos uno del otro. En uno hay algo para ti.
+sin_contar|Cosas que no se anuncian|Hay novedades que no salen en esta lista. Se encuentran jugando.
+clases|Elige tu clase|En el atril de la sala puedes ser cualquiera, las veces que quieras.
+lugares|Los lugares recuerdan|Cuídalos, sácales provecho o déjalos. Agachado, quieto y con el libro en la mano, los escuchas.
+bloques|Bloques vivos|Cada bloque siente a su manera. Písalo, pícalo y míralo deshacerse.
+recoge|El libro guarda|Lo que sacas se deshace y el libro lo guarda contigo. Agachado, cae al suelo. Se cambia en Ajustes.
+libros|Un libro por clase|Cada clase lleva el suyo, con su tapa y sus hojas. Míralo al costado o en la tableta.
+pixeles|Todo en pixeles|Los cuerpos son de cajas. Los pixeles se sueltan al armarse, al romperse y al atacar.
+cuerpos|Cuerpos por partes|Vence y corta con tijeras. La parte cae y se recoge: guárdala en un cofre o en el libro, y cósela en la mesa de costura.
+ingeniero|El Ingeniero|Mantén el botón del libro para cubrirte. La cuna está junto al Fogón.
+herreria|El trato de tu clase|Junto a un yunque, dale un mineral a tu arma. Cada clase lo hace a su manera.
+alquimia|Brebajes|Caldero, fuego y seis cosas. Al beberlo se nota en tu cuerpo, sea cual sea.
+hongos|Los hongos|Se les da de comer, se quedan donde les dices y tienen tres poderes nuevos.
+cartas|Cartas de criatura|Usa una carta en blanco sobre una criatura débil o tranquila.
+almacen|Cartas para llamar|Quien llama criaturas las guarda ahí. Agachado y cruceta izquierda abre el mazo en el brazo.
+mazo|Duelo de invocadores|Tus cartas se vuelven criaturas. Juega contra el libro, o frente a otra persona con L2.
+arcanos|El arcano del día|Saca uno en el altar. Da una ventaja y cobra algo, hasta mañana.
+viajes|Viajar|Deja marcas y vuelve a ellas. Cada clase viaja a su manera.
+mapa|El mapa|Una página del libro con lo que ya pisaste.
+pueblos|Los pueblos|Cada uno te encarga algo al día. Y un herrero le da a tu arma el trato de tu clase.
+materia|Materia viva|Ceniza, brasa, vaho, espora y savia. Júntalas y mira qué pasa.
+interfaz|Tu clase en la pantalla|La barra, el inventario y el menú cambian con tu clase. Se apaga en Ajustes.

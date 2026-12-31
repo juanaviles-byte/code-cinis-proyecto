@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:leccion",
+ "index": 811,
+ "type": "conjuro",
+ "pillar": "temple",
+ "margin": "ancho",
+ "cost": 10,
+ "effect": "codecinis:leccion",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:olor_de_lugar",
+  "index": 835,
+  "type": "conjuro",
+  "pillar": "oficio",
+  "margin": "lejos",
+  "cost": 10,
+  "effect": "codecinis:olor_de_lugar",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

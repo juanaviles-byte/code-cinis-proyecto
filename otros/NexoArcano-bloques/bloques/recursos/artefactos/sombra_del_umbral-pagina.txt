@@ -1,0 +1,44 @@
+# Ficha común: vale para la versión base (libro) y la cúbica (Bloques).
+id sombra_del_umbral-pagina
+nombre Página a oscuras
+clase sombra_del_umbral
+pilares sombras
+pedido camino | propuesta: el juego todavía no lo tiene | hasta 64 bytes: las casillas por donde pasa el dedo, en orden, en una cuadrícula de 16×16 como la de «sembrar»
+
+[gesto] igual en las dos
+Sostener el dedo hasta que no quede luz y después dibujar un camino sin verlo.
+Usa los gestos comunes «cubrir» (la sombra avanza mientras se sostiene) y «trazar».
+Se puede deshacer: soltar antes devuelve la luz; al terminar, el camino se ve 1,4 segundos y se puede borrar. Repetirlo no da nada.
+
+[estados] iguales en las dos
+quieto            página clara con un candil encendido
+tomado            la sombra avanza en cuadritos; después el camino se dibuja a ciegas, con apenas unas motas bajo el dedo
+listo             las huellas aparecen; todavía se pueden borrar
+aceptado          las huellas se encienden una tras otra, como si alguien caminara
+faltan materiales la sombra se rompe en huecos de luz
+aquí no se puede  la luz vuelve desde los bordes y barre las huellas
+mala senda        las huellas se derriten y corren hacia abajo
+
+[materia viva] recursos/materia/sombra_del_umbral.txt
+suelta     jirones de sombra, motas de luz y huellas
+reacciona  las huellas se derriten en mala senda
+deja       nada: las motas se apagan solas
+barrido    violeta que se deshace en cubos negros
+
+[diseño base] base/nexo/motor/UmbralBase.java
+Pliego claro entre dos varas moradas, con un candil adelante. La sombra son cubitos con volumen que tapan el papel; algunos ya flotan sueltos a la derecha.
+El papel de este libro es negro y lleva tinta clara, como en su lámina.
+colores papel e8dcb6 dccca0 · varas 4a2470 6a34a0 · sombra 0c0912 120d1a
+Por ahora muestra los estados; falta unirla al dedo.
+
+[diseño cúbico] src/nexo/bloques/UmbralBloques.java
+La ventana entera es la página. La sombra crece desde el dedo en cuadritos, con el borde violeta.
+colores papel dccca0 eee4c2 · sombra 040308 0c0912 · borde 6a34a0 2e1a4a
+
+[en el juego] propuesta, sin construir
+El camino aparece en el suelo, delante de la persona, y solo ella lo ve. Se apaga detrás de sus pasos.
+El largo en bloques y lo que dura los decide el juego.
+
+[peso de dibujo] medido en el PC
+cúbico  13 llamadas y unos 2.020 triángulos en toda la pantalla; 156 son de los objetos
+base    hasta unos 7.500, con la página toda a oscuras triángulos del artefacto, sumados a los del libro

@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:cuatro_esquinas",
+ "index": 807,
+ "type": "conjuro",
+ "pillar": "vigilia",
+ "margin": "cerca",
+ "cost": 15,
+ "effect": "codecinis:cuatro_esquinas",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

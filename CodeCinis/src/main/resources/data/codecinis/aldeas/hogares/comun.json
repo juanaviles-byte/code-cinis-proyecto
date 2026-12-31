@@ -1,0 +1,36 @@
+{
+ "signos": {
+  "C": "$cama[part=head,facing=@atras]", "P": "$cama[part=foot,facing=@atras]",
+  "M": "$mesa", "m": "$velador", "a": "$silla[facing=@atras]", "f": "$silla[facing=@frente]", "i": "$silla[facing=@izq]", "d": "$silla[facing=@der]", "T": "$taburete",
+  "b": "$barrica*[facing=@frente]", "B": "$barrica*[facing=@frente]|cofre:despensa_{t}", "K": "$cofre[facing=@frente]|cofre:ropa", "E": "$alacena[facing=@frente]", "L": "bookshelf", "l": "$libros*[facing=@frente]",
+  "H": "$fogon[facing=@frente]", "h": "$olla*", "D": "$ladrillo", "U": "$agua",
+  "v": "$luz_mesa", "V": "$luz_piso", "W": "$luz_techo", "w": "$luz_muro[facing=@frente]", "k": "chain[axis=y]",
+  "o": "$maceta*", "O": "$vasija*[facing=@frente]", "z": "$seco*", "Y": "$saco*", "y": "$planta*",
+  "p": "$poste", "q": "$viga[axis=y]", "Q": "$viga[axis=@x]", "S": "$repisa[facing=@frente]", "s": "$en_repisa*", "x": "$en_mesa*",
+  "g": "$alfombra", "G": "$alfombra2", "t": "$tela", "r": "$tapiz[facing=@frente]", "R": "$tapiz2[facing=@frente]", "n": "$colgado*[facing=@frente]", "j": "$juguete*", "c": "$comida*"
+ },
+ "maderas": ["oak", "spruce"],
+ "colores": ["yellow white", "red white", "green white"],
+ "cosas": {
+  "cama": ["{c}_bed"], "mesa": ["{m}_slab[type=top] ~3", "{m}_trapdoor[half=top,open=false,facing=@frente] ~2", "{m}_planks"], "velador": ["{m}_planks", "barrel[facing=up]", "{m}_slab[type=top] ~2"],
+  "silla": ["{m}_stairs[half=bottom]"], "taburete": ["{m}_slab[type=bottom]"],
+  "barrica": ["barrel[facing=up] ~2", "barrel ~2", "farmersdelight:{m}_cabinet"], "cofre": ["chest ~3", "farmersdelight:{m}_cabinet"], "alacena": ["barrel", "farmersdelight:{m}_cabinet"],
+  "libros": ["chiseled_bookshelf[slot_0_occupied=true,slot_1_occupied=true,slot_3_occupied=true]", "chiseled_bookshelf[slot_1_occupied=true,slot_2_occupied=true,slot_4_occupied=true,slot_5_occupied=true]", "chiseled_bookshelf[slot_0_occupied=true,slot_5_occupied=true]"],
+  "fogon": ["smoker[lit=true]", "furnace[lit=true]", "farmersdelight:stove[lit=true]"], "olla": ["cauldron", "water_cauldron[level=3]"], "olla_encima": ["farmersdelight:cooking_pot[facing=@frente]", "farmersdelight:skillet[facing=@frente]", "air"], "agua": ["water_cauldron[level=3]"],
+  "ladrillo": ["cobblestone", "stone_bricks", "bricks"],
+  "luz_mesa": ["{c}_candle[candles=2,lit=true]", "candle[candles=3,lit=true]", "{d}_candle[candles=1,lit=true]", "lantern"], "luz_piso": ["lantern"], "luz_techo": ["lantern[hanging=true]"], "luz_muro": ["wall_torch"],
+  "apagada": ["{c}_candle[candles=2,lit=false]", "candle[candles=1,lit=false]"],
+  "maceta": ["potted_fern"], "vasija": ["decorated_pot"], "seco": ["potted_dead_bush"], "saco": ["hay_block"], "planta": ["$maceta*"],
+  "poste": ["{m}_fence"], "viga": ["stripped_{m}_log"], "repisa": ["{m}_trapdoor[half=top,open=false]", "{m}_slab[type=top]"],
+  "en_repisa": ["$maceta* ~2", "$vasija* ~2", "$luz_mesa", "$seco*", "air ~2"], "en_mesa": ["$comida* ~3", "$maceta*", "$luz_mesa ~2", "air"],
+  "alfombra": ["{c}_carpet"], "alfombra2": ["{d}_carpet"], "tela": ["{c}_wool"], "tapiz": ["{c}_wall_banner"], "tapiz2": ["{d}_wall_banner"],
+  "comida": ["marco[facing=up]|item:bread", "marco[facing=up]|item:bowl"], "colgado": ["marco|item:wheat"],
+  "juguete": ["marco[facing=up]|item:oak_boat", "marco[facing=up]|item:leather_horse_armor", "marco[facing=up]|item:wooden_sword", "{d}_wool", "marco[facing=up]|item:feather"],
+  "recuerdo": ["potted_fern"], "tablon": ["{m}_planks", "{m}_slab[type=top]"], "piso_blando": ["{c}_carpet"], "cuna": ["white_wool"], "brote": ["potted_oak_sapling", "potted_spruce_sapling"], "telarana": ["cobweb"]
+ },
+ "puede": ["*_bed", "*_candle", "candle", "*_candle_cake", "cake", "*_carpet", "*_wool", "*_wall_banner", "*_banner", "potted_*", "flower_pot", "barrel", "chest", "crafting_table", "furnace", "smoker", "lantern", "torch", "wall_torch", "chain", "bookshelf", "chiseled_bookshelf", "lectern", "decorated_pot", "stone_button", "light_blue_wall_banner", "cauldron", "water_cauldron", "composter", "loom", "cartography_table", "fletching_table", "grindstone", "stonecutter", "smithing_table", "brewing_stand", "hay_block", "cobweb", "tripwire_hook", "note_block", "pumpkin", "target", "glass", "glass_pane",
+  "basalt", "coal_block", "scaffolding", "*_weighted_pressure_plate", "oak_*", "spruce_*", "stripped_oak_*", "stripped_spruce_*", "cobblestone*", "stone_brick*", "bricks", "brick_*", "farmersdelight:*_cabinet", "farmersdelight:cooking_pot", "farmersdelight:skillet", "farmersdelight:stove", "farmersdelight:cutting_board", "farmersdelight:*_basket", "farmersdelight:rope", "farmersdelight:*_crate", "farmersdelight:canvas_rug"],
+ "jamas": ["*_concrete", "*_concrete_powder", "purple_*", "magenta_*", "potted_allium", "*amethyst*", "sculk*", "crying_obsidian", "*obsidian", "end_*", "purpur_*", "chorus_*", "shulker_box", "*_shulker_box", "ender_chest", "jukebox", "tnt", "piston", "sticky_piston", "observer", "dispenser", "dropper", "comparator", "repeater", "redstone_block", "redstone_lamp", "beacon", "bell", "sea_lantern", "daylight_detector", "iron_door", "iron_trapdoor", "quartz_*", "*_quartz*", "smooth_quartz*", "nether_*", "*nether*", "soul_*", "*_skull", "*_head", "wither_*", "spawner", "command_block", "enchanting_table", "conduit", "respawn_anchor", "lodestone", "diamond_block", "gold_block", "emerald_block", "netherite_block",
+  "refurbished_furniture:*", "codecinis:*", "twilightforest:*", "aether:*", "sophisticatedbackpacks:*", "farmersdelight:*tatami*"],
+ "cambia": { "*_concrete": "{m}_planks", "iron_door": "", "jukebox": "note_block", "redstone_lamp": "$ladrillo", "sea_lantern": "$ladrillo", "refurbished_furniture:television": "$vasija", "refurbished_furniture:computer": "$velador" }
+}

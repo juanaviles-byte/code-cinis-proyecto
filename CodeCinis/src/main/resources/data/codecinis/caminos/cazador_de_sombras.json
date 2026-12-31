@@ -1,0 +1,77 @@
+{
+  "clase": 14,
+  "dificultad": 3,
+  "pilares": [
+    "naturaleza",
+    "sombras"
+  ],
+  "habitos": [
+    "BESTIA",
+    "SIGILO",
+    "NOCHE"
+  ],
+  "eje": 5,
+  "oferta": "Salen los dos, pelean los dos y vuelven los dos. Nadie da una orden. Lo revisé tres veces.",
+  "frase": "Todo lo que camina deja dicho adónde va; basta agacharse a leerlo con alguien que huela mejor que uno.",
+  "objeto": "Huella Entera",
+  "lugar": "Un fardo de heno, con tu bestia al lado",
+  "vivencia": {
+    "hecho": "VENCE",
+    "veces": 4,
+    "dias": 2,
+    "cuando": [
+      "con_bestia"
+    ]
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "PON",
+        "que": "minecraft:bone",
+        "dice": "Algo de la presa"
+      },
+      {
+        "gesto": "PON",
+        "que": "#minecraft:wool",
+        "dice": "Lana"
+      },
+      {
+        "gesto": "GOLPEA",
+        "veces": 3,
+        "ticks": 16,
+        "dice": "Suelta cuando ella salte"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "VENCE",
+    "veces": 1,
+    "cuando": [
+      "con_bestia",
+      "de_espalda"
+    ]
+  },
+  "otra": {
+    "hecho": "CURA",
+    "veces": 2,
+    "cuando": [
+      "a_su_bestia"
+    ]
+  },
+  "eco": {
+    "dice": "Tu primera bestia herida deja un rastro que solo tú ves.",
+    "hecho": "RECIBE",
+    "cuando": [
+      "con_bestia"
+    ],
+    "efecto": "avisa",
+    "cuanto": 8,
+    "descanso": 200
+  },
+  "despide": "Tu bestia se queda contigo, eso no se devuelve. El cuchillo sí.",
+  "recibe": "¿Quién te acompaña? Empieza por darle de comer. Después hablamos de cazar."
+}

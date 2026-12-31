@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:sahumerio",
+  "index": 845,
+  "type": "conjuro",
+  "pillar": "virtud",
+  "margin": "lejos",
+  "cost": 10,
+  "effect": "codecinis:sahumerio",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

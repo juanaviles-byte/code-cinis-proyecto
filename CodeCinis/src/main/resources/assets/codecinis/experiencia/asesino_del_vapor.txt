@@ -1,0 +1,4 @@
+id asesino_del_vapor
+material experiencia gas color=9aa1a8,c6ccd2,e6eaee,ffffff
+gesto apaga
+numero e6eaee

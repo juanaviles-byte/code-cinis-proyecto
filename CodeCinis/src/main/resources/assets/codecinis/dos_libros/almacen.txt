@@ -1,0 +1,29 @@
+# especie|nombre|que abre: formas y partes
+minecraft:blaze|Blaze|horno
+minecraft:strider|Lavagante|horno
+minecraft:iron_golem|Gólem de hierro|yunque,golem
+minecraft:vex|Vex|escriba
+minecraft:allay|Allay|escriba
+minecraft:turtle|Tortuga|geoda
+minecraft:shulker|Shulker|geoda
+minecraft:skeleton|Esqueleto|cobre
+minecraft:stray|Esqueleto glacial|cobre
+minecraft:slime|Slime|rodador
+minecraft:magma_cube|Cubo de magma|rodador
+minecraft:silverfish|Lepisma|enjambre
+minecraft:bee|Abeja|enjambre
+minecraft:endermite|Endermite|enjambre
+minecraft:creeper|Creeper|vaina,creeper
+minecraft:drowned|Ahogado|marea
+minecraft:guardian|Guardián|marea
+minecraft:squid|Calamar|marea
+minecraft:enderman|Enderman|velo,enderman
+minecraft:phantom|Fantasma|velo,fantasma
+minecraft:wolf|Lobo|rastro
+minecraft:spider|Araña|rastro,arana
+minecraft:cave_spider|Araña de cueva|rastro,arana
+minecraft:ravager|Devastador|torre,devastador
+minecraft:warden|Warden|torre
+minecraft:zombie|Zombi|zombi
+minecraft:husk|Zombi del desierto|zombi
+minecraft:zombie_villager|Aldeano zombi|zombi

@@ -1,0 +1,66 @@
+# La prueba de la tablet: las secciones, el mal tiempo y todas las clases, cada una en su lugar y con su artefacto en uso. Cada tramo se mide aparte. Las órdenes son las de vista.sh.
+[Inicio en calma]
+clase=gran_alquimista espera=4
+[Secciones y estante]
+abre=hoy espera=1.5 abre=arbol espera=1 abre=misiones espera=1 abre=cronica espera=1 desliza=300,130,150,130,.5 espera=1 abre=ajustes espera=1 abre=estante espera=1 desliza=200,130,60,130,.3 espera=1.5 cierra espera=.5
+[Cambio de clase]
+cambia=caballero_de_la_deuda espera=2.6 cambia=baluarte_del_temple espera=2.6
+[Otros cielos]
+clase=vigia_del_horizonte hora=2 clima=2 espera=4 clase=cazador_de_sombras hora=3 clima=1 espera=4 abre=hoy espera=1.5 cierra hora=1 clima=0 mundo=1 espera=2.5 mundo=2 espera=1.5 mundo=0
+[Libro inicial]
+cambia=inicial espera=1.2 abre=trazo espera=.6 zona=casilla:0 arrastra=60,110,104,20,.8 arrastra=104,20,150,110,.8 arrastra=70,80,140,80,.6 espera=2.5 zona=boton:0 espera=1.6 cierra espera=.1
+[Gran Alquimista]
+cambia=gran_alquimista espera=1.2 abre=mezcla zona=casilla:1 zona=casilla:3 espera=.8 arrastra=66,40,140,40,3 arrastra=142,40,68,40,3 espera=1.6 remueve=7 espera=1.6 cierra espera=.1
+[Caballero de la Deuda]
+cambia=caballero_de_la_deuda espera=1.2 abre=eslabones espera=1.2 arrastra=76,67,76,20,1.6 espera=4 arrastra=76,113,80,18,1.6 espera=1.6 cierra espera=.1
+[Segador del Pacto]
+cambia=segador_del_pacto espera=1.2 abre=reloj zona=casilla:1 espera=1.2 firma=1.4 espera=.4 gira=175,1 espera=1.6 cierra espera=.1
+[Baluarte del Temple]
+cambia=baluarte_del_temple espera=1.2 abre=escudo espera=1 zona=casilla:0 arrastra=103,110,100,70,2 arrastra=74,56,64,32,2 arrastra=130,50,146,30,2 arrastra=106,40,109,24,1.5 espera=1.6 cierra espera=.1
+[Maestro del Crisol]
+cambia=maestro_del_crisol espera=1.2 abre=forja espera=1 zona=casilla:0 zona=casilla:2 espera=7 arrastra=140,106,140,106,.5 arrastra=150,106,150,106,.5 arrastra=160,106,160,106,.5 arrastra=170,106,170,106,.5 espera=1.6 cierra espera=.1
+[Sombra del Umbral]
+cambia=sombra_del_umbral espera=1.2 abre=umbral espera=1 arrastra=100,70,102,72,2.4 espera=.4 arrastra=30,112,90,40,.8 espera=1.6 cierra espera=.1
+[Monarca del Abismo]
+cambia=monarca_del_abismo espera=1.2 abre=corte espera=1 arrastra=36,30,36,115,.8 arrastra=104,36,104,118,.8 arrastra=138,30,138,78,.8 espera=.6 zona=boton:0 espera=1.6 cierra espera=.1
+[Botánico de Ceniza]
+cambia=botanico_de_ceniza espera=1.2 abre=jardin espera=.8 arrastra=80,30,110,60,.8 arrastra=160,100,190,130,.8 arrastra=80,120,190,20,1 arrastra=28,36,100,60,.8 espera=1.6 cierra espera=.1
+[Juez Crepuscular]
+cambia=juez_crepuscular espera=1.2 abre=linea espera=.8 arrastra=104,70,150,70,.6 espera=1.6 cierra espera=.1
+[Heraldo de los Dioses]
+cambia=heraldo_de_los_dioses espera=1.2 abre=voto espera=.8 zona=casilla:0 zona=casilla:2 arrastra=160,92,92,50,3 espera=1.6 cierra espera=.1
+[Alquimista Errante]
+cambia=alquimista_errante espera=1.2 abre=cinturon espera=.8 arrastra=26,50,110,95,1 espera=.6 zona=boton:0 espera=1.6 cierra espera=.1
+[Arquitecto del Sello]
+cambia=arquitecto_del_sello espera=1.2 abre=sello espera=.8 zona=casilla:1 espera=.4 arrastra=71,30,120,30,.5 arrastra=120,30,120,58,.4 arrastra=120,58,141,58,.3 arrastra=141,58,141,107,.5 arrastra=141,107,57,107,.7 arrastra=57,107,57,58,.5 arrastra=57,58,71,56,.3 arrastra=71,56,71,37,.4 espera=.4 espera=1.6 cierra espera=.1
+[Señor de los Elementos]
+cambia=senor_de_los_elementos espera=1.2 abre=par espera=1 arrastra=37,35,80,50,.6 arrastra=171,35,130,52,.6 espera=3 zona=boton:0 espera=1.6 cierra espera=.1
+[Campeón del Códice]
+cambia=campeon_del_codice espera=1.2 abre=guardias espera=1 arrastra=24,27,80,124,.6 arrastra=24,103,122,124,.6 arrastra=24,65,164,124,.6 espera=2.3 zona=boton:0 espera=1.6 cierra espera=.1
+[Vigía del Horizonte]
+cambia=vigia_del_horizonte espera=1.2 abre=estrellas espera=1 arrastra=71,14,98,26,.5 arrastra=98,26,89,44,.5 arrastra=89,44,125,38,.5 arrastra=125,38,152,50,.5 zona=casilla:0 espera=1.2 zona=boton:0 espera=1.6 cierra espera=.1
+[Invocador de Materia]
+cambia=invocador_de_materia espera=1.2 abre=constructo espera=.8 arrastra=27,108,126,107,.6 arrastra=27,20,126,74,.6 arrastra=27,64,96,70,.6 arrastra=27,108,158,80,.6 arrastra=27,64,132,43,.6 espera=.5 zona=boton:0 espera=1.6 cierra espera=.1
+[Inquisidor del Umbral]
+cambia=inquisidor_del_umbral espera=1.2 abre=pruebas espera=1.2 arrastra=104,80,36,40,.8 arrastra=36,40,36,66,.8 arrastra=36,60,104,24,.8 arrastra=104,24,104,40,.6 arrastra=172,40,172,66,1.2 espera=1.5 arrastra=36,52,104,28,.6 arrastra=172,52,172,53,.2 espera=1.6 cierra espera=.1
+[Filo Tempestuoso]
+cambia=filo_tempestuoso espera=1.2 abre=pulso espera=.8 arrastra=90,66,90,66,.1 espera=.4 arrastra=90,66,90,66,.1 espera=.15 arrastra=90,66,90,66,.1 espera=.15 arrastra=90,66,90,66,.1 espera=.5 arrastra=90,66,90,66,.1 espera=1.6 cierra espera=.1
+[Cazador de Sombras]
+cambia=cazador_de_sombras espera=1.2 abre=rastro espera=.8 arrastra=74,128,48,107,.8 arrastra=48,107,52,86,.8 arrastra=52,86,104,70,1.2 espera=.3 arrastra=100,46,66,46,.3 espera=1.6 cierra espera=.1
+[Caballero del Alba]
+cambia=caballero_del_alba espera=1.2 abre=pendon espera=.6 zona=casilla:2 arrastra=36,26,140,30,.7 arrastra=36,36,140,40,.7 arrastra=140,92,36,86,.7 arrastra=140,102,36,95,.7 zona=casilla:1 arrastra=78,50,102,51,.4 arrastra=70,62,110,62,.5 arrastra=78,72,102,73,.4 zona=casilla:3 arrastra=128,56,130,82,.4 zona=casilla:6 espera=1.6 cierra espera=.1
+[Guardia del Sello Vivo]
+cambia=guardia_del_sello_vivo espera=1.2 abre=frontera espera=1 arrastra=146,70,166,70,.9 arrastra=74,40,56,24,.9 espera=1 arrastra=104,74,104,74,.2 espera=1.6 cierra espera=.1
+[Nigromante de Escoria]
+cambia=nigromante_de_escoria espera=1.2 abre=urna espera=.8 arrastra=88,20,60,60,.6 arrastra=120,20,150,60,.6 arrastra=88,50,56,80,.6 espera=.5 arrastra=120,50,152,80,.6 espera=1.6 cierra espera=.1
+[Artillero de Forja]
+cambia=artillero_de_forja espera=1.2 abre=tiro espera=.8 arrastra=50,116,90,66,.7 espera=.3 arrastra=160,20,146,36,.7 espera=.3 arrastra=160,20,146,36,.7 espera=.3 arrastra=10,64,34,64,.7 espera=.3 espera=.6 zona=boton:0 espera=1.6 cierra espera=.1
+[Boticario del Alba]
+cambia=boticario_del_alba espera=1.2 abre=incienso espera=1 zona=casilla:0 arrastra=89,60,89,60,.1 espera=.3 arrastra=57,102,150,66,.5 espera=.6 arrastra=156,104,156,104,1.6 espera=1.6 cierra espera=.1
+[Destilador Sombrío]
+cambia=destilador_sombrio espera=1.2 abre=niebla espera=1 arrastra=70,46,34,74,.7 arrastra=74,50,46,96,.7 arrastra=92,40,84,86,.7 espera=.3 zona=boton:0 espera=1.6 cierra espera=.1
+[Ingeniero de lo Arcano]
+cambia=ingeniero_de_lo_arcano espera=1.2 abre=forjar espera=.7 arrastra=31,9,108,60,.4 arrastra=52,43,108,107,.4 arrastra=52,77,108,126,.4 espera=.4 arrastra=180,46,120,46,1.9 espera=1.1 arrastra=108,50,108,22,.1 espera=.4 arrastra=108,36,108,100,.4 espera=2.6 cierra espera=.1
+# ---- Solo del autor
+[Clase del autor]
+cambia=soberano_de_la_sima espera=1.2 abre=incrustar espera=.8 arrastra=28,92,104,55,.9 espera=1.6 cierra espera=.1

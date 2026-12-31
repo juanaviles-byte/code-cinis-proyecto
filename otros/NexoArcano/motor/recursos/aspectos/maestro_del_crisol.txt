@@ -1,0 +1,321 @@
+# Híbrida. Imagen: 07, libro 5. Pieza grande: lámina 6, libro 5. Dos metales, una veta al rojo y la pinza que los sostiene.
+gesto forja
+signos tubos
+papel e2d4c8 e8dcd0
+tinta 1c100c 1c100c
+cuero 3e2822
+metal d07a4a
+canto b09c8c
+brasa viva roca=2a1e1a calor=1
+brasa apagada roca=5e5a56 calor=0.05
+brasa mala roca=161412 calor=0.03
+chispas ff9a24 ffe080
+flota ceniza 12 5e443c ff9a24
+pagina Elige dos lingotes: se funden, se unen y corren hasta el molde. | Márcalos a golpes. Si dudas, vuelve a fundirlos.
+arbol 503630 ff9a24 d07a4a ffe070
+senda 545060 868894 b85e34 201412
+marca 4.3 .5 7.7 3.7
+# tapa cerrada: cuatro bandas de metal (cobre, hierro, oro y carbón), la veta al rojo que las une y la pinza que muerde la esquina
+tapa cuero 8 0.02 0 15.6 0.12 20.6 2a1a16
+tapa metal 9 0.2 -7.75 14 0.32 4.7 c4683c
+tapa metal 3.8 0.3 -8.85 3 0.2 2.2 d8845a
+tapa metal 12.2 0.3 -6.55 3.4 0.2 2 a85430
+tapa metal 12.9 0.3 -9.05 3 0.2 1.7 d8845a
+tapa metal 5.6 0.3 -6.35 2.2 0.2 1.6 a85430
+tapa metal 9.3 0.2 -2.6 13.2 0.32 4.6 70727e
+tapa metal 4.6 0.3 -1.5 3 0.2 2 888a98
+tapa metal 12.6 0.3 -3.8 3.4 0.2 1.9 5c5e6a
+tapa metal 5.8 0.3 -3.9 2.4 0.2 1.7 5c5e6a
+tapa metal 8.7 0.2 2.5 14.2 0.32 4.6 dc9c30
+tapa metal 3.4 0.3 1.4 3 0.2 2 f0ba50
+tapa metal 13.6 0.3 3.6 3 0.2 2 f0ba50
+tapa metal 6 0.3 3.7 2.6 0.2 1.8 c08424
+tapa metal 12 0.3 1.2 2.4 0.2 1.7 c08424
+tapa metal 9.2 0.2 7.7 14 0.32 4.7 3a3338
+tapa metal 12.6 0.3 6.6 3.4 0.2 2.1 4c444a
+tapa metal 14 0.3 9 2.6 0.2 1.7 2c262a
+tapa cuero 8 0.31 -9.1 1.7 0.3 2.1 ff6a10 0.75
+tapa cuero 8.9 0.31 -7.1 1.7 0.3 2.3 ff6a10 0.75
+tapa cuero 8.1 0.31 -5.1 1.7 0.3 2 ff6a10 0.75
+tapa cuero 9.1 0.31 -3.1 1.7 0.3 2.2 ff6a10 0.75
+tapa cuero 9.9 0.31 -1.1 1.7 0.3 2.1 ff6a10 0.75
+tapa cuero 9 0.31 0.9 1.7 0.3 2.2 ff6a10 0.75
+tapa cuero 8.3 0.31 2.9 1.7 0.3 2.1 ff6a10 0.75
+tapa cuero 9.3 0.31 4.9 1.7 0.3 2.2 ff6a10 0.75
+tapa cuero 10.2 0.31 6.9 1.7 0.3 2.1 ff6a10 0.75
+tapa cuero 9.5 0.31 9 1.7 0.3 2.2 ff6a10 0.75
+tapa cuero 8 0.33 -9.1 0.7 0.31 2.14 ffcc48 0.95
+tapa cuero 8.9 0.33 -7.1 0.7 0.31 2.35 ffcc48 0.95
+tapa cuero 8.1 0.33 -5.1 0.7 0.31 2.04 ffcc48 0.95
+tapa cuero 9.1 0.33 -3.1 0.7 0.31 2.24 ffcc48 0.95
+tapa cuero 9.9 0.33 -1.1 0.7 0.31 2.14 ffcc48 0.95
+tapa cuero 9 0.33 0.9 0.7 0.31 2.24 ffcc48 0.95
+tapa cuero 8.3 0.33 2.9 0.7 0.31 2.14 ffcc48 0.95
+tapa cuero 9.3 0.33 4.9 0.7 0.31 2.24 ffcc48 0.95
+tapa cuero 10.2 0.33 6.9 0.7 0.31 2.14 ffcc48 0.95
+tapa cuero 9.5 0.33 9 0.7 0.31 2.24 ffcc48 0.95
+tapa cuero 8.45 0.34 -8.1 1.6 0.31 0.5 ffe07a 1
+tapa cuero 8.5 0.34 -6 1.5 0.31 0.5 ffe07a 1
+tapa cuero 8.6 0.34 -4.15 1.7 0.31 0.5 ffe07a 1
+tapa cuero 9.5 0.34 -2.05 1.5 0.31 0.5 ffe07a 1
+tapa cuero 9.45 0.34 -0.1 1.6 0.31 0.5 ffe07a 1
+tapa cuero 8.65 0.34 1.95 1.4 0.31 0.5 ffe07a 1
+tapa cuero 8.8 0.34 3.9 1.7 0.31 0.5 ffe07a 1
+tapa cuero 9.75 0.34 5.95 1.6 0.31 0.5 ffe07a 1
+tapa cuero 9.85 0.34 7.9 1.4 0.31 0.5 ffe07a 1
+tapa metal 14.9 0.5 -10.6 2.2 1.9 2.2 4a4650
+tapa metal 13 0.5 -11.5 2.2 1.5 1.3 4a4650
+tapa metal 11.2 0.5 -11.3 1.6 1.5 1.4 4a4650
+tapa metal 10.6 0.85 -9.9 1.4 1 1.9 6a6672
+tapa metal 15.8 0.5 -8.7 1.3 1.5 2.2 4a4650
+tapa metal 15.6 0.5 -6.9 1.4 1.5 1.6 4a4650
+tapa metal 14 0.85 -6.3 2.1 1 1.4 6a6672
+tapa metal 14.9 1.5 -10.6 1.1 0.4 1.1 d07a4a
+tapa metal 16.2 0.5 -11.2 1.25 1.1 0.95 4a4650
+tapa metal 16.5 0.5 -9.6 1.05 1.1 1.05 4a4650
+tapa metal 17.1 0.5 -11.4 1.25 1.1 0.95 4a4650
+tapa metal 17.2 0.5 -8.94 1.05 1.1 1.05 4a4650
+tapa metal 18.1 0.5 -11.6 1.25 1.1 0.95 4a4650
+tapa metal 17.9 0.5 -8.28 1.05 1.1 1.05 4a4650
+tapa metal 19 0.5 -11.8 1.25 1.1 0.95 4a4650
+tapa metal 18.7 0.5 -7.62 1.05 1.1 1.05 4a4650
+tapa metal 20 0.5 -12 1.25 1.1 0.95 6a6672
+tapa metal 19.4 0.5 -6.96 1.05 1.1 1.05 6a6672
+# abierto: la pinza sostiene un lingote al rojo sobre el lomo; junto a la brasa esperan los cuatro metales
+grupo 1 0 2.2 1.15 .3 sinsombra
+pieza forja 1 -0.15 0.45 0 1.7 0.5 0.62 ff7a14 0.8
+pieza forja 1 -0.15 0.75 0 1.3 0.3 0.36 ffe070 1
+pieza forja 1 -0.05 0.55 -0.46 2 0.6 0.24 4a4650
+pieza forja 1 -0.05 0.55 0.46 2 0.6 0.24 4a4650
+pieza forja 1 -1.1 0.55 -0.36 0.34 0.6 0.4 6a6672
+pieza forja 1 -1.1 0.55 0.36 0.34 0.6 0.4 6a6672
+pieza forja 1 1.15 0.55 -0.3 0.6 0.6 0.36 4a4650
+pieza forja 1 1.15 0.55 0.3 0.6 0.6 0.36 4a4650
+pieza forja 1 1.65 0.55 0 0.8 0.75 0.7 6a6672
+pieza forja 1 1.65 0.98 0 0.4 0.16 0.4 e0a83a
+pieza forja 1 2.35 0.5 -0.17 1 0.45 0.24 4a4650
+pieza forja 1 3.25 0.5 -0.24 1 0.45 0.24 4a4650
+pieza forja 1 4.15 0.5 -0.31 1 0.45 0.24 4a4650
+pieza forja 1 5.05 0.5 -0.38 1 0.45 0.24 c8683c
+pieza forja 1 2.35 0.5 0.17 1 0.45 0.24 4a4650
+pieza forja 1 3.25 0.5 0.24 1 0.45 0.24 4a4650
+pieza forja 1 4.15 0.5 0.31 1 0.45 0.24 4a4650
+pieza forja 1 5.05 0.5 0.38 1 0.45 0.24 c8683c
+pieza forja 0 -1.05 0.2 6.2 0.66 0.4 1.5 b85e34
+pieza forja 0 -1.05 0.46 6.2 0.44 0.2 1.2 e08c5c
+pieza forja 0 1.05 0.2 10 0.66 0.4 1.5 868894
+pieza forja 0 1.05 0.46 10 0.44 0.2 1.2 b0b2be
+pieza forja 0 -1.05 0.2 14 0.66 0.4 1.5 c88c28
+pieza forja 0 -1.05 0.46 14 0.44 0.2 1.2 f4c45a
+pieza forja 0 1.05 0.2 17.8 0.66 0.4 1.5 3e383e
+pieza forja 0 1.05 0.46 17.8 0.44 0.2 1.2 5e565e
+# dibujo vivo: el crisol inclinado vierte su metal en un molde; al lado esperan un lingote de hierro y uno de oro
+color c c8683c .06 1 0
+color d 9a4a28 .03 .8 0
+color b f0a070 .14 1.1 0
+color o 3a2420 0 .3 0
+color l ff7a14 .85 .5 2
+color y ffd050 1 .7 2
+color w fff4c0 1 .9 2
+color h 787a88 .08 .9 0
+color i a8aab8 .12 1.1 0
+color g d89a30 .12 .9 0
+color a f6cc62 .2 1.1 0
+color m 4a4650 .05 .9 0
+color n 34303a .02 .7 0
+color s ff9a24 .9 .5 1
+dibujo
+................................
+................................
+............iii.................
+...........bioii................
+..........bbiooi........s.......
+........bbbbioooi...............
+.......bbbbbioooii..............
+.....aabbbcciioooi..............
+....baaabcccciooohh.............
+...bbbagccccciooooh..........s..
+...bbcgggccccchyyyh.............
+...bcccggccccchyyyhh............
+....dccgggccccchlllh............
+....dcccggccccchhlywy...........
+.....dccggcdddddhlywl...........
+.....dccgggddddddhywy...........
+.....ddddggdddddd.lwy...........
+......dddggg......ywy.......s...
+..................ywy...........
+..................ywl...........
+..................ywy...........
+..................lwy.........s.
+..................ywy...........
+.................sywy...........
+..................ywl...........
+..............s...ywy.......s...
+....aaaaaaa.......lwy...........
+...ggggggggg..hhyywwwyyyyyyyyhh.
+...ggggggggg..mmlllllllllllllmm.
+..iiiiiiiii...mmmmmmmmmmmmmmmmm.
+.hhhhhhhhhhh..mmmmmmmmmmmmmmmmm.
+.hhhhhhhhhhh..nnnnnnnnnnnnnnnnn.
+................................
+................................
+fin
+# ==== objetos y tapa abierta (los escribe herramientas/vestir.py) ====
+cubierta cuero 33262a 33262a
+farol ff9a3c
+eje -3.4 2.3 0 2 .26
+# Guía: un hornillo de fundir con la boca encendida
+ficha farol 5.4 0 0.2 0
+objeto farol metal caja 4a4650 0 -3.2 0.5 1.6 1.6 1 2.4
+objeto farol metal caja 4a4650 0 3.2 0.5 1.6 1.6 1 2.4
+objeto farol metal caja a2a4b2 0.14 0 4 0 8.8 6.2 5.6 0.3
+objeto farol metal caja c8683c 0 0 7.4 0 9.6 1 6.2 0.2
+objeto farol metal caja a2a4b2 0.16 0.3 8.4 0 6.6 1.3 4.6 0.3
+objeto farol metal caja a2a4b2 0.12 2 10.3 0 2.5 3 2.5 0.15
+objeto farol metal caja c8683c 0 2 11.7 0 3.2 0.8 3.2 0.15
+objeto farol llama caja ff7a14 0.85 2 12.7 0 1.9 1.5 1.7 0.3
+objeto farol llama caja ffc040 1 2.1 13.8 0 1.1 1.2 1 0.25
+objeto farol metal caja c8683c 0 0 3.8 2.7 6.8 5.4 0.8 0.2
+objeto farol luz caja ff5a10 0.8 0 3.3 2.9 5.3 3.8 0.8 0.1
+objeto farol luz caja ff5a10 0.8 0 5.4 2.9 3.7 0.8 0.8 0.1
+objeto farol luz caja ffc040 0.95 0 2.6 3.1 3.7 2.2 0.7 0.1
+objeto farol luz caja ffe89a 1 -0.3 2.4 3.3 1.9 1.7 0.6 0.1
+objeto farol luz caja ffc040 0.95 0.7 4 3.1 1.2 1.1 0.6 0.1
+objeto farol metal caja 4a4650 0 0 1.2 3.5 7.4 0.7 1.9
+# Misión: la aguja es un hierro al rojo, entre los cuatro metales
+ficha brujula 0.7 0 0.23 42
+objeto brujula metal torno b8bac6 0 0 0 0 0 8 0 0 4.3 0 4.3 0 4.5 0.5 4.3 1.4 3.4 1.5 3.2 0.9
+objeto brujula cuero torno 2a2226 0 0 0 0 0 8 3.4 0.95 0 0.95
+objeto brujula metal caja c8683c 0 0 1.2 -3.95 3.2 1.1 1.5 0.1 1 0
+objeto brujula metal caja e8946a 0 0 1.8 -3.95 2.6 0.5 0.95 0.1 1 0
+objeto brujula metal caja a2a4b2 0 3.95 1.2 -0 3.2 1.1 1.5 0.1 1 -90
+objeto brujula metal caja d0d2dc 0 3.95 1.8 -0 2.6 0.5 0.95 0.1 1 -90
+objeto brujula metal caja e0a83a 0 0 1.2 3.95 3.2 1.1 1.5 0.1 1 -180
+objeto brujula metal caja f6cc62 0 0 1.8 3.95 2.6 0.5 0.95 0.1 1 -180
+objeto brujula metal caja 4a4248 0 -3.95 1.2 0 3.2 1.1 1.5 0.1 1 -270
+objeto brujula metal caja 6a6068 0 -3.95 1.8 0 2.6 0.5 0.95 0.1 1 -270
+objeto brujula gira caja ffe89a 1 0 1.75 -2.65 0.8 0.55 0.7 0.06
+objeto brujula gira caja ffc040 0.95 0 1.75 -1.85 1.6 0.55 1 0.06
+objeto brujula gira caja ff7a14 0.8 0 1.75 -0.8 1.6 0.55 1.2 0.06
+objeto brujula gira caja d8400e 0.55 0 1.75 0.4 1.6 0.55 1.3 0.06
+objeto brujula gira caja c8cad4 0 0 1.75 1.9 1.6 0.55 1.8 0.06
+objeto brujula gira torno f6cc62 0 0 0 0 0 8 0.8 1.4 0.8 2.3 0 2.4
+# Dibujar: un crisol con tinta de metal y un cincel
+ficha tintero 5.6 -0.4 0.2 0
+objeto tintero metal caja 70727e 0 0 0.5 0 7.6 1 5.4 0.2
+objeto tintero metal torno c8683c 0 0 0 0 0 16 1.9 0.9 2.2 1 3.4 5 3.9 5.1 3.9 6 3.2 6 3 5
+objeto tintero metal aro e0a83a 0 0 3.2 0 2.95 2.95 0.36 1
+objeto tintero luz torno ff7a14 0.8 0 0 0 0 16 3.3 5.5 0 5.6
+objeto tintero metal caja e8946a 0 -1.2 5.6 3.7 1.9 0.9 1.3
+objeto tintero luz caja ffc040 0.9 -1.2 5.9 3.9 1.1 0.5 1.5
+objeto tintero luz caja ffc040 0.9 -1.2 3.8 4.4 0.9 4 0.6
+objeto tintero luz caja ffe89a 1 -1.2 1.5 4.3 1.4 1 1 0.2
+objeto tintero luz caja ffe89a 1 -0.6 5.7 1.4 1.6 0.2 0.8
+objeto tintero madera caja b87844 0 1.15 6.8 -0.23 1.8 3.6 0.9 0.1 2 -20
+objeto tintero metal caja e0a83a 0.15 1.94 9 -0.38 2.2 0.9 0.9 0.1 2 -20
+objeto tintero metal caja d0d2dc 0.2 2.44 10.4 -0.48 1.5 2.1 0.9 0.1 2 -20
+objeto tintero metal caja d0d2dc 0.2 3.06 12.1 -0.6 2.7 1.9 0.9 0.1 2 -20
+objeto tintero luz caja ffb050 0.6 3.47 13.25 -0.68 2.9 0.5 0.9 0.1 2 -20
+# Accesos: la caja de los lingotes
+ficha mochila 4.6 0 0.2 0
+objeto mochila madera caja 8a5230 0 0 1.6 0 9.4 3.2 5.2 0.2
+objeto mochila madera caja b07040 0 0 2.5 2.6 9.2 0.9 0.4
+objeto mochila madera caja b07040 0 0 0.9 2.6 9.2 0.9 0.4
+objeto mochila metal caja 70727e 0 -4.1 1.6 0.1 1.2 3.5 5.7
+objeto mochila metal caja 70727e 0 4.1 1.6 0.1 1.2 3.5 5.7
+objeto mochila metal caja c8683c 0.1 -2.15 3.9 0.3 4 1.41 4.2 0.1
+objeto mochila metal caja e8946a 0.24 -2.15 4.92 0.3 3.25 0.97 3.45 0.1
+objeto mochila metal caja a2a4b2 0.1 2.15 3.9 0.3 4 1.41 4.2 0.1
+objeto mochila metal caja d0d2dc 0.24 2.15 4.92 0.3 3.25 0.97 3.45 0.1
+objeto mochila metal caja e0a83a 0.1 0 6.14 0.3 4.4 1.47 4.2 0.1
+objeto mochila metal caja f6cc62 0.24 0 7.19 0.3 3.62 1.01 3.42 0.1
+objeto mochila metal tubo a2a4b2 0 0.42 -4.4 3 -0.8 -4.3 7 -0.8 -2.6 9.3 -0.8 2.6 9.3 -0.8 4.3 7 -0.8 4.4 3 -0.8
+objeto mochila luz caja ff7a14 0.8 0 1.7 2.9 1.8 1.8 0.4 0.1 2 45
+objeto mochila luz caja ffe89a 1 0 1.7 3.1 0.8 0.8 0.3 0.08 2 45
+# PC: un fuelle de forja; al bajar, sopla la brasa
+ficha palanca 3 -1 0.18 12
+objeto palanca madera caja 8a5230 0 0.9 0.8 0 7.6 0.9 5.6 0.2
+objeto palanca madera caja 8a5230 0 5 0.8 0 1.2 0.8 1.9 0.2
+objeto palanca cuero caja 8e3426 0 0.8 1.6 0 6.6 0.55 5
+objeto palanca cuero caja c8553a 0 1.05 2.1 0 6 0.55 4.5
+objeto palanca cuero caja 8e3426 0 1.3 2.6 0 5.4 0.55 5
+objeto palanca cuero caja c8553a 0 1.55 3.1 0 4.8 0.55 4.5
+objeto palanca metal caja a2a4b2 0 -3.6 1.7 0 1.8 1.8 2.2 0.2
+objeto palanca metal caja c8683c 0 -4.8 1.5 0 1.1 1 1.1
+objeto palanca llama caja ff7a14 0.85 -5.7 1.6 0 1.2 1.7 1.5 0.3
+objeto palanca llama caja ffe89a 1 -5.7 1.6 0.5 0.7 0.9 0.9 0.2
+objeto palanca gira caja d49258 0 1.7 0.7 0 1.8 0.8 3 0.15 2 19
+objeto palanca gira caja d49258 0 3.4 1.3 0 2 0.8 4.9 0.15 2 19
+objeto palanca gira caja d49258 0 5.3 1.9 0 2.2 0.8 5.6 0.15 2 19
+objeto palanca gira caja d49258 0 7 2.5 0 1.6 0.8 4.4 0.15 2 19
+objeto palanca gira caja d49258 0 8.2 2.95 0 1.5 0.8 1.8 0.15 2 19
+objeto palanca gira caja c8553a 0 3.6 0.7 0 3.4 0.6 4.4 0.1 2 12
+objeto palanca gira caja c8553a 0 5.2 0.6 0 3.2 0.6 4.8 0.1 2 12
+objeto palanca gira caja f6cc62 0 5.1 2.4 0 1.6 0.4 1.6 0.1 2 19
+# Apoyar: un molde redondo donde el metal se enfría del borde al centro
+ficha broche 0.8 0 0.24 42
+objeto broche metal torno 70727e 0 0 0 0 0 20 0 0 3.8 0 3.8 0 4 0.4 3.9 1.3 3.2 1.4 3.1 0.8
+objeto broche luz torno a82c10 0.3 0 0 0 0 20 3.2 0.8 3.2 0.9 0 0.9
+objeto broche luz torno ff6a10 0.75 0 0 0 0 20 2.6 0.86 2.6 0.96 0 0.96
+objeto broche luz torno ffc040 0.95 0 0 0 0 20 1.8 0.92 1.8 1.02 0 1.02
+objeto broche luz torno ffe89a 1 0 0 0 0 20 0.95 0.98 0.95 1.08 0 1.08
+objeto broche metal caja c8683c 0 -4.05 0.7 0 1.2 1.1 2.8 0.2
+objeto broche metal caja c8683c 0 4.05 0.7 0 1.2 1.1 2.8 0.2
+objeto broche roca caja 6a3024 0 1.49 1.05 -2.13 1.2 0.25 0.7 0.08 1 -35
+objeto broche roca caja 6a3024 0 2.45 1.05 1.14 1 0.25 0.7 0.08 1 -115
+objeto broche roca caja 6a3024 0 -1.1 1.05 2.36 1.3 0.25 0.7 0.08 1 -205
+objeto broche roca caja 6a3024 0 -2.34 1.05 -1.35 1.1 0.25 0.7 0.08 1 -300
+# tapa abierta: lingotes encajados con su veta a un lado; al otro, la canaleta que lleva el metal al molde
+marco borde/2.5 i metal caja 8a4426 0 0 0.08 0.28 2.1 0.16 0.54
+marco borde/2.5 i metal caja c8683c 0 0 0.18 0.28 1.75 0.14 0.32
+marco borde/2.5 d metal caja 4a4650 0 0 0.08 0.28 2.1 0.16 0.54
+marco borde/2.5 d metal caja 70727e 0 0 0.18 0.28 1.75 0.14 0.32
+marco columna i cuero caja 1e1518 0 0 0.08 5.7 2.4 0.16 9.5
+marco columna i metal caja c8683c 0.1 0.08 0.34 1.75 2.2 0.48 1.4 0.1
+marco columna i metal caja e8946a 0.24 0.08 0.68 1.75 1.95 0.33 1.15 0.1
+marco columna i metal caja 70727e 0.1 -0.08 0.34 3.33 2.2 0.48 1.4 0.1
+marco columna i metal caja a2a4b2 0.24 -0.08 0.68 3.33 1.95 0.33 1.15 0.1
+marco columna i metal caja e0a83a 0.1 0.08 0.34 4.91 2.2 0.48 1.4 0.1
+marco columna i metal caja f6cc62 0.24 0.08 0.68 4.91 1.95 0.33 1.15 0.1
+marco columna i metal caja 3a3338 0.1 -0.08 0.34 6.49 2.2 0.48 1.4 0.1
+marco columna i metal caja 564c52 0.24 -0.08 0.68 6.49 1.95 0.33 1.15 0.1
+marco columna i metal caja c8683c 0.1 0.08 0.34 8.07 2.2 0.48 1.4 0.1
+marco columna i metal caja e8946a 0.24 0.08 0.68 8.07 1.95 0.33 1.15 0.1
+marco columna i metal caja 70727e 0.1 -0.08 0.34 9.65 2.2 0.48 1.4 0.1
+marco columna i metal caja a2a4b2 0.24 -0.08 0.68 9.65 1.95 0.33 1.15 0.1
+marco columna i luz caja ff7a14 0.8 -0.3 0.72 1.75 0.5 0.42 1.62 0.05
+marco columna i luz caja ffe89a 1 -0.3 0.9 1.75 0.2 0.12 1.1 0.04
+marco columna i luz caja ff7a14 0.8 0.15 0.72 3.33 0.5 0.42 1.62 0.05
+marco columna i luz caja ffe89a 1 0.15 0.9 3.33 0.2 0.12 1.1 0.04
+marco columna i luz caja ff7a14 0.8 0.4 0.72 4.91 0.5 0.42 1.62 0.05
+marco columna i luz caja ffe89a 1 0.4 0.9 4.91 0.2 0.12 1.1 0.04
+marco columna i luz caja ff7a14 0.8 -0.1 0.72 6.49 0.5 0.42 1.62 0.05
+marco columna i luz caja ffe89a 1 -0.1 0.9 6.49 0.2 0.12 1.1 0.04
+marco columna i luz caja ff7a14 0.8 -0.4 0.72 8.07 0.5 0.42 1.62 0.05
+marco columna i luz caja ffe89a 1 -0.4 0.9 8.07 0.2 0.12 1.1 0.04
+marco columna i luz caja ff7a14 0.8 0.1 0.72 9.65 0.5 0.42 1.62 0.05
+marco columna i luz caja ffe89a 1 0.1 0.9 9.65 0.2 0.12 1.1 0.04
+marco columna d cuero caja 1e1518 0 0 0.08 5.7 2.4 0.16 9.5
+marco columna d metal torno c8683c 0 0 0.1 1.95 0 16 0.7 0 1.1 0.9 1.1 1.05 0.85 1.05 0.8 0.8
+marco columna d luz torno ff7a14 0.8 0 0.1 1.95 0 16 0.85 0.9 0 0.92
+marco columna d luz torno ffe89a 1 0 0.1 1.95 0 10 0.5 0.96 0 0.98
+marco columna d metal caja 70727e 0 -0.62 0.4 5.4 0.36 0.75 5.2
+marco columna d metal caja 70727e 0 -0.95 0.4 9.35 0.36 0.8 2.3
+marco columna d metal caja 70727e 0 0.62 0.4 5.4 0.36 0.75 5.2
+marco columna d metal caja 70727e 0 0.95 0.4 9.35 0.36 0.8 2.3
+marco columna d luz caja ff7a14 0.8 0 0.3 5.4 0.9 0.5 5.6 0.05
+marco columna d luz caja ffe89a 1 0.1 0.53 4.2 0.3 0.1 2.1 0.04
+marco columna d luz caja ffe89a 1 -0.12 0.53 6.6 0.28 0.1 1.5 0.04
+marco columna d metal caja e8946a 0 0 0.72 3.6 1.75 0.3 0.4
+marco columna d metal caja e8946a 0 0 0.72 5.5 1.75 0.3 0.4
+marco columna d metal caja e8946a 0 0 0.72 7.4 1.75 0.3 0.4
+marco columna d metal caja 70727e 0 0 0.4 10.4 2.25 0.8 0.36
+marco columna d luz caja ff7a14 0.85 0 0.34 9.3 1.5 0.48 1.8 0.1
+marco columna d luz caja ffc040 0.85 0 0.68 9.3 1.25 0.33 1.54 0.1
+marco alta * metal caja 4a4650 0 1.2 0.16 0.6 2.4 0.3 0.95
+marco alta * metal caja 4a4650 0 0.5 0.16 1 0.95 0.3 1.5
+marco alta * metal caja e0a83a 0 0.55 0.36 0.62 0.46 0.32 0.46 0.18
+marco alta * metal caja e8946a 0 1.8 0.36 0.6 0.4 0.28 0.4 0.18
+marco entre * metal caja c8683c 0 0 0.12 -0.85 0.5 0.24 0.95 0.05
+marco entre * metal caja 70727e 0 0 0.12 0.35 0.5 0.24 0.95 0.05
+marco entre * luz caja ff7a14 0.85 0 0.16 -0.25 0.26 0.26 0.5 0.04

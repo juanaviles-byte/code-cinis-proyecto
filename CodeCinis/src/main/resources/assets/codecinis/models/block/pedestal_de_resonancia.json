@@ -1,0 +1,45 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "codecinis:block/pedestal_piedra",
+    "lado": "codecinis:block/pedestal_lado",
+    "arriba": "codecinis:block/pedestal_arriba",
+    "piedra": "codecinis:block/pedestal_piedra"
+  },
+  "elements": [
+    {
+      "from": [2, 0, 2],
+      "to": [14, 3, 14],
+      "faces": {
+        "north": { "uv": [2, 13, 14, 16], "texture": "#lado" },
+        "south": { "uv": [2, 13, 14, 16], "texture": "#lado" },
+        "east": { "uv": [2, 13, 14, 16], "texture": "#lado" },
+        "west": { "uv": [2, 13, 14, 16], "texture": "#lado" },
+        "up": { "uv": [2, 2, 14, 14], "texture": "#piedra" },
+        "down": { "uv": [2, 2, 14, 14], "texture": "#piedra", "cullface": "down" }
+      }
+    },
+    {
+      "from": [4, 3, 4],
+      "to": [12, 11, 12],
+      "faces": {
+        "north": { "uv": [4, 5, 12, 13], "texture": "#lado" },
+        "south": { "uv": [4, 5, 12, 13], "texture": "#lado" },
+        "east": { "uv": [4, 5, 12, 13], "texture": "#lado" },
+        "west": { "uv": [4, 5, 12, 13], "texture": "#lado" }
+      }
+    },
+    {
+      "from": [1, 11, 1],
+      "to": [15, 14, 15],
+      "faces": {
+        "north": { "uv": [1, 2, 15, 5], "texture": "#lado" },
+        "south": { "uv": [1, 2, 15, 5], "texture": "#lado" },
+        "east": { "uv": [1, 2, 15, 5], "texture": "#lado" },
+        "west": { "uv": [1, 2, 15, 5], "texture": "#lado" },
+        "up": { "uv": [1, 1, 15, 15], "texture": "#arriba" },
+        "down": { "uv": [1, 1, 15, 15], "texture": "#piedra" }
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "HSH",
+  "BUB",
+  " B "
+ ],
+ "key": {
+  "H": {
+   "item": "minecraft:bone"
+  },
+  "S": {
+   "item": "minecraft:string"
+  },
+  "B": {
+   "item": "minecraft:clay_ball"
+  },
+  "U": {
+   "item": "minecraft:rotten_flesh"
+  }
+ },
+ "result": {
+  "item": "codecinis:nigromante_de_escoria"
+ }
+}

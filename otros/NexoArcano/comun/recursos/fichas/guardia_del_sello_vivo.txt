@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id guardia_del_sello_vivo
+nombre Guardia del Sello Vivo
+pilares temple vigilia
+frase Un muro espera. El tuyo camina contigo. Aleja un lado y los otros se acercan. Elige.
+artefacto Frontera viva
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 141a20 2c3038 b84020 90dcff ffffff
+brasa apagada 44494e 595f65 363a3e 4a4f54 5e646a
+brasa mala 0e0a0c 1a1216 3a0c14 7a1420 b02838

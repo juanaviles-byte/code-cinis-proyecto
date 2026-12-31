@@ -1,0 +1,77 @@
+{
+  "clase": 8,
+  "dificultad": 2,
+  "pilares": [
+    "sombras"
+  ],
+  "habitos": [
+    "SIGILO",
+    "QUIETUD",
+    "OSCURIDAD"
+  ],
+  "eje": 3,
+  "oferta": "Pasas al lado y ninguno se da vuelta. Yo casi te pierdo, y voy contigo.",
+  "frase": "Nadie mira dos veces el lugar donde ya miró.",
+  "objeto": "Vela Sin Encender",
+  "lugar": "Un rincón con luz de cuatro o menos",
+  "vivencia": {
+    "hecho": "ANOCHECE",
+    "veces": 2,
+    "cuando": [
+      "sin_ser_visto",
+      "fuera_de_casa"
+    ]
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "PON",
+        "que": "minecraft:candle",
+        "dice": "Una vela, apagada"
+      },
+      {
+        "gesto": "HECHO",
+        "hecho": "QUIETO",
+        "veces": 5,
+        "dice": "No te muevas"
+      },
+      {
+        "gesto": "PON",
+        "que": "#minecraft:wool",
+        "dice": "Tápala"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "GOLPEA",
+    "veces": 1,
+    "cuando": [
+      "de_espalda",
+      "sin_ser_visto"
+    ]
+  },
+  "otra": {
+    "hecho": "AMANECE",
+    "veces": 1,
+    "cuando": [
+      "sin_ser_visto",
+      "sin_pelear"
+    ]
+  },
+  "eco": {
+    "dice": "Agacharte tras un golpe por la espalda te calla los pasos.",
+    "hecho": "GOLPEA",
+    "cuando": [
+      "de_espalda"
+    ],
+    "efecto": "callado",
+    "cuanto": 4,
+    "descanso": 200
+  },
+  "despide": "Va a ser raro que te saluden de nuevo.",
+  "recibe": "Lo primero es el ruido. Llevas media ferretería en la mochila."
+}

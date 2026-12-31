@@ -1,0 +1,244 @@
+# Pura de Alquimia. Imagen: clase-1. Pieza grande: lámina 3, libro 3.
+gesto verter
+signos tubos
+papel efd8ae f6e6c6
+tinta 1d0e05 1d0e05
+cuero 2e2a2a
+metal c8764a
+canto c9a678
+brasa viva roca=221c1b calor=1
+brasa apagada roca=5d5a57 calor=0.05
+brasa mala roca=171616 calor=0.03
+chispas ffb52e e2480b
+flota burbujas 10 ff9a40 b46af0
+pagina Toca dos frascos y viértelos: inclina la tablet o arrástralos. | Después remueve en círculos hasta que cambie el color.
+arbol 4a2c1c ff7a1c c8662a b46af0
+senda 6a5a50 c8764a 9a5a30 2b3c58
+marca 9 .14 7.45 4.0
+# tapa cerrada: carbón con venas encendidas, parches de café y el frasco con sus tres tubos
+tapa cuero 8 .02 0 15.6 .12 20.6 29272a
+tapa cuero 3.2 .14 -8 3.6 .3 3 5a3a26
+tapa cuero 2.6 .14 7.6 3 .3 3.4 5a3a26
+tapa cuero 13.6 .14 7 3.2 .3 4 4c3222
+tapa cuero 12.2 0.12 -9.4 1 0.2 1 ff8a1f .8
+tapa cuero 12.2 0.12 -8.5 1 0.2 1 ff8a1f .8
+tapa cuero 11.4 0.12 -7.6 1 0.2 1 ff8a1f .8
+tapa cuero 11.4 0.12 -6.7 1 0.2 1 ff8a1f .8
+tapa cuero 12.2 0.12 -5.8 1 0.2 1 ff8a1f .8
+tapa cuero 4.2 0.12 5.4 1 0.2 1 ff8a1f .8
+tapa cuero 3.4 0.12 6.3 1 0.2 1 ff8a1f .8
+tapa cuero 4.2 0.12 7.2 1 0.2 1 ff8a1f .8
+tapa cuero 5.1 0.12 8.1 1 0.2 1 ff8a1f .8
+tapa cuero 5.1 0.12 9 1 0.2 1 ff8a1f .8
+tapa cuero 13.6 0.12 4.2 1 0.2 1 ff8a1f .8
+tapa cuero 12.8 0.12 5.1 1 0.2 1 ff8a1f .8
+tapa cuero 12.8 0.12 6 1 0.2 1 ff8a1f .8
+tapa cuero 7.4 .7 3.4 6.6 1.3 1.0 b07a44
+tapa cuero 7.4 1.7 .9 6.0 3.0 4.2 b81f2c .16
+tapa cuero 5.8 1.9 1.4 1.0 3.0 2.4 ef5a5e .30
+tapa cuero 7.4 1.7 -2.5 6.0 2.9 2.8 e79aa2 .10
+tapa cuero 7.4 1.5 -4.5 2.9 2.3 1.5 dfb0b4 .06
+tapa cuero 7.4 1.5 -5.9 2.5 2.1 1.7 b07a44
+tapa metal 2.0 1.2 -3.4 5.6 1.5 1.5 d9805a
+tapa metal 2.0 1.2 -.4 5.6 1.5 1.5 d9805a
+tapa metal 2.0 1.2 2.6 5.6 1.5 1.5 d9805a
+tapa metal 3.9 1.2 -3.4 .7 1.9 1.9 f0a07a
+tapa metal 3.9 1.2 -.4 .7 1.9 1.9 f0a07a
+tapa metal 3.9 1.2 2.6 .7 1.9 1.9 f0a07a
+# abierto: los tubos corren por la orilla de arriba y sostienen el frasco sobre el lomo
+grupo 1 0 .6 2.3 4
+pieza frasco 1 0 .7 .55 2.3 1.5 1.5 c22431 .30
+pieza frasco 1 -.6 .85 .6 .4 1.5 .8 ff7a70 .5
+pieza frasco 1 0 .7 -.6 2.3 1.4 .9 eba2aa .16
+pieza frasco 1 0 .7 -1.3 1.1 1.1 .6 e6bcc0 .10
+pieza frasco 1 0 .7 -1.8 1.0 1.0 .5 b07a44
+grupo 2 -4.9 2.5 .95 0
+pieza tubo 2 0 .3 0 6.4 .55 .55 c8764a
+pieza tubo 2 -2.9 .32 0 .5 .8 .8 e09a72
+pieza tubo 2 1.2 .32 0 .5 .8 .8 e09a72
+grupo 3 4.9 2.5 .95 0
+pieza tubo 3 0 .3 0 6.4 .55 .55 c8764a
+pieza tubo 3 2.9 .32 0 .5 .8 .8 e09a72
+pieza tubo 3 -1.2 .32 0 .5 .8 .8 e09a72
+pieza tubo 0 -1.2 .16 14 .42 .42 9 b9683e
+pieza tubo 0 1.2 .16 11 .42 .42 7 b9683e
+# dibujo vivo: letra, color, luz, relieve y movimiento (1 se mece, 2 late)
+color n 22314c .02 .5 0
+color m 34486a .04 .4 0
+color w ffffff .5 .3 0
+color v cfe0ea .16 0 0
+color y ffd05a .9 .2 2
+color o ff9226 .75 .2 2
+color r f25a2a .6 .2 2
+color p b04ae0 .55 .2 2
+color q 7a34c0 .45 .2 2
+color b ffb84a 1 .6 2
+dibujo
+.............b..................
+...............b................
+..................b.............
+................................
+............nnnnnnnn............
+............nnnnnnnn............
+.............nnvvmm.............
+.............nnvvmm.............
+.............nnvvmm.............
+.............nnvbmm.............
+.............nnvvmm.............
+.............nnvvmm.............
+.............nnbvmm.............
+.............nvvvvm.............
+............nvvvvvvm............
+...........nwvbvvvvvm...........
+..........nwwvvvvvvvvm..........
+.........nwwwvvvvvvvvvm.........
+........nvvvyyyvvvyyyvvm........
+.......nnyyyyyyyyyooooymm.......
+.......nyywooyoooyoyoooom.......
+......nooowoooooooboooooom......
+.....nnooowoboooorooorroomm.....
+.....nnoworrrrroorrrrrrrrmm.....
+.....nnrwrrroorrrbrprrrrrmm.....
+.....nnrwrrrprrprpprpbpppmm.....
+.....nnpwrrrrpbprqpqpqpqqmm.....
+.....nnprpqqqppqqqqqqpqqpmm.....
+.......nqqqpqpqqppqqqqqqm.......
+........nnnnnnnnmmmmmmmm........
+................................
+................................
+fin
+# ==== objetos y tapa abierta (los escribe herramientas/vestir.py) ====
+cubierta cuero 2f2623 2f2623
+farol ffa040
+eje 0 5.6 2.5 2 1.5
+# Guía: un matraz que hierve sobre su mechero
+objeto farol metal torno c8764a 0 0 0 0 0 16 3.9 0 3.9 0.7 3 1.1 1.5 1.3 1.3 2.2
+objeto farol llama caja ffb52e 0.9 0 2.9 0 1.5 1.3 1.5
+objeto farol llama caja ffe07a 1 0 3.8 0 0.8 0.9 0.8
+objeto farol metal tubo 8a4a2c 0 0.32 -3.2 0.8 0 -3.4 3 0 -2.7 5 0
+objeto farol metal tubo 8a4a2c 0 0.32 3.2 0.8 0 3.4 3 0 2.7 5 0
+objeto farol metal aro e8a47c 0 0 4.9 0 2.5 2.5 0.38 1
+objeto farol metal aro c8764a 0 0 7.1 0 3.35 3.35 0.3 1
+objeto farol llama torno ff7a14 0.62 0 0 0 0 16 0 4.2 1.8 4.6 2.7 5.8 2.9 7 2.75 7.7 0 7.75
+objeto farol llama caja ffe08a 1 -1.2 6 2.4 0.5 0.5 0.5
+objeto farol llama caja ffe08a 1 0.9 6.9 2.5 0.5 0.5 0.5
+objeto farol llama caja ffe08a 1 0.1 5.3 2.4 0.5 0.5 0.5
+objeto farol llama caja ffe08a 1 1.6 5.9 2 0.5 0.5 0.5
+objeto farol vidrio torno d6ecf2 0 0 0 0 0 16 0 4 2 4.4 3 5.6 3.2 7 2.7 8.5 1.3 9.7 1.1 11 1.6 11.3
+objeto farol madera torno b98a54 0 0 0 0 0 16 0.9 10.6 1.25 12.3 1.25 12.3 0 12.3
+# Misión: un manómetro que apunta
+ficha brujula 0.7 0 0.23 42
+objeto brujula metal torno c8764a 0 0 0 0 0 8 0 0 4.1 0 4.1 0 4.3 0.5 4.2 1.4 4.2 1.4 3.4 1.5 3.3 1.1
+objeto brujula metal caja e8a47c 0 1.46 1.5 3.53 0.6 0.4 0.6
+objeto brujula metal caja e8a47c 0 3.53 1.5 1.46 0.6 0.4 0.6
+objeto brujula metal caja e8a47c 0 3.53 1.5 -1.46 0.6 0.4 0.6
+objeto brujula metal caja e8a47c 0 1.46 1.5 -3.53 0.6 0.4 0.6
+objeto brujula metal caja e8a47c 0 -1.46 1.5 -3.53 0.6 0.4 0.6
+objeto brujula metal caja e8a47c 0 -3.53 1.5 -1.46 0.6 0.4 0.6
+objeto brujula metal caja e8a47c 0 -3.53 1.5 1.46 0.6 0.4 0.6
+objeto brujula metal caja e8a47c 0 -1.46 1.5 3.53 0.6 0.4 0.6
+objeto brujula luz torno f0dfb8 0 0 0 0 0 24 3.4 1.1 0 1.1
+objeto brujula luz caja 4aa86a 0.2 -2.29 1.17 1.32 0.52 0.1 0.75 0.03 1 120
+objeto brujula luz caja 4aa86a 0.2 -2.61 1.17 0.46 0.52 0.1 0.75 0.03 1 100
+objeto brujula luz caja 4aa86a 0.2 -2.61 1.17 -0.46 0.52 0.1 0.75 0.03 1 80
+objeto brujula luz caja 4aa86a 0.2 -2.29 1.17 -1.33 0.52 0.1 0.75 0.03 1 60
+objeto brujula luz caja 4aa86a 0.2 -1.7 1.17 -2.03 0.52 0.1 0.75 0.03 1 40
+objeto brujula luz caja f0932e 0.2 -0.91 1.17 -2.49 0.52 0.1 0.75 0.03 1 20
+objeto brujula luz caja f0932e 0.2 0 1.17 -2.65 0.52 0.1 0.75 0.03 1 0
+objeto brujula luz caja f0932e 0.2 0.91 1.17 -2.49 0.52 0.1 0.75 0.03 1 -20
+objeto brujula luz caja f0932e 0.35 1.7 1.17 -2.03 0.52 0.1 0.75 0.03 1 -40
+objeto brujula luz caja c22431 0.35 2.29 1.17 -1.33 0.52 0.1 0.75 0.03 1 -60
+objeto brujula luz caja c22431 0.35 2.61 1.17 -0.46 0.52 0.1 0.75 0.03 1 -80
+objeto brujula luz caja c22431 0.35 2.61 1.17 0.46 0.52 0.1 0.75 0.03 1 -100
+objeto brujula luz caja c22431 0.35 2.29 1.17 1.32 0.52 0.1 0.75 0.03 1 -120
+objeto brujula metal caja c8764a 0 0 0.7 -4.4 1.5 1.2 0.8
+objeto brujula metal caja e8a47c 0 0 0.7 -4.8 2.3 1.4 0.5
+objeto brujula gira caja 3a1a12 0 0 1.45 0.5 0.6 0.2 0.45 0.04
+objeto brujula gira caja 3a1a12 0 0 1.45 0.08 0.53 0.2 0.45 0.04
+objeto brujula gira caja 3a1a12 0 0 1.45 -0.34 0.46 0.2 0.45 0.04
+objeto brujula gira caja 3a1a12 0 0 1.45 -0.76 0.39 0.2 0.45 0.04
+objeto brujula gira caja 3a1a12 0 0 1.45 -1.18 0.32 0.2 0.45 0.04
+objeto brujula gira caja 3a1a12 0 0 1.45 -1.6 0.25 0.2 0.45 0.04
+objeto brujula gira caja 3a1a12 0 0 1.45 -2.02 0.18 0.2 0.45 0.04
+objeto brujula gira torno e8a47c 0 0 0 0 0 16 0.6 1.2 0.6 1.7 0 1.8
+# Dibujar: tinta violeta en un matraz y una pluma de cobre
+ficha tintero 5.6 -1.2 0.21 0
+objeto tintero luz torno 7a2cc0 0.42 0 0 0 0 16 3.4 0.3 3.3 0.8 2.1 3.7 0 3.75
+objeto tintero vidrio torno d6ecf2 0 0 0 0 0 16 0 0 3.7 0.1 3.8 0.6 1.5 5.4 1.3 7 1.9 7.2
+objeto tintero metal torno c8764a 0 0 0 0 0 16 4.1 0 4.1 0.5 3.6 0.6 3.6 0
+objeto tintero metal aro c8764a 0 0 5.8 0 1.55 1.55 0.28 1
+objeto tintero metal tubo e8a47c 0 0.42 0.1 3.6 0.2 1.3 7.2 0 3.4 12.6 -0.5
+objeto tintero metal tubo 8a4a2c 0 0.62 1.6 8 0 2.3 9.9 -0.2
+objeto tintero luz caja ffb43c 0.8 3.6 13 -0.55 1.2 1.2 1.2 0.2 2 -20
+# Accesos: el maletín de los frascos
+ficha mochila 4.9 0 0.2 0
+objeto mochila madera caja 6e4024 0 0 2.5 0 9.6 5 5 0.2
+objeto mochila madera caja 8a5630 0 0 3.7 2.55 9.2 1.5 0.4
+objeto mochila madera caja 8a5630 0 0 1.3 2.55 9.2 1.5 0.4
+objeto mochila metal caja c8764a 0 -4.4 2.5 2.3 1.1 5.2 0.9
+objeto mochila metal caja c8764a 0 4.4 2.5 2.3 1.1 5.2 0.9
+objeto mochila luz torno ff7a14 0.45 -2.9 0 0.2 0 16 1.25 4.9 1.25 6.3 0.55 7 0.5 7.6 0 7.6
+objeto mochila madera torno b98a54 0 -2.9 0 0.2 0 16 0.62 7.6 0.62 8.4 0 8.4
+objeto mochila luz torno 3fbf8a 0.45 0 0 0.2 0 16 1.25 4.9 1.25 6.3 0.55 7 0.5 7.6 0 7.6
+objeto mochila madera torno b98a54 0 0 0 0.2 0 16 0.62 7.6 0.62 8.4 0 8.4
+objeto mochila luz torno a04ae0 0.45 2.9 0 0.2 0 16 1.25 4.9 1.25 6.3 0.55 7 0.5 7.6 0 7.6
+objeto mochila madera torno b98a54 0 2.9 0 0.2 0 16 0.62 7.6 0.62 8.4 0 8.4
+objeto mochila metal caja e8a47c 0 0 2.5 2.8 2.2 2.2 0.4
+objeto mochila luz caja ff9a30 0.7 0 2.5 3.05 1.1 1.1 0.2
+objeto mochila metal tubo c8764a 0 0.34 -4.6 5 0 -4.4 8.3 0 -3 9.8 0 3 9.8 0 4.4 8.3 0 4.6 5 0
+# PC: una válvula de vapor
+ficha palanca 5.1 0 0.2 0
+objeto palanca metal torno 8a4a2c 0 0 5.6 0 2 16 1.3 -4.6 1.3 4.6
+objeto palanca metal torno c8764a 0 -3.9 5.6 0 2 16 0 -0.6 1.9 -0.6 1.9 -0.6 1.9 0.6 1.9 0.6 0 0.6
+objeto palanca metal torno c8764a 0 3.9 5.6 0 2 16 0 -0.6 1.9 -0.6 1.9 -0.6 1.9 0.6 1.9 0.6 0 0.6
+objeto palanca metal torno c8764a 0 0 0 0 0 16 2.7 0 2.7 0.9 1.4 1.2 1.3 5
+objeto palanca metal torno e8a47c 0 0 5.6 0 1 16 1.9 0 1.7 1.5 0.8 1.6 0.8 2.6
+objeto palanca gira aro c4382a 0.12 0 0 0 3.5 3.5 0.62 0
+objeto palanca gira torno e8a47c 0 0 0 0 1 16 0 -0.6 1 -0.6 1 0.6 0 0.75
+objeto palanca gira caja b0342a 0.1 0 0 0 6.6 0.75 0.6 0.12 2 0
+objeto palanca gira caja b0342a 0.1 0 0 0 6.6 0.75 0.6 0.12 2 90
+# Apoyar: un corcho sujeto con abrazadera
+ficha broche 0.8 0 0.25 42
+objeto broche metal torno c8764a 0 0 0 0 0 16 0 0 3.9 0 3.9 0 3.9 1 3.4 1.3 3.1 1.3
+objeto broche luz torno ff8a1f 0.6 0 0 0 0 16 3.2 0.95 0 0.95
+objeto broche madera torno c49a60 0 0 0 0 0 16 2.5 0.8 2.4 2.6 2.1 2.9 0 2.9
+objeto broche metal caja e8a47c 0 0 3 0 9 0.5 1.1
+objeto broche metal caja c8764a 0 -4.2 1.6 0 0.9 2.6 1.9
+objeto broche metal caja c8764a 0 4.2 1.6 0 0.9 2.6 1.9
+# tapa abierta: cañerías de cobre, mirillas con líquido y relojes de presión
+marco borde/3.2 * metal torno c8764a 0 0 0.24 0.24 2 8 0.2 -1.6 0.2 1.6
+marco borde/3.2 * metal torno e8a47c 0 0 0.24 0.24 2 8 0 -0.22 0.33 -0.22 0.33 -0.22 0.33 0.22 0.33 0.22 0 0.22
+marco columna i metal tubo c8764a 0 0.36 -1.3 0.4 1.1 0.1 0.4 1.1 0.45 0.4 1.5 0.45 0.4 3.2
+marco columna i metal tubo c8764a 0 0.36 0.45 0.4 6.7 0.45 0.4 7.4 0.1 0.4 7.8 0 0.4 9
+marco columna i luz torno ff8420 0.6 0.45 0.55 4.95 1 16 0 -1.6 0.34 -1.5 0.34 1.5 0 1.6
+marco columna i vidrio torno d6ecf2 0 0.45 0.55 4.95 1 16 0.5 -1.7 0.5 1.7
+marco columna i metal torno e8a47c 0 0.45 0.5 3.2 1 16 0 -0.2 0.68 -0.2 0.68 -0.2 0.68 0.2 0.68 0.2 0 0.2
+marco columna i metal torno e8a47c 0 0.45 0.5 6.7 1 16 0 -0.2 0.68 -0.2 0.68 -0.2 0.68 0.2 0.68 0.2 0 0.2
+marco columna i metal tubo 8a4a2c 0 0.17 -0.65 0.25 1.5 -0.65 0.25 6.2 -0.3 0.25 6.6 0.45 0.3 7
+marco columna i metal caja e8a47c 0 -0.65 0.3 2.3 0.55 0.3 0.25
+marco columna i metal caja e8a47c 0 -0.65 0.3 4 0.55 0.3 0.25
+marco columna i metal caja e8a47c 0 -0.65 0.3 5.6 0.55 0.3 0.25
+marco columna i metal torno c8764a 0 0 0 9.3 0 16 1.15 0 1.15 0.7 0.95 0.8 0.9 0.65
+marco columna i luz torno f0dfb8 0 0 0 9.3 0 16 0.92 0.68 0 0.68
+marco columna i luz caja c22431 0.2 0.16 0.74 9.15 0.13 0.06 0.75 0.02 1 -32
+marco columna d metal tubo c8764a 0 0.36 -1.3 0.4 1.1 0.1 0.4 1.1 0.45 0.4 1.5 0.45 0.4 3.2
+marco columna d metal tubo c8764a 0 0.36 0.45 0.4 6.7 0.45 0.4 7.4 0.1 0.4 7.8 0 0.4 9
+marco columna d luz torno a04ae0 0.62 0.45 0.55 4.95 1 16 0 -1.6 0.34 -1.5 0.34 1.5 0 1.6
+marco columna d vidrio torno d6ecf2 0 0.45 0.55 4.95 1 16 0.5 -1.7 0.5 1.7
+marco columna d metal torno e8a47c 0 0.45 0.5 3.2 1 16 0 -0.2 0.68 -0.2 0.68 -0.2 0.68 0.2 0.68 0.2 0 0.2
+marco columna d metal torno e8a47c 0 0.45 0.5 6.7 1 16 0 -0.2 0.68 -0.2 0.68 -0.2 0.68 0.2 0.68 0.2 0 0.2
+marco columna d metal tubo 8a4a2c 0 0.17 -0.65 0.25 1.5 -0.65 0.25 6.2 -0.3 0.25 6.6 0.45 0.3 7
+marco columna d metal caja e8a47c 0 -0.65 0.3 2.3 0.55 0.3 0.25
+marco columna d metal caja e8a47c 0 -0.65 0.3 4 0.55 0.3 0.25
+marco columna d metal caja e8a47c 0 -0.65 0.3 5.6 0.55 0.3 0.25
+marco columna d metal torno c8764a 0 0 0 9.3 0 16 1.15 0 1.15 0.7 0.95 0.8 0.9 0.65
+marco columna d luz torno f0dfb8 0 0 0 9.3 0 16 0.92 0.68 0 0.68
+marco columna d luz caja c22431 0.2 0.16 0.74 9.15 0.13 0.06 0.75 0.02 1 -32
+marco alta * metal caja c8764a 0 1.25 0.14 0.62 2.5 0.28 1
+marco alta * metal caja c8764a 0 0.55 0.14 1.4 1 0.26 1.6
+marco alta * metal caja e8a47c 0 2.1 0.32 0.75 0.35 0.2 0.35
+marco alta * metal caja e8a47c 0 0.6 0.32 1.85 0.35 0.2 0.35
+marco entre * metal tubo c8764a 0 0.15 0 0.22 -1.7 0 0.22 0.95
+marco entre * metal torno e8a47c 0 0 0.22 0.95 1 8 0 -0.12 0.27 -0.12 0.27 0.12 0 0.12
+marco entre * metal torno e8a47c 0 0 0.22 -1 1 8 0 -0.12 0.27 -0.12 0.27 0.12 0 0.12
+marco entre * luz torno ff8420 0.6 0 0.25 0.35 1 16 0 -0.42 0.2 -0.4 0.2 0.4 0 0.42

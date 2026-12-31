@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:puntal",
+ "index": 819,
+ "type": "conjuro",
+ "pillar": "temple",
+ "margin": "ancho",
+ "cost": 10,
+ "effect": "codecinis:puntal",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

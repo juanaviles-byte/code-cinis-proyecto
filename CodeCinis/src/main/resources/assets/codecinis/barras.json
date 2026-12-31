@@ -1,0 +1,519 @@
+{
+ "_": "Lo escribe tools/barras/barras.py: cambiar ahí. Cada dibujo tiene 24 cuadros de 96 por 22, de arriba abajo; a la izquierda encendida y a la derecha apagada. Se carga solo el de la clase que se lleva.",
+ "cuadros": 24,
+ "ancho": 96,
+ "alto": 22,
+ "cuadros_por_segundo": 9,
+ "pendiente": {
+  "rango": "Cinco niveles de detalle y brillo. Sin dibujo todavía.",
+  "adorno": "Un adorno pequeño en el extremo izquierdo, de la clase anterior. Sin dibujo todavía.",
+  "mala_senda": "Desgaste propio de cada pilar. Sin dibujo todavía: por ahora se tiñe con el color estropeado del pilar."
+ },
+ "sin_clase": {
+  "dibujo": "sin_clase",
+  "pilares": [
+   "alquimia"
+  ],
+  "lomo": "apilar",
+  "rango": null,
+  "adorno": null,
+  "mala_senda": null
+ },
+ "clases": {
+  "heraldo_de_los_dioses": {
+   "nombre": "Heraldo de los Dioses",
+   "dibujo": "heraldo_de_los_dioses",
+   "pilares": [
+    "virtud"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "monarca_del_abismo": {
+   "nombre": "Monarca del Abismo",
+   "dibujo": "monarca_del_abismo",
+   "pilares": [
+    "corrupcion"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "gran_alquimista": {
+   "nombre": "Gran Alquimista",
+   "dibujo": "gran_alquimista",
+   "pilares": [
+    "alquimia"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "arquitecto_del_sello": {
+   "nombre": "Canciller del Velo",
+   "dibujo": "arquitecto_del_sello",
+   "pilares": [
+    "vigilia"
+   ],
+   "lomo": "girar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "senor_de_los_elementos": {
+   "nombre": "Señor de los Elementos",
+   "dibujo": "senor_de_los_elementos",
+   "pilares": [
+    "alquimia"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "campeon_del_codice": {
+   "nombre": "Campeón del Códice",
+   "dibujo": "campeon_del_codice",
+   "pilares": [
+    "temple"
+   ],
+   "lomo": "girar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "vigia_del_horizonte": {
+   "nombre": "Vigía del Horizonte",
+   "dibujo": "vigia_del_horizonte",
+   "pilares": [
+    "vigilia"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "invocador_de_materia": {
+   "nombre": "Invocador de Materia",
+   "dibujo": "invocador_de_materia",
+   "pilares": [
+    "oficio"
+   ],
+   "lomo": "girar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "sombra_del_umbral": {
+   "nombre": "Sombra del Umbral",
+   "dibujo": "sombra_del_umbral",
+   "pilares": [
+    "sombras"
+   ],
+   "lomo": "girar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "baluarte_del_temple": {
+   "nombre": "Baluarte del Temple",
+   "dibujo": "baluarte_del_temple",
+   "pilares": [
+    "temple"
+   ],
+   "lomo": "girar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "juez_crepuscular": {
+   "nombre": "Juez Crepuscular",
+   "dibujo": "juez_crepuscular",
+   "pilares": [
+    "vigilia",
+    "sombras"
+   ],
+   "lomo": "girar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "botanico_de_ceniza": {
+   "nombre": "Botánico de Ceniza",
+   "dibujo": "botanico_de_ceniza",
+   "pilares": [
+    "oficio",
+    "alquimia"
+   ],
+   "lomo": "girar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null,
+   "punta": "brasa"
+  },
+  "inquisidor_del_umbral": {
+   "nombre": "Inquisidor del Umbral",
+   "dibujo": "inquisidor_del_umbral",
+   "pilares": [
+    "vigilia",
+    "sombras"
+   ],
+   "lomo": "girar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "filo_tempestuoso": {
+   "nombre": "Filo Tempestuoso",
+   "dibujo": "filo_tempestuoso",
+   "pilares": [
+    "temple",
+    "alquimia"
+   ],
+   "lomo": "girar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "cazador_de_sombras": {
+   "nombre": "Cazador de Sombras",
+   "dibujo": "cazador_de_sombras",
+   "pilares": [
+    "oficio",
+    "sombras"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "caballero_del_alba": {
+   "nombre": "Caballero del Alba",
+   "dibujo": "caballero_del_alba",
+   "pilares": [
+    "temple",
+    "virtud"
+   ],
+   "lomo": "girar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "caballero_de_la_deuda": {
+   "nombre": "Caballero de la Deuda",
+   "dibujo": "caballero_de_la_deuda",
+   "pilares": [
+    "temple",
+    "corrupcion"
+   ],
+   "lomo": "girar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "alquimista_errante": {
+   "nombre": "Alquimista Errante",
+   "dibujo": "alquimista_errante",
+   "pilares": [
+    "alquimia",
+    "oficio"
+   ],
+   "lomo": "girar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "guardia_del_sello_vivo": {
+   "nombre": "Guardia del Sello Vivo",
+   "dibujo": "guardia_del_sello_vivo",
+   "pilares": [
+    "temple",
+    "vigilia"
+   ],
+   "lomo": "girar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "maestro_del_crisol": {
+   "nombre": "Maestro del Crisol",
+   "dibujo": "maestro_del_crisol",
+   "pilares": [
+    "alquimia",
+    "oficio"
+   ],
+   "lomo": "girar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "nigromante_de_escoria": {
+   "nombre": "Nigromante de Escoria",
+   "dibujo": "nigromante_de_escoria",
+   "pilares": [
+    "corrupcion",
+    "oficio"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "artillero_de_forja": {
+   "nombre": "Artillero de Forja",
+   "dibujo": "artillero_de_forja",
+   "pilares": [
+    "oficio",
+    "alquimia"
+   ],
+   "lomo": "girar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "boticario_del_alba": {
+   "nombre": "Boticario del Alba",
+   "dibujo": "boticario_del_alba",
+   "pilares": [
+    "virtud",
+    "alquimia"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "segador_del_pacto": {
+   "nombre": "Segador del Pacto",
+   "dibujo": "segador_del_pacto",
+   "pilares": [
+    "sombras",
+    "corrupcion"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "destilador_sombrio": {
+   "nombre": "Destilador Sombrío",
+   "dibujo": "destilador_sombrio",
+   "pilares": [
+    "sombras",
+    "alquimia"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "soberano_de_la_sima": {
+   "nombre": "Soberano de la Sima",
+   "dibujo": "soberano_de_la_sima",
+   "pilares": [
+    "oficio",
+    "sombras"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "artifice_del_azogue": {
+   "nombre": "Página cerrada",
+   "dibujo": "artifice_del_azogue",
+   "pilares": [
+    "oficio",
+    "temple"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "redentor_de_ceniza": {
+   "nombre": "Página cerrada",
+   "dibujo": "redentor_de_ceniza",
+   "pilares": [
+    "virtud",
+    "corrupcion"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "heraldo_caido": {
+   "nombre": "Página cerrada",
+   "dibujo": "heraldo_caido",
+   "pilares": [
+    "virtud",
+    "sombras"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "martir_del_voto": {
+   "nombre": "Página cerrada",
+   "dibujo": "martir_del_voto",
+   "pilares": [
+    "temple",
+    "virtud"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "usurero_de_almas": {
+   "nombre": "Página cerrada",
+   "dibujo": "usurero_de_almas",
+   "pilares": [
+    "corrupcion",
+    "oficio"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "cronista_del_primer_trazo": {
+   "nombre": "Página cerrada",
+   "dibujo": "cronista_del_primer_trazo",
+   "pilares": [
+    "vigilia",
+    "alquimia"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "asesino_del_vapor": {
+   "nombre": "Página cerrada",
+   "dibujo": "asesino_del_vapor",
+   "pilares": [
+    "sombras",
+    "alquimia"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "templario_elemental": {
+   "nombre": "Página cerrada",
+   "dibujo": "templario_elemental",
+   "pilares": [
+    "temple",
+    "alquimia"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "amo_de_la_caceria_salvaje": {
+   "nombre": "Página cerrada",
+   "dibujo": "amo_de_la_caceria_salvaje",
+   "pilares": [
+    "oficio",
+    "sombras"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "monje_de_la_ceniza_calma": {
+   "nombre": "Página cerrada",
+   "dibujo": "monje_de_la_ceniza_calma",
+   "pilares": [
+    "virtud",
+    "temple"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "ballestero_exorcista": {
+   "nombre": "Página cerrada",
+   "dibujo": "ballestero_exorcista",
+   "pilares": [
+    "sombras",
+    "virtud"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "custodio_de_reliquias": {
+   "nombre": "Página cerrada",
+   "dibujo": "custodio_de_reliquias",
+   "pilares": [
+    "virtud",
+    "oficio"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "escultor_de_serafines": {
+   "nombre": "Página cerrada",
+   "dibujo": "escultor_de_serafines",
+   "pilares": [
+    "virtud",
+    "oficio"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "tejedor_de_quimeras": {
+   "nombre": "Página cerrada",
+   "dibujo": "tejedor_de_quimeras",
+   "pilares": [
+    "corrupcion",
+    "oficio"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "arquitecto_del_golem_hueco": {
+   "nombre": "Página cerrada",
+   "dibujo": "arquitecto_del_golem_hueco",
+   "pilares": [
+    "oficio",
+    "temple"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  },
+  "fundidor_de_juramentos": {
+   "nombre": "Página cerrada",
+   "dibujo": "fundidor_de_juramentos",
+   "pilares": [
+    "corrupcion",
+    "temple"
+   ],
+   "lomo": "apilar",
+   "rango": null,
+   "adorno": null,
+   "mala_senda": null
+  }
+ }
+}

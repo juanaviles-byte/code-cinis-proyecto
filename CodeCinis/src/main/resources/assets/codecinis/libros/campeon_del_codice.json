@@ -1,0 +1,186 @@
+{
+ "nombre": "Libro del Campeón del Códice",
+ "orden": 10,
+ "clase": 5,
+ "tapa_frente": "c0",
+ "tapa_atras": "c0",
+ "lomo": "lomo_c",
+ "costilla": "costilla_c",
+ "esquinas": "esquina_c",
+ "esquinas_lomo": false,
+ "brasa": [
+  "temple"
+ ],
+ "materiales": {
+  "c0": {
+   "colores": [
+    "#6A1F2A",
+    "#5F1C26",
+    "#742F39",
+    "#571922"
+   ]
+  },
+  "c1": {
+   "colores": [
+    "#646C79",
+    "#5A616D",
+    "#6F7682",
+    "#525963"
+   ]
+  },
+  "c2": {
+   "colores": [
+    "#A8B1BD",
+    "#979FAA",
+    "#AEB6C2",
+    "#8A919B"
+   ]
+  },
+  "c3": {
+   "colores": [
+    "#7B8491",
+    "#6F7782",
+    "#848D99",
+    "#656C77"
+   ]
+  },
+  "c4": {
+   "colores": [
+    "#6E432A",
+    "#633C26",
+    "#785039",
+    "#5A3722"
+   ]
+  },
+  "c5": {
+   "colores": [
+    "#3F4550",
+    "#393E48",
+    "#4C525C",
+    "#343942"
+   ]
+  },
+  "c6": {
+   "colores": [
+    "#DCE7F4",
+    "#C6D0DC",
+    "#DEE9F5",
+    "#B4BDC8"
+   ]
+  },
+  "c7": {
+   "colores": [
+    "#BCCADB",
+    "#A9B6C5",
+    "#C1CEDE",
+    "#9AA6B4"
+   ]
+  },
+  "c8": {
+   "colores": [
+    "#FF7040"
+   ],
+   "patron": "liso",
+   "encendido": [
+    "#FFA98C"
+   ]
+  },
+  "c9": {
+   "colores": [
+    "#3A1218",
+    "#341016",
+    "#482328",
+    "#300F14"
+   ]
+  },
+  "c10": {
+   "colores": [
+    "#C08A5A",
+    "#AD7C51",
+    "#C49266",
+    "#9D714A"
+   ]
+  },
+  "lomo_c": {
+   "colores": [
+    "#4A161D",
+    "#42131A",
+    "#511820",
+    "#3B1118"
+   ]
+  },
+  "costilla_c": {
+   "colores": [
+    "#702833",
+    "#79353F",
+    "#5F1C26"
+   ]
+  },
+  "esquina_c": {
+   "colores": [
+    "#AAB4C0",
+    "#929BA5",
+    "#B2BCC6"
+   ]
+  },
+  "pagina": {
+   "colores": [
+    "#E6D4C8",
+    "#DECDC1",
+    "#ECDFD6"
+   ]
+  },
+  "mancha": {
+   "colores": [
+    "#C8B8AE"
+   ]
+  },
+  "tinta": {
+   "colores": [
+    "#2A0E12",
+    "#250C10"
+   ],
+   "patron": "ruido",
+   "encendido": [
+    "#FFA040",
+    "#FFE0A0"
+   ]
+  }
+ },
+ "leyenda": {
+  "A": "c0",
+  "B": "c1",
+  "C": "c2",
+  "D": "c3",
+  "E": "c4",
+  "F": "c5",
+  "H": "c6",
+  "I": "c7",
+  "J": "c8",
+  "L": "c9",
+  "M": "c10"
+ },
+ "portada": [
+  "CDBBBBBBBBBBBIBB",
+  "CDAAAAAAAAAHIHCB",
+  "ECAAAAAAAAAIHCAB",
+  "ECAAAAAAAAIHCDAB",
+  "BAAAAAAAAHHCDAAB",
+  "BAAAAAAAAICAAAAB",
+  "BCAAAAAHIHDAAAAB",
+  "CCAAAAHIHCDAAAAB",
+  "BCAAAAIHCAAAAAAB",
+  "BAAAAAHCDAAAAAAB",
+  "BAAHIHCDAAAAAAAB",
+  "DCHHHCDAAAAAAAAB",
+  "FDCICDAAAAAAAAAB",
+  "BFDCDAAAAAAALLAB",
+  "BEFDCAAAAAAACCAB",
+  "MEEFCAAAAAAAJLAB",
+  "MMAADAAAAAAACCAB",
+  "EAAAAAAAAAAALLAB",
+  "BBAAAAAAAAAAJJDC",
+  "BBBBBBBBBBBBBBDC"
+ ],
+ "piezas": []
+}

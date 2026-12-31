@@ -1,0 +1,16 @@
+{
+ "replace": false,
+ "values": [
+  "minecraft:windswept_hills",
+  "minecraft:windswept_forest",
+  "minecraft:meadow",
+  "minecraft:stony_peaks",
+  "minecraft:cherry_grove",
+  "minecraft:plains",
+  "minecraft:sunflower_plains",
+  "minecraft:forest",
+  "minecraft:flower_forest",
+  "minecraft:birch_forest",
+  "minecraft:taiga"
+ ]
+}

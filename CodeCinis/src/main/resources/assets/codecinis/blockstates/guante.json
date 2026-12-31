@@ -1,0 +1,1 @@
+{"variants": {"facing=north": {"model": "codecinis:block/guante", "y": 0}, "facing=east": {"model": "codecinis:block/guante", "y": 90}, "facing=south": {"model": "codecinis:block/guante", "y": 180}, "facing=west": {"model": "codecinis:block/guante", "y": 270}}}

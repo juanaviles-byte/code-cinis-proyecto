@@ -1,0 +1,12 @@
+{
+  "id": "codecinis:caza_por_hambre",
+  "fact": "mata_animal_manso",
+  "when": {
+    "range": { "hambre": { "max": 12 } },
+    "has": ["despues.recoge_carne"]
+  },
+  "wait": 60,
+  "meaning": "necesidad",
+  "axes": { "naturaleza": 1 },
+  "weight": 5
+}

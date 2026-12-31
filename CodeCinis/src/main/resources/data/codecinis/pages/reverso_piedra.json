@@ -1,0 +1,14 @@
+{
+ "id": "codecinis:reverso_piedra",
+ "index": 905,
+ "type": "conjuro",
+ "cost": 10,
+ "effect": "codecinis:reverso_piedra",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ],
+ "margin": "lejos"
+}

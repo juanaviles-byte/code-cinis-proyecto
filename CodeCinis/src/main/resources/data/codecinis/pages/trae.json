@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:trae",
+ "index": 865,
+ "type": "conjuro",
+ "pillar": "sombras",
+ "margin": "lejos",
+ "cost": 14,
+ "effect": "codecinis:trae",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

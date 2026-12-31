@@ -1,0 +1,43 @@
+# Ficha común: vale para la versión base (libro) y la cúbica (Bloques).
+id senor_de_los_elementos-rueda
+nombre Rueda de los cuatro
+clase senor_de_los_elementos
+pilares alquimia
+pedido par | propuesta: el juego todavía no lo tiene | dos bytes, el menor primero: 0 fuego, 1 hielo, 2 rayo, 3 piedra
+
+[gesto] igual en las dos
+Arrastrar dos bloques al centro, mirar qué nace donde se tocan y unirlos. También sirve tocarlos.
+No usa ninguno de los siete gestos comunes: su acción es juntar un par.
+Se puede deshacer: un bloque se saca o se cambia las veces que quieras, y el par se separa hasta 1,4 segundos después de unirlo. Repetirlo no da nada.
+
+[estados] iguales en las dos
+quieto            los cuatro bloques esperan en su lugar del aro
+tomado            los que están al centro vierten lo suyo sobre el cubo de oro, y donde se tocan nace la tercera materia
+listo             el cubo de oro se enciende; todavía se pueden separar
+aceptado          el par gira junto y el cubo gira con él
+faltan materiales un bloque se apaga, queda gris y suelta polvo
+aquí no se puede  los dos se rechazan, saltan hacia afuera y vuelven a su lugar; después todo queda como antes de pedir
+mala senda        los cuatro se ensucian hasta parecer iguales
+
+[materia viva] recursos/materia/senor_de_los_elementos.txt
+suelta     ascua, escarcha, grava y rayos que bajan quebrándose
+reacciona  fuego y hielo: vapor (aprobado) · de ejemplo: fuego y rayo, llamarada · fuego y piedra, roca fundida · hielo y rayo, granizo · hielo y piedra, grava helada · rayo y piedra, vidrio
+deja       nada: todo se deshace solo
+barrido    oro encendido que deja polvo de los cuatro
+
+[diseño base] base/nexo/motor/RuedaBase.java
+Un tablero de cuero de pie con el aro de oro, sus cuatro rayos y un bloque en cada esquina. Delante, un cuenco de cobre con el cubo de oro.
+colores cuero 74492c 8a5a38 · roca 201c22 f47a18 · hielo 94caf6 ecfaff · rayo ffe04a sobre cobre b0643e · piedra 7c8086 a6aab0 · oro e0a020 f8c83c
+Por ahora muestra los estados con fuego y hielo; falta unirla al dedo.
+
+[diseño cúbico] src/nexo/bloques/RuedaBloques.java
+La misma rueda en cubos. Cada bloque deja ver su dibujo grabado cuando sale de su lugar. Los seis pares se ven distintos.
+colores cuero 34200f 4e3020 · roca 201c22 f47a18 · hielo 94caf6 d8f3ff · rayo ffdc50 sobre cobre a85c3a · piedra 6c7076 a6aab0 · oro e0a020 fff0a0
+
+[en el juego] propuesta, sin construir
+Lo que nace del par aparece delante de la persona, con la misma materia.
+Qué hace cada par y cuánto cuesta lo decide el juego.
+
+[peso de dibujo] medido en el PC
+cúbico  11 llamadas y unos 3.650 triángulos en toda la pantalla; 1.908 son de la rueda y sus bloques. Un cuadro en uso tarda unos 0,5 ms
+base    unos 7.850 triángulos del artefacto, sumados a los del libro

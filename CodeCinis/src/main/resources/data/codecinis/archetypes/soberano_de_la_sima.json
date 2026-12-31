@@ -1,0 +1,62 @@
+{
+  "id": "codecinis:soberano_de_la_sima",
+  "number": 42,
+  "kind": "oculta",
+  "pillars": [
+    "oficio",
+    "sombras"
+  ],
+  "mastery": 1.0,
+  "originEcho": {
+    "any": {
+      "synergy": "mando",
+      "strength": 0.05,
+      "book_text": "PENDIENTE: lo escribe el chat de historias.",
+      "beast_reaction": "PENDIENTE: lo escribe el chat de historias."
+    }
+  },
+  "essence": {
+    "idea": "Reinar sobre los que faltan",
+    "verb": "incrustar_lo_encontrado",
+    "rank_deeds": [
+      {
+        "fact": "reconoce_especie",
+        "count": 2
+      },
+      {
+        "fact": "reconoce_especie",
+        "count": 5
+      },
+      {
+        "fact": "reconoce_especie",
+        "count": 9
+      },
+      {
+        "fact": "reconoce_especie",
+        "count": 14
+      }
+    ],
+    "visual": [
+      {
+        "color": "#2A2A34",
+        "detail": "restos"
+      },
+      {
+        "color": "#3C3C4A",
+        "detail": "coraza"
+      },
+      {
+        "color": "#5A34B0",
+        "detail": "manto"
+      },
+      {
+        "color": "#7450D0",
+        "detail": "prestamo"
+      },
+      {
+        "color": "#B496FF",
+        "detail": "solo_la_mascara"
+      }
+    ]
+  }
+}

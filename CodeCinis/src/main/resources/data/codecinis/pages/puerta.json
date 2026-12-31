@@ -1,0 +1,12 @@
+{
+  "id": "codecinis:puerta",
+  "index": 882,
+  "type": "conjuro",
+  "pillar": "sombras",
+  "margin": "lejos",
+  "cost": 14,
+  "effect": "codecinis:puerta",
+  "sources": [
+    { "from": "la_clase", "mark": "ceniza" }
+  ]
+}

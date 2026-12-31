@@ -1,0 +1,14 @@
+{
+  "id": "codecinis:deja_atras_a_su_bestia",
+  "fact": "huye_de_combate",
+  "when": {
+    "has": ["bestia_en_peligro"],
+    "lacks": ["despues.vuelve_por_bestia"]
+  },
+  "priority": 10,
+  "wait": 60,
+  "meaning": "abandono",
+  "axes": { "palabra": -6, "compasion": -8 },
+  "trust": -4,
+  "weight": 60
+}

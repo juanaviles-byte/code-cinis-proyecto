@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:vuelta",
+  "index": 836,
+  "type": "conjuro",
+  "pillar": "temple",
+  "margin": "lejos",
+  "cost": 14,
+  "effect": "codecinis:vuelta",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

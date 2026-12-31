@@ -1,0 +1,12 @@
+{
+  "clase": 43,
+  "nota": "Todo con la mano vacía.",
+  "cerrado": [
+    { "boton": "abajo+", "hace": "Cúbrete con la piel", "cuando": "sin_piel" },
+    { "boton": "izquierda", "hace": "Saca otra arma", "cuando": "con_piel+mano_vacia+sin_arma" },
+    { "boton": "R2", "hace": "Ataca con el arma", "cuando": "con_arma+mano_vacia+enemigo" },
+    { "boton": "R2+", "hace": "Golpe especial", "cuando": "con_arma+mano_vacia+enemigo" },
+    { "boton": "L2+", "hace": "Suelta el calor", "cuando": "con_piel+con_arma+mano_vacia" },
+    { "boton": "agachado izquierda", "hace": "Cambia de armadura", "cuando": "con_piel+mano_vacia" }
+  ]
+}

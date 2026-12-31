@@ -1,0 +1,727 @@
+{
+ "nombre": "Libro del Gran Alquimista",
+ "orden": 1,
+ "clase": 2,
+ "tapa_frente": "pizarra",
+ "tapa_atras": "pizarra",
+ "lomo": "pizarra_oscura",
+ "costilla": "pizarra",
+ "materiales": {
+  "pizarra": {
+   "colores": [
+    "#4A4548",
+    "#423D40",
+    "#545053",
+    "#3A3638"
+   ]
+  },
+  "pizarra_oscura": {
+   "colores": [
+    "#363235",
+    "#2F2B2E",
+    "#3E3A3D"
+   ]
+  },
+  "cobre_tubo": {
+   "colores": [
+    "#C87850",
+    "#B86A44",
+    "#D88A60",
+    "#A85C3A"
+   ]
+  },
+  "liquido": {
+   "colores": [
+    "#B02028",
+    "#9C1C24",
+    "#C42C34"
+   ],
+   "encendido": [
+    "#E83A40",
+    "#D02830",
+    "#FF5058"
+   ]
+  },
+  "vidrio": {
+   "colores": [
+    "#E8A0A8",
+    "#DC9098",
+    "#F0B0B6"
+   ]
+  },
+  "corcho": {
+   "colores": [
+    "#B89060",
+    "#A88050",
+    "#C49C6C"
+   ]
+  },
+  "placa": {
+   "colores": [
+    "#C8A070",
+    "#BC9464"
+   ]
+  },
+  "burbuja": {
+   "colores": [
+    "#F8D0D4",
+    "#F0B8C0"
+   ],
+   "patron": "ruido",
+   "encendido": [
+    "#FFE4E6",
+    "#FFC8CE"
+   ]
+  },
+  "pagina": {
+   "colores": [
+    "#DCC08E",
+    "#D6B985",
+    "#E2C897"
+   ]
+  },
+  "mancha": {
+   "colores": [
+    "#BE9A66",
+    "#B38E5A"
+   ]
+  },
+  "tinta": {
+   "colores": [
+    "#5A3A22",
+    "#4E3019"
+   ],
+   "patron": "ruido",
+   "encendido": [
+    "#FFA030",
+    "#FFD060"
+   ]
+  },
+  "adorno_a": {
+   "colores": [
+    "#B87333",
+    "#A8652B",
+    "#C98545"
+   ]
+  },
+  "adorno_b": {
+   "colores": [
+    "#6E4320"
+   ],
+   "patron": "liso"
+  },
+  "adorno_c": {
+   "colores": [
+    "#4FA060"
+   ],
+   "patron": "liso",
+   "encendido": [
+    "#8CFFA0"
+   ]
+  }
+ },
+ "leyenda": {
+  "k": "pizarra"
+ },
+ "portada": [
+  "kkkkkokkkkkkkkkk",
+  "kkkkkokkkkkkkkkk",
+  "kkkkokkkkkkkkkkk",
+  "kkkkokkkkkkkkkkk",
+  "kkkkkokkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkok",
+  "kkkkkkkkkokkkokk",
+  "kkkkkkkkkkokokkk",
+  "kkkkkkkkkkkokkkk",
+  "kkkkkkkkkkkokkkk",
+  "kkkkkkkkkkkokkkk",
+  "kkkkkkkkkkkokkkk",
+  "kkkkkkkkkkkokkkk"
+ ],
+ "piezas": [
+  {
+   "nombre": "tubos",
+   "en": "sobre_frente",
+   "pivote": [
+    -1,
+    1.4,
+    9.5
+   ],
+   "cajas": [
+    {
+     "de": [
+      0.4,
+      0.5,
+      5.3500000000000005
+     ],
+     "a": [
+      7.6,
+      2.7,
+      7.45
+     ],
+     "mat": "cobre_tubo"
+    },
+    {
+     "de": [
+      -1.6,
+      -1.6,
+      5.3500000000000005
+     ],
+     "a": [
+      0.6,
+      2.7,
+      7.45
+     ],
+     "mat": "cobre_tubo"
+    },
+    {
+     "de": [
+      0.4,
+      0.5,
+      8.45
+     ],
+     "a": [
+      7.6,
+      2.7,
+      10.55
+     ],
+     "mat": "cobre_tubo"
+    },
+    {
+     "de": [
+      -1.6,
+      -1.6,
+      8.45
+     ],
+     "a": [
+      0.6,
+      2.7,
+      10.55
+     ],
+     "mat": "cobre_tubo"
+    },
+    {
+     "de": [
+      0.4,
+      0.5,
+      11.549999999999999
+     ],
+     "a": [
+      7.6,
+      2.7,
+      13.65
+     ],
+     "mat": "cobre_tubo"
+    },
+    {
+     "de": [
+      -1.6,
+      -1.6,
+      11.549999999999999
+     ],
+     "a": [
+      0.6,
+      2.7,
+      13.65
+     ],
+     "mat": "cobre_tubo"
+    }
+   ],
+   "mov": [
+    {
+     "canal": "abrir",
+     "claves": [
+      {
+       "t": 0.06
+      },
+      {
+       "t": 0.62,
+       "rot": [
+        0,
+        0,
+        180
+       ]
+      },
+      {
+       "t": 0.8,
+       "rot": [
+        0,
+        0,
+        171
+       ],
+       "suave": "sale"
+      },
+      {
+       "t": 1,
+       "rot": [
+        0,
+        0,
+        180
+       ]
+      }
+     ]
+    },
+    {
+     "canal": "lanzar",
+     "claves": [
+      {
+       "t": 0
+      },
+      {
+       "t": 0.12,
+       "pos": [
+        0,
+        0,
+        0.5
+       ]
+      },
+      {
+       "t": 0.24,
+       "pos": [
+        0,
+        0,
+        -0.5
+       ]
+      },
+      {
+       "t": 0.36,
+       "pos": [
+        0,
+        0,
+        0.4
+       ]
+      },
+      {
+       "t": 0.5,
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "t": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "frasco",
+   "en": "sobre_frente",
+   "pivote": [
+    11,
+    0.25,
+    9.5
+   ],
+   "cajas": [
+    {
+     "de": [
+      7.8,
+      0,
+      6.3
+     ],
+     "a": [
+      14.2,
+      0.5,
+      12.7
+     ],
+     "mat": "placa"
+    },
+    {
+     "de": [
+      8.6,
+      0.5,
+      7.1
+     ],
+     "a": [
+      13.4,
+      3.6,
+      11.9
+     ],
+     "mat": "liquido",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      8.6,
+      3.6,
+      7.1
+     ],
+     "a": [
+      13.4,
+      5.2,
+      11.9
+     ],
+     "mat": "vidrio"
+    },
+    {
+     "de": [
+      9.8,
+      5.2,
+      8.3
+     ],
+     "a": [
+      12.2,
+      7.0,
+      10.7
+     ],
+     "mat": "corcho"
+    }
+   ],
+   "mov": [
+    {
+     "canal": "abrir",
+     "claves": [
+      {
+       "t": 0.06
+      },
+      {
+       "t": 0.26,
+       "pos": [
+        0,
+        4,
+        0
+       ],
+       "suave": "sale"
+      },
+      {
+       "t": 0.66,
+       "pos": [
+        -13.4,
+        -0.25,
+        -14.6
+       ],
+       "rot": [
+        -90,
+        0,
+        0
+       ]
+      },
+      {
+       "t": 0.88,
+       "pos": [
+        -13.4,
+        -0.25,
+        -13.6
+       ],
+       "rot": [
+        -90,
+        0,
+        0
+       ],
+       "suave": "rebote"
+      }
+     ]
+    },
+    {
+     "canal": "lanzar",
+     "cuando": "abierto",
+     "claves": [
+      {
+       "t": 0
+      },
+      {
+       "t": 0.18,
+       "pos": [
+        0,
+        0,
+        -1.9
+       ],
+       "esc": [
+        0.93,
+        1.12,
+        0.93
+       ],
+       "suave": "sale"
+      },
+      {
+       "t": 0.4,
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "esc": [
+        1.08,
+        0.9,
+        1.08
+       ],
+       "suave": "entra"
+      },
+      {
+       "t": 0.6,
+       "esc": [
+        1,
+        1,
+        1
+       ]
+      },
+      {
+       "t": 1
+      }
+     ]
+    }
+   ],
+   "hijos": [
+    {
+     "nombre": "burbuja_1",
+     "pivote": [
+      10.4,
+      7.4,
+      9.1
+     ],
+     "cajas": [
+      {
+       "de": [
+        9.950000000000001,
+        6.95,
+        8.65
+       ],
+       "a": [
+        10.85,
+        7.85,
+        9.549999999999999
+       ],
+       "mat": "burbuja",
+       "brillo": "fijo"
+      }
+     ],
+     "mov": [
+      {
+       "canal": "reposo",
+       "periodo": 3.1,
+       "fase": 0.0,
+       "claves": [
+        {
+         "t": 0,
+         "esc": 0.001
+        },
+        {
+         "t": 0.08,
+         "esc": 1,
+         "suave": "rebote"
+        },
+        {
+         "t": 0.62,
+         "pos": [
+          0.3,
+          3.4,
+          0
+         ],
+         "esc": 1.15,
+         "suave": "lineal"
+        },
+        {
+         "t": 0.68,
+         "pos": [
+          0.3,
+          3.6,
+          0
+         ],
+         "esc": 0.001
+        },
+        {
+         "t": 1,
+         "pos": [
+          0.3,
+          3.6,
+          0
+         ],
+         "esc": 0.001
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nombre": "burbuja_2",
+     "pivote": [
+      11.5,
+      7.4,
+      10.0
+     ],
+     "cajas": [
+      {
+       "de": [
+        11.05,
+        6.95,
+        9.55
+       ],
+       "a": [
+        11.95,
+        7.85,
+        10.45
+       ],
+       "mat": "burbuja",
+       "brillo": "fijo"
+      }
+     ],
+     "mov": [
+      {
+       "canal": "reposo",
+       "periodo": 3.7,
+       "fase": 0.45,
+       "claves": [
+        {
+         "t": 0,
+         "esc": 0.001
+        },
+        {
+         "t": 0.08,
+         "esc": 1,
+         "suave": "rebote"
+        },
+        {
+         "t": 0.62,
+         "pos": [
+          0.3,
+          3.4,
+          0
+         ],
+         "esc": 1.15,
+         "suave": "lineal"
+        },
+        {
+         "t": 0.68,
+         "pos": [
+          0.3,
+          3.6,
+          0
+         ],
+         "esc": 0.001
+        },
+        {
+         "t": 1,
+         "pos": [
+          0.3,
+          3.6,
+          0
+         ],
+         "esc": 0.001
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sonido": {
+  "abrir": [
+   [
+    "minecraft:item.armor.equip_leather",
+    0.4,
+    1.1
+   ],
+   [
+    "minecraft:block.copper.hit",
+    0.6,
+    1.2,
+    2
+   ],
+   [
+    "minecraft:item.book.page_turn",
+    0.8,
+    0.9,
+    6
+   ],
+   [
+    "minecraft:block.glass.place",
+    0.5,
+    1.5,
+    13
+   ]
+  ],
+  "cerrar": [
+   [
+    "minecraft:item.book.page_turn",
+    0.55,
+    0.75
+   ],
+   [
+    "minecraft:block.copper.place",
+    0.6,
+    1.1,
+    4
+   ],
+   [
+    "minecraft:item.book.put",
+    0.8,
+    0.8,
+    6
+   ]
+  ],
+  "lanzar": [
+   [
+    "minecraft:item.bottle.empty",
+    0.7,
+    1.4
+   ],
+   [
+    "minecraft:block.bubble_column.bubble_pop",
+    0.8,
+    1.2,
+    2
+   ],
+   [
+    "minecraft:block.glass.hit",
+    0.4,
+    1.6,
+    4
+   ]
+  ]
+ },
+ "brasa": [
+  "alquimia"
+ ],
+ "dibujos": {
+  "pagina_izq": [
+   "1112121........",
+   "1112121........",
+   "113............",
+   "22.............",
+   "11........mm...",
+   "11.............",
+   "11.............",
+   "...............",
+   "...............",
+   "............m..",
+   "...............",
+   "...............",
+   "11.............",
+   "11.............",
+   "22.......m.....",
+   "113............",
+   "11111..........",
+   "11111.........."
+  ],
+  "pagina_der": [
+   "........1212111",
+   "........1212111",
+   "............311",
+   ".............22",
+   "...mm........11",
+   ".............11",
+   ".............11",
+   "...............",
+   "...............",
+   "..m............",
+   "...............",
+   "...............",
+   ".............11",
+   ".............11",
+   ".....m.......22",
+   "............311",
+   "..........11111",
+   "..........11111"
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:lo_que_paso",
+ "index": 859,
+ "type": "conjuro",
+ "pillar": "alquimia",
+ "margin": "lejos",
+ "cost": 14,
+ "effect": "codecinis:lo_que_paso",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+# La materia de la clase del autor: metal que llena las grietas de abajo hacia arriba y se endurece.
+material oro liquido color=a4aeba,8a94a1,c2ccd6,7c8592 cresta=e2e8ec densidad=12 reparte=24
+material oro_firme solido color=8a94a1,7c8592,a4aeba,6e7784
+material oro_vivo solido color=8ce8ff,b0f2ff,d8faff
+material plomo polvo color=74706c,625e5a,86827e,565250 densidad=12 resbala=.35
+reaccion plomo vacio -> vacio vacio .008
+material hiel liquido color=1c1016,2a141c,0e080c densidad=12 reparte=8 lento=.4
+reaccion hiel vacio -> vacio vacio .004
+material golpe_oro fuego color=d8faff,8ce8ff,8a94a1 vida=24
+material polvo_oro polvo color=8ce8ff,8a94a1,8ce8ff densidad=7 resbala=.6
+reaccion polvo_oro vacio -> vacio vacio .02
+material polvo_piedra polvo color=5c565e,48434a,6a646c densidad=9 resbala=.3
+reaccion polvo_piedra vacio -> vacio vacio .02
+
+# El barrido: vetas claras que dejan polvo de piedra.
+material barrido_vivo fuego color=d8faff,8ce8ff,6cd0ec,2c7894 vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=5c565e,48434a,8a94a1,6a646c densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

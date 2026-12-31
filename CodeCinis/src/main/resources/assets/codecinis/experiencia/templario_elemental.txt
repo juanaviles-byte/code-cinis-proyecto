@@ -1,0 +1,4 @@
+id templario_elemental
+material experiencia polvo color=f97316,86cdeb,3fa0e0,c4753b
+gesto recorre
+numero c5eefb

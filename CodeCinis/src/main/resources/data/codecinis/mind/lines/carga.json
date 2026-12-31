@@ -1,0 +1,7 @@
+{
+  "id": "codecinis:carga",
+  "lines": [
+    {"key": "lugar_carga_01", "moment": "abre_su_carga", "when": {"lacks": ["carga_cerrada"]}, "text": "Esa carga es para tus cosas. Yo no entro ahí. Viajo afuera, con vista y con opinión."},
+    {"key": "lugar_carga_02", "moment": "abre_su_carga", "when": {"has": ["carga_cerrada"]}, "text": "Caíste tú; la carga, no. Quedó cerrada, ofendida y completa. Ve por tus otras cosas y se le pasa."}
+  ]
+}

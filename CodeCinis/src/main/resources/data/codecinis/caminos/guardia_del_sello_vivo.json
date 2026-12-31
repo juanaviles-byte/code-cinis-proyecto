@@ -1,0 +1,79 @@
+{
+  "clase": 18,
+  "dificultad": 4,
+  "pilares": [
+    "temple",
+    "vigilia"
+  ],
+  "habitos": [
+    "ALDEA",
+    "ESCUDO",
+    "PROTEGE"
+  ],
+  "eje": 0,
+  "oferta": "Diste otra vuelta antes de acostarte. Nadie te lo pidió. Yo escuché a la gente dormir mejor.",
+  "frase": "Nadie duerme tranquilo si no hay alguien que ya pasó a mirar.",
+  "objeto": "Piedra de la Puerta",
+  "lugar": "Un sendero de farol a farol",
+  "vivencia": {
+    "hecho": "VENCE",
+    "veces": 4,
+    "dias": 2,
+    "cuando": [
+      "noche",
+      "cerca_de_aldea"
+    ]
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "TOCA",
+        "que": "minecraft:lantern",
+        "veces": 2,
+        "dice": "De farol a farol"
+      },
+      {
+        "gesto": "CAMINA",
+        "veces": 20,
+        "dice": "Camina, no corras"
+      },
+      {
+        "gesto": "MANTEN",
+        "ticks": 24,
+        "dice": "Cierra la ronda"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "AMANECE",
+    "veces": 1,
+    "cuando": [
+      "nadie_herido",
+      "cerca_de_aldea"
+    ]
+  },
+  "otra": {
+    "hecho": "PERDONA",
+    "veces": 1,
+    "cuando": [
+      "cerca_de_aldea",
+      "era_animal"
+    ]
+  },
+  "eco": {
+    "dice": "Cerca de una aldea, de noche, sabes por qué lado vienen.",
+    "hecho": "ANOCHECE",
+    "cuando": [
+      "cerca_de_aldea"
+    ],
+    "efecto": "avisa",
+    "cuanto": 30,
+    "descanso": 1200
+  },
+  "despide": "Voy a extrañar el paseo. No la lluvia.",
+  "recibe": "Aquí se anda lento. Si corres, se rompe algo, y lo barres tú."
+}

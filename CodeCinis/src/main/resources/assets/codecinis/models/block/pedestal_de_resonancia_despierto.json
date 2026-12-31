@@ -1,0 +1,7 @@
+{
+  "parent": "codecinis:block/pedestal_de_resonancia",
+  "textures": {
+    "lado": "codecinis:block/pedestal_lado_despierto",
+    "arriba": "codecinis:block/pedestal_arriba_despierto"
+  }
+}

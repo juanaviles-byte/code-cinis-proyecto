@@ -1,0 +1,31 @@
+{
+  "id": "codecinis:la_mano_que_estallo",
+  "type": "huella",
+  "start": {
+    "fact": "estalla_presion",
+    "text": "Eso que salió del humo no era humo. Cojeaba."
+  },
+  "trail": [
+    { "fact": "encuentra_rastro", "text": "Tres huellas profundas y una apenas marcada, llenas de polvo gris." },
+    { "fact": "encuentra_rastro", "text": "Un arroyo con la orilla revuelta, donde el lobo enfrió la pata." },
+    { "fact": "encuentra_rastro", "text": "Un mechón de pelo gris en una corteza. Mancha los dedos como el carbón." },
+    { "fact": "ve_al_lobo", "text": "Respira como si dijera algo: Vharok. Lo dejo escrito así." }
+  ],
+  "outcomes": [
+    {
+      "key": "la_mano_que_estallo_quedarse",
+      "fact": "se_queda_con_el_lobo",
+      "text": "Comió cuando dejaste de mirarlo. Hay ayudas que solo entran por el costado."
+    },
+    {
+      "key": "la_mano_que_estallo_alejarse",
+      "fact": "se_aleja_del_lobo",
+      "text": "Apagaste lo que quedaba y te fuiste sin apurarlo. Él escuchó cada paso."
+    },
+    {
+      "key": "la_mano_que_estallo_recoger",
+      "fact": "recoge_ceniza",
+      "text": "Te llevaste su ceniza en un frasco. No me pidas que lo cuente bonito."
+    }
+  ]
+}

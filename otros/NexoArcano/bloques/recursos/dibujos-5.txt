@@ -1,0 +1,4 @@
+# Texturas propias del estante donde se elige el libro. Se cargan con todas las clases.
+textura estante_madera tabla 2a160c 5e3a20 74492a 8c5c38 semilla=7
+textura estante_canto tronco 4a2c18 64401f 7a5030 946640 semilla=3
+textura estante_fondo tabla 0e0805 1c110b 23160e 2b1c12 semilla=12

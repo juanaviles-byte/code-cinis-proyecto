@@ -1,0 +1,87 @@
+{
+ "clase": 42,
+ "nota": "Todo con la mano vacía.",
+ "cerrado": [
+  {
+   "boton": "L2",
+   "hace": "Dóblala con la máscara; otra vez, a la carta",
+   "cuando": "se_deja_doblar"
+  },
+  {
+   "boton": "L2",
+   "hace": "Llama un corrupto",
+   "cuando": "mano_vacia+enemigo"
+  },
+  {
+   "boton": "R2",
+   "hace": "Ataca",
+   "cuando": "mano_vacia+enemigo"
+  },
+  {
+   "boton": "R2+",
+   "hace": "Manda a tus corruptos",
+   "cuando": "mano_vacia+enemigo+corrupto"
+  },
+  {
+   "boton": "L2+",
+   "hace": "Suelta la marea",
+   "cuando": "mano_vacia+enemigo+corrupto"
+  },
+  {
+   "boton": "agachado L2",
+   "hace": "Recoge a tus corruptos",
+   "cuando": "mano_vacia+corrupto+sin_enemigo"
+  },
+  {
+   "boton": "izquierda",
+   "hace": "Rueda: llama o conviértete",
+   "cuando": "mano_vacia"
+  },
+  {
+   "boton": "agachado izquierda",
+   "hace": "Abre tu mazo",
+   "cuando": "con_cartas"
+  }
+ ],
+ "abierto": [
+  {
+   "boton": "abajo",
+   "hace": "Guárdalo para llamar y atacar"
+  }
+ ],
+ "conjuros": {
+  "mano_de_abajo": {
+   "hace": "Sujeta al enemigo que miras",
+   "pide": "enemigo",
+   "alcance": 20,
+   "color": "celeste"
+  },
+  "costra": {
+   "hace": "Frena al enemigo o levanta un muro",
+   "pide": "enemigo|corrupto|bloque",
+   "alcance": 20,
+   "color": "celeste"
+  },
+  "puerta": {
+   "hace": "Cambia de lugar con tu corrupto",
+   "pide": "corrupto",
+   "alcance": 24,
+   "color": "blanco"
+  },
+  "plomada": {
+   "hace": "Junta a los enemigos donde miras",
+   "pide": "enemigo",
+   "alcance": 20,
+   "color": "celeste"
+  }
+ },
+ "faltas": {
+  "corrupto": {
+   "dice": "Necesitas un corrupto",
+   "como": "Guarda el libro {abajo} y llama uno {L2}"
+  },
+  "enemigo|corrupto|bloque": {
+   "dice": "Mira algo cerca"
+  }
+ }
+}

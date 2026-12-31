@@ -1,0 +1,5 @@
+# Nigromante de Escoria: escoria y restos con brillo verde
+id nigromante_de_escoria
+material experiencia polvo color=4b4238,d9d2b8,7fae5a
+gesto sube
+numero bdeb7e

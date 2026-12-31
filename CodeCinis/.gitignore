@@ -1,0 +1,9 @@
+build/
+.gradle/
+run*/
+libs/*.jar
+pruebas*.log
+build-armar.log
+*.pem
+*.jks
+*.keystore

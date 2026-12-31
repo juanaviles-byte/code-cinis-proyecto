@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id invocador_de_materia
+nombre Invocador de Materia
+pilares oficio
+frase Antes de levantarlo, pregúntale qué era. Piedra, campana, puerta. Se va a acordar igual.
+artefacto Armazón
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 1c2420 2e3a34 2c7a2a 8ce878 eaffdc
+brasa apagada 464c48 5a615c 3a403c 4e5550 646c66
+brasa mala 0a0c0a 141814 1c0e24 32183e 543064

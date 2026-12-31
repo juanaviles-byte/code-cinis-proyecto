@@ -1,0 +1,323 @@
+# Pura de Luz. Pieza grande: lámina 3, libro 1. Cinco velas por el lomo, marco de oro y hebilla.
+gesto voto
+signos ramas
+papel f4ead2 f8f0dc
+tinta 2a1808 2a1808
+cuero 6e4a28
+metal d69c2a
+canto d8c8a0
+brasa viva roca=3a2a18 calor=1
+brasa apagada roca=5e5a56 calor=0.05
+brasa mala roca=161412 calor=0.03
+chispas ffe08a fff6d0
+flota polvo 12 ffe08a fff2c0
+pagina Elige las palabras de tu voto y acerca la llama a la mecha. | Sostenla hasta que prenda. Si dudas, apágala antes de que hable.
+arbol 74502c ffd050 c8902a fff2a8
+senda c4b698 e6dcc6 a87420 5a3a1e
+marca 8.6 .75 4.2 4.0
+# tapa cerrada: lino con marco de oro, y cinco velas encendidas a lo largo del lomo
+tapa cuero 9.7 0.04 0 12.4 0.2 20.6 ddd0b8
+tapa cuero 7 0.14 -6 2 0.12 1.6 cfc0a4
+tapa cuero 11.6 0.14 -2.6 1.8 0.12 1.8 e9dfca
+tapa cuero 8.6 0.14 3.4 2.2 0.12 1.6 cfc0a4
+tapa cuero 12.6 0.14 7 1.6 0.12 1.4 cfc0a4
+tapa cuero 6.4 0.14 7.2 1.4 0.12 1.6 e9dfca
+tapa metal 9.8 0.24 -8.6 10 0.26 0.75 e2a62c
+tapa metal 9.8 0.24 8.6 10 0.26 0.75 e2a62c
+tapa metal 5.15 0.24 0 0.75 0.26 17.9 e2a62c
+tapa metal 14.45 0.24 0 0.75 0.26 17.9 e2a62c
+tapa cuero 1.9 0.1 0 3.3 0.34 20.6 74502c
+tapa metal 1.9 0.4 -8.2 2.7 0.3 2.7 d69c2a
+tapa cuero 1.9 2.05 -8.2 1.7 3.1 1.7 ffe9b8 0.2
+tapa cuero 2.6 2.422 -7.55 0.6 1.86 0.6 fff6d8 0.3
+tapa cuero 1.9 3.95 -8.2 0.95 0.7 0.95 ffb82e 0.9
+tapa cuero 1.9 4.45 -8.2 0.5 0.5 0.5 fff2a8 1
+tapa metal 1.9 0.4 -4.1 2.7 0.3 2.7 d69c2a
+tapa cuero 1.9 1.75 -4.1 1.7 2.5 1.7 ffe9b8 0.2
+tapa cuero 2.6 2.05 -3.45 0.6 1.5 0.6 fff6d8 0.3
+tapa cuero 1.9 3.35 -4.1 0.95 0.7 0.95 ffb82e 0.9
+tapa cuero 1.9 3.85 -4.1 0.5 0.5 0.5 fff2a8 1
+tapa metal 1.9 0.4 0 2.7 0.3 2.7 d69c2a
+tapa cuero 1.9 1.9 0 1.7 2.8 1.7 ffe9b8 0.2
+tapa cuero 2.6 2.236 0.65 0.6 1.68 0.6 fff6d8 0.3
+tapa cuero 1.9 3.65 0 0.95 0.7 0.95 ffb82e 0.9
+tapa cuero 1.9 4.15 0 0.5 0.5 0.5 fff2a8 1
+tapa metal 1.9 0.4 4.1 2.7 0.3 2.7 d69c2a
+tapa cuero 1.9 1.6 4.1 1.7 2.2 1.7 ffe9b8 0.2
+tapa cuero 2.6 1.864 4.75 0.6 1.32 0.6 fff6d8 0.3
+tapa cuero 1.9 3.05 4.1 0.95 0.7 0.95 ffb82e 0.9
+tapa cuero 1.9 3.55 4.1 0.5 0.5 0.5 fff2a8 1
+tapa metal 1.9 0.4 8.2 2.7 0.3 2.7 d69c2a
+tapa cuero 1.9 1.8 8.2 1.7 2.6 1.7 ffe9b8 0.2
+tapa cuero 2.6 2.112 8.85 0.6 1.56 0.6 fff6d8 0.3
+tapa cuero 1.9 3.45 8.2 0.95 0.7 0.95 ffb82e 0.9
+tapa cuero 1.9 3.95 8.2 0.5 0.5 0.5 fff2a8 1
+# abierto: una vela grande en la cabeza del lomo y cuatro más a lo largo de la brasa
+grupo 1 0 .9 2.3 1.2
+pieza vela 1 0 0.6 2.1 2.5 1.3 0.4 d69c2a
+pieza vela 1 0 0.6 1.75 1.7 1.4 0.35 f0c45a
+pieza vela 1 0 0.7 0.65 1.25 1.25 2.1 ffe2a0 0.3
+pieza vela 1 0 0.72 -0.42 1.35 1.35 0.3 fff2c8 0.42
+pieza vela 1 0.42 1.25 0.15 0.34 0.3 1 fff2c8 0.42
+pieza vela 1 -0.38 1.25 -0.05 0.28 0.28 0.6 fff2c8 0.42
+pieza vela 1 0 0.7 -0.72 0.2 0.2 0.4 3a2a18
+pieza vela 1 0 0.72 -1.2 0.72 0.72 0.7 ffb82e 0.9
+pieza vela 1 0 0.74 -1.72 0.42 0.5 0.5 fff2a8 1
+pieza vela 0 -1.02 0.2 7.45 0.98 0.5 0.24 d69c2a
+pieza vela 0 -1.02 0.24 6.6 0.56 0.52 1.5 ffe2a0 0.3
+pieza vela 0 -0.9 0.46 6.2 0.2 0.16 0.6 fff2c8 0.42
+pieza vela 0 -1.02 0.26 5.58 0.4 0.42 0.46 ffb82e 0.9
+pieza vela 0 -1.02 0.28 5.22 0.22 0.26 0.3 fff2a8 1
+pieza vela 0 1.02 0.2 11.45 0.98 0.5 0.24 d69c2a
+pieza vela 0 1.02 0.24 10.6 0.56 0.52 1.5 ffe2a0 0.3
+pieza vela 0 1.14 0.46 10.2 0.2 0.16 0.6 fff2c8 0.42
+pieza vela 0 1.02 0.26 9.58 0.4 0.42 0.46 ffb82e 0.9
+pieza vela 0 1.02 0.28 9.22 0.22 0.26 0.3 fff2a8 1
+pieza vela 0 -1.02 0.2 15.45 0.98 0.5 0.24 d69c2a
+pieza vela 0 -1.02 0.24 14.6 0.56 0.52 1.5 ffe2a0 0.3
+pieza vela 0 -0.9 0.46 14.2 0.2 0.16 0.6 fff2c8 0.42
+pieza vela 0 -1.02 0.26 13.58 0.4 0.42 0.46 ffb82e 0.9
+pieza vela 0 -1.02 0.28 13.22 0.22 0.26 0.3 fff2a8 1
+pieza vela 0 1.02 0.2 19.45 0.98 0.5 0.24 d69c2a
+pieza vela 0 1.02 0.24 18.6 0.56 0.52 1.5 ffe2a0 0.3
+pieza vela 0 1.14 0.46 18.2 0.2 0.16 0.6 fff2c8 0.42
+pieza vela 0 1.02 0.26 17.58 0.4 0.42 0.46 ffb82e 0.9
+pieza vela 0 1.02 0.28 17.22 0.22 0.26 0.3 fff2a8 1
+# dibujo vivo: letra, color, luz, relieve y movimiento (1 se mece, 2 late)
+color c f7e6b0 .34 .6 0
+color d cfa75c .22 .5 0
+color b fffbe6 .55 .8 0
+color o d69c2a .08 .5 0
+color q 9a6a1c .04 .4 0
+color m 2a1c10 0 .3 0
+color f ff8a1e .8 .3 2
+color y ffc23a .95 .5 2
+color w fff6c8 1 .7 2
+color r e8a020 .75 .2 2
+dibujo
+................................
+................................
+........r...r..r...r...r........
+...............ff...............
+..........r....ff....r..........
+..............fff...............
+........r.....fyyf.....r........
+.............fyyyf..............
+........r....fywwyf....r..r.....
+.....r......fyywwyf.............
+............fyywwyyf............
+........r...fyywwyyf...r........
+.............fyyyyf.............
+..........r...ffff...r..........
+...............mm...............
+...........bbbbbbbbbb...........
+..........bbbbbbbbbbbb..........
+..........bbbccbccbddb..........
+..........bbbccbccbddb..........
+..........bbbccbccbddb..........
+..........bbbcccccbddb..........
+...........bbcccccbddb..........
+...........bbccccccddb..........
+...........bcccccccddb..........
+...........bcccccccddb..........
+...........bcccccccdd...........
+...........bcccccccdd...........
+...........bcccccccdd...........
+........bbbbbbbbbbbbdddd........
+.....oooooooooooooooooooooo.....
+....ooooooooooooooooqqqqqqqq....
+.......qqqqqqqqqqqqqqqqqq.......
+................................
+................................
+fin
+# ==== objetos y tapa abierta (los escribe herramientas/vestir.py) ====
+cubierta cuero 6a4a30 6a4a30
+farol ffd27a
+eje 0 9.2 0 2 .35
+# Guía: una palmatoria con su vela encendida
+objeto farol metal torno d69c2a 0 0 0 0 0 16 0 0 3.4 0 3.4 0 4.2 0.9 4.4 1.3 4 1.35 3.2 0.7 0 0.7
+objeto farol metal torno f0c45a 0 0 0 0 0 16 2.2 0.6 2.2 0.6 2.2 2 1.9 2.1 1.8 1.4
+objeto farol metal aro d69c2a 0 4.7 1.6 0 1.15 1.15 0.34 0
+objeto farol papel torno f5e2b4 0 0 0 0 0 12 0 1 1.65 1 1.65 1 1.65 7.4 1.35 7.52 1.15 7.3 0 7.3
+objeto farol papel caja fff4d2 0 0.91 5.99 1.19 0.82 3.2 0.82
+objeto farol papel caja fff4d2 0 -1.15 6.5 0.82 0.82 2.05 0.82
+objeto farol madera caja 2a1c10 0 0 7.65 0 0.36 0.7 0.36
+objeto farol llama caja ffb82e 0.85 0 9.13 0 1.4 1.98 1.4 0.25 1 45
+objeto farol llama caja fff2a8 1 0 10.62 0 0.74 1.48 0.74 0.15 1 45
+# Misión: un sol de ocho rayos con aguja de fuego
+ficha brujula 0.7 0 0.23 42
+objeto brujula metal torno d69c2a 0 0 0 0 0 24 0 0 3.6 0 3.6 0 3.8 0.4 3.7 1.2 3.4 1.4 3.1 1.3 3.1 0.95
+objeto brujula papel caja fff4d2 0 0 1 -3.1 0.62 0.12 0.62 0.02
+objeto brujula papel caja fff4d2 0 0 1 -2.48 4.34 0.12 0.62 0.02
+objeto brujula papel caja fff4d2 0 0 1 -1.86 5.58 0.12 0.62 0.02
+objeto brujula papel caja fff4d2 0 -1.86 1 -1.24 1.86 0.12 0.62 0.02
+objeto brujula papel caja ecd9a8 0 0 1 -1.24 1.86 0.12 0.62 0.02
+objeto brujula papel caja fff4d2 0 1.86 1 -1.24 1.86 0.12 0.62 0.02
+objeto brujula papel caja fff4d2 0 -2.17 1 -0.62 1.24 0.12 0.62 0.02
+objeto brujula papel caja ecd9a8 0 0 1 -0.62 3.1 0.12 0.62 0.02
+objeto brujula papel caja fff4d2 0 2.17 1 -0.62 1.24 0.12 0.62 0.02
+objeto brujula papel caja fff4d2 0 -2.48 1 0 1.86 0.12 0.62 0.02
+objeto brujula papel caja ecd9a8 0 0 1 0 3.1 0.12 0.62 0.02
+objeto brujula papel caja fff4d2 0 2.48 1 0 1.86 0.12 0.62 0.02
+objeto brujula papel caja fff4d2 0 -2.17 1 0.62 1.24 0.12 0.62 0.02
+objeto brujula papel caja ecd9a8 0 0 1 0.62 3.1 0.12 0.62 0.02
+objeto brujula papel caja fff4d2 0 2.17 1 0.62 1.24 0.12 0.62 0.02
+objeto brujula papel caja fff4d2 0 -1.86 1 1.24 1.86 0.12 0.62 0.02
+objeto brujula papel caja ecd9a8 0 0 1 1.24 1.86 0.12 0.62 0.02
+objeto brujula papel caja fff4d2 0 1.86 1 1.24 1.86 0.12 0.62 0.02
+objeto brujula papel caja fff4d2 0 0 1 1.86 5.58 0.12 0.62 0.02
+objeto brujula papel caja fff4d2 0 0 1 2.48 4.34 0.12 0.62 0.02
+objeto brujula papel caja fff4d2 0 0 1 3.1 0.62 0.12 0.62 0.02
+objeto brujula metal caja f0c45a 0 0 0.75 -4.1 0.95 0.8 1.5 0.12 1 0
+objeto brujula metal caja d69c2a 0 2.9 0.75 -2.9 0.6 0.8 1 0.12 1 -45
+objeto brujula metal caja f0c45a 0 4.1 0.75 -0 0.95 0.8 1.5 0.12 1 -90
+objeto brujula metal caja d69c2a 0 2.9 0.75 2.9 0.6 0.8 1 0.12 1 -135
+objeto brujula metal caja f0c45a 0 0 0.75 4.1 0.95 0.8 1.5 0.12 1 -180
+objeto brujula metal caja d69c2a 0 -2.9 0.75 2.9 0.6 0.8 1 0.12 1 -225
+objeto brujula metal caja f0c45a 0 -4.1 0.75 0 0.95 0.8 1.5 0.12 1 -270
+objeto brujula metal caja d69c2a 0 -2.9 0.75 -2.9 0.6 0.8 1 0.12 1 -315
+objeto brujula gira caja e8791e 0.35 0 1.55 0.2 0.95 0.26 0.46 0.04
+objeto brujula gira caja 7a5a34 0 0 1.55 0.5 0.7 0.24 0.3 0.04
+objeto brujula gira caja e8791e 0.35 0 1.55 -0.22 0.83 0.26 0.46 0.04
+objeto brujula gira caja 7a5a34 0 0 1.55 0.78 0.62 0.24 0.3 0.04
+objeto brujula gira caja e8791e 0.35 0 1.55 -0.64 0.71 0.26 0.46 0.04
+objeto brujula gira caja 7a5a34 0 0 1.55 1.06 0.54 0.24 0.3 0.04
+objeto brujula gira caja e8791e 0.35 0 1.55 -1.06 0.59 0.26 0.46 0.04
+objeto brujula gira caja 7a5a34 0 0 1.55 1.34 0.46 0.24 0.3 0.04
+objeto brujula gira caja e8791e 0.35 0 1.55 -1.48 0.47 0.26 0.46 0.04
+objeto brujula gira caja 7a5a34 0 0 1.55 1.62 0.38 0.24 0.3 0.04
+objeto brujula gira caja c9401a 0.35 0 1.55 -1.9 0.35 0.26 0.46 0.04
+objeto brujula gira caja 7a5a34 0 0 1.55 1.9 0.3 0.24 0.3 0.04
+objeto brujula gira caja c9401a 0.35 0 1.55 -2.32 0.23 0.26 0.46 0.04
+objeto brujula gira caja 7a5a34 0 0 1.55 2.18 0.22 0.24 0.3 0.04
+objeto brujula gira torno f0c45a 0 0 0 0 0 16 0.62 1.35 0.62 1.9 0 2
+# Dibujar: tinta de oro y una pluma blanca
+ficha tintero 5.6 -0.6 0.2 0
+objeto tintero metal torno d69c2a 0 0 0 0 0 8 0 0 3.7 0 3.7 0 3.7 0.7 3.2 0.8
+objeto tintero papel torno f5e2b4 0 0 0 0 0 8 3.1 0.7 3.4 1.8 3.2 3.4 2 4.5 1.6 4.8
+objeto tintero metal torno f0c45a 0 0 0 0 0 8 1.55 4.6 1.55 5.5 1.9 5.5 1.9 5.9 1.3 5.9
+objeto tintero luz torno ffb82e 0.55 0 0 0 0 16 1.4 5.6 0 5.65
+objeto tintero metal caja d69c2a 0 0 2.6 3.2 1.7 1.7 0.4 0.12 2 45
+objeto tintero luz caja fff2a8 0.7 0 2.6 3.4 0.8 0.8 0.3 0.1 2 45
+objeto tintero tela tubo fffaf0 0 0.2 0.2 5 0 1.4 8 -0.2 2.9 11 -0.5 4 13 -0.8
+objeto tintero tela caja efe4cc 0.08 0.75 7 -0.2 1.1 0.95 0.3 0.06 2 -22
+objeto tintero tela caja fff8e8 0.08 0.85 7.78 -0.29 1.8 0.95 0.3 0.06 2 -24.25
+objeto tintero tela caja efe4cc 0.08 1.06 8.55 -0.38 2.3 0.95 0.3 0.06 2 -26.5
+objeto tintero tela caja fff8e8 0.08 1.36 9.32 -0.46 2.6 0.95 0.3 0.06 2 -28.75
+objeto tintero tela caja efe4cc 0.08 1.77 10.1 -0.55 2.6 0.95 0.3 0.06 2 -31
+objeto tintero tela caja fff8e8 0.08 2.29 10.88 -0.64 2.4 0.95 0.3 0.06 2 -33.25
+objeto tintero tela caja efe4cc 0.08 2.91 11.65 -0.72 2 0.95 0.3 0.06 2 -35.5
+objeto tintero tela caja ffdc7a 0.3 3.63 12.43 -0.81 1.4 0.95 0.3 0.06 2 -37.75
+objeto tintero tela caja ffdc7a 0.3 4.45 13.2 -0.9 0.7 0.95 0.3 0.06 2 -40
+# Accesos: los votos enrollados, en su cofre de lino
+ficha mochila 4.6 0 0.2 0
+objeto mochila madera caja 7a4c26 0 0 1.7 0 9.4 3.4 5 0.2
+objeto mochila metal caja d69c2a 0 0 0.45 0 9.7 0.5 5.3
+objeto mochila metal caja d69c2a 0 0 2.95 0 9.7 0.5 5.3
+objeto mochila metal caja f0c45a 0 -3.6 1.7 2.5 0.8 3 0.4
+objeto mochila metal caja f0c45a 0 3.6 1.7 2.5 0.8 3 0.4
+objeto mochila papel torno fff4d2 0 -2.8 4.1 0.1 1 12 0 -2.5 1.25 -2.5 1.25 -2.5 1.25 2.5 1 2.5 1 2.3 0.56 2.3 0.56 2.5 0 2.5
+objeto mochila tela torno d69c2a 0 -2.8 4.1 0.9 1 12 1.35 -0.45 1.35 0.45
+objeto mochila papel torno efe2c2 0 0 4.3 0.1 1 12 0 -2.5 1.4 -2.5 1.4 -2.5 1.4 2.5 1.12 2.5 1.12 2.3 0.63 2.3 0.63 2.5 0 2.5
+objeto mochila tela torno d69c2a 0 0 4.3 0.9 1 12 1.5 -0.45 1.5 0.45
+objeto mochila papel torno f5e2b4 0 2.8 4.1 0.1 1 12 0 -2.5 1.25 -2.5 1.25 -2.5 1.25 2.5 1 2.5 1 2.3 0.56 2.3 0.56 2.5 0 2.5
+objeto mochila tela torno d69c2a 0 2.8 4.1 0.9 1 12 1.35 -0.45 1.35 0.45
+objeto mochila papel torno fff4d2 0 -1.4 6.3 0.1 1 12 0 -2.5 1.2 -2.5 1.2 -2.5 1.2 2.5 0.96 2.5 0.96 2.3 0.54 2.3 0.54 2.5 0 2.5
+objeto mochila tela torno d69c2a 0 -1.4 6.3 0.9 1 12 1.3 -0.45 1.3 0.45
+objeto mochila papel torno efe2c2 0 1.45 6.3 0.1 1 12 0 -2.5 1.2 -2.5 1.2 -2.5 1.2 2.5 0.96 2.5 0.96 2.3 0.54 2.3 0.54 2.5 0 2.5
+objeto mochila tela torno d69c2a 0 1.45 6.3 0.9 1 12 1.3 -0.45 1.3 0.45
+objeto mochila metal torno f0c45a 0 0 1.7 2.6 1 8 0 0 1.25 0 1.25 0 1.25 0.5 0.9 0.7 0 0.7
+objeto mochila luz caja ffb82e 0.6 0 1.7 3.3 0.8 0.8 0.25 0.1 2 45
+# PC: una campana que llama
+ficha palanca 4.6 0 0.19 0
+objeto palanca madera caja 5a3a1e 0 0 0.5 0 9 1 5 0.25
+objeto palanca metal caja d69c2a 0 0 1.1 0 8 0.3 4
+objeto palanca madera caja 7a4c26 0 -3.7 5.4 0 1 9 1.4
+objeto palanca metal caja f0c45a 0 -3.7 10.2 0 1.4 0.7 1.8
+objeto palanca madera caja 7a4c26 0 3.7 5.4 0 1 9 1.4
+objeto palanca metal caja f0c45a 0 3.7 10.2 0 1.4 0.7 1.8
+objeto palanca madera caja 7a4c26 0 0 9.4 0 8.4 1 1.5
+objeto palanca gira torno d69c2a 0 0 0 0 0 16 2.7 -6.2 2.7 -5.6 2.1 -4.8 1.8 -2.6 1.2 -1.5 0 -1.2
+objeto palanca gira torno f0c45a 0 0 0 0 0 16 2.75 -6.3 2.95 -5.9 2.7 -5.5
+objeto palanca gira caja 9a6a1c 0 0 -0.8 0 0.7 1.2 0.7
+objeto palanca gira torno fff2a8 0 0 0 0 0 16 0 -7.2 0.7 -6.9 0.7 -6.3 0 -6
+# Apoyar: el plato donde arde la mecha
+ficha broche 0.8 0 0.25 42
+objeto broche metal torno d69c2a 0 0 0 0 0 16 0 0 3.6 0 3.6 0 4.2 0.9 4.1 1.2 3.6 1.1 3.3 0.7
+objeto broche papel torno f5e2b4 0 0 0 0 0 16 3.4 0.7 3.2 1.05 0 1.1
+objeto broche metal caja f0c45a 0 0.92 1.2 -2.22 0.4 0.3 1.1 0.08 1 -22.5
+objeto broche metal caja f0c45a 0 2.22 1.2 -0.92 0.4 0.3 1.1 0.08 1 -67.5
+objeto broche metal caja f0c45a 0 2.22 1.2 0.92 0.4 0.3 1.1 0.08 1 -112.5
+objeto broche metal caja f0c45a 0 0.92 1.2 2.22 0.4 0.3 1.1 0.08 1 -157.5
+objeto broche metal caja f0c45a 0 -0.92 1.2 2.22 0.4 0.3 1.1 0.08 1 -202.5
+objeto broche metal caja f0c45a 0 -2.22 1.2 0.92 0.4 0.3 1.1 0.08 1 -247.5
+objeto broche metal caja f0c45a 0 -2.22 1.2 -0.92 0.4 0.3 1.1 0.08 1 -292.5
+objeto broche metal caja f0c45a 0 -0.92 1.2 -2.22 0.4 0.3 1.1 0.08 1 -337.5
+objeto broche papel torno fff4d2 0 0 0 0 0 16 1.5 1 1.4 1.7 0 1.75
+objeto broche llama caja ffb82e 0.8 0 2.1 0 1.3 0.9 1.3 0.2 1 45
+objeto broche llama caja fff2a8 1 0 2.7 0 0.7 0.7 0.7 0.15 1 45
+# tapa abierta: una banda de lino bordada en oro, con su sol y dos velas pequeñas
+marco borde/2.6 * metal torno d69c2a 0 0 0.1 0.3 0 8 0 0 0.34 0 0.34 0 0.26 0.2 0 0.24
+marco columna i tela caja efe2c2 0 0 0.1 5.7 2.2 0.2 9.4 0.08
+marco columna i metal caja d69c2a 0 -0.98 0.2 5.7 0.16 0.2 9.4
+marco columna i metal caja d69c2a 0 0.98 0.2 5.7 0.16 0.2 9.4
+marco columna i metal caja f0c45a 0 0 0.22 1.15 2.2 0.22 0.22
+marco columna i metal caja f0c45a 0 0 0.22 10.25 2.2 0.22 0.22
+marco columna i tela caja f0c45a 0 -0.8 0.16 10.62 0.2 0.14 0.5
+marco columna i tela caja f0c45a 0 -0.4 0.16 10.62 0.2 0.14 0.5
+marco columna i tela caja f0c45a 0 0 0.16 10.62 0.2 0.14 0.5
+marco columna i tela caja f0c45a 0 0.4 0.16 10.62 0.2 0.14 0.5
+marco columna i tela caja f0c45a 0 0.8 0.16 10.62 0.2 0.14 0.5
+marco columna i metal torno f0c45a 0 0 0.2 5.7 0 16 0 0 0.72 0 0.72 0 0.72 0.22 0.5 0.34 0 0.34
+marco columna i luz torno ffb82e 0.65 0 0.5 5.7 0 16 0.42 0 0.3 0.16 0 0.2
+marco columna i metal caja d69c2a 0 0 0.3 4.58 0.16 0.14 0.42 0.04 1 0
+marco columna i metal caja d69c2a 0 0.65 0.3 4.91 0.16 0.14 0.42 0.04 1 -45
+marco columna i metal caja d69c2a 0 0.92 0.3 5.7 0.16 0.14 0.42 0.04 1 -90
+marco columna i metal caja d69c2a 0 0.65 0.3 6.49 0.16 0.14 0.42 0.04 1 -135
+marco columna i metal caja d69c2a 0 0 0.3 6.82 0.16 0.14 0.42 0.04 1 -180
+marco columna i metal caja d69c2a 0 -0.65 0.3 6.49 0.16 0.14 0.42 0.04 1 -225
+marco columna i metal caja d69c2a 0 -0.92 0.3 5.7 0.16 0.14 0.42 0.04 1 -270
+marco columna i metal caja d69c2a 0 -0.65 0.3 4.91 0.16 0.14 0.42 0.04 1 -315
+marco columna i metal caja d69c2a 0 0 0.3 3.75 1 0.3 0.24
+marco columna i papel caja f5e2b4 0.06 0 0.42 3 0.56 0.5 1.3 0.1
+marco columna i luz caja ffb82e 0.85 0 0.46 2.05 0.36 0.36 0.46 0.1
+marco columna i luz caja fff2a8 1 0 0.46 1.72 0.2 0.24 0.3 0.06
+marco columna i metal caja d69c2a 0 0 0.3 9.45 1 0.3 0.24
+marco columna i papel caja f5e2b4 0.06 0 0.42 8.7 0.56 0.5 1.3 0.1
+marco columna i luz caja ffb82e 0.85 0 0.46 7.75 0.36 0.36 0.46 0.1
+marco columna i luz caja fff2a8 1 0 0.46 7.42 0.2 0.24 0.3 0.06
+marco columna d tela caja efe2c2 0 0 0.1 5.7 2.2 0.2 9.4 0.08
+marco columna d metal caja d69c2a 0 -0.98 0.2 5.7 0.16 0.2 9.4
+marco columna d metal caja d69c2a 0 0.98 0.2 5.7 0.16 0.2 9.4
+marco columna d metal caja f0c45a 0 0 0.22 1.15 2.2 0.22 0.22
+marco columna d metal caja f0c45a 0 0 0.22 10.25 2.2 0.22 0.22
+marco columna d tela caja f0c45a 0 -0.8 0.16 10.62 0.2 0.14 0.5
+marco columna d tela caja f0c45a 0 -0.4 0.16 10.62 0.2 0.14 0.5
+marco columna d tela caja f0c45a 0 0 0.16 10.62 0.2 0.14 0.5
+marco columna d tela caja f0c45a 0 0.4 0.16 10.62 0.2 0.14 0.5
+marco columna d tela caja f0c45a 0 0.8 0.16 10.62 0.2 0.14 0.5
+marco columna d metal torno f0c45a 0 0 0.2 5.7 0 16 0 0 0.72 0 0.72 0 0.72 0.22 0.5 0.34 0 0.34
+marco columna d luz torno ffb82e 0.65 0 0.5 5.7 0 16 0.42 0 0.3 0.16 0 0.2
+marco columna d metal caja d69c2a 0 0 0.3 4.58 0.16 0.14 0.42 0.04 1 0
+marco columna d metal caja d69c2a 0 0.65 0.3 4.91 0.16 0.14 0.42 0.04 1 -45
+marco columna d metal caja d69c2a 0 0.92 0.3 5.7 0.16 0.14 0.42 0.04 1 -90
+marco columna d metal caja d69c2a 0 0.65 0.3 6.49 0.16 0.14 0.42 0.04 1 -135
+marco columna d metal caja d69c2a 0 0 0.3 6.82 0.16 0.14 0.42 0.04 1 -180
+marco columna d metal caja d69c2a 0 -0.65 0.3 6.49 0.16 0.14 0.42 0.04 1 -225
+marco columna d metal caja d69c2a 0 -0.92 0.3 5.7 0.16 0.14 0.42 0.04 1 -270
+marco columna d metal caja d69c2a 0 -0.65 0.3 4.91 0.16 0.14 0.42 0.04 1 -315
+marco columna d metal caja d69c2a 0 0 0.3 3.75 1 0.3 0.24
+marco columna d papel caja f5e2b4 0.06 0 0.42 3 0.56 0.5 1.3 0.1
+marco columna d luz caja ffb82e 0.85 0 0.46 2.05 0.36 0.36 0.46 0.1
+marco columna d luz caja fff2a8 1 0 0.46 1.72 0.2 0.24 0.3 0.06
+marco columna d metal caja d69c2a 0 0 0.3 9.45 1 0.3 0.24
+marco columna d papel caja f5e2b4 0.06 0 0.42 8.7 0.56 0.5 1.3 0.1
+marco columna d luz caja ffb82e 0.85 0 0.46 7.75 0.36 0.36 0.46 0.1
+marco columna d luz caja fff2a8 1 0 0.46 7.42 0.2 0.24 0.3 0.06
+marco alta * metal caja d69c2a 0 1.2 0.16 0.6 2.4 0.3 0.95
+marco alta * metal caja d69c2a 0 0.5 0.16 1 0.95 0.3 1.5
+marco alta * metal caja f0c45a 0 0.55 0.36 0.65 0.6 0.2 0.6 0.08 1 45
+marco entre * metal caja d69c2a 0 0 0.1 0.62 0.5 0.16 0.16
+marco entre * papel caja f5e2b4 0.06 0 0.16 0.05 0.28 0.26 1 0.06
+marco entre * luz caja ffb82e 0.85 0 0.18 -0.62 0.2 0.2 0.3 0.05
+marco entre * luz caja fff2a8 1 0 0.18 -0.86 0.1 0.12 0.18 0.03

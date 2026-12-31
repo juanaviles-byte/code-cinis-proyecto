@@ -1,0 +1,5 @@
+# Maestro del Crisol: dos metales que cuajan en uno
+id maestro_del_crisol
+material experiencia liquido color=fdba4d,2cb9b2
+gesto sube
+numero fdba4d

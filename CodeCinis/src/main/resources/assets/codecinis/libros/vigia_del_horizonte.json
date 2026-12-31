@@ -1,0 +1,481 @@
+{
+ "nombre": "Libro del Vigía del Horizonte",
+ "orden": 11,
+ "clase": 6,
+ "tapa_frente": "c0",
+ "tapa_atras": "c0",
+ "lomo": "lomo_c",
+ "costilla": "costilla_c",
+ "esquinas": "esquina_c",
+ "esquinas_lomo": false,
+ "brasa": [
+  "vigilia"
+ ],
+ "materiales": {
+  "c0": {
+   "colores": [
+    "#2A3C78",
+    "#26366C",
+    "#394A81",
+    "#223162"
+   ]
+  },
+  "c1": {
+   "colores": [
+    "#F8DA88",
+    "#DFC47A",
+    "#F8DD90",
+    "#CBB370"
+   ]
+  },
+  "c2": {
+   "colores": [
+    "#FFFFFF"
+   ],
+   "patron": "liso",
+   "encendido": [
+    "#FFFFFF"
+   ]
+  },
+  "c3": {
+   "colores": [
+    "#5478C8",
+    "#4C6CB4",
+    "#6081CC",
+    "#4562A4"
+   ]
+  },
+  "c4": {
+   "colores": [
+    "#DCB050",
+    "#C69E48",
+    "#DEB65C",
+    "#B49042"
+   ]
+  },
+  "c5": {
+   "colores": [
+    "#16245A",
+    "#142051",
+    "#263366",
+    "#121E4A"
+   ]
+  },
+  "c6": {
+   "colores": [
+    "#C0733E",
+    "#AD6838",
+    "#C47D4C",
+    "#9D5E33"
+   ]
+  },
+  "c7": {
+   "colores": [
+    "#5A3622",
+    "#51311F",
+    "#664431",
+    "#4A2C1C"
+   ]
+  },
+  "c8": {
+   "colores": [
+    "#5CC8F0"
+   ],
+   "patron": "liso",
+   "encendido": [
+    "#9DDEF6"
+   ]
+  },
+  "c9": {
+   "colores": [
+    "#FFD878"
+   ],
+   "patron": "liso",
+   "encendido": [
+    "#FFE8AE"
+   ]
+  },
+  "c10": {
+   "colores": [
+    "#FFF4CC"
+   ],
+   "patron": "liso",
+   "encendido": [
+    "#FFF8E0"
+   ]
+  },
+  "c11": {
+   "colores": [
+    "#E8F0FF",
+    "#D1D8E6",
+    "#EAF1FF",
+    "#BEC5D1"
+   ]
+  },
+  "c12": {
+   "colores": [
+    "#9A7030",
+    "#8B652B",
+    "#A17A3E",
+    "#7E5C27"
+   ]
+  },
+  "lomo_c": {
+   "colores": [
+    "#192447",
+    "#16203F",
+    "#1B284E",
+    "#141D39"
+   ]
+  },
+  "costilla_c": {
+   "colores": [
+    "#2D3C6C",
+    "#3A4875",
+    "#202F5C"
+   ]
+  },
+  "esquina_c": {
+   "colores": [
+    "#DCB050",
+    "#BD9745",
+    "#E0B862"
+   ]
+  },
+  "pagina": {
+   "colores": [
+    "#DCDEE6",
+    "#D4D6DE",
+    "#E5E6EC"
+   ]
+  },
+  "mancha": {
+   "colores": [
+    "#BFC1C8"
+   ]
+  },
+  "tinta": {
+   "colores": [
+    "#121830",
+    "#10152A"
+   ],
+   "patron": "ruido",
+   "encendido": [
+    "#FFA040",
+    "#FFE0A0"
+   ]
+  }
+ },
+ "leyenda": {
+  "A": "c0",
+  "B": "c1",
+  "C": "c2",
+  "D": "c3",
+  "E": "c4",
+  "F": "c5",
+  "H": "c6",
+  "I": "c7",
+  "J": "c8",
+  "L": "c9",
+  "M": "c10",
+  "N": "c11",
+  "O": "c12"
+ },
+ "portada": [
+  "AAAAAAAAAACAAAAA",
+  "AAAAAAAAAAAAAAAA",
+  "AAAAAAAAAAAAAAAA",
+  "AAAAAAEEEEEEAAAA",
+  "AAAAEEBAAAABEAAA",
+  "AAAEEAAAAAAAAEEA",
+  "AAAEAALMLLAAAAEA",
+  "AAAEAALMLLAAAAEA",
+  "AAAAAAALLAAAAAAA",
+  "AAAAAAAAAAAAAAAA",
+  "AAAACAAAAAAAAAAA",
+  "AAAAAAAAAAAAAAAA",
+  "AAAAAAAAAAAAAAAA",
+  "AAAAAAAAAAAAAAAA",
+  "AAAAAAAAAAADDAAA",
+  "AAAAAAANAADDDDAA",
+  "AAAAAADDDDDDDDDA",
+  "AFAADDDDFFFDDDFD",
+  "FFFDDDDFFFFFDFFF",
+  "FFFFFFFFFFFFFFFF"
+ ],
+ "piezas": [
+  {
+   "nombre": "relieve",
+   "en": "frente_tapa",
+   "pivote": [
+    8,
+    0,
+    10
+   ],
+   "cajas": [
+    {
+     "de": [
+      -0.54,
+      2.0,
+      0.64
+     ],
+     "a": [
+      2.05,
+      2.4,
+      2.7
+     ],
+     "mat": "c8",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      -0.54,
+      0.05,
+      4.66
+     ],
+     "a": [
+      2.05,
+      2.15,
+      7.3
+     ],
+     "mat": "c6"
+    },
+    {
+     "de": [
+      -0.32,
+      0.15,
+      7.75
+     ],
+     "a": [
+      1.84,
+      1.95,
+      10.88
+     ],
+     "mat": "c4"
+    },
+    {
+     "de": [
+      2.03,
+      0.0,
+      -0.1
+     ],
+     "a": [
+      2.84,
+      2.7,
+      3.43
+     ],
+     "mat": "c4"
+    },
+    {
+     "de": [
+      -1.32,
+      0.0,
+      -0.1
+     ],
+     "a": [
+      -0.51,
+      2.7,
+      3.43
+     ],
+     "mat": "c4"
+    },
+    {
+     "de": [
+      -0.11,
+      0.25,
+      11.27
+     ],
+     "a": [
+      1.62,
+      1.75,
+      14.02
+     ],
+     "mat": "c6"
+    },
+    {
+     "de": [
+      -0.32,
+      2.37,
+      0.88
+     ],
+     "a": [
+      0.76,
+      2.47,
+      1.57
+     ],
+     "mat": "c2",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      -0.7,
+      0.0,
+      3.24
+     ],
+     "a": [
+      2.22,
+      2.3,
+      4.22
+     ],
+     "mat": "c4"
+    },
+    {
+     "de": [
+      -0.49,
+      0.03,
+      8.77
+     ],
+     "a": [
+      2.0,
+      2.08,
+      10.05
+     ],
+     "mat": "c7"
+    },
+    {
+     "de": [
+      -0.51,
+      0.0,
+      -0.1
+     ],
+     "a": [
+      2.03,
+      2.7,
+      0.65
+     ],
+     "mat": "c1"
+    },
+    {
+     "de": [
+      -0.51,
+      0.0,
+      2.69
+     ],
+     "a": [
+      2.03,
+      2.7,
+      3.43
+     ],
+     "mat": "c1"
+    },
+    {
+     "de": [
+      -0.86,
+      -0.05,
+      4.14
+     ],
+     "a": [
+      2.38,
+      2.35,
+      4.68
+     ],
+     "mat": "c4"
+    },
+    {
+     "de": [
+      -0.7,
+      0.0,
+      7.23
+     ],
+     "a": [
+      2.22,
+      2.2,
+      7.87
+     ],
+     "mat": "c1"
+    },
+    {
+     "de": [
+      0.16,
+      1.73,
+      11.37
+     ],
+     "a": [
+      0.59,
+      1.83,
+      13.92
+     ],
+     "mat": "c1"
+    },
+    {
+     "de": [
+      -0.32,
+      0.15,
+      13.97
+     ],
+     "a": [
+      1.84,
+      1.85,
+      14.85
+     ],
+     "mat": "c1"
+    },
+    {
+     "de": [
+      0.16,
+      2.13,
+      4.75
+     ],
+     "a": [
+      0.59,
+      2.23,
+      7.21
+     ],
+     "mat": "c1"
+    },
+    {
+     "de": [
+      -0.43,
+      0.05,
+      10.81
+     ],
+     "a": [
+      1.95,
+      1.95,
+      11.35
+     ],
+     "mat": "c1"
+    },
+    {
+     "de": [
+      -0.97,
+      0.0,
+      11.57
+     ],
+     "a": [
+      2.49,
+      0.9,
+      12.16
+     ],
+     "mat": "c7"
+    },
+    {
+     "de": [
+      -0.97,
+      0.0,
+      5.2
+     ],
+     "a": [
+      2.49,
+      0.9,
+      5.78
+     ],
+     "mat": "c7"
+    },
+    {
+     "de": [
+      0.16,
+      1.93,
+      7.89
+     ],
+     "a": [
+      0.59,
+      2.03,
+      8.68
+     ],
+     "mat": "c1"
+    }
+   ]
+  }
+ ]
+}

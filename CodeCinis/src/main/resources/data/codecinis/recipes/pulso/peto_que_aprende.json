@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["LHL", "MMM", "LML"], "key": {"L": {"tag": "minecraft:wool"}, "H": {"item": "codecinis:hilo_rojo"}, "M": {"tag": "codecinis:metal"}}, "result": {"item": "codecinis:peto_que_aprende", "count": 1}}

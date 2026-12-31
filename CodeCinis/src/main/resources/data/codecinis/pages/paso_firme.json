@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:paso_firme",
+ "index": 863,
+ "type": "conjuro",
+ "pillar": "alquimia",
+ "margin": "lejos",
+ "cost": 14,
+ "effect": "codecinis:paso_firme",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

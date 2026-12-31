@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:adelanto",
+  "index": 832,
+  "type": "conjuro",
+  "pillar": "temple",
+  "margin": "lejos",
+  "cost": 10,
+  "effect": "codecinis:adelanto",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

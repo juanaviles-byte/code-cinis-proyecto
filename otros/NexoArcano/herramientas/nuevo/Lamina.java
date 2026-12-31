@@ -1,0 +1,3 @@
+import java.awt.*; import java.awt.image.*; import java.io.*; import javax.imageio.ImageIO;
+/** Junta fotos en una lámina: Lamina salida.png columnas ancho alto foto… */
+public final class Lamina { public static void main(String[] a) throws Exception { int c = Integer.parseInt(a[1]), w = Integer.parseInt(a[2]), h = Integer.parseInt(a[3]), n = a.length - 4; BufferedImage q = new BufferedImage(w * c, h * ((n + c - 1) / c), 1); Graphics2D g = q.createGraphics(); g.setRenderingHint(RenderingHints.KEY_INTERPOLATION, RenderingHints.VALUE_INTERPOLATION_BICUBIC); for (int i = 0; i < n; i++) g.drawImage(ImageIO.read(new File(a[4 + i])), i % c * w, i / c * h, w, h, null); ImageIO.write(q, "png", new File(a[0])); } }

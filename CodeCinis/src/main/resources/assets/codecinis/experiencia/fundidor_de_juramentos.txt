@@ -1,0 +1,4 @@
+id fundidor_de_juramentos
+material experiencia liquido color=fff0a8,ff9a24
+gesto quema
+numero fdba4d

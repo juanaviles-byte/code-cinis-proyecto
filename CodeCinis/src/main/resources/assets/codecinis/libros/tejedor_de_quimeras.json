@@ -1,0 +1,78 @@
+{
+ "nombre": "Libro cerrado",
+ "orden": 37,
+ "clase": 37,
+ "tapa_frente": "tapa",
+ "tapa_atras": "tapa",
+ "lomo": "lomo",
+ "costilla": "lomo",
+ "esquinas": "canto",
+ "brasa": [
+  "corrupcion",
+  "oficio"
+ ],
+ "materiales": {
+  "tapa": {
+   "colores": [
+    "#453023",
+    "#3E2C21",
+    "#4B3325",
+    "#39291F"
+   ]
+  },
+  "lomo": {
+   "colores": [
+    "#32251D",
+    "#2D221B"
+   ]
+  },
+  "canto": {
+   "colores": [
+    "#D8C8B0",
+    "#B1A490"
+   ]
+  },
+  "signo": {
+   "colores": [
+    "#8E5A3C",
+    "#A57B63"
+   ]
+  },
+  "signo_b": {
+   "colores": [
+    "#D8C8B0"
+   ],
+   "encendido": [
+    "#E4D8C8"
+   ],
+   "patron": "liso"
+  }
+ },
+ "leyenda": {
+  "k": "tapa",
+  "a": "signo",
+  "b": "signo_b"
+ },
+ "portada": [
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkakkkkkkkkkkkkk",
+  "kkakkkkkkkbbbkkk",
+  "kkkaakkkkbbbbkkk",
+  "kkkaabbbbbbkaakk",
+  "kkkkaaaaaabkaakk",
+  "kkbbbbbbbbbbbkkk",
+  "kkbaaaaaaaaabkkk",
+  "kkbaaaaaaaaabkkk",
+  "kkbaaaaaaaaabkkk",
+  "kkbaaaaaaaaabkkk",
+  "kkbaaaaaaaaabkkk",
+  "kkbaaaaaaaaabkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk"
+ ]
+}

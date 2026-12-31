@@ -1,0 +1,13 @@
+{
+  "id": "codecinis:gestos",
+  "lines": [
+    {"key": "gesto_grune_seco", "note": true, "text": "Gruñe hacia allá. Yo miraría hacia allá."},
+    {"key": "gesto_grune_confianza", "note": true, "text": "No sé qué hay por ese lado. Tu animal, sí. Arma en la mano, y despacito."},
+    {"key": "gesto_rodeo_seco", "note": true, "text": "Dio la vuelta. Tú también."},
+    {"key": "gesto_rodeo_confianza", "note": true, "text": "A mí me parece un arbusto cualquiera. A tu animal, no. Vamos por donde pisó."},
+    {"key": "gesto_quieto_seco", "note": true, "text": "Te mira a ti. Le falta algo. Revisa."},
+    {"key": "gesto_quieto_confianza", "note": true, "text": "No distingo si le duele algo o si tiene hambre. Primero el lomo. Después, tu bolso."},
+    {"key": "gesto_se_va_seco", "note": true, "text": "Se fue. No pasa nada. Eso quiso decir."},
+    {"key": "gesto_se_va_confianza", "note": true, "text": "Media vuelta y se fue. Le busqué un misterio un buen rato. No había. Qué descanso."}
+  ]
+}

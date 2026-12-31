@@ -1,0 +1,41 @@
+# La materia del Señor de los Elementos: fuego, hielo, rayo y piedra, que se tocan de verdad, y los seis hijos que nacen de cada par.
+material ascua polvo color=ffc040,ff9420,ff6e10,e84c0c densidad=9 resbala=.7
+reaccion ascua vacio -> vacio vacio .018
+material escarcha polvo color=e4f6ff,b8e0fc,94caf6,ffffff densidad=8 resbala=.55
+reaccion escarcha vacio -> vacio vacio .006
+material rayo solido color=ffffff,fff6b0,ffe860,ffd020
+reaccion rayo vacio -> vacio vacio .10
+material grava polvo color=8a8e94,72767c,a2a6ac,5e6268 densidad=14 resbala=.4
+reaccion grava vacio -> vacio vacio .006
+material llamita fuego color=ffd070,ff9c30,f47a18,a83408 vida=16
+
+# Los seis pares. Cada uno nace justo donde las dos sustancias se tocan. Son los mismos de Bloques (26-12-2026). Solo el vapor es definitivo.
+material vaho gas color=ffffffe0,e4eef0c0,c8d6da80 vida=120 lento=.45
+reaccion ascua escarcha -> vaho vaho .8
+material llamarada fuego color=ffffff,fff6b0,ffe860,ffb020,ff7a14,e84c0c vida=100
+reaccion ascua rayo -> llamarada llamarada .7
+material magma liquido color=ff8a20,f06410,ffae3c,c83c08 cresta=fff0a0 densidad=13 reparte=5 lento=.55
+reaccion ascua grava -> magma magma .7
+reaccion magma vacio -> costra vacio .0012
+material costra polvo color=2b262e,383240,201c22,6a2410 densidad=13 resbala=.2
+reaccion costra vacio -> vacio vacio .02
+material granizo polvo color=ffffff,f0faff,dcf0ff densidad=12 resbala=.85
+reaccion escarcha rayo -> granizo granizo .7
+reaccion granizo vacio -> vacio vacio .004
+material helada polvo color=e4f6ff,8a8e94,b8e0fc,5e6268 densidad=13 resbala=.25
+reaccion escarcha grava -> helada helada .6
+reaccion helada vacio -> vacio vacio .004
+material vidrio liquido color=8ee8cc,b8f4e0,6accb0,dcfff2 cresta=ffffff densidad=13 reparte=4 lento=.6
+reaccion grava rayo -> vidrio vidrio .7
+reaccion vidrio vacio -> vacio vacio .0014
+
+# Lo que queda cuando algo falta, y lo que ensucia.
+material gris polvo color=7c7a78,6a6866,908e8c,585654 densidad=12 resbala=.3
+reaccion gris vacio -> vacio vacio .008
+material lodo liquido color=2a201c,382c26,1c1412,4a3a34 cresta=7a6458 densidad=12 reparte=3 lento=.6
+reaccion lodo vacio -> vacio vacio .004
+
+# El barrido: oro encendido que deja polvo de los cuatro.
+material barrido_vivo fuego color=fffbe0,ffe880,f8c83c,c8901c vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=f47a18,b8e0fc,ffe860,888c92 densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

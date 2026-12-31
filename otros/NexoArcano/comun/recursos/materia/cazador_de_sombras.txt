@@ -1,0 +1,20 @@
+# La materia del Cazador de Sombras: briznas que se sueltan del pasto, luciérnagas, rocío de luna y tierra removida.
+material brizna polvo color=5c8c58,3e6c44,7cac70 densidad=4 resbala=.5
+reaccion brizna vacio -> vacio vacio .03
+material luciernaga gas color=e8ffb0,c8f070,a0d050,e8ffb0 vida=110 lento=.85
+material rocio polvo color=e8f8f0,c8e0c0,a8ccc0 densidad=5 resbala=.4
+reaccion rocio vacio -> vacio vacio .05
+material tierra_suelta polvo color=4a3c2c,5e4c38,362c22 densidad=10 resbala=.6
+reaccion tierra_suelta vacio -> vacio vacio .02
+
+# Lo que se corta y lo que se pudre.
+material hilacha polvo color=b8945c,8c6c40,d4b47c densidad=3 resbala=.2
+reaccion hilacha vacio -> vacio vacio .012
+material pudre liquido color=2a1430,3c1c44,1c0c22 cresta=6a3878 densidad=12 reparte=2 lento=.7
+reaccion pudre vacio -> vacio vacio .006
+material espora gas color=8a4a9c90,5a2c6a80,30163c50 vida=80 lento=.5
+
+# El barrido: luciérnagas que dejan briznas.
+material barrido_vivo gas color=f0ffc8,c8f070,8cc850,4a8a50 vida=24 lento=.3 muere=barrido_resto:.4
+material barrido_resto polvo color=3e6c44,5c8c58,2a4c38,c8e0c0 densidad=5 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

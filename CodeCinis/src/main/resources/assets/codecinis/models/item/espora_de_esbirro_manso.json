@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "codecinis:item/espora_de_esbirro_manso"
+ }
+}

@@ -1,0 +1,43 @@
+# Ficha común: vale para la versión base (libro) y la cúbica (Bloques).
+id heraldo_de_los_dioses-vela
+nombre Vela del voto
+clase heraldo_de_los_dioses
+pilares virtud
+pedido voto | propuesta: el juego todavía no lo tiene | de uno a tres bytes: las palabras elegidas, en orden (0 Cuidar, 1 Decir, 2 Volver)
+
+[gesto] igual en las dos
+Elegir de una a tres palabras, acercar la llama a la mecha y sostenerla hasta que prenda.
+Usa el gesto común «encender» (`Mecha`): sostener cerca, y se enfría si se suelta antes.
+Se puede deshacer: tocar otra vez una palabra la quita, y apagar la vela hasta 1,4 segundos después de prender. Repetirlo no da nada.
+
+[estados] iguales en las dos
+quieto            vela apagada, sin palabras; la pajuela espera a un lado
+tomado            cada palabra queda grabada en la cera; la pajuela sigue al dedo y suelta chispas junto a la mecha
+listo             prendió: llama chica, todavía se puede apagar
+aceptado          la llama crece y se vuelve dorada; la cera corre y se endurece
+faltan materiales la cera se pone gris y la llama queda en humo
+aquí no se puede  un viento acuesta la llama hasta sacarla
+mala senda        la vela se oscurece, la llama se vuelve negra y se encoge, y gotea cera negra
+
+[materia viva] recursos/materia/heraldo_de_los_dioses.txt
+suelta     llama, chispas y humo
+reacciona  la cera tibia se endurece donde se detiene
+deja       cera fría en los costados; la gris y la negra se deshacen solas
+barrido    granos blancos y dorados que caen como cera
+
+[diseño base] base/nexo/motor/VelaBase.java
+Vela gruesa sobre plato dorado con asa, en una mesa de tablas de la página izquierda. Las tres palabras son placas de pie, a la derecha; la elegida sube y se aclara.
+colores cera f0e6cc · oro e0a530 b07a1c · madera 5a3a1e 74502c
+Por ahora muestra los estados; falta unirla al dedo.
+
+[diseño cúbico] src/nexo/bloques/VelaBloques.java
+Vela de cubos dentro de un nicho de piedra clara, con sus palabras grabadas en cuadritos dorados. Las palabras se eligen en tres casillas.
+colores piedra a89878 e2d8c0 · oro c8902a e8b23c · tabla 2e1c0e 74502c
+
+[en el juego] propuesta, sin construir
+Una vela se enciende junto a la persona y arde hasta el amanecer. Quien la mira lee las palabras del voto.
+Qué pasa si se cumple o se rompe lo decide el juego.
+
+[peso de dibujo] medido en el PC
+cúbico  7 llamadas y unos 3.540 triángulos en toda la pantalla; 744 son de la vela
+base    unos 4.600 triángulos del artefacto, sumados a los del libro

@@ -1,0 +1,12 @@
+Prueba larga, version 0.2 final (f56f454), 25-12-2026, TB350FU, nivel 2
+motor;tramo;cuadros;1 % mas lento (ms);atrasados (%);grados;aviso de calor;bateria (%)
+Propio;min 1;59.2;33.5;1.4;30.6;0;98
+Propio;min 2;59.4;16.8;0.9;30.6;0;98
+Propio;min 3;59.4;16.8;0.9;30.7;0;98
+Propio;min 4;59.4;16.8;1.0;30.7;0;98
+Propio;min 5;59.5;16.8;0.9;30.7;0;98
+Propio;min 6;59.4;17.0;1.0;30.7;0;98
+Propio;min 7;59.4;16.8;1.0;30.7;0;98
+Propio;min 8;59.4;16.8;1.0;30.8;0;98
+Propio;min 9;59.5;16.8;0.9;30.8;0;98
+Propio;min 10;59.4;16.8;1.0;30.8;0;98

@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:ceniza_al_viento",
+ "index": 866,
+ "type": "conjuro",
+ "pillar": "virtud",
+ "margin": "lejos",
+ "cost": 10,
+ "effect": "codecinis:ceniza_al_viento",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id azogue
+nombre Página cerrada III
+pilares oficio temple
+# La frase de portada la escribe el chat de historias. Mientras tanto se repite el nombre, porque el lector no acepta una vacía.
+frase Página cerrada III
+artefacto Escudo de vetas
+# brasa: dos tonos hondos, el calor de abajo (el color del segundo pilar), el que manda y el más vivo
+brasa viva 14222a 24566c 2c7894 8ce8ff d8faff
+brasa apagada 67707d 79828f 59626e 727b88 919aa7
+brasa mala 191e24 1f252d 2b313a 33819d 9ca6b2

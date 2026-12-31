@@ -1,0 +1,35 @@
+{
+ "recetas": [
+  {
+   "nombre": "constructo_tallado",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:flint",
+     "cuantos": 1,
+     "dice": "Apoya el pedernal"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 5,
+     "ticks": 12,
+     "margen": 5,
+     "dice": "Cinco golpes parejos en el mismo punto"
+    },
+    {
+     "gesto": "PON",
+     "que": "#codecinis:materia",
+     "cuantos": 0,
+     "dice": "Se abrió: encaja otro bloque encima"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Un golpe para que se ajusten"
+    }
+   ],
+   "sale": "codecinis:cuna_tallada",
+   "cuantos": 1
+  }
+ ]
+}

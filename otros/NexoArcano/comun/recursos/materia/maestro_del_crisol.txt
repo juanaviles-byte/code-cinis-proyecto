@@ -1,0 +1,32 @@
+# La materia del Maestro del Crisol: dos metales fundidos que se vuelven uno, chispas de golpe y escoria.
+material metal0 liquido color=f0824a,e07038,ff9a60,d0602c cresta=ffd0a8 densidad=12 reparte=30
+material metal1 liquido color=c8ccd8,b4b8c6,dce0ea,a4a8b8 cresta=ffffff densidad=12 reparte=30
+material metal2 liquido color=ffc834,f0b428,ffdc60,e0a420 cresta=fff6c0 densidad=12 reparte=30
+material metal3 liquido color=6a5a78,5a4c68,7c6a8c,4c4058 cresta=b8a0d0 densidad=12 reparte=30
+material aleacion liquido color=ffb040,ff9a24,ffd070,ff8014 cresta=fff6c8 densidad=12 reparte=48
+reaccion metal0 metal1 -> aleacion aleacion .05
+reaccion metal0 metal2 -> aleacion aleacion .05
+reaccion metal0 metal3 -> aleacion aleacion .05
+reaccion metal1 metal2 -> aleacion aleacion .05
+reaccion metal1 metal3 -> aleacion aleacion .05
+reaccion metal2 metal3 -> aleacion aleacion .05
+reaccion aleacion metal0 -> aleacion aleacion .03
+reaccion aleacion metal1 -> aleacion aleacion .03
+reaccion aleacion metal2 -> aleacion aleacion .03
+reaccion aleacion metal3 -> aleacion aleacion .03
+material chispazo polvo color=fff6c0,ffd050,ff8a20,f05010 densidad=8 resbala=.6
+material escoria polvo color=3a2a26,4a3630,2a1e1c,5e443c densidad=8 resbala=.3
+reaccion chispazo vacio -> escoria vacio .05
+reaccion escoria vacio -> vacio vacio .02
+material metal_frio polvo color=5e6068,4c4e56,70727c densidad=12 resbala=.15
+reaccion metal_frio vacio -> vacio vacio .008
+material metal_negro liquido color=140c18,221428,0a060c densidad=12 reparte=20 lento=.4
+reaccion metal_negro vacio -> vacio vacio .004
+material barra solido color=ff9a24,ffb040,f07a1c,ffa830
+material carbon_frio solido color=2a2426,1e1a1c,383032
+material carbon solido color=ff8a24,e2480b,8a2408,ffb52e,2a1410 brota=fuego:.05
+
+# El barrido: metal fundido que deja escoria.
+material barrido_vivo fuego color=fff6c0,ffb040,f05a10,8a2408 vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=4a3630,868894,d07a4a,2a1e1c densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

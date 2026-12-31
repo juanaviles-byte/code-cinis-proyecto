@@ -1,0 +1,341 @@
+{
+ "por_rango": 0.1,
+ "clases": {
+  "monarca_del_abismo": {
+   "nivel": "S",
+   "camino": "extremo",
+   "fuerza": 132,
+   "dano": 1.22,
+   "aguante": 1.08,
+   "hechos": 6
+  },
+  "segador_del_pacto": {
+   "nivel": "S",
+   "camino": "extremo",
+   "fuerza": 132,
+   "dano": 1.33,
+   "aguante": 0.99,
+   "hechos": 6
+  },
+  "senor_de_los_elementos": {
+   "nivel": "S",
+   "camino": "extremo",
+   "fuerza": 132,
+   "dano": 1.3,
+   "aguante": 1.02,
+   "hechos": 6
+  },
+  "nigromante_de_escoria": {
+   "nivel": "A",
+   "camino": "arduo",
+   "fuerza": 119,
+   "dano": 1.06,
+   "aguante": 1.12,
+   "hechos": 5
+  },
+  "juez_crepuscular": {
+   "nivel": "A",
+   "camino": "arduo",
+   "fuerza": 119,
+   "dano": 1.19,
+   "aguante": 1.0,
+   "hechos": 5
+  },
+  "caballero_de_la_deuda": {
+   "nivel": "A",
+   "camino": "arduo",
+   "fuerza": 119,
+   "dano": 1.16,
+   "aguante": 1.03,
+   "hechos": 5
+  },
+  "heraldo_de_los_dioses": {
+   "nivel": "A",
+   "camino": "arduo",
+   "fuerza": 119,
+   "dano": 1.03,
+   "aguante": 1.16,
+   "hechos": 5
+  },
+  "ingeniero_de_lo_arcano": {
+   "nivel": "A",
+   "camino": "arduo",
+   "fuerza": 119,
+   "dano": 1.09,
+   "aguante": 1.09,
+   "hechos": 5
+  },
+  "invocador_de_materia": {
+   "nivel": "B",
+   "camino": "empinado",
+   "fuerza": 110,
+   "dano": 0.99,
+   "aguante": 1.11,
+   "hechos": 4
+  },
+  "filo_tempestuoso": {
+   "nivel": "B",
+   "camino": "empinado",
+   "fuerza": 110,
+   "dano": 1.22,
+   "aguante": 0.9,
+   "hechos": 4
+  },
+  "caballero_del_alba": {
+   "nivel": "B",
+   "camino": "empinado",
+   "fuerza": 110,
+   "dano": 0.93,
+   "aguante": 1.18,
+   "hechos": 4
+  },
+  "guardia_del_sello_vivo": {
+   "nivel": "B",
+   "camino": "empinado",
+   "fuerza": 110,
+   "dano": 0.88,
+   "aguante": 1.25,
+   "hechos": 4
+  },
+  "inquisidor_del_umbral": {
+   "nivel": "B",
+   "camino": "empinado",
+   "fuerza": 110,
+   "dano": 1.1,
+   "aguante": 1.0,
+   "hechos": 4
+  },
+  "arquitecto_del_sello": {
+   "nivel": "C",
+   "camino": "medio",
+   "fuerza": 103,
+   "dano": 0.9,
+   "aguante": 1.14,
+   "hechos": 4
+  },
+  "cazador_de_sombras": {
+   "nivel": "C",
+   "camino": "medio",
+   "fuerza": 103,
+   "dano": 1.08,
+   "aguante": 0.95,
+   "hechos": 4
+  },
+  "maestro_del_crisol": {
+   "nivel": "C",
+   "camino": "medio",
+   "fuerza": 103,
+   "dano": 0.98,
+   "aguante": 1.05,
+   "hechos": 4
+  },
+  "artillero_de_forja": {
+   "nivel": "C",
+   "camino": "medio",
+   "fuerza": 103,
+   "dano": 1.14,
+   "aguante": 0.9,
+   "hechos": 4
+  },
+  "alquimista_errante": {
+   "nivel": "C",
+   "camino": "medio",
+   "fuerza": 103,
+   "dano": 1.01,
+   "aguante": 1.02,
+   "hechos": 4
+  },
+  "botanico_de_ceniza": {
+   "nivel": "D",
+   "camino": "cercano",
+   "fuerza": 98,
+   "dano": 0.93,
+   "aguante": 1.05,
+   "hechos": 3
+  },
+  "baluarte_del_temple": {
+   "nivel": "D",
+   "camino": "cercano",
+   "fuerza": 98,
+   "dano": 0.85,
+   "aguante": 1.15,
+   "hechos": 3
+  },
+  "vigia_del_horizonte": {
+   "nivel": "D",
+   "camino": "cercano",
+   "fuerza": 98,
+   "dano": 1.02,
+   "aguante": 0.96,
+   "hechos": 3
+  },
+  "destilador_sombrio": {
+   "nivel": "D",
+   "camino": "cercano",
+   "fuerza": 98,
+   "dano": 1.03,
+   "aguante": 0.95,
+   "hechos": 3
+  },
+  "sombra_del_umbral": {
+   "nivel": "D",
+   "camino": "cercano",
+   "fuerza": 98,
+   "dano": 1.12,
+   "aguante": 0.87,
+   "hechos": 3
+  },
+  "gran_alquimista": {
+   "nivel": "F",
+   "camino": "abierto",
+   "fuerza": 94,
+   "dano": 0.97,
+   "aguante": 0.97,
+   "hechos": 3
+  },
+  "campeon_del_codice": {
+   "nivel": "F",
+   "camino": "abierto",
+   "fuerza": 94,
+   "dano": 0.96,
+   "aguante": 0.98,
+   "hechos": 3
+  },
+  "boticario_del_alba": {
+   "nivel": "F",
+   "camino": "abierto",
+   "fuerza": 94,
+   "dano": 0.93,
+   "aguante": 1.01,
+   "hechos": 3
+  },
+  "artifice_del_azogue": {
+   "nivel": "S",
+   "camino": "extremo",
+   "fuerza": 132,
+   "dano": 1.16,
+   "aguante": 1.13,
+   "hechos": 6
+  },
+  "redentor_de_ceniza": {
+   "nivel": "A",
+   "camino": "arduo",
+   "fuerza": 119,
+   "dano": 1.02,
+   "aguante": 1.17,
+   "hechos": 5
+  },
+  "heraldo_caido": {
+   "nivel": "A",
+   "camino": "arduo",
+   "fuerza": 119,
+   "dano": 1.13,
+   "aguante": 1.06,
+   "hechos": 5
+  },
+  "martir_del_voto": {
+   "nivel": "A",
+   "camino": "arduo",
+   "fuerza": 119,
+   "dano": 1.0,
+   "aguante": 1.19,
+   "hechos": 5
+  },
+  "usurero_de_almas": {
+   "nivel": "A",
+   "camino": "arduo",
+   "fuerza": 119,
+   "dano": 1.15,
+   "aguante": 1.04,
+   "hechos": 5
+  },
+  "cronista_del_primer_trazo": {
+   "nivel": "A",
+   "camino": "arduo",
+   "fuerza": 119,
+   "dano": 1.12,
+   "aguante": 1.07,
+   "hechos": 5
+  },
+  "asesino_del_vapor": {
+   "nivel": "S",
+   "camino": "extremo",
+   "fuerza": 132,
+   "dano": 1.31,
+   "aguante": 1.01,
+   "hechos": 6
+  },
+  "templario_elemental": {
+   "nivel": "S",
+   "camino": "extremo",
+   "fuerza": 132,
+   "dano": 1.15,
+   "aguante": 1.17,
+   "hechos": 6
+  },
+  "amo_de_la_caceria_salvaje": {
+   "nivel": "S",
+   "camino": "extremo",
+   "fuerza": 132,
+   "dano": 1.2,
+   "aguante": 1.12,
+   "hechos": 6
+  },
+  "monje_de_la_ceniza_calma": {
+   "nivel": "A",
+   "camino": "arduo",
+   "fuerza": 119,
+   "dano": 1.04,
+   "aguante": 1.15,
+   "hechos": 5
+  },
+  "ballestero_exorcista": {
+   "nivel": "A",
+   "camino": "arduo",
+   "fuerza": 119,
+   "dano": 1.17,
+   "aguante": 1.02,
+   "hechos": 5
+  },
+  "custodio_de_reliquias": {
+   "nivel": "B",
+   "camino": "empinado",
+   "fuerza": 110,
+   "dano": 0.98,
+   "aguante": 1.13,
+   "hechos": 4
+  },
+  "escultor_de_serafines": {
+   "nivel": "A",
+   "camino": "arduo",
+   "fuerza": 119,
+   "dano": 1.03,
+   "aguante": 1.16,
+   "hechos": 5
+  },
+  "tejedor_de_quimeras": {
+   "nivel": "S",
+   "camino": "extremo",
+   "fuerza": 132,
+   "dano": 1.18,
+   "aguante": 1.14,
+   "hechos": 6
+  },
+  "arquitecto_del_golem_hueco": {
+   "nivel": "A",
+   "camino": "arduo",
+   "fuerza": 119,
+   "dano": 0.99,
+   "aguante": 1.2,
+   "hechos": 5
+  },
+  "fundidor_de_juramentos": {
+   "nivel": "S",
+   "camino": "extremo",
+   "fuerza": 132,
+   "dano": 1.27,
+   "aguante": 1.05,
+   "hechos": 6
+  }
+ }
+}

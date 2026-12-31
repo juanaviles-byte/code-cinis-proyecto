@@ -1,0 +1,17 @@
+# Materia que sirve a cualquier clase. Una clase puede agregar la suya en su propio archivo.
+material ceniza polvo color=8f8a86,7a7571,a29c97,6a6562 densidad=6 resbala=.25
+material humo gas color=5a5450b0,4a444090,3a363270,2e2a2840 vida=90 lento=.35
+material vapor gas color=f0f4f4c0,d8e2e490,c4d0d460 vida=60 lento=.2
+material fuego fuego color=fff2a0,ffd050,ff9a24,f0601a,c23410 vida=22 muere=humo:.10
+material lena solido color=5a3a22,4a2e1a,6a4528,3e2616 arde=.004 deja=ceniza:.35
+material brasa solido color=ff8a24,e2480b,8a2408,ffb52e,3a1a10 brota=fuego:.006
+
+# Polvo de lo que se toca: toma los colores del bloque o del botón, se apila y se deshace solo.
+material trozo0 polvo color=808080 densidad=8 resbala=.5
+reaccion trozo0 vacio -> vacio vacio .012
+material trozo1 polvo color=808080 densidad=8 resbala=.5
+reaccion trozo1 vacio -> vacio vacio .012
+material trozo2 polvo color=808080 densidad=8 resbala=.5
+reaccion trozo2 vacio -> vacio vacio .012
+material trozo3 polvo color=808080 densidad=8 resbala=.5
+reaccion trozo3 vacio -> vacio vacio .012

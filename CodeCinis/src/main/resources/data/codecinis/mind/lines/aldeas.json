@@ -1,0 +1,25 @@
+{
+  "id": "codecinis:aldeas",
+  "lines": [
+    {"key": "lugar_cal_nueva_atento", "stage": "atento", "order": 23, "moment": "llega_a_una_aldea", "when": {"has": ["aldea.village_plains"]}, "text": "Campana, trigo y gente saludando. Saluda tú. Yo estoy flotando, que ya es bastante."},
+    {"key": "lugar_cal_nueva_a_reganadientes", "stage": "a_reganadientes", "order": 26, "moment": "llega_a_una_aldea", "when": {"has": ["aldea.village_plains"]}, "text": "Límpiate los pies antes de entrar. No es cariño por el pueblo. Es que vienes conmigo."},
+    {"key": "lugar_cal_nueva_mentor", "age": "mentor", "moment": "llega_a_una_aldea", "when": {"has": ["aldea.village_plains"]}, "text": "Lo blanco es de todos: ahí se entra. Lo demás tiene familia adentro. Golpea."},
+    {"key": "lugar_cal_nueva_companero", "age": "companero", "moment": "llega_a_una_aldea", "when": {"has": ["aldea.village_plains"]}, "text": "Vinimos por una noche. Eso dijeron todos los que viven aquí."},
+    {"key": "lugar_rama_firme_cerrado", "stage": "cerrado", "order": 24, "moment": "llega_a_una_aldea", "when": {"has": ["aldea.aldea_copas"]}, "text": "Casas arriba. Con el suelo tan bueno."},
+    {"key": "lugar_rama_firme_a_reganadientes", "stage": "a_reganadientes", "order": 27, "moment": "llega_a_una_aldea", "when": {"has": ["aldea.aldea_copas"]}, "text": "Camina por el medio del puente. No es por ti. Yo caigo más lento y sería incómodo."},
+    {"key": "lugar_rama_firme_mentor", "age": "mentor", "moment": "llega_a_una_aldea", "when": {"has": ["aldea.aldea_copas"]}, "text": "La escalera le da vueltas al tronco del medio y termina en la campana. Primero sube. El paisaje no se va."},
+    {"key": "lugar_rama_firme_companero", "age": "companero", "moment": "llega_a_una_aldea", "when": {"has": ["aldea.aldea_copas"]}, "text": "Cuelgan un farol por debajo de cada casa, para quien viene llegando. O sea, para nosotros."},
+    {"key": "lugar_la_baranda_atento", "stage": "atento", "order": 24, "moment": "llega_a_una_aldea", "when": {"has": ["aldea.aldea_islas"]}, "text": "Flota. No voy a decir nada. Yo también floto y nadie me hace una aldea encima."},
+    {"key": "lugar_la_baranda_a_reganadientes", "stage": "a_reganadientes", "order": 28, "moment": "llega_a_una_aldea", "when": {"has": ["aldea.aldea_islas"]}, "text": "Afírmate de la baranda. Abajo hay mar, así que no te pasa nada. Pero yo me arrugo."},
+    {"key": "lugar_la_baranda_mentor", "age": "mentor", "moment": "llega_a_una_aldea", "when": {"has": ["aldea.aldea_islas"]}, "text": "Se sube por el agua. Arriba, primero ubica la baranda y después mira la vista. En ese orden."},
+    {"key": "lugar_la_baranda_companero", "age": "companero", "moment": "llega_a_una_aldea", "when": {"has": ["aldea.aldea_islas"]}, "text": "Qué viento. Si se me vuela una hoja, corre tú, que tienes piernas."},
+    {"key": "lugar_ultimo_peldano_atento", "stage": "atento", "order": 25, "moment": "llega_a_una_aldea", "when": {"has": ["aldea.aldea_herreros"]}, "text": "Treinta y seis bloques de bajada. Los conté por ti. No hay de qué."},
+    {"key": "lugar_ultimo_peldano_a_reganadientes", "stage": "a_reganadientes", "order": 29, "moment": "llega_a_una_aldea", "when": {"has": ["aldea.aldea_herreros"]}, "text": "Lejos de la lava del medio. Lo digo por los dos: a uno se le quema la bota y al otro, todo."},
+    {"key": "lugar_ultimo_peldano_mentor", "age": "mentor", "moment": "llega_a_una_aldea", "when": {"has": ["aldea.aldea_herreros"]}, "text": "Mira el piso: las grietas están a la vista. Aquí nadie esconde lo que se quebró. Buena gente para aprender."},
+    {"key": "lugar_ultimo_peldano_companero", "age": "companero", "moment": "llega_a_una_aldea", "when": {"has": ["aldea.aldea_herreros"]}, "text": "Qué ruido tan bueno. No se entiende nada y todos están de acuerdo."},
+    {"key": "lugar_sin_chimenea_cerrado", "stage": "cerrado", "order": 25, "moment": "llega_a_una_aldea", "when": {"has": ["aldea.aldea_hongal"]}, "text": "Viven adentro de la comida."},
+    {"key": "lugar_sin_chimenea_a_reganadientes", "stage": "a_reganadientes", "order": 30, "moment": "llega_a_una_aldea", "when": {"has": ["aldea.aldea_hongal"]}, "text": "No prendas nada bajo techo. No defiendo a los hongos. Es que ellos y yo ardemos parecido."},
+    {"key": "lugar_sin_chimenea_mentor", "age": "mentor", "moment": "llega_a_una_aldea", "when": {"has": ["aldea.aldea_hongal"]}, "text": "Casas sin chimenea y gente tranquila. El fuego lo hacen afuera, entre todos. Alguien aprendió algo caro."},
+    {"key": "lugar_sin_chimenea_companero", "age": "companero", "moment": "llega_a_una_aldea", "when": {"has": ["aldea.aldea_hongal"]}, "text": "Aquí las casas crecen solas. Nosotros juntamos tablas durante semanas. No me hables todavía."}
+  ]
+}

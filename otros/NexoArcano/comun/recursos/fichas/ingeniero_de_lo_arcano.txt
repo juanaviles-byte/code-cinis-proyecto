@@ -1,0 +1,11 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id ingeniero_de_lo_arcano
+nombre Ingeniero de lo Arcano
+pilares oficio temple
+# La frase de portada la escribe el chat de historias. Mientras tanto se repite el nombre, porque el lector no acepta una vacía.
+frase Ingeniero de lo Arcano
+artefacto Mesa de forja
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 16181c 2a2e34 8a2f18 86c84a eefccb
+brasa apagada 45484c 5a5d62 36393d 4a4e52 606468
+brasa mala 0a0a0b 161718 2a0f08 4a1c0e 8a2f18

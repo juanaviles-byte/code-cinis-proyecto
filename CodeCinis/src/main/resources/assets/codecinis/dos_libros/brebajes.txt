@@ -1,0 +1,27 @@
+# numero de clase|que le hace a un brebaje
+0|Bendito: rinde más si es para otro
+1|También lo beben tus sombras
+2|En capas: las tres notas ayudan
+3|Encerrado: llena el lugar y a los tuyos
+4|Una nota cambia por el elemento del lugar
+5|De duelo: suma fuerza y afila lo untado
+6|Va en tus próximas seis flechas
+7|También lo toman tus constructos
+8|Nadie lo ve ni lo huele, y te esconde
+9|Lo aguantas y sale con el próximo golpe
+10|De día no cobra; de noche rinde el otro lado
+11|Riega lo que crece a tu alrededor
+12|Deja a la vista a los enemigos y les quita lo bueno
+13|Se enciende al correr
+14|También lo bebe tu bestia
+15|Llega también a quien más lo necesita
+16|Dura más y cobra después
+17|Suma lo que da el suelo que pisas
+18|Rodea a los que escoltas
+19|Repara y templa el arma que llevas
+20|Los restos curan a tu cuerpo levantado
+21|Lanzado, estalla más ancho
+22|No cobra nada y limpia lo malo
+23|Hace efecto a la hora escrita, y más fuerte
+24|Deja niebla donde lo usas
+43|Corre por tu piel: cubierto, dura más y no cobra

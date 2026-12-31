@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:dos_metales",
+  "index": 838,
+  "type": "conjuro",
+  "pillar": "alquimia",
+  "margin": "lejos",
+  "cost": 10,
+  "effect": "codecinis:dos_metales",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

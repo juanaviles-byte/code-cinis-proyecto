@@ -1,0 +1,35 @@
+{
+  "cerrado": [
+    { "boton": "abajo", "hace": "Abre el libro" },
+    { "boton": "derecha", "hace": "Habla con el animal", "cuando": "mira_animal" },
+    { "boton": "panel", "hace": "Lee qué puedes hacer", "hoja": false }
+  ],
+  "abierto": [
+    { "boton": "L2", "hace": "Lanza el conjuro", "pista": false },
+    { "boton": "R1", "hace": "Pasa al siguiente" },
+    { "boton": "L1", "hace": "Vuelve al anterior" },
+    { "boton": "izquierda", "hace": "Elige en la rueda" },
+    { "boton": "abajo", "hace": "Guarda el libro" }
+  ],
+  "nota_abierto": "Se lanza la página de la izquierda.",
+  "conjuros": {
+    "chispa": { "hace": "Dispara una brasa al que miras", "color": "rojo" },
+    "candil": { "hace": "Deja una luz donde miras", "color": "blanco" },
+    "aliento_de_brasa": { "hace": "Quema a los que tienes cerca", "color": "rojo" },
+    "rocio": { "hace": "Te cura de a poco", "pide": "herido|mira_animal", "alcance": 8, "color": "verde" },
+    "raiz": { "hace": "Sujeta a los que están delante", "color": "celeste" },
+    "vaho": { "hace": "Te esconde en una nube", "color": "blanco" },
+    "brote": { "hace": "Levanta plantas que te cubren", "color": "verde" },
+    "llamado": { "hace": "Llama a los animales cercanos", "pide": "animal", "alcance": 16, "color": "verde" }
+  },
+  "faltas": {
+    "enemigo": { "dice": "Mira a un enemigo" },
+    "enemigo_cerca": { "dice": "Nadie cerca" },
+    "bloque": { "dice": "Mira un bloque" },
+    "suelo": { "dice": "Mira el suelo" },
+    "herido|mira_animal": { "dice": "Vida llena" },
+    "herido": { "dice": "Vida llena" },
+    "animal": { "dice": "No hay animales" },
+    "mano_vacia": { "dice": "Vacía tu mano" }
+  }
+}

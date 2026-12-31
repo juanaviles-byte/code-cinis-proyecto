@@ -1,0 +1,5 @@
+# Soberano de la Sima: arena de hierro que se junta y se enciende
+id soberano_de_la_sima
+material experiencia polvo color=2a2a34,4a4a5a,7450d0,b496ff
+gesto sube
+numero b496ff

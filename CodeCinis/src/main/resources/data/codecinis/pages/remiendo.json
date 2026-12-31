@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:remiendo",
+ "index": 875,
+ "type": "conjuro",
+ "pillar": "oficio",
+ "margin": "lejos",
+ "cost": 14,
+ "effect": "codecinis:remiendo",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

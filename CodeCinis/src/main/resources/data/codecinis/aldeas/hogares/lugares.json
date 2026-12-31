@@ -1,0 +1,14 @@
+{
+ "taberna": {"necesita": ["barra", "fogon", "mesa_taberna*6", "tarima", "cuenta", "rasgo_golosa", "tipo_{t}", "pared*3", "techo*2", "alfombra"], "chico": "chico", "llena": 0.42, "tope": 0.5},
+ "copias": {"necesita": ["libreros", "atriles*2", "tintas", "libreros*3", "cuenta", "estar", "pared*2", "techo", "alfombra"], "chico": "libreros", "llena": 0.36, "tope": 0.48},
+ "alcaldia": {"necesita": ["despacho", "consejo", "cuentas*2", "libreros", "cuentas", "tipo_{t}", "cuenta", "estar", "ventana", "estar*2", "pared*3", "techo*2", "alfombra*2"], "chico": "chico", "llena": 0.36, "tope": 0.44},
+ "bodega": {"necesita": ["cuenta_bodega", "estiba*3", "tipo_{t}", "luz"], "chico": "estiba", "llena": 0.45, "tope": 0.55},
+ "bodega_poca": {"necesita": ["cuenta_bodega", "estiba", "estiba_poca*2", "luz"], "chico": "estiba_poca", "llena": 0.15, "tope": 0.5},
+ "curar": {"necesita": ["botica", "camillas*3", "oficio_cura", "ventana", "cuenta", "pared*2", "techo"], "chico": "chi_curar", "llena": 0.34, "tope": 0.48},
+ "guardia": {"necesita": ["armeria*2", "catre*2", "aviso_guardia", "juego", "cuenta", "fogon", "pared*2", "techo"], "chico": "chico", "llena": 0.36, "tope": 0.48},
+ "taller": {"necesita": ["oficio_taller*3", "tipo_{t}*3", "despensa", "oficio_construye", "cuenta", "pared*2", "techo"], "chico": "tipo_{t}", "llena": 0.38, "tope": 0.5},
+ "comida": {"necesita": ["oficio_cocina*2", "fogon*2", "despensa*2", "comer_varios", "pared*2", "techo"], "chico": "despensa", "llena": 0.38, "tope": 0.5},
+ "agua": {"necesita": ["cisterna*2", "oficio_aguador", "estar"], "chico": "cisterna", "llena": 0.3, "tope": 0.45},
+ "estar": {"necesita": ["estar*3", "ventana", "fogon", "cuenta", "pared*2", "techo", "alfombra"], "chico": "chico", "llena": 0.3, "tope": 0.42},
+ "escuela": {"necesita": ["maestra", "pupitres*4", "libreros", "ninos", "ventana", "pared*2", "techo", "alfombra"], "chico": "chico", "llena": 0.34, "tope": 0.5}
+}

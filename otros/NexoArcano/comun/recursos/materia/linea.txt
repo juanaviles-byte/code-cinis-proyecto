@@ -1,0 +1,13 @@
+# Materia de La línea: la misma arena es clara de un lado y oscura del otro.
+material claro polvo color=fff2d0,ffe0a0,f0d8b0,ffcf80 densidad=8 resbala=.55
+material oscuro polvo color=54427a,3a2d58,6a549a,2c2246 densidad=8 resbala=.55
+material gris polvo color=6a6a70,5a5a60,7a7a82,4a4a50 densidad=8 resbala=.55
+material filo fuego color=ffffff,d6efff,a987ff,54427a vida=14
+# La arena suelta que salta de la línea: al tocarse se anula, y lo que cae se deshace solo. La del suelo se queda.
+material claro_suelto polvo color=fff2d0,ffe0a0,f0d8b0,ffcf80 densidad=8 resbala=.55
+material oscuro_suelto polvo color=54427a,3a2d58,6a549a,2c2246 densidad=8 resbala=.55
+material gris_suelto polvo color=6a6a70,5a5a60,7a7a82,4a4a50 densidad=8 resbala=.55
+reaccion claro_suelto oscuro_suelto -> filo vacio .30
+reaccion claro_suelto vacio -> vacio vacio .010
+reaccion oscuro_suelto vacio -> vacio vacio .010
+reaccion gris_suelto vacio -> vacio vacio .02

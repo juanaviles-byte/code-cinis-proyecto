@@ -1,0 +1,517 @@
+{
+ "nombre": "Libro del Nigromante de Escoria",
+ "orden": 25,
+ "clase": 20,
+ "tapa_frente": "c0",
+ "tapa_atras": "c0",
+ "lomo": "lomo_c",
+ "costilla": "costilla_c",
+ "esquinas": "esquina_c",
+ "esquinas_lomo": false,
+ "brasa": [
+  "corrupcion",
+  "oficio"
+ ],
+ "materiales": {
+  "c0": {
+   "colores": [
+    "#363E2A",
+    "#313826",
+    "#444C39",
+    "#2C3322"
+   ]
+  },
+  "c1": {
+   "colores": [
+    "#A8F060"
+   ],
+   "patron": "liso",
+   "encendido": [
+    "#CBF6A0"
+   ]
+  },
+  "c2": {
+   "colores": [
+    "#85877F",
+    "#787A72",
+    "#8E8F88",
+    "#6D6F68"
+   ]
+  },
+  "c3": {
+   "colores": [
+    "#5C6A4C",
+    "#535F44",
+    "#677459",
+    "#4B573E"
+   ]
+  },
+  "c4": {
+   "colores": [
+    "#4A5540",
+    "#434C3A",
+    "#57614D",
+    "#3D4634"
+   ]
+  },
+  "c5": {
+   "colores": [
+    "#B8652E",
+    "#A65B29",
+    "#BD703D",
+    "#975326"
+   ]
+  },
+  "c6": {
+   "colores": [
+    "#C49E78",
+    "#B08E6C",
+    "#C8A581",
+    "#A18262"
+   ]
+  },
+  "c7": {
+   "colores": [
+    "#DCBF9A",
+    "#C6AC8B",
+    "#DEC3A1",
+    "#B49D7E"
+   ]
+  },
+  "c8": {
+   "colores": [
+    "#1A1E10",
+    "#171B0E",
+    "#2A2E21",
+    "#15190D"
+   ]
+  },
+  "c9": {
+   "colores": [
+    "#A07C5A",
+    "#907051",
+    "#A78566",
+    "#83664A"
+   ]
+  },
+  "c10": {
+   "colores": [
+    "#F0D8B6",
+    "#D8C2A4",
+    "#F1DBBB",
+    "#C5B195"
+   ]
+  },
+  "c11": {
+   "colores": [
+    "#D8FF9A"
+   ],
+   "patron": "liso",
+   "encendido": [
+    "#E8FFC2"
+   ]
+  },
+  "c12": {
+   "colores": [
+    "#8A4A24",
+    "#7C4320",
+    "#925733",
+    "#713D1E"
+   ]
+  },
+  "c13": {
+   "colores": [
+    "#8CB058",
+    "#7E9E4F",
+    "#94B664",
+    "#739048"
+   ]
+  },
+  "c14": {
+   "colores": [
+    "#A8C878"
+   ],
+   "patron": "liso",
+   "encendido": [
+    "#CBDEAE"
+   ]
+  },
+  "lomo_c": {
+   "colores": [
+    "#292D1F",
+    "#24281B",
+    "#2C3121",
+    "#202419"
+   ]
+  },
+  "costilla_c": {
+   "colores": [
+    "#424834",
+    "#4E5341",
+    "#343A28"
+   ]
+  },
+  "esquina_c": {
+   "colores": [
+    "#8A6440",
+    "#775637",
+    "#967453"
+   ]
+  },
+  "pagina": {
+   "colores": [
+    "#E6E6D2",
+    "#DEDECB",
+    "#ECECDD"
+   ]
+  },
+  "mancha": {
+   "colores": [
+    "#C8C8B7"
+   ]
+  },
+  "tinta": {
+   "colores": [
+    "#1A1F12",
+    "#171B10"
+   ],
+   "patron": "ruido",
+   "encendido": [
+    "#FFA040",
+    "#FFE0A0"
+   ]
+  }
+ },
+ "leyenda": {
+  "A": "c0",
+  "B": "c1",
+  "C": "c2",
+  "D": "c3",
+  "E": "c4",
+  "F": "c5",
+  "H": "c6",
+  "I": "c7",
+  "J": "c8",
+  "L": "c9",
+  "M": "c10",
+  "N": "c11",
+  "O": "c12",
+  "P": "c13",
+  "Q": "c14"
+ },
+ "portada": [
+  "AADDDDAAAEEIIIAA",
+  "LLDDDDDAAAEEIIIA",
+  "LLDDDDOOFFAEEIII",
+  "LLDDDDDFFFFAAEII",
+  "EDDDDDJFFFFAAAAI",
+  "EEDDBAJFFFFAAACA",
+  "EEJBOFFAAFAACCCC",
+  "IJDDDDAAAAACCCCC",
+  "IIDDDDAAAACCCCCD",
+  "IIIAAAAAACCCCCDD",
+  "AAAAAAACCCCCCDDA",
+  "AAAAACCCCCCCDBAA",
+  "AAACCCCCCDDDBJEA",
+  "CCCCCCCCDDBJJEEE",
+  "CCCCCCDBJBOFEEEE",
+  "CCCCDBJBIIOFFEEE",
+  "CCJJJBAIIIFFFFEE",
+  "DDDAAAIIIAOFFFFE",
+  "AAAAAEIIIAAFFFAA",
+  "AAAEEEEEIAAAAAAA"
+ ],
+ "piezas": [
+  {
+   "nombre": "relieve",
+   "en": "frente_tapa",
+   "pivote": [
+    8,
+    0,
+    10
+   ],
+   "cajas": [
+    {
+     "de": [
+      -1.62,
+      1.1,
+      0.39
+     ],
+     "a": [
+      2.7,
+      3.0,
+      4.31
+     ],
+     "mat": "c7"
+    },
+    {
+     "de": [
+      -1.3,
+      2.95,
+      0.69
+     ],
+     "a": [
+      2.38,
+      3.55,
+      4.02
+     ],
+     "mat": "c6"
+    },
+    {
+     "de": [
+      -1.19,
+      0.55,
+      0.78
+     ],
+     "a": [
+      2.27,
+      1.15,
+      3.92
+     ],
+     "mat": "c6"
+    },
+    {
+     "de": [
+      -1.03,
+      3.45,
+      0.93
+     ],
+     "a": [
+      2.11,
+      4.15,
+      3.77
+     ],
+     "mat": "c9"
+    },
+    {
+     "de": [
+      -0.38,
+      4.22,
+      1.72
+     ],
+     "a": [
+      1.46,
+      4.38,
+      3.19
+     ],
+     "mat": "c1",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      -0.81,
+      4.1,
+      1.13
+     ],
+     "a": [
+      1.89,
+      4.3,
+      3.58
+     ],
+     "mat": "c8"
+    },
+    {
+     "de": [
+      -1.68,
+      4.05,
+      0.34
+     ],
+     "a": [
+      -0.81,
+      4.95,
+      4.36
+     ],
+     "mat": "c10"
+    },
+    {
+     "de": [
+      1.89,
+      4.05,
+      0.34
+     ],
+     "a": [
+      2.76,
+      4.95,
+      4.36
+     ],
+     "mat": "c10"
+    },
+    {
+     "de": [
+      -2.57,
+      0.26,
+      11.59
+     ],
+     "a": [
+      -1.11,
+      1.54,
+      12.92
+     ],
+     "mat": "c11",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      -2.35,
+      0.36,
+      4.73
+     ],
+     "a": [
+      -0.89,
+      1.64,
+      6.05
+     ],
+     "mat": "c14",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      -0.81,
+      4.05,
+      0.34
+     ],
+     "a": [
+      1.89,
+      4.95,
+      1.13
+     ],
+     "mat": "c10"
+    },
+    {
+     "de": [
+      -0.81,
+      4.05,
+      3.58
+     ],
+     "a": [
+      1.89,
+      4.95,
+      4.36
+     ],
+     "mat": "c7"
+    },
+    {
+     "de": [
+      0.22,
+      4.3,
+      2.11
+     ],
+     "a": [
+      1.08,
+      4.5,
+      2.79
+     ],
+     "mat": "c11",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      1.38,
+      4.93,
+      3.57
+     ],
+     "a": [
+      1.75,
+      5.03,
+      4.37
+     ],
+     "mat": "c1",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      -1.89,
+      0.33,
+      7.7
+     ],
+     "a": [
+      -0.49,
+      1.57,
+      8.97
+     ],
+     "mat": "c13"
+    },
+    {
+     "de": [
+      1.08,
+      4.88,
+      3.57
+     ],
+     "a": [
+      1.95,
+      4.98,
+      4.37
+     ],
+     "mat": "c8"
+    },
+    {
+     "de": [
+      -1.92,
+      0.3,
+      15.61
+     ],
+     "a": [
+      -0.68,
+      1.4,
+      16.74
+     ],
+     "mat": "c13"
+    },
+    {
+     "de": [
+      -0.49,
+      0.27,
+      6.81
+     ],
+     "a": [
+      0.27,
+      0.93,
+      7.5
+     ],
+     "mat": "c11",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      0.81,
+      4.88,
+      3.53
+     ],
+     "a": [
+      1.46,
+      4.98,
+      3.82
+     ],
+     "mat": "c8"
+    },
+    {
+     "de": [
+      -0.19,
+      0.29,
+      10.91
+     ],
+     "a": [
+      0.41,
+      0.81,
+      11.45
+     ],
+     "mat": "c11",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      -0.35,
+      0.29,
+      14.58
+     ],
+     "a": [
+      0.14,
+      0.71,
+      15.02
+     ],
+     "mat": "c3"
+    }
+   ]
+  }
+ ]
+}

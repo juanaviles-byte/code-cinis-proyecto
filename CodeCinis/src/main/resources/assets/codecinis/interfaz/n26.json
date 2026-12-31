@@ -1,0 +1,67 @@
+{
+ "granos": [
+  "b2afae",
+  "bbb9b9",
+  "b2afae",
+  "8c929e",
+  "5a5f6c"
+ ],
+ "luz": "866f51",
+ "aprieta": "9a9798",
+ "adorno": [
+  [
+   "78675f",
+   "bbb9b9",
+   "b2afae",
+   "b2afae",
+   "afaaa9"
+  ],
+  [
+   "63544d",
+   "b2afae",
+   "afaaa9",
+   "afaaa9",
+   "b2afae"
+  ],
+  [
+   "78675f",
+   "afaaa9",
+   "afaaa9",
+   "afaaa9",
+   "c4bea1"
+  ],
+  [
+   "63544d",
+   "afaaa9",
+   "afaaa9",
+   "afaaa9",
+   "967f55"
+  ],
+  [
+   "78675f",
+   "9a9798",
+   "afaaa9",
+   "9a9798",
+   "9a9798"
+  ],
+  [
+   "4d423d",
+   "bcb7b0",
+   "c1beba",
+   "bcb7b0",
+   "afa9a1"
+  ]
+ ],
+ "libro": {
+  "w": 174,
+  "h": 196,
+  "tapa": [
+   70.0,
+   160.3,
+   165.1,
+   141.0,
+   35.7,
+   48.9
+  ]
+ }
+}

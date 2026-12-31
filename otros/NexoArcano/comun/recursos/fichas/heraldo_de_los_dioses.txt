@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id heraldo_de_los_dioses
+nombre Heraldo de los Dioses
+pilares virtud
+frase Dilo en voz alta, una sola vez. La vela va a quedar encendida para ver si era cierto. Yo también.
+artefacto Vela del voto
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 3a2a14 5a4220 b07a10 ffc83a fff2a8
+brasa apagada 5c564a 746c5e 4a453b 625c50 7a7264
+brasa mala 14120e 26221a 2e2410 5a4a20 7a6a3a

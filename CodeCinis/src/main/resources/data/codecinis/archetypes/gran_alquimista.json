@@ -1,0 +1,61 @@
+{
+  "id": "codecinis:gran_alquimista",
+  "number": 2,
+  "kind": "pura",
+  "pillars": [
+    "alquimia"
+  ],
+  "mastery": 1.0,
+  "originEcho": {
+    "any": {
+      "synergy": "mano_firme",
+      "strength": 0.05,
+      "book_text": "Mezclas como quien ya fue otra cosa. Se te nota en el pulso.",
+      "beast_reaction": "Hueles a azufre nuevo sobre ropa vieja."
+    }
+  },
+  "essence": {
+    "idea": "La curiosidad peligrosa",
+    "verb": "descubrir_formulas_del_mundo",
+    "rank_deeds": [
+      {
+        "fact": "descubre_formula",
+        "count": 2
+      },
+      {
+        "fact": "descubre_formula",
+        "count": 5
+      },
+      {
+        "fact": "descubre_formula",
+        "count": 8
+      },
+      {
+        "fact": "descubre_formula",
+        "count": 12
+      }
+    ],
+    "visual": [
+      {
+        "color": "#B4552D",
+        "detail": "una_capa"
+      },
+      {
+        "color": "#D9822B",
+        "detail": "dos_capas"
+      },
+      {
+        "color": "#E8B84A",
+        "detail": "tres_capas"
+      },
+      {
+        "color": "#7FB77E",
+        "detail": "cuatro_capas"
+      },
+      {
+        "color": "#F2EFE4",
+        "detail": "cinco_capas"
+      }
+    ]
+  }
+}

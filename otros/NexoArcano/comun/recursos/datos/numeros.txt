@@ -1,0 +1,27 @@
+# numero de clase en el juego|clase
+0|heraldo_de_los_dioses
+1|monarca_del_abismo
+2|gran_alquimista
+3|arquitecto_del_sello
+4|senor_de_los_elementos
+5|campeon_del_codice
+6|vigia_del_horizonte
+7|invocador_de_materia
+8|sombra_del_umbral
+9|baluarte_del_temple
+10|juez_crepuscular
+11|botanico_de_ceniza
+12|inquisidor_del_umbral
+13|filo_tempestuoso
+14|cazador_de_sombras
+15|caballero_del_alba
+16|caballero_de_la_deuda
+17|alquimista_errante
+18|guardia_del_sello_vivo
+19|maestro_del_crisol
+20|nigromante_de_escoria
+21|artillero_de_forja
+22|boticario_del_alba
+23|segador_del_pacto
+24|destilador_sombrio
+43|ingeniero_de_lo_arcano

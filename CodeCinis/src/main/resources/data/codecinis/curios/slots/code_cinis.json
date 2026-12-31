@@ -1,0 +1,9 @@
+{
+  "size": 1,
+  "order": 10,
+  "icon": "codecinis:slot/libro",
+  "drop_rule": "ALWAYS_KEEP",
+  "add_cosmetic": false,
+  "render_toggle": false,
+  "validators": ["curios:tag"]
+}

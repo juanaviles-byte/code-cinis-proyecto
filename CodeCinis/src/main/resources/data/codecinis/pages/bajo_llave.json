@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:bajo_llave",
+ "index": 871,
+ "type": "conjuro",
+ "pillar": "oficio",
+ "margin": "lejos",
+ "cost": 14,
+ "effect": "codecinis:bajo_llave",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

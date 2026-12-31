@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:hondo",
+ "index": 818,
+ "type": "conjuro",
+ "pillar": "temple",
+ "margin": "lejos",
+ "cost": 12,
+ "effect": "codecinis:hondo",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

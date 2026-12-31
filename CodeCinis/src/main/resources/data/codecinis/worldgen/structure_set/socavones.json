@@ -1,0 +1,20 @@
+{
+ "placement": {
+  "type": "minecraft:random_spread",
+  "salt": 0,
+  "spacing": 1,
+  "separation": 0,
+  "frequency": 0.004,
+  "frequency_reduction_method": "legacy_type_3",
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 12
+  }
+ },
+ "structures": [
+  {
+   "structure": "codecinis:aldea_socavon",
+   "weight": 1
+  }
+ ]
+}

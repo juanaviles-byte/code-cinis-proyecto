@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id sombra_del_umbral
+nombre Sombra del Umbral
+pilares sombras
+frase Si otra persona abre esta página, la ve en blanco. Entra de costado y no prendas la luz.
+artefacto Página a oscuras
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 0c0812 18101f 4a1a80 9a4af0 e8ccff
+brasa apagada 46424e 5a5662 38343f 4c4854 605c68
+brasa mala 060408 0e0a12 160c20 301a48 4e3470

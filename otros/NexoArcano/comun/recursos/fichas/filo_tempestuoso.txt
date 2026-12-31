@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id filo_tempestuoso
+nombre Filo Tempestuoso
+pilares temple alquimia
+frase Ahora. No, ya pasó. Ahora. La hoja no guarda nada para después.
+artefacto Hoja de vetas
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 1a1614 2e2420 b02c14 ff8a1c ffd890
+brasa apagada 44474a 585c60 36393c 484c50 5a5e62
+brasa mala 0c0e08 181c10 2c3a10 4c6418 7a9a28

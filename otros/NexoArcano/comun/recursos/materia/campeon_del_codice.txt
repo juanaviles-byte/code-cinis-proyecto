@@ -1,0 +1,17 @@
+# La materia del Campeón del Códice: chispas de acero que caen, limaduras, óxido y una mancha que baja por la hoja.
+material chispazo fuego color=ffffff,fff0c0,ffd070,e08a3a vida=16 muere=chispa_acero:.25
+material chispa_acero polvo color=ffffff,dce4ec,b4c0cc,ffe0a0 densidad=9 resbala=.7
+reaccion chispa_acero vacio -> limadura vacio .02
+material limadura polvo color=98a2ae,7c8692,b0bac4,6a727e densidad=9 resbala=.6
+reaccion limadura vacio -> vacio vacio .02
+
+# Lo que suelta el filo cuando falta material, y lo que ensucia la hoja.
+material oxido polvo color=b05a28,8a3e18,c87438,6a2c12 densidad=10 resbala=.35
+reaccion oxido vacio -> vacio vacio .007
+material mancha liquido color=1c1018,2a1620,140a12,3a1c2a cresta=6a3a4c densidad=12 reparte=3 lento=.6
+reaccion mancha vacio -> vacio vacio .006
+
+# El barrido: un filo encendido que deja limaduras y tela roja.
+material barrido_vivo fuego color=ffffff,ffe8c8,ff9a8a,c03048 vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=b4c0cc,7c8692,8a2a3a,6a1f2a densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

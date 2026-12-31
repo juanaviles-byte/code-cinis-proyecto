@@ -1,0 +1,407 @@
+# Pura. Pieza grande: lámina 4, libro 5. Piedra oscura con grietas llenas de oro, lomo café y un gran escudo que al abrir queda de respaldo; sin letras.
+gesto escudo
+signos cadena
+papel dcd6d0 e2dcd4
+tinta 141014 141014
+cuero 38343a
+metal e0a020
+canto a8a09c
+brasa viva roca=2a2220 calor=1
+brasa apagada roca=5e5a56 calor=0.05
+brasa mala roca=161412 calor=0.03
+chispas ffcc4a fff0a0
+flota polvo 12 ffcc4a 6a646c
+pagina Presiona las grietas hasta llenarlas de oro. Elige cómo se soltará. | Si dudas, vacíalo: el oro vuelve a ser tuyo.
+arbol 48434a ffcc3a b87a10 ffe890
+senda 5c565e 8a848c a87014 262228
+marca 4 .14 7.45 4.0
+# tapa cerrada: losa de piedra, grietas rellenas de oro, lomo de cuero café con cinco nervios y el gran escudo
+tapa cuero 8.6 0.02 0 14.4 0.12 20.6 38343a
+tapa cuero 13.9 0.09 -8.6 3 0.12 2 46414a
+tapa cuero 14.6 0.09 -5.6 2 0.12 2.2 2f2b32
+tapa cuero 13.6 0.09 3.4 3 0.12 2.2 46414a
+tapa cuero 9.6 0.09 6.4 3.2 0.12 1.8 2f2b32
+tapa cuero 14.2 0.09 8.6 2.8 0.12 2 433e46
+tapa cuero 3 0.09 3.6 2.2 0.12 2 433e46
+tapa cuero 8 0.09 9.2 3 0.12 1.4 46414a
+tapa cuero 8.6 0.12 9.2 0.55 0.2 2.15 ffcc3a 0.55
+tapa cuero 9.25 0.12 8.4 1.85 0.2 0.55 ffcc3a 0.55
+tapa cuero 9.9 0.12 7.7 0.55 0.2 1.95 ffcc3a 0.55
+tapa cuero 10.55 0.12 7 1.85 0.2 0.55 ffcc3a 0.55
+tapa cuero 11.2 0.12 6.3 0.55 0.2 1.95 ffcc3a 0.55
+tapa cuero 11.9 0.12 5.6 1.95 0.2 0.55 ffcc3a 0.55
+tapa cuero 12.6 0.12 4.9 0.55 0.2 1.95 ffcc3a 0.55
+tapa cuero 9.3 0.12 7 1.6 0.2 0.4 ffcc3a 0.55
+tapa cuero 8.7 0.12 6.45 0.4 0.2 1.5 ffcc3a 0.55
+tapa cuero 15 0.12 7.2 1.6 0.2 0.4 ffcc3a 0.55
+tapa cuero 14.4 0.12 6.7 0.4 0.2 1.4 ffcc3a 0.55
+tapa cuero 13.5 0.12 6.2 2.2 0.2 0.4 ffcc3a 0.55
+tapa cuero 15.1 0.12 -4.6 1.5 0.2 0.5 ffcc3a 0.55
+tapa cuero 14.6 0.12 -5.5 0.5 0.2 2.3 ffcc3a 0.55
+tapa cuero 14.05 0.12 -6.4 1.6 0.2 0.5 ffcc3a 0.55
+tapa cuero 13.5 0.12 -6.9 0.5 0.2 1.5 ffcc3a 0.55
+tapa cuero 2.15 0.12 3 1.55 0.2 0.45 ffcc3a 0.55
+tapa cuero 2.7 0.12 3.7 0.45 0.2 1.85 ffcc3a 0.55
+tapa cuero 3.35 0.12 4.4 1.75 0.2 0.45 ffcc3a 0.55
+tapa cuero 0.55 0.12 0 1.5 0.36 20.6 74482a
+tapa cuero -0.35 -0.75 -8.4 2.3 2.3 2.3 74482a
+tapa cuero 0.35 0.32 -8.4 1.5 0.2 1.5 8a5632
+tapa cuero -0.35 -0.75 -4.2 2.3 2.3 2.3 74482a
+tapa cuero 0.35 0.32 -4.2 1.5 0.2 1.5 8a5632
+tapa cuero -0.35 -0.75 0 2.3 2.3 2.3 74482a
+tapa cuero 0.35 0.32 0 1.5 0.2 1.5 8a5632
+tapa cuero -0.35 -0.75 4.2 2.3 2.3 2.3 74482a
+tapa cuero 0.35 0.32 4.2 1.5 0.2 1.5 8a5632
+tapa cuero -0.35 -0.75 8.4 2.3 2.3 2.3 74482a
+tapa cuero 0.35 0.32 8.4 1.5 0.2 1.5 8a5632
+tapa cuero 4.55 0.2 -8.55 4.5 0.36 1.1 948e98
+tapa cuero 8.85 0.2 -8.55 4.1 0.36 1.1 a29ca6
+tapa metal 6.6 0.28 -8.55 8.6 0.42 1.1 e8a828
+tapa cuero 3.15 0.2 -7.45 3.7 0.36 1.1 857f8a
+tapa cuero 6.65 0.2 -7.45 3.3 0.36 1.1 948e98
+tapa cuero 10.1 0.2 -7.45 3.6 0.36 1.1 a29ca6
+tapa metal 1.95 0.28 -7.45 1.3 0.42 1.1 e8a828
+tapa metal 11.25 0.28 -7.45 1.3 0.42 1.1 e8a828
+tapa cuero 4.05 0.2 -6.35 5.5 0.36 1.1 a29ca6
+tapa cuero 9.35 0.2 -6.35 5.1 0.36 1.1 857f8a
+tapa metal 1.725 0.28 -6.35 0.85 0.42 1.1 f2b838
+tapa metal 11.475 0.28 -6.35 0.85 0.42 1.1 f2b838
+tapa cuero 3.15 0.2 -5.25 3.7 0.36 1.1 948e98
+tapa cuero 6.65 0.2 -5.25 3.3 0.36 1.1 a29ca6
+tapa cuero 10.1 0.2 -5.25 3.6 0.36 1.1 857f8a
+tapa metal 1.725 0.28 -5.25 0.85 0.42 1.1 e8a828
+tapa metal 11.475 0.28 -5.25 0.85 0.42 1.1 e8a828
+tapa cuero 4.05 0.2 -4.15 5.5 0.36 1.1 857f8a
+tapa cuero 9.35 0.2 -4.15 5.1 0.36 1.1 948e98
+tapa metal 1.725 0.28 -4.15 0.85 0.42 1.1 f2b838
+tapa metal 11.475 0.28 -4.15 0.85 0.42 1.1 f2b838
+tapa cuero 3.25 0.2 -3.05 3.5 0.36 1.1 a29ca6
+tapa cuero 6.65 0.2 -3.05 3.3 0.36 1.1 857f8a
+tapa cuero 10 0.2 -3.05 3.4 0.36 1.1 948e98
+tapa metal 2.05 0.28 -3.05 1.1 0.42 1.1 e8a828
+tapa metal 11.15 0.28 -3.05 1.1 0.42 1.1 e8a828
+tapa cuero 4.4 0.2 -1.95 4.8 0.36 1.1 948e98
+tapa cuero 9 0.2 -1.95 4.4 0.36 1.1 a29ca6
+tapa metal 2.5 0.28 -1.95 1 0.42 1.1 f2b838
+tapa metal 10.7 0.28 -1.95 1 0.42 1.1 f2b838
+tapa cuero 3.7 0.2 -0.85 2.6 0.36 1.1 857f8a
+tapa cuero 6.65 0.2 -0.85 3.3 0.36 1.1 948e98
+tapa cuero 9.55 0.2 -0.85 2.5 0.36 1.1 a29ca6
+tapa metal 3 0.28 -0.85 1.2 0.42 1.1 e8a828
+tapa metal 10.2 0.28 -0.85 1.2 0.42 1.1 e8a828
+tapa cuero 4.9 0.2 0.25 3.8 0.36 1.1 a29ca6
+tapa cuero 8.5 0.2 0.25 3.4 0.36 1.1 857f8a
+tapa metal 3.65 0.28 0.25 1.3 0.42 1.1 f2b838
+tapa metal 9.55 0.28 0.25 1.3 0.42 1.1 f2b838
+tapa cuero 4.35 0.2 1.35 1.3 0.36 1.1 948e98
+tapa cuero 6.65 0.2 1.35 3.3 0.36 1.1 a29ca6
+tapa cuero 8.9 0.2 1.35 1.2 0.36 1.1 857f8a
+tapa metal 4.4 0.28 1.35 1.4 0.42 1.1 e8a828
+tapa metal 8.8 0.28 1.35 1.4 0.42 1.1 e8a828
+tapa cuero 6.6 0.2 2.45 4.2 0.36 1.1 857f8a
+tapa metal 5.25 0.28 2.45 1.5 0.42 1.1 f2b838
+tapa metal 7.95 0.28 2.45 1.5 0.42 1.1 f2b838
+tapa cuero 6.6 0.2 3.55 2.4 0.36 1.1 a29ca6
+tapa metal 6.6 0.28 3.55 2.4 0.42 1.1 e8a828
+tapa metal 6.6 0.28 4.45 1.1 0.42 0.8 f2b838
+tapa cuero 8.3 0.34 -6.95 0.34 0.16 1.84 ffcc3a 0.6
+tapa cuero 7.6 0.34 -6.2 1.74 0.16 0.34 ffcc3a 0.6
+tapa cuero 6.9 0.34 -5.2 0.34 0.16 2.34 ffcc3a 0.6
+tapa cuero 6.25 0.34 -4.2 1.64 0.16 0.34 ffcc3a 0.6
+tapa cuero 5.6 0.34 -3.1 0.34 0.16 2.54 ffcc3a 0.6
+tapa cuero 6.2 0.34 -2 1.54 0.16 0.34 ffcc3a 0.6
+tapa cuero 6.8 0.34 -0.7 0.34 0.16 2.94 ffcc3a 0.6
+tapa cuero 4.6 0.34 -3.2 2.34 0.16 0.34 ffcc3a 0.6
+tapa cuero 7.9 0.34 -5 2.34 0.16 0.34 ffcc3a 0.6
+tapa cuero 8.9 0.34 -4.2 0.34 0.16 1.94 ffcc3a 0.6
+# abierto: el escudo se deslizó detrás y queda de respaldo en la cabeza del lomo
+grupo 1 0 .85 1.72 .25
+pieza escudo 1 0 0.3 -1.05 1.9 0.3 0.35 a29ca6
+pieza escudo 1 0 0.4 -1.05 1.9 0.36 0.35 ffc23a 0.15
+pieza escudo 1 0 0.3 -0.7 2.84 0.3 0.35 857f8a
+pieza escudo 1 -1.27 0.4 -0.7 0.3 0.36 0.35 f0b030 0.15
+pieza escudo 1 1.27 0.4 -0.7 0.3 0.36 0.35 f0b030 0.15
+pieza escudo 1 0 0.3 -0.35 2.84 0.3 0.35 a29ca6
+pieza escudo 1 -1.165 0.4 -0.35 0.51 0.36 0.35 ffc23a 0.15
+pieza escudo 1 1.165 0.4 -0.35 0.51 0.36 0.35 ffc23a 0.15
+pieza escudo 1 0 0.3 0 2.14 0.3 0.35 857f8a
+pieza escudo 1 -0.92 0.4 0 0.3 0.36 0.35 f0b030 0.15
+pieza escudo 1 0.92 0.4 0 0.3 0.36 0.35 f0b030 0.15
+pieza escudo 1 0 0.3 0.35 2.14 0.3 0.35 a29ca6
+pieza escudo 1 -0.92 0.4 0.35 0.3 0.36 0.35 ffc23a 0.15
+pieza escudo 1 0.92 0.4 0.35 0.3 0.36 0.35 ffc23a 0.15
+pieza escudo 1 0 0.3 0.7 2.14 0.3 0.35 857f8a
+pieza escudo 1 -0.92 0.4 0.7 0.3 0.36 0.35 f0b030 0.15
+pieza escudo 1 0.92 0.4 0.7 0.3 0.36 0.35 f0b030 0.15
+pieza escudo 1 0 0.3 1.05 2.04 0.3 0.35 a29ca6
+pieza escudo 1 -0.87 0.4 1.05 0.3 0.36 0.35 ffc23a 0.15
+pieza escudo 1 0.87 0.4 1.05 0.3 0.36 0.35 ffc23a 0.15
+pieza escudo 1 0 0.3 1.4 1.9 0.3 0.35 857f8a
+pieza escudo 1 -0.755 0.4 1.4 0.39 0.36 0.35 f0b030 0.15
+pieza escudo 1 0.755 0.4 1.4 0.39 0.36 0.35 f0b030 0.15
+pieza escudo 1 0 0.3 1.75 1.44 0.3 0.35 a29ca6
+pieza escudo 1 -0.49 0.4 1.75 0.46 0.36 0.35 ffc23a 0.15
+pieza escudo 1 0.49 0.4 1.75 0.46 0.36 0.35 ffc23a 0.15
+pieza escudo 1 0 0.3 2.1 0.84 0.3 0.35 857f8a
+pieza escudo 1 -0.22 0.4 2.1 0.4 0.36 0.35 f0b030 0.15
+pieza escudo 1 0.22 0.4 2.1 0.4 0.36 0.35 f0b030 0.15
+pieza escudo 1 0 0.3 2.4 0.36 0.3 0.35 a29ca6
+pieza escudo 1 0 0.4 2.4 0.36 0.36 0.35 ffc23a 0.15
+pieza escudo 1 0.5 0.48 -0.55 0.16 0.1 0.66 ffcc3a 0.85
+pieza escudo 1 0.25 0.48 -0.3 0.66 0.1 0.16 ffcc3a 0.85
+pieza escudo 1 0 0.48 0.1 0.16 0.1 0.96 ffcc3a 0.85
+pieza escudo 1 -0.2 0.48 0.5 0.56 0.1 0.16 ffcc3a 0.85
+pieza escudo 1 -0.4 0.48 0.8 0.16 0.1 0.76 ffcc3a 0.85
+pieza escudo 1 -0.15 0.48 1.1 0.66 0.1 0.16 ffcc3a 0.85
+pieza escudo 1 0.1 0.48 1.4 0.16 0.1 0.76 ffcc3a 0.85
+pieza escudo 1 0.425 0.48 0.1 1.01 0.1 0.16 ffcc3a 0.85
+grupo 2 -3.05 2.5 1.0 0 sinsombra
+pieza escudo 2 0 0.2 0.16 2.6 0.4 0.36 857f8a
+pieza escudo 2 -1.04 0.22 -0.16 0.46 0.44 0.34 a29ca6
+pieza escudo 2 -0.35 0.22 -0.16 0.46 0.44 0.34 b2acb6
+pieza escudo 2 0.35 0.22 -0.16 0.46 0.44 0.34 a29ca6
+pieza escudo 2 1.04 0.22 -0.16 0.46 0.44 0.34 b2acb6
+pieza escudo 2 0.45 0.36 0.16 0.7 0.16 0.12 ffcc3a 0.85
+pieza escudo 2 0.1 0.36 0.24 0.14 0.16 0.24 ffcc3a 0.85
+grupo 3 3.05 2.5 1.0 0 sinsombra
+pieza escudo 3 0 0.2 0.16 2.6 0.4 0.36 857f8a
+pieza escudo 3 -1.04 0.22 -0.16 0.46 0.44 0.34 a29ca6
+pieza escudo 3 -0.35 0.22 -0.16 0.46 0.44 0.34 b2acb6
+pieza escudo 3 0.35 0.22 -0.16 0.46 0.44 0.34 a29ca6
+pieza escudo 3 1.04 0.22 -0.16 0.46 0.44 0.34 b2acb6
+pieza escudo 3 -0.45 0.36 0.16 0.7 0.16 0.12 ffcc3a 0.85
+pieza escudo 3 -0.1 0.36 0.24 0.14 0.16 0.24 ffcc3a 0.85
+# dibujo vivo: letra, color, luz, relieve y movimiento (1 se mece, 2 late)
+color m 8a848c .06 .8 0
+color n 736d78 .04 .65 0
+color h a8a2aa .1 1 0
+color k 5a545e .02 .5 0
+color j 3e3942 0 .25 0
+color v 1c181f 0 .1 0
+color g ffcc3a .85 1.15 2
+color y ffe890 1 1 2
+dibujo
+...................y................
+.....hhhhh..hhhhh...................
+.....mmmmm..mmmmm..gyhhhh..hhhhh....
+.....mmmmm..mmmmm..gymmmm..mmmmm....
+.....mmmmm..mmmmm.gymmmmm..mmmmm....
+.....hhhhhhhhhhhhhgymmmmm..mmmmg....
+.....kkkkkkkkkkkkkgyhhhhhhhhhhhh....
+.....hhhhhjmmmmmjgykkkkkkkkkkkkk....
+.....hhhhhjmmggggmgymmmjhhhhhjnn....
+.....jjjjjjjjgjjjjgymmmjhhhhhjnn....
+.....nnjhhhhhgmmmmmgyjjjjjjjjjjj....
+.....nnjhhhhhjmmmmmjggggmmjnnnnn....
+.....jjjjkkkkjjjjjjgymmgmmjnnnnny...
+.....mmmmkvvknnnjngyjjjgjkkkkjjj....
+...y.mmmmkvvknnnjgynnnnjmkvvkjmm....
+.....jjjjkvvkggggynnnnnjmkvvkjmm....
+.....mmjnkvvkghhhgyjjjjjjkvvkjjj....
+.....mmjnkvvkghhhhgyjmmmmkvvkhhh....
+.....jjjjkvvkgjjjjgyjmmmmkvvkhhh....
+.....mmmmkvvkmmmjmmggggjjkvvkjjj....
+.....mmmmkkkkmmmjmgymmgjmkvvkjhh....
+.....jjjjjjjjjjjjgymmmgjmkkkkjhh....
+.....nnjmmmmmjmmgyjjjjgjjjjjjjjj....
+.....nnjmmmgggggymmmjmggggghhhhh....
+..n..jjjjjjgjjjjgymmjmmmmmjhhhhh....
+.....mmmmmjgnnnngyjjjjjjjjjjjjjj....
+.....mmmggggnnnnjgymmmmjnnnnnjmm....
+.....jjjjjjjjjjjjjgymmmjnnnnnjmm....
+....nnnnnnnnnnnnnngyjjjjjjjjjjjj....
+....hhhhhhhhhhhhhgynnnnnnnnnnnnnn...
+....kkkkkkkkkkkkgyhhhhhhhhhhhhhhn...
+...h............gykkkkkkkkkkkkkkkm..
+fin
+# ==== objetos y tapa abierta (los escribe herramientas/vestir.py) ====
+cubierta cuero 5a3a26 5a3a26
+farol ffc860
+eje 0 1.3 1.2 0 .8
+# Guía: el brasero de una almena, con la señal encendida
+ficha farol 5.2 0 0.2 0
+objeto farol roca caja 736d78 0 0 0.6 0 7.6 1.2 6.4 0.15
+objeto farol roca caja 948e98 0 0 3.2 0 5.8 4.2 5
+objeto farol roca caja b2acb6 0 -1.5 4.1 2.45 2.2 1.3 0.4
+objeto farol roca caja b2acb6 0 1.7 2.3 2.45 2 1.3 0.4
+objeto farol roca caja 736d78 0 0 5.7 0 8 1 6.8
+objeto farol roca caja b2acb6 0 -3.05 7.1 2.5 1.9 2 1.7
+objeto farol roca caja b2acb6 0 0 7.1 2.5 1.9 2 1.7
+objeto farol roca caja b2acb6 0 3.05 7.1 2.5 1.9 2 1.7
+objeto farol roca caja 948e98 0 -3.05 7.1 -2.2 1.9 2 1.8
+objeto farol roca caja 948e98 0 3.05 7.1 -2.2 1.9 2 1.8
+objeto farol luz caja ffcc3a 0.75 0 4.6 2.62 1.91 0.5 0.3 0.04 2 -50.19
+objeto farol luz caja ffcc3a 0.75 0.15 3.45 2.62 1.65 0.5 0.3 0.04 2 -122.47
+objeto farol luz caja ffcc3a 0.75 0.25 2.1 2.62 2.19 0.5 0.3 0.04 2 -60.64
+objeto farol llama caja ff9a1e 0.8 0 7.9 -0.2 4 3.4 3.2 0.4
+objeto farol llama caja ffcc3a 0.95 0.3 9.9 -0.2 2.7 2.6 2.4 0.3
+objeto farol llama caja ffe890 1 -0.2 11.7 -0.2 1.4 1.9 1.4 0.2
+# Misión: un escudo redondo de madera que hace de brújula
+ficha brujula 0.7 0 0.24 42
+objeto brujula madera torno 74482a 0 0 0 0 0 20 0 0 3.8 0 3.8 0.9 0 0.95
+objeto brujula madera caja b0784a 0 -2.1 1 0 1.9 0.3 5 0.06
+objeto brujula madera caja c8905a 0 0 1 0 1.9 0.3 6.7 0.06
+objeto brujula madera caja b0784a 0 2.1 1 0 1.9 0.3 5 0.06
+objeto brujula roca torno c2bec8 0 0 0 0 0 20 4.3 0 4.4 1 4.2 1.5 3.3 1.5 3.3 0.9
+objeto brujula luz caja ffcc3a 0.45 0 1.55 -3.85 0.96 0.4 0.96 0.1 1 0
+objeto brujula luz caja ffcc3a 0.45 2.72 1.55 -2.72 0.6 0.4 0.6 0.1 1 -45
+objeto brujula luz caja ffcc3a 0.45 3.85 1.55 -0 0.96 0.4 0.96 0.1 1 -90
+objeto brujula luz caja ffcc3a 0.45 2.72 1.55 2.72 0.6 0.4 0.6 0.1 1 -135
+objeto brujula luz caja ffcc3a 0.45 0 1.55 3.85 0.96 0.4 0.96 0.1 1 -180
+objeto brujula luz caja ffcc3a 0.45 -2.72 1.55 2.72 0.6 0.4 0.6 0.1 1 -225
+objeto brujula luz caja ffcc3a 0.45 -3.85 1.55 0 0.96 0.4 0.96 0.1 1 -270
+objeto brujula luz caja ffcc3a 0.45 -2.72 1.55 -2.72 0.6 0.4 0.6 0.1 1 -315
+objeto brujula gira caja ffe890 0.8 0 1.75 -0.7 2 0.34 0.5 0.05
+objeto brujula gira caja 3a2a24 0 0 1.7 0.6 1.3 0.3 0.46 0.05
+objeto brujula gira caja ffe890 0.8 0 1.75 -1.15 1.64 0.34 0.5 0.05
+objeto brujula gira caja 3a2a24 0 0 1.7 1.02 1.1 0.3 0.46 0.05
+objeto brujula gira caja ffe890 0.8 0 1.75 -1.6 1.28 0.34 0.5 0.05
+objeto brujula gira caja 3a2a24 0 0 1.7 1.44 0.9 0.3 0.46 0.05
+objeto brujula gira caja ffe890 0.8 0 1.75 -2.05 0.92 0.34 0.5 0.05
+objeto brujula gira caja 3a2a24 0 0 1.7 1.86 0.7 0.3 0.46 0.05
+objeto brujula gira caja ffe890 0.8 0 1.75 -2.5 0.56 0.34 0.5 0.05
+objeto brujula gira caja 3a2a24 0 0 1.7 2.28 0.5 0.3 0.46 0.05
+objeto brujula gira torno c2bec8 0.15 0 0 0 0 12 0.85 1.3 0.8 2 0.5 2.2 0 2.3
+# Dibujar: tintero de piedra que rebosa oro fundido, y su pluma
+ficha tintero 5.6 -0.5 0.2 0
+objeto tintero roca caja 736d78 0 0 0.4 0.3 8.4 0.8 6.4
+objeto tintero roca torno 948e98 0 0 0 0 0 8 2.9 0.7 3.7 1.8 3.7 3.6 2.6 4.8
+objeto tintero roca torno c2bec8 0 0 0 0 0 8 2.5 4.4 3.1 4.6 3.1 5.6 2.3 5.6
+objeto tintero luz torno ffcc3a 0.75 0 0 0 0 16 2.4 5.65 0 5.75
+objeto tintero luz caja ffcc3a 0.7 -1 4.2 3 1.2 3.2 0.7 0.2 0 8
+objeto tintero luz caja ffcc3a 0.7 -1 2.1 3.5 1.2 2.4 0.5 0.2
+objeto tintero luz caja ffcc3a 0.7 -1.2 0.95 3.4 2.8 0.4 1.5 0.15
+objeto tintero papel tubo 74482a 0 0.28 0.3 5.2 0 1.2 8 -0.2 2.6 10.8 -0.5 4 13 -0.8
+objeto tintero luz caja e4d2b6 0.25 0.75 7.4 -0.2 1.6 1.15 0.4 0.06 2 -22
+objeto tintero luz caja fbf2e2 0.25 0.9 8.33 -0.32 2.5 1.15 0.4 0.06 2 -25
+objeto tintero luz caja e4d2b6 0.25 1.23 9.27 -0.43 3.1 1.15 0.4 0.06 2 -28
+objeto tintero luz caja fbf2e2 0.25 1.72 10.2 -0.55 3.3 1.15 0.4 0.06 2 -31
+objeto tintero luz caja e4d2b6 0.25 2.39 11.13 -0.67 3 1.15 0.4 0.06 2 -34
+objeto tintero luz caja fbf2e2 0.25 3.24 12.07 -0.78 2.2 1.15 0.4 0.06 2 -37
+objeto tintero luz caja ffcc3a 0.25 4.25 13 -0.9 1.2 1.15 0.4 0.06 2 -40
+# Accesos: el cofre de sillares, con bandas de cuero y cierre de oro
+ficha mochila 4.8 0 0.21 0
+objeto mochila roca caja 948e98 0 0 2.3 0 9 4.6 5.6 0.15
+objeto mochila luz caja ffcc3a 0.7 0 4.75 0 8.6 0.5 5.3 0.05
+objeto mochila roca caja b2acb6 0 0 5.8 0 9.4 1.7 6 0.2
+objeto mochila roca caja 948e98 0 0 7.1 -0.2 8.2 1.1 4.4 0.2
+objeto mochila roca caja 736d78 0 -0.2 1.2 2.8 2.3 1.4 0.3
+objeto mochila roca caja 736d78 0 -1.4 3.4 2.8 1.5 1.4 0.3
+objeto mochila roca caja 736d78 0 1.4 3.4 2.8 1.5 1.4 0.3
+objeto mochila cuero caja 74482a 0 -3 2.3 0 1.5 4.7 6.2 0.1
+objeto mochila cuero caja 74482a 0 -3 5.8 0 1.5 1.9 6.6 0.1
+objeto mochila cuero caja 74482a 0 -3 7.3 -0.2 1.5 1.1 4.9 0.1
+objeto mochila metal caja ffcc3a 0 -3 5.8 3.35 0.8 0.8 0.3
+objeto mochila metal caja ffcc3a 0 -3 1.2 3.15 0.8 0.8 0.3
+objeto mochila cuero caja 74482a 0 3 2.3 0 1.5 4.7 6.2 0.1
+objeto mochila cuero caja 74482a 0 3 5.8 0 1.5 1.9 6.6 0.1
+objeto mochila cuero caja 74482a 0 3 7.3 -0.2 1.5 1.1 4.9 0.1
+objeto mochila metal caja ffcc3a 0 3 5.8 3.35 0.8 0.8 0.3
+objeto mochila metal caja ffcc3a 0 3 1.2 3.15 0.8 0.8 0.3
+objeto mochila metal caja e0a020 0 0 4.7 3.1 2.4 2.8 0.7 0.2
+objeto mochila cuero caja 2a1c14 0 0 4.4 3.5 0.7 1.3 0.2
+# PC: un puente levadizo que sube y cierra su puerta
+ficha palanca 4.2 0 0.18 0
+objeto palanca roca caja 736d78 0 0 0.5 -1 9.4 1 5
+objeto palanca roca caja 948e98 0 -3.5 4.3 -1.2 2.4 7 3.4
+objeto palanca roca caja c2bec8 0 -3.4 3 0.55 1.7 1.3 0.3
+objeto palanca roca caja 736d78 0 -3.6 5.4 0.55 1.6 1.3 0.3
+objeto palanca roca caja b2acb6 0 -3.6 8.9 -1.2 1.9 1.5 3.6 0.1
+objeto palanca roca caja 948e98 0 3.5 4.3 -1.2 2.4 7 3.4
+objeto palanca roca caja c2bec8 0 3.4 3 0.55 1.7 1.3 0.3
+objeto palanca roca caja 736d78 0 3.6 5.4 0.55 1.6 1.3 0.3
+objeto palanca roca caja b2acb6 0 3.6 8.9 -1.2 1.9 1.5 3.6 0.1
+objeto palanca roca caja b2acb6 0 0 7.5 -1.2 9.4 1.4 3.9
+objeto palanca roca caja b2acb6 0 0 8.9 -1.2 1.9 1.5 3.6 0.1
+objeto palanca cuero caja 2a2024 0 0 3.8 -1.2 4.7 6.2 0.5
+objeto palanca luz caja ffcc3a 0.75 -1.05 7.65 0.8 1.58 0.4 0.3 0.04 2 -32.47
+objeto palanca luz caja ffcc3a 0.75 0 7.45 0.8 1.32 0.4 0.3 0.04 2 16.7
+objeto palanca luz caja ffcc3a 0.75 1.1 7.3 0.8 1.62 0.4 0.3 0.04 2 -26.57
+objeto palanca llama caja ffb52e 0.7 0 2.8 -0.9 4 3.4 0.3 0.05
+objeto palanca metal caja c2bec8 0.2 -1.65 5.2 -0.6 0.4 3.4 0.4
+objeto palanca metal caja c2bec8 0.2 -0.55 5.2 -0.6 0.4 3.4 0.4
+objeto palanca metal caja c2bec8 0.2 0.55 5.2 -0.6 0.4 3.4 0.4
+objeto palanca metal caja c2bec8 0.2 1.65 5.2 -0.6 0.4 3.4 0.4
+objeto palanca metal caja c2bec8 0.2 0 5.4 -0.55 4.6 0.45 0.4
+objeto palanca giram caja d49a64 0.05 0 0.41 0.44 4.8 1.1 0.6 0.08 0 47
+objeto palanca giram caja b0784a 0.05 0 1.19 1.28 4.8 1.1 0.6 0.08 0 47
+objeto palanca giram caja d49a64 0.05 0 1.98 2.12 4.8 1.1 0.6 0.08 0 47
+objeto palanca giram caja b0784a 0.05 0 2.76 2.96 4.8 1.1 0.6 0.08 0 47
+objeto palanca gira caja c2bec8 0.2 -1.7 1.83 1.44 0.5 4.6 0.2 0.05 0 47
+objeto palanca gira caja c2bec8 0.2 -1.7 1.31 1.93 0.5 4.6 0.2 0.05 0 47
+objeto palanca gira caja c2bec8 0.2 1.7 1.83 1.44 0.5 4.6 0.2 0.05 0 47
+objeto palanca gira caja c2bec8 0.2 1.7 1.31 1.93 0.5 4.6 0.2 0.05 0 47
+# Apoyar: un arco que se sostiene por su clave de oro
+ficha broche 0.8 0.1 0.24 42
+objeto broche roca caja 948e98 0 -2.98 0.8 0.07 1.4 1.6 2 0.12 1 78
+objeto broche roca caja b2acb6 0 -2.4 0.8 -1.18 1.4 1.6 2 0.12 1 52
+objeto broche roca caja 948e98 0 -1.38 0.8 -2.02 1.4 1.6 2 0.12 1 27
+objeto broche roca caja b2acb6 0 1.38 0.8 -2.02 1.4 1.6 2 0.12 1 -27
+objeto broche roca caja 948e98 0 2.4 0.8 -1.18 1.4 1.6 2 0.12 1 -52
+objeto broche roca caja b2acb6 0 2.98 0.8 0.07 1.4 1.6 2 0.12 1 -78
+objeto broche roca caja b2acb6 0 -3.1 0.8 2.1 2 1.6 1.5
+objeto broche roca caja 736d78 0 -3.1 0.8 3.5 2.8 1.8 1.3
+objeto broche roca caja 948e98 0 3.1 0.8 2.1 2 1.6 1.5
+objeto broche roca caja 736d78 0 3.1 0.8 3.5 2.8 1.8 1.3
+objeto broche luz caja ffcc3a 0.55 0 1.1 -3.6 2.3 1.9 0.85 0.1
+objeto broche luz caja ffcc3a 0.55 0 1.1 -2.8 1.9 1.9 0.85 0.1
+objeto broche luz caja ffcc3a 0.55 0 1.1 -2 1.5 1.9 0.85 0.1
+objeto broche luz caja ffe890 0.9 0 2.1 -2.9 0.7 0.2 1.3 0.05
+# tapa abierta: almenas en el borde; un muro remendado con oro a un lado y una saetera encendida al otro
+marco borde/2.3 * roca caja 736d78 0 0 0.1 0.2 2.3 0.2 0.26
+marco borde/2.3 * roca caja 948e98 0 0 0.16 0.42 1.3 0.3 0.4
+marco borde/2.3 * luz caja ffcc3a 0.6 1.15 0.15 0.4 0.3 0.26 0.3 0.05
+marco columna i roca caja 4a454e 0 0 0.08 5.9 2.3 0.16 8.8
+marco columna i roca caja b2acb6 0 -0.86 0.3 1.35 0.56 0.5 0.8
+marco columna i roca caja b2acb6 0 0 0.3 1.35 0.56 0.5 0.8
+marco columna i roca caja b2acb6 0 0.86 0.3 1.35 0.56 0.5 0.8
+marco columna i roca caja 948e98 0 -0.74 0.26 2.4 0.73 0.41 1.1 0.07
+marco columna i roca caja b2acb6 0 0.4 0.26 2.4 1.41 0.42 1.1 0.07
+marco columna i roca caja 948e98 0 -0.4 0.26 3.6 1.41 0.37 1.1 0.07
+marco columna i roca caja 948e98 0 0.74 0.26 3.6 0.73 0.42 1.1 0.07
+marco columna i roca caja 736d78 0 -0.74 0.26 4.8 0.73 0.49 1.1 0.07
+marco columna i roca caja 948e98 0 0.4 0.26 4.8 1.41 0.4 1.1 0.07
+marco columna i roca caja b2acb6 0 -0.4 0.26 6 1.41 0.42 1.1 0.07
+marco columna i roca caja 948e98 0 0.74 0.26 6 0.73 0.49 1.1 0.07
+marco columna i roca caja 736d78 0 -0.74 0.26 7.2 0.73 0.39 1.1 0.07
+marco columna i roca caja 948e98 0 0.4 0.26 7.2 1.41 0.49 1.1 0.07
+marco columna i roca caja 736d78 0 -0.4 0.26 8.4 1.41 0.49 1.1 0.07
+marco columna i roca caja 948e98 0 0.74 0.26 8.4 0.73 0.39 1.1 0.07
+marco columna i roca caja 736d78 0 -0.74 0.26 9.6 0.73 0.46 1.1 0.07
+marco columna i roca caja b2acb6 0 0.4 0.26 9.6 1.41 0.51 1.1 0.07
+marco columna i luz caja ffcc3a 0.75 0 0.52 2.55 1.6 0.2 0.24 0.04 1 -114.78
+marco columna i luz caja ffcc3a 0.75 0.06 0.52 3.8 1.57 0.2 0.24 0.04 1 -59.04
+marco columna i luz caja ffcc3a 0.75 0.11 0.52 5.05 1.61 0.2 0.24 0.04 1 -115.5
+marco columna i luz caja ffcc3a 0.75 0.08 0.52 6.35 1.58 0.2 0.24 0.04 1 -66.7
+marco columna i luz caja ffcc3a 0.75 0 0.52 7.65 1.65 0.2 0.24 0.04 1 -118.98
+marco columna i luz caja ffcc3a 0.75 -0.13 0.52 9.1 1.83 0.2 0.24 0.04 1 -73.96
+marco columna i luz caja ffcc3a 0.75 0.71 0.52 4.65 0.89 0.2 0.18 0.04 1 -40.76
+marco columna i luz caja ffcc3a 0.75 -0.57 0.52 6.05 1.15 0.2 0.18 0.04 1 -136.97
+marco columna d roca caja 736d78 0 0 0.08 5.9 2.3 0.16 8.8
+marco columna d roca caja b2acb6 0 -0.86 0.3 1.35 0.56 0.5 0.8
+marco columna d roca caja b2acb6 0 0 0.3 1.35 0.56 0.5 0.8
+marco columna d roca caja b2acb6 0 0.86 0.3 1.35 0.56 0.5 0.8
+marco columna d roca caja b2acb6 0 0 0.28 2.25 2.3 0.4 0.8
+marco columna d roca caja b2acb6 0 0 0.28 9.9 2.3 0.4 0.8
+marco columna d roca caja 736d78 0 -0.8 0.28 3.5 0.7 0.42 1.5 0.07
+marco columna d roca caja 948e98 0 -0.8 0.28 5.1 0.7 0.42 1.5 0.07
+marco columna d roca caja 736d78 0 -0.8 0.28 6.7 0.7 0.42 1.5 0.07
+marco columna d roca caja 948e98 0 -0.8 0.28 8.3 0.7 0.42 1.5 0.07
+marco columna d roca caja 948e98 0 0.8 0.28 3.5 0.7 0.42 1.5 0.07
+marco columna d roca caja 736d78 0 0.8 0.28 5.1 0.7 0.42 1.5 0.07
+marco columna d roca caja 948e98 0 0.8 0.28 6.7 0.7 0.42 1.5 0.07
+marco columna d roca caja 736d78 0 0.8 0.28 8.3 0.7 0.42 1.5 0.07
+marco columna d luz caja ffcc3a 0.8 0 0.2 5.9 0.44 0.2 5.4 0.04
+marco columna d luz caja ffcc3a 0.8 0 0.2 8.2 0.86 0.2 0.86 0.04
+marco columna d luz caja ffe890 1 0 0.26 5.9 0.18 0.16 4.4 0.03
+marco alta * roca caja 948e98 0 1.05 0.16 0.5 2.1 0.32 0.85
+marco alta * roca caja b2acb6 0 0.5 0.16 1 0.95 0.32 0.8
+marco alta * metal caja ffcc3a 0 0.55 0.36 0.6 0.5 0.24 0.5 0.1
+marco entre * roca caja 736d78 0 0 0.14 0.7 0.6 0.26 0.3 0.05
+marco entre * roca caja 948e98 0 0 0.14 -0.3 0.42 0.24 1.8 0.05
+marco entre * roca caja b2acb6 0 0 0.16 -1.25 0.62 0.3 0.26 0.05
+marco entre * roca caja b2acb6 0 -0.21 0.16 -1.5 0.18 0.3 0.3 0.04
+marco entre * roca caja b2acb6 0 0.21 0.16 -1.5 0.18 0.3 0.3 0.04
+marco entre * luz caja ffcc3a 0.75 -0.01 0.28 -0.75 0.59 0.2 0.1 0.04 1 -105.64
+marco entre * luz caja ffcc3a 0.75 0 0.28 -0.25 0.59 0.2 0.1 0.04 1 -72.26
+marco entre * luz caja ffcc3a 0.75 0.02 0.28 0.25 0.58 0.2 0.1 0.04 1 -103.5

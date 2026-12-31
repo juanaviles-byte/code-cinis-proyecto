@@ -1,0 +1,35 @@
+{
+  "recetas": [
+    {
+      "nombre": "camino",
+      "lejos": 200,
+      "dura": 240,
+      "pasos": [
+        {
+          "gesto": "TOCA",
+          "veces": 1,
+          "dice": "Marca la partida"
+        },
+        {
+          "gesto": "CAMINA",
+          "veces": 40,
+          "dice": "Corre la ruta y vuelve: cuarenta bloques"
+        },
+        {
+          "gesto": "PON",
+          "que": "minecraft:bread",
+          "cuantos": 1,
+          "dice": "Vuelve a la partida y deja un pan"
+        },
+        {
+          "gesto": "GOLPEA",
+          "veces": 2,
+          "ticks": 0,
+          "dice": "Afirma el camino: dos golpes"
+        }
+      ],
+      "sale": "minecraft:bread",
+      "cuantos": 1
+    }
+  ]
+}

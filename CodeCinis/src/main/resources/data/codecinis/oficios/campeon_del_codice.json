@@ -1,0 +1,30 @@
+{
+ "recetas": [
+  {
+   "nombre": "leccion",
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "#codecinis:de_rival",
+     "cuantos": 0,
+     "dice": "Cuelga algo de un rival"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "PROPIO_B",
+     "veces": 3,
+     "dice": "Mira al muñeco: contesta tres veces a su altura"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 26,
+     "margen": 10,
+     "dice": "Graba: mantén y suelta cuando calle el buril"
+    }
+   ],
+   "sale": "minecraft:paper",
+   "cuantos": 1
+  }
+ ]
+}

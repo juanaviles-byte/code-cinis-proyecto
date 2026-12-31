@@ -1,0 +1,357 @@
+# Híbrida de Alquimia y Naturaleza. Imagen: clase-2. Pieza grande: lámina 5, libro 2.
+gesto sembrar
+signos ramas
+papel 35271b f5e8cd
+tinta f8ecd0 1c1108
+cuero 3b2c1f
+metal 6f8f78
+canto b99c74
+brasa viva roca=35521f hoja=9bf04a calor=1
+brasa apagada roca=6a675c calor=0.06
+brasa mala roca=5b4527 hoja=a9803f calor=0.03
+chispas a6f060 ff8a2a
+flota esporas 12 9be858 ffa53a
+pagina Siembra un dibujo con el dedo sobre la tierra. | Después arrastra una brasa del lomo hasta el terreno.
+# árbol: corteza, veta, hoja y fruto · senda: suelo, camino, copas y espino
+arbol 4a3322 ff8a2a 5fae35 ffa53a
+senda 5c5550 b08a58 5a9a34 3a2a1e
+# tapa cerrada: distancia al lomo, salida, altura, medidas y color
+tapa cuero 8 .02 0 15.6 .12 20.6 2b2a2c
+tapa cuero 1.9 .20 -8.4 2.3 .5 4.0 d9832a .10
+tapa cuero 3.4 .20 -5.6 2.3 .5 3.0 e29136 .10
+tapa cuero 2.0 .20 -2.7 2.3 .5 3.6 d9832a .10
+tapa cuero 3.6 .20 0.4 2.3 .5 3.4 e29136 .10
+tapa cuero 2.1 .20 3.6 2.3 .5 3.8 d9832a .10
+tapa cuero 3.1 .20 7.2 2.3 .5 4.2 e29136 .10
+tapa cuero 11.2 .14 -5.8 6.4 .3 5.2 a2481c
+tapa cuero 11.6 .14 5.6 6.6 .3 5.4 a2481c
+tapa cuero 6.4 .18 -1.4 .7 .3 .7 ff8a1f .7
+tapa cuero 7.0 .18 1.6 .7 .3 .7 ff8a1f .7
+tapa cuero 6.2 .18 4.2 .7 .3 .7 ff8a1f .7
+# los dos brotes asoman por la cabecera
+tapa cuero 6.6 .5 -10.9 .5 .6 2.6 6b4a2c
+tapa cuero 5.6 .6 -11.6 1.7 .5 .7 6fbf35 .15
+tapa cuero 4.7 .6 -12.2 1.2 .5 .7 9be04a .2
+tapa cuero 7.6 .6 -11.9 1.6 .5 .7 63ad30 .15
+tapa cuero 8.4 .6 -12.6 1.1 .5 .7 9be04a .2
+tapa cuero 6.7 .7 -12.7 1.2 .5 1 86d440 .2
+tapa cuero 11.4 .5 -10.8 .45 .6 1.9 8a4a1c
+tapa cuero 10.7 .6 -11.5 1.3 .5 .6 f08a24 .35
+tapa cuero 12.1 .6 -11.9 1.3 .5 .6 ffa53a .4
+tapa cuero 11.4 .7 -12.3 .8 .5 .7 ffc25a .5
+# raíz: se estira por el lomo, a un lado y otro de la veta
+pieza raiz 0 -1.22 .16 1.6 .50 .46 3.0 c9761f .06
+pieza raiz 0 -.70 .20 3.3 1.3 .42 .55 d98a30 .06
+pieza raiz 0 1.22 .16 7.2 .50 .46 3.6 c9761f .06
+pieza raiz 0 .70 .20 9.2 1.3 .42 .55 d98a30 .06
+pieza raiz 0 -1.22 .16 12.6 .50 .46 4.0 c9761f .06
+pieza raiz 0 -.70 .20 14.8 1.3 .42 .55 d98a30 .06
+pieza raiz 0 1.22 .16 18.4 .50 .46 4.2 c9761f .06
+# dos brotes en la cabecera del lomo, uno verde y uno de brasa
+grupo 1 -2.4 2.5 .95 2
+pieza brote 1 0 0 0 2.9 .3 .24 6b4a2c
+pieza brote 1 -1.1 .15 -.16 .6 .3 .3 6fbf35 .22
+pieza brote 1 -.4 .15 .16 .6 .3 .3 9be04a .30
+pieza brote 1 .35 .15 -.16 .6 .3 .3 63ad30 .22
+pieza brote 1 1.1 .15 .16 .6 .3 .3 86d440 .28
+grupo 2 2.4 2.5 .95 2
+pieza brote 2 0 0 0 2.9 .3 .24 6b4a2c
+pieza brote 2 -1.1 .15 .16 .6 .3 .3 9be04a .30
+pieza brote 2 -.35 .15 -.16 .6 .3 .3 63ad30 .22
+pieza brote 2 .4 .2 .1 .5 .3 .4 f08a24 .45
+pieza brote 2 1.1 .2 -.1 .5 .3 .4 ffa53a .55
+# dibujo vivo: letra, color, luz, relieve y movimiento (1 se mece, 2 late)
+color c 47423f 0 .2 0
+color d 302c2b 0 .3 0
+color e 635c57 0 .1 0
+color n 1c1a1a 0 .5 0
+color f ff7a1c .85 .3 2
+color y ffd04a 1 .4 2
+color s 2f6b1c .10 0 1
+color g 5cb52c .16 .2 1
+color h 86dc3c .24 .4 1
+color k b8f56a .30 .3 1
+dibujo
+.....................shhhhhhss..
+....................shhhkkkhssk.
+.....sssss.........shhkkggssss..
+....sshhhhs........hhkgggsss....
+...kkkkkkhhs......shkgggsss.....
+..ksssgggkkhs.....hkgggss.......
+...sssssgggkh....hkggsss........
+......ssssggkh...kggsss.........
+........sssggk..kgssss..........
+.........ssssgkgssss............
+...........ssssgh...............
+..............sgh...............
+...............sgh..............
+...............sgh..............
+...............sgh..............
+...............sgh..............
+...............sgh..............
+...............sgh..............
+...............sgh..............
+..............sgh......y........
+.........y....sgh...............
+..............sgh...............
+.............dsghcc........y....
+...........dcsghndyc............
+...........dfsghdccyfc..........
+.........ecydddycdccfdcc........
+........ncfcddddfdddcffcd.......
+......eddffddcddfdddccdffc......
+....eedfycddddddfdccdddccydc....
+...edcfccddcdcdynndcddnndnfcc...
+..nncydccccdddncffndccccccddcc..
+..ddnddndcnnnddddccccdcdcncdcc..
+fin
+# ==== objetos y tapa abierta (los escribe herramientas/vestir.py) ====
+cubierta corteza 5e4026 5e4026
+farol ffb050
+eje 0 2.6 0 2 .5
+# Guía: un hongo que alumbra
+objeto farol madera torno 6b4527 0 0 0 0 0 10 4 0 3.7 0.9 0 1.1
+objeto farol tela caja 5f9a2e 0 -2.8 1.1 1.8 1.3 0.7 1.1
+objeto farol tela caja 5f9a2e 0 -1.2 1.1 3 1.3 0.7 1.1
+objeto farol tela caja 5f9a2e 0 0.9 1.1 3.1 1.3 0.7 1.1
+objeto farol tela caja 5f9a2e 0 2.8 1.1 1.9 1.3 0.7 1.1
+objeto farol tela caja 5f9a2e 0 3.3 1.1 0 1.3 0.7 1.1
+objeto farol tela caja 5f9a2e 0 -3.4 1.1 0 1.3 0.7 1.1
+objeto farol papel torno f0e2c0 0 0 0 0 0 16 1.6 0.8 1.1 3 1 5.5 1.5 7.2
+objeto farol llama torno ffb545 0.75 0 0 0 0 16 1.2 7.3 4.2 6.6 4.5 7
+objeto farol cuero torno c9521c 0 0 0 0 0 16 4.7 6.7 4.8 7.5 4.1 9.2 2.6 10.7 0 11.4
+objeto farol llama caja ffe9a8 0.7 0.76 8 4.28 0.95 0.95 0.95 0.2
+objeto farol llama caja ffe9a8 0.7 -2.52 8.7 3.23 0.95 0.95 0.95 0.2
+objeto farol llama caja ffe9a8 0.7 3.44 8.4 2.41 0.95 0.95 0.95 0.2
+objeto farol llama caja ffe9a8 0.7 -0.27 10 3.09 0.95 0.95 0.95 0.2
+objeto farol llama caja ffe9a8 0.7 4.14 8.5 -0.73 0.95 0.95 0.95 0.2
+objeto farol llama caja ffe9a8 0.7 -4.28 8.2 0.37 0.95 0.95 0.95 0.2
+objeto farol llama caja ffe9a8 0.7 1.15 10.6 1.99 0.95 0.95 0.95 0.2
+objeto farol papel torno f0e2c0 0 3.1 0 1.6 0 16 0.6 0.8 0.5 3
+objeto farol cuero torno e07a24 0 3.1 0 1.6 0 16 1.6 2.7 1.5 3.3 0.8 4.1 0 4.3
+# Misión: una rodaja de tronco con una hoja que apunta
+ficha brujula 0.7 0 0.23 42
+objeto brujula madera caja 6b4527 0 0 0.75 3.85 2.15 1.5 1 0.12 1 0
+objeto brujula madera caja 4e321c 0 1.92 0.75 3.33 2.15 1.7 1 0.12 1 30
+objeto brujula madera caja 6b4527 0 3.33 0.75 1.93 2.15 1.9 1 0.12 1 60
+objeto brujula madera caja 4e321c 0 3.85 0.75 0 2.15 1.5 1 0.12 1 90
+objeto brujula madera caja 6b4527 0 3.33 0.75 -1.92 2.15 1.7 1 0.12 1 120
+objeto brujula madera caja 4e321c 0 1.92 0.75 -3.33 2.15 1.9 1 0.12 1 150
+objeto brujula madera caja 6b4527 0 0 0.75 -3.85 2.15 1.5 1 0.12 1 180
+objeto brujula madera caja 4e321c 0 -1.92 0.75 -3.33 2.15 1.7 1 0.12 1 210
+objeto brujula madera caja 6b4527 0 -3.33 0.75 -1.93 2.15 1.9 1 0.12 1 240
+objeto brujula madera caja 4e321c 0 -3.85 0.75 -0 2.15 1.5 1 0.12 1 270
+objeto brujula madera caja 6b4527 0 -3.33 0.75 1.93 2.15 1.7 1 0.12 1 300
+objeto brujula madera caja 4e321c 0 -1.93 0.75 3.33 2.15 1.9 1 0.12 1 330
+objeto brujula madera torno e0b87a 0 0 0 0 0 20 3.6 1.2 0 1.2
+objeto brujula madera aro 9c6b3c 0 0 1.2 0 1.3 1.22 0.1 1
+objeto brujula madera aro 9c6b3c 0 0 1.2 0 2.1 1.97 0.1 1
+objeto brujula madera aro 9c6b3c 0 0 1.2 0 2.9 2.73 0.1 1
+objeto brujula tela caja 5f9a2e 0 -3.2 1.7 2.4 1.2 0.5 1
+objeto brujula tela caja 5f9a2e 0 -3.7 1.7 1.2 1.2 0.5 1
+objeto brujula tela caja 5f9a2e 0 3.6 1.7 -1.6 1.2 0.5 1
+objeto brujula luz caja 5f9a2e 0.1 3.49 1.8 2.36 0.52 0.2 0.65 0.05 1 -50
+objeto brujula luz caja 5f9a2e 0.1 3.93 1.8 1.99 0.95 0.2 0.65 0.05 1 -50
+objeto brujula luz caja 9bd23e 0.1 4.36 1.8 1.62 0.52 0.2 0.65 0.05 1 -50
+objeto brujula luz caja 5f9a2e 0.1 3.46 1.9 2.82 0.47 0.2 0.58 0.05 1 -130
+objeto brujula luz caja 5f9a2e 0.1 3.85 1.9 3.15 0.85 0.2 0.58 0.05 1 -130
+objeto brujula luz caja 9bd23e 0.1 4.24 1.9 3.47 0.47 0.2 0.58 0.05 1 -130
+objeto brujula gira caja 3f8a24 0.2 0 1.65 -0.35 0.35 0.22 0.44 0.04
+objeto brujula gira caja 3f8a24 0.2 0 1.65 -0.77 0.9 0.22 0.44 0.04
+objeto brujula gira caja 3f8a24 0.2 0 1.65 -1.19 1.25 0.22 0.44 0.04
+objeto brujula gira caja 3f8a24 0.2 0 1.65 -1.61 1.3 0.22 0.44 0.04
+objeto brujula gira caja 6cc030 0.2 0 1.65 -2.03 1 0.22 0.44 0.04
+objeto brujula gira caja 6cc030 0.2 0 1.65 -2.45 0.6 0.22 0.44 0.04
+objeto brujula gira caja 6cc030 0.2 0 1.65 -2.87 0.3 0.22 0.44 0.04
+objeto brujula gira caja c9f07a 0.3 0 1.78 -1.4 0.16 0.1 2.6 0.03
+objeto brujula gira caja 6b4527 0 0 1.6 0.9 0.3 0.26 1.6
+objeto brujula gira torno ff8a24 0.4 0 0 0 0 16 0.5 1.4 0.5 1.95 0 2.05
+# Dibujar: un macetero con tierra de brasa y una hoja de helecho por pluma
+ficha tintero 5.8 -0.6 0.2 0
+objeto tintero cuero torno b8572c 0 0 0 0 0 16 0 0 2.5 0 2.5 0 3.4 4.2 3.4 4.2 4 4.2 4 4.2 4 5.7 4 5.7 3.4 5.7 3.3 5
+objeto tintero roca torno 2a201a 0 0 0 0 0 16 3.4 5.2 0 5.4
+objeto tintero luz caja ff8a24 0.75 -1.6 5.5 1.8 0.6 0.4 0.6
+objeto tintero luz caja ff8a24 0.75 1.4 5.5 2 0.6 0.4 0.6
+objeto tintero luz caja ff8a24 0.75 2.2 5.5 0.4 0.6 0.4 0.6
+objeto tintero luz caja ff8a24 0.75 -2.4 5.5 0.2 0.6 0.4 0.6
+objeto tintero luz caja f2b05a 0.05 -2.4 2.6 2.75 0.8 0.5 0.4
+objeto tintero luz caja f2b05a 0.05 -0.8 2.8 2.98 0.8 0.5 0.4
+objeto tintero luz caja f2b05a 0.05 0.8 2.6 2.98 0.8 0.5 0.4
+objeto tintero luz caja f2b05a 0.05 2.4 2.8 2.75 0.8 0.5 0.4
+objeto tintero tela tubo 4a7a22 0 0.24 0 5 0 -0.4 8 -0.2 -1.3 10.8 -0.5 -2.6 13.2 -0.9
+objeto tintero tela caja 5f9a2e 0.1 -1.65 7.6 -0.2 3 0.85 0.24 0.06 2 -28
+objeto tintero tela caja 5f9a2e 0.1 1.05 7.6 -0.2 3 0.85 0.24 0.06 2 28
+objeto tintero tela caja 9bd23e 0.1 -1.56 8.64 -0.32 2.62 0.79 0.24 0.06 2 -25.6
+objeto tintero tela caja 5f9a2e 0.1 0.8 8.64 -0.32 2.62 0.79 0.24 0.06 2 30.4
+objeto tintero tela caja 5f9a2e 0.1 -1.63 9.69 -0.44 2.24 0.73 0.24 0.06 2 -23.2
+objeto tintero tela caja 9bd23e 0.1 0.39 9.69 -0.44 2.24 0.73 0.24 0.06 2 32.8
+objeto tintero tela caja 5f9a2e 0.1 -1.86 10.73 -0.56 1.86 0.67 0.24 0.06 2 -20.8
+objeto tintero tela caja 5f9a2e 0.1 -0.18 10.73 -0.56 1.86 0.67 0.24 0.06 2 35.2
+objeto tintero tela caja 9bd23e 0.1 -2.25 11.78 -0.68 1.48 0.61 0.24 0.06 2 -18.4
+objeto tintero tela caja 5f9a2e 0.1 -0.91 11.78 -0.68 1.48 0.61 0.24 0.06 2 37.6
+objeto tintero tela caja 5f9a2e 0.1 -2.79 12.82 -0.8 1.1 0.55 0.24 0.06 2 -16
+objeto tintero tela caja 9bd23e 0.1 -1.8 12.82 -0.8 1.1 0.55 0.24 0.06 2 40
+# Accesos: un canasto tejido con brotes
+ficha mochila 4.9 0 0.2 0
+objeto mochila madera caja 6e4a22 0 0 2.6 0 8.4 5 4.6 0.3
+objeto mochila madera caja a87838 0 -3.6 0.75 2.35 1.35 1.15 0.5 0.16
+objeto mochila madera caja d9ab62 0 -2.15 0.75 2.57 1.35 1.15 0.5 0.16
+objeto mochila madera caja a87838 0 -0.7 0.75 2.35 1.35 1.15 0.5 0.16
+objeto mochila madera caja d9ab62 0 0.75 0.75 2.57 1.35 1.15 0.5 0.16
+objeto mochila madera caja a87838 0 2.2 0.75 2.35 1.35 1.15 0.5 0.16
+objeto mochila madera caja d9ab62 0 3.65 0.75 2.57 1.35 1.15 0.5 0.16
+objeto mochila madera caja a87838 0 -4.3 0.75 0 0.5 1.15 4.4 0.16
+objeto mochila madera caja a87838 0 4.3 0.75 0 0.5 1.15 4.4 0.16
+objeto mochila madera caja d9ab62 0 -3.6 2.05 2.57 1.35 1.15 0.5 0.16
+objeto mochila madera caja a87838 0 -2.15 2.05 2.35 1.35 1.15 0.5 0.16
+objeto mochila madera caja d9ab62 0 -0.7 2.05 2.57 1.35 1.15 0.5 0.16
+objeto mochila madera caja a87838 0 0.75 2.05 2.35 1.35 1.15 0.5 0.16
+objeto mochila madera caja d9ab62 0 2.2 2.05 2.57 1.35 1.15 0.5 0.16
+objeto mochila madera caja a87838 0 3.65 2.05 2.35 1.35 1.15 0.5 0.16
+objeto mochila madera caja d9ab62 0 -4.3 2.05 0 0.5 1.15 4.4 0.16
+objeto mochila madera caja d9ab62 0 4.3 2.05 0 0.5 1.15 4.4 0.16
+objeto mochila madera caja a87838 0 -3.6 3.35 2.35 1.35 1.15 0.5 0.16
+objeto mochila madera caja d9ab62 0 -2.15 3.35 2.57 1.35 1.15 0.5 0.16
+objeto mochila madera caja a87838 0 -0.7 3.35 2.35 1.35 1.15 0.5 0.16
+objeto mochila madera caja d9ab62 0 0.75 3.35 2.57 1.35 1.15 0.5 0.16
+objeto mochila madera caja a87838 0 2.2 3.35 2.35 1.35 1.15 0.5 0.16
+objeto mochila madera caja d9ab62 0 3.65 3.35 2.57 1.35 1.15 0.5 0.16
+objeto mochila madera caja a87838 0 -4.3 3.35 0 0.5 1.15 4.4 0.16
+objeto mochila madera caja a87838 0 4.3 3.35 0 0.5 1.15 4.4 0.16
+objeto mochila madera caja d9ab62 0 -3.6 4.65 2.57 1.35 1.15 0.5 0.16
+objeto mochila madera caja a87838 0 -2.15 4.65 2.35 1.35 1.15 0.5 0.16
+objeto mochila madera caja d9ab62 0 -0.7 4.65 2.57 1.35 1.15 0.5 0.16
+objeto mochila madera caja a87838 0 0.75 4.65 2.35 1.35 1.15 0.5 0.16
+objeto mochila madera caja d9ab62 0 2.2 4.65 2.57 1.35 1.15 0.5 0.16
+objeto mochila madera caja a87838 0 3.65 4.65 2.35 1.35 1.15 0.5 0.16
+objeto mochila madera caja d9ab62 0 -4.3 4.65 0 0.5 1.15 4.4 0.16
+objeto mochila madera caja d9ab62 0 4.3 4.65 0 0.5 1.15 4.4 0.16
+objeto mochila madera caja e8c07a 0 0 5.6 2.2 9.6 0.7 0.8
+objeto mochila madera caja e8c07a 0 0 5.6 -2.2 9.6 0.7 0.8
+objeto mochila madera caja e8c07a 0 -4.4 5.6 0 0.8 0.7 4.8
+objeto mochila madera caja e8c07a 0 4.4 5.6 0 0.8 0.7 4.8
+objeto mochila madera tubo a87838 0 0.4 -4.4 5.6 0 -4 8.6 0 -2 10.4 0 2 10.4 0 4 8.6 0 4.4 5.6 0
+objeto mochila tela caja 5f9a2e 0.1 -2.64 5.93 0.4 0.8 0.99 0.24 0.05 2 24
+objeto mochila tela caja 5f9a2e 0.1 -2.99 6.72 0.4 1.45 0.99 0.24 0.05 2 24
+objeto mochila tela caja 9bd23e 0.1 -3.34 7.52 0.4 0.8 0.99 0.24 0.05 2 24
+objeto mochila tela caja 5f9a2e 0.1 -0.53 6.08 0.4 0.94 1.16 0.24 0.05 2 -6
+objeto mochila tela caja 5f9a2e 0.1 -0.42 7.09 0.4 1.7 1.16 0.24 0.05 2 -6
+objeto mochila tela caja 9bd23e 0.1 -0.32 8.11 0.4 0.94 1.16 0.24 0.05 2 -6
+objeto mochila tela caja 5f9a2e 0.1 1.06 5.94 0.4 0.77 0.95 0.24 0.05 2 14
+objeto mochila tela caja 5f9a2e 0.1 0.86 6.76 0.4 1.4 0.95 0.24 0.05 2 14
+objeto mochila tela caja 9bd23e 0.1 0.66 7.57 0.4 0.77 0.95 0.24 0.05 2 14
+objeto mochila tela caja 5f9a2e 0.1 2.85 5.92 0.4 0.8 0.99 0.24 0.05 2 -26
+objeto mochila tela caja 5f9a2e 0.1 3.24 6.7 0.4 1.45 0.99 0.24 0.05 2 -26
+objeto mochila tela caja 9bd23e 0.1 3.62 7.49 0.4 0.8 0.99 0.24 0.05 2 -26
+objeto mochila luz caja ff8a24 0.5 0.4 6.1 1.2 1.4 1.2 1.2 0.3
+objeto mochila luz caja ffb84a 0.5 -1.6 5.9 1.3 1 1 1 0.25
+# PC: un tocón con una rama que se mueve
+ficha palanca 2.9 0 0.2 12
+objeto palanca madera torno 6b4527 0 0 0 0 0 9 4.4 0 3.6 1 3.3 2.8
+objeto palanca madera torno d2a468 0 0 0 0 0 18 3.35 2.8 0 2.85
+objeto palanca madera aro 9c6b3c 0 0 2.86 0 1.7 1.7 0.1 1
+objeto palanca madera aro 9c6b3c 0 0 2.86 0 2.6 2.6 0.1 1
+objeto palanca madera tubo 6b4527 0 0.7 -3 0.9 1.4 -4 0.6 1.9 -5 0.1 2.4
+objeto palanca madera tubo 6b4527 0 0.7 3 0.9 1.4 3.9 0.6 2 4.8 0.1 2.6
+objeto palanca madera tubo 6b4527 0 0.7 -0.4 0.9 3 -0.65 0.6 3.8 -0.9 0.1 4.6
+objeto palanca luz caja ff8a24 0.7 0 2.95 0 0.9 0.2 4.8
+objeto palanca tela caja 5f9a2e 0 -2.6 2.9 1.8 1.5 0.5 1.2
+objeto palanca tela caja 5f9a2e 0 3 1.6 2.2 1.2 0.6 1
+objeto palanca giram caja 9c6b3c 0 0 2.6 0 0.95 5.6 0.95 0.2
+objeto palanca giram caja 9c6b3c 0 0.7 4.1 0 0.5 1.9 0.5 0.12 2 -40
+objeto palanca giram caja 9c6b3c 0 0 5.6 0 1.4 1 1.4 0.25
+objeto palanca giram caja 5f9a2e 0.1 -0.22 6.46 0.2 0.83 1.02 0.24 0.05 2 22
+objeto palanca giram caja 5f9a2e 0.1 -0.56 7.29 0.2 1.5 1.02 0.24 0.05 2 22
+objeto palanca giram caja 9bd23e 0.1 -0.9 8.13 0.2 0.83 1.02 0.24 0.05 2 22
+objeto palanca giram caja 9bd23e 0.1 0.29 6.36 0.2 0.74 0.92 0.24 0.05 2 -32
+objeto palanca giram caja 9bd23e 0.1 0.72 7.04 0.2 1.35 0.92 0.24 0.05 2 -32
+objeto palanca giram caja 9bd23e 0.1 1.14 7.73 0.2 0.74 0.92 0.24 0.05 2 -32
+objeto palanca giram caja 5f9a2e 0.1 1.52 4.87 0.2 0.5 0.61 0.24 0.05 2 -62
+objeto palanca giram caja 5f9a2e 0.1 1.99 5.12 0.2 0.9 0.61 0.24 0.05 2 -62
+objeto palanca giram caja 9bd23e 0.1 2.47 5.38 0.2 0.5 0.61 0.24 0.05 2 -62
+# Apoyar: un nudo de enredadera con su bellota
+ficha broche 0.8 0 0.25 42
+objeto broche madera aro 6b4527 0 0 0.8 0 3.6 3.6 0.62 1
+objeto broche tela aro 5f9a2e 0 0 1.15 0 3.6 3.1 0.34 1
+objeto broche madera aro 9c6b3c 0 0 1.1 0 3.1 3.8 0.3 1
+objeto broche tela caja 5f9a2e 0.1 -2.45 1.5 -2.45 0.63 0.2 0.78 0.05 1 45
+objeto broche tela caja 5f9a2e 0.1 -2.93 1.5 -2.93 1.15 0.2 0.78 0.05 1 45
+objeto broche tela caja 9bd23e 0.1 -3.42 1.5 -3.42 0.63 0.2 0.78 0.05 1 45
+objeto broche tela caja 5f9a2e 0.1 -2.45 1.5 2.45 0.63 0.2 0.78 0.05 1 135
+objeto broche tela caja 5f9a2e 0.1 -2.93 1.5 2.93 1.15 0.2 0.78 0.05 1 135
+objeto broche tela caja 9bd23e 0.1 -3.42 1.5 3.42 0.63 0.2 0.78 0.05 1 135
+objeto broche tela caja 5f9a2e 0.1 2.45 1.5 2.45 0.63 0.2 0.78 0.05 1 225
+objeto broche tela caja 5f9a2e 0.1 2.93 1.5 2.93 1.15 0.2 0.78 0.05 1 225
+objeto broche tela caja 9bd23e 0.1 3.42 1.5 3.42 0.63 0.2 0.78 0.05 1 225
+objeto broche tela caja 5f9a2e 0.1 2.45 1.5 -2.45 0.63 0.2 0.78 0.05 1 315
+objeto broche tela caja 5f9a2e 0.1 2.93 1.5 -2.93 1.15 0.2 0.78 0.05 1 315
+objeto broche tela caja 9bd23e 0.1 3.42 1.5 -3.42 0.63 0.2 0.78 0.05 1 315
+objeto broche cuero torno e59a48 0 0 1.6 -0.3 1 16 1.6 0 1.65 0.9 1.2 2 0.3 2.7 0 2.8
+objeto broche madera torno 8a5a2e 0 0 1.6 -0.4 1 10 0 -1.5 1.2 -1.3 2 -0.5 2 0.3 1.6 0.4
+objeto broche madera caja 6b4527 0 0 1.6 -2.3 0.5 0.5 1.1
+objeto broche luz caja ffe0a0 0.4 -0.5 3 0.6 0.35 0.3 0.9
+# tapa abierta: corteza, raíces que trepan, musgo, brotes y hongos con luz
+marco borde/2.3 * madera tubo 6b4527 0 0.19 -1.2 0.16 0.2 -0.5 0.26 0.34 0.2 0.2 0.2 0.7 0.28 0.36 1.2 0.16 0.2
+marco borde/2.3 ^ tela caja 5f9a2e 0.1 0.44 0.4 0.61 0.19 0.2 0.24 0.05 1 -140
+marco borde/2.3 ^ tela caja 5f9a2e 0.1 0.57 0.4 0.77 0.35 0.2 0.24 0.05 1 -140
+marco borde/2.3 ^ tela caja 9bd23e 0.1 0.71 0.4 0.93 0.19 0.2 0.24 0.05 1 -140
+marco borde/2.3 ^ tela caja 4a7a22 0 -0.6 0.12 0.4 0.7 0.2 0.3
+marco columna * madera tubo 6b4527 0 0.42 -0.6 0.2 0.2 0.3 0.45 1.8 0.6 0.4 3.4 -0.1 0.5 5 -0.6 0.4 6.6 0.1 0.45 8.2 0.5 0.3 9.6 0.2 0.1 11
+marco columna * madera tubo 9c6b3c 0 0.22 1.1 0.2 0.3 0.5 0.7 2 -0.3 0.5 3.4 0.5 0.75 5.2 0.6 0.4 6.8 -0.4 0.7 8.4 -0.5 0.2 10
+marco columna * tela caja 4f8226 0 -0.8 0.16 1.4 1.1 0.34 0.8
+marco columna * tela caja 4f8226 0 0.9 0.16 5 1 0.34 1.3
+marco columna * tela caja 4f8226 0 -0.9 0.16 8.9 1 0.34 0.9
+marco columna * tela caja 4f8226 0 0.9 0.16 9 0.8 0.34 1.1
+marco columna * tela caja 4f8226 0 -0.8 0.16 4.2 0.8 0.34 0.7
+marco columna * tela caja 5f9a2e 0.1 1.01 0.75 2.08 0.33 0.2 0.41 0.05 1 -60
+marco columna * tela caja 5f9a2e 0.1 1.32 0.75 1.9 0.6 0.2 0.41 0.05 1 -60
+marco columna * tela caja 9bd23e 0.1 1.63 0.75 1.72 0.33 0.2 0.41 0.05 1 -60
+marco columna * tela caja 5f9a2e 0.1 -0.43 0.75 2.77 0.36 0.2 0.44 0.05 1 60
+marco columna * tela caja 5f9a2e 0.1 -0.76 0.75 2.57 0.65 0.2 0.44 0.05 1 60
+marco columna * tela caja 9bd23e 0.1 -1.1 0.75 2.38 0.36 0.2 0.44 0.05 1 60
+marco columna * tela caja 5f9a2e 0.1 1.08 0.75 6.25 0.33 0.2 0.41 0.05 1 -50
+marco columna * tela caja 5f9a2e 0.1 1.36 0.75 6.01 0.6 0.2 0.41 0.05 1 -50
+marco columna * tela caja 9bd23e 0.1 1.64 0.75 5.78 0.33 0.2 0.41 0.05 1 -50
+marco columna * tela caja 5f9a2e 0.1 -0.91 0.75 7.32 0.3 0.2 0.37 0.05 1 70
+marco columna * tela caja 5f9a2e 0.1 -1.22 0.75 7.21 0.55 0.2 0.37 0.05 1 70
+marco columna * tela caja 9bd23e 0.1 -1.53 0.75 7.1 0.3 0.2 0.37 0.05 1 70
+marco columna * tela caja 5f9a2e 0.1 0.62 0.75 9.86 0.3 0.2 0.37 0.05 1 -80
+marco columna * tela caja 5f9a2e 0.1 0.94 0.75 9.8 0.55 0.2 0.37 0.05 1 -80
+marco columna * tela caja 9bd23e 0.1 1.27 0.75 9.75 0.3 0.2 0.37 0.05 1 -80
+marco columna * tela caja 5f9a2e 0.1 -0.89 0.75 5.67 0.28 0.2 0.34 0.05 1 110
+marco columna * tela caja 5f9a2e 0.1 -1.17 0.75 5.77 0.5 0.2 0.34 0.05 1 110
+marco columna * tela caja 9bd23e 0.1 -1.45 0.75 5.87 0.28 0.2 0.34 0.05 1 110
+marco columna * papel torno f0e2c0 0 -0.75 0 3.6 0 16 0.2 0.2 0.2 0.7
+marco columna * luz torno d8521c 0.22 -0.75 0 3.6 0 16 0.5 0.65 0.42 0.95 0 1.15
+marco columna * luz caja ffe9a8 0.6 -0.95 1.08 3.45 0.14 0.16 0.14
+marco columna * luz caja ffe9a8 0.6 -0.57 1.08 3.38 0.14 0.16 0.14
+marco columna * luz caja ffe9a8 0.6 -0.7 1.08 3.75 0.14 0.16 0.14
+marco columna * luz caja ffe9a8 0.6 -0.45 1.08 3.73 0.14 0.16 0.14
+marco columna * papel torno f0e2c0 0 -0.35 0 4.3 0 16 0.14 0.2 0.14 0.7
+marco columna * luz torno d8521c 0.22 -0.35 0 4.3 0 16 0.34 0.65 0.29 0.95 0 1.15
+marco columna * luz caja ffe9a8 0.6 -0.49 1.08 4.2 0.1 0.16 0.1
+marco columna * luz caja ffe9a8 0.6 -0.23 1.08 4.15 0.1 0.16 0.1
+marco columna * luz caja ffe9a8 0.6 -0.32 1.08 4.4 0.1 0.16 0.1
+marco columna * luz caja ffe9a8 0.6 -0.15 1.08 4.38 0.1 0.16 0.1
+marco columna * papel torno f0e2c0 0 0.85 0 7.7 0 16 0.21 0.2 0.21 0.7
+marco columna * luz torno d8521c 0.22 0.85 0 7.7 0 16 0.52 0.65 0.44 0.95 0 1.15
+marco columna * luz caja ffe9a8 0.6 0.64 1.08 7.54 0.15 0.16 0.15
+marco columna * luz caja ffe9a8 0.6 1.03 1.08 7.47 0.15 0.16 0.15
+marco columna * luz caja ffe9a8 0.6 0.9 1.08 7.86 0.15 0.16 0.15
+marco columna * luz caja ffe9a8 0.6 1.16 1.08 7.83 0.15 0.16 0.15
+marco columna * papel torno f0e2c0 0 0.5 0 8.5 0 16 0.14 0.2 0.14 0.7
+marco columna * luz torno d8521c 0.22 0.5 0 8.5 0 16 0.34 0.65 0.29 0.95 0 1.15
+marco columna * luz caja ffe9a8 0.6 0.36 1.08 8.4 0.1 0.16 0.1
+marco columna * luz caja ffe9a8 0.6 0.62 1.08 8.35 0.1 0.16 0.1
+marco columna * luz caja ffe9a8 0.6 0.53 1.08 8.6 0.1 0.16 0.1
+marco columna * luz caja ffe9a8 0.6 0.7 1.08 8.59 0.1 0.16 0.1
+marco alta * metal caja 6f8f78 0 0.9 0.1 0.7 1.7 0.24 0.9
+marco alta * metal caja 6f8f78 0 0.5 0.1 1.3 0.9 0.22 1.4
+marco alta * tela caja 4f8226 0 1.4 0.28 0.8 0.9 0.25 0.7
+marco entre * madera tubo 6b4527 0 0.13 0.1 0.1 -1.8 -0.12 0.24 -0.9 0.12 0.2 0.1 -0.05 0.05 1
+marco entre * tela caja 5f9a2e 0.1 0.15 0.34 -0.47 0.17 0.2 0.21 0.05 1 -55
+marco entre * tela caja 5f9a2e 0.1 0.3 0.34 -0.58 0.31 0.2 0.21 0.05 1 -55
+marco entre * tela caja 9bd23e 0.1 0.46 0.34 -0.68 0.17 0.2 0.21 0.05 1 -55
+marco entre * tela caja 5f9a2e 0.1 -0.1 0.34 0.34 0.15 0.2 0.19 0.05 1 60
+marco entre * tela caja 5f9a2e 0.1 -0.24 0.34 0.26 0.28 0.2 0.19 0.05 1 60
+marco entre * tela caja 9bd23e 0.1 -0.38 0.34 0.18 0.15 0.2 0.19 0.05 1 60

@@ -1,0 +1,4 @@
+id custodio_de_reliquias
+material experiencia polvo color=2cb9b2,d8445f,a987e0,86c84a
+gesto sube
+numero 7ce3db

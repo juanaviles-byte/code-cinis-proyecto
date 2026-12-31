@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "  B",
+  "LB ",
+  "CL "
+ ],
+ "key": {
+  "B": {
+   "item": "minecraft:basalt"
+  },
+  "L": {
+   "item": "minecraft:gray_wool"
+  },
+  "C": {
+   "item": "minecraft:candle"
+  }
+ },
+ "result": {
+  "item": "codecinis:sombra_del_umbral"
+ }
+}

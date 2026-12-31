@@ -1,0 +1,10 @@
+{
+  "id": "codecinis:filo_del_ocaso",
+  "index": 820,
+  "type": "conjuro",
+  "pillar": "vigilia",
+  "margin": "lejos",
+  "cost": 14,
+  "effect": "codecinis:filo_del_ocaso",
+  "sources": [ { "from": "la_clase", "mark": "ceniza" } ]
+}

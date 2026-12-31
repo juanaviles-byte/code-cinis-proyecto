@@ -1,0 +1,5 @@
+# Cazador de Sombras: tierra y hojas con huellas
+id cazador_de_sombras
+material experiencia polvo color=4c8a2c,8a5a26,3a2d1e
+gesto apaga
+numero bdeb7e

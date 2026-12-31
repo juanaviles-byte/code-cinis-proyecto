@@ -1,0 +1,11 @@
+# Como se lleva una magia con otra: positivo, amigas; negativo, opuestas. Compartir una magia suma 1.
+virtud|corrupcion|-2
+vigilia|sombras|-2
+oficio|corrupcion|-1
+temple|sombras|-1
+alquimia|vigilia|-1
+virtud|temple|1
+virtud|vigilia|1
+alquimia|oficio|1
+sombras|corrupcion|1
+vigilia|temple|1

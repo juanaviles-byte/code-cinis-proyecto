@@ -1,0 +1,957 @@
+{
+ "nombre": "Libro del Botánico de Ceniza",
+ "orden": 2,
+ "tapa_frente": "ceniza_oscura",
+ "tapa_atras": "ceniza_oscura",
+ "lomo": "cuero_oscuro",
+ "costilla": "costilla",
+ "materiales": {
+  "ceniza_oscura": {
+   "colores": [
+    "#3B3A3C",
+    "#343335",
+    "#444345",
+    "#2E2D2F"
+   ]
+  },
+  "parche": {
+   "colores": [
+    "#8E4E2A",
+    "#814625",
+    "#9A5830"
+   ]
+  },
+  "pespunte": {
+   "colores": [
+    "#E8A04A"
+   ],
+   "patron": "liso",
+   "encendido": [
+    "#FFD070"
+   ]
+  },
+  "ambar": {
+   "colores": [
+    "#E09A30",
+    "#D08820",
+    "#F0B048",
+    "#C47C18"
+   ],
+   "encendido": [
+    "#FFB838",
+    "#F0A020",
+    "#FFD060",
+    "#E89018"
+   ]
+  },
+  "tallo": {
+   "colores": [
+    "#7A5230",
+    "#6C4628"
+   ],
+   "patron": "vetas"
+  },
+  "hoja_verde": {
+   "colores": [
+    "#7CC020",
+    "#68A818",
+    "#90D030"
+   ],
+   "patron": "ruido"
+  },
+  "hoja_naranja": {
+   "colores": [
+    "#F08A18",
+    "#E07810",
+    "#FFA030"
+   ],
+   "patron": "ruido",
+   "encendido": [
+    "#FFA028",
+    "#FF8C18",
+    "#FFC050"
+   ]
+  },
+  "espora": {
+   "colores": [
+    "#F8D060",
+    "#F0B830"
+   ],
+   "patron": "ruido",
+   "encendido": [
+    "#FFE890",
+    "#FFD050"
+   ]
+  },
+  "pagina": {
+   "colores": [
+    "#CFC59A",
+    "#C7BC8F",
+    "#D6CDA6"
+   ]
+  },
+  "mancha": {
+   "colores": [
+    "#A89E78",
+    "#9C926C"
+   ]
+  },
+  "tinta": {
+   "colores": [
+    "#33472A",
+    "#2A3C22"
+   ],
+   "patron": "ruido",
+   "encendido": [
+    "#B8F060",
+    "#E8FF9A"
+   ]
+  },
+  "adorno_a": {
+   "colores": [
+    "#4E7A2E",
+    "#446E28"
+   ]
+  },
+  "adorno_b": {
+   "colores": [
+    "#7CB342",
+    "#8BC34A"
+   ]
+  },
+  "adorno_c": {
+   "colores": [
+    "#8E8A82",
+    "#7E7A72",
+    "#9C988E"
+   ]
+  }
+ },
+ "leyenda": {
+  "k": "ceniza_oscura",
+  "a": "parche",
+  "e": "pespunte",
+  "g": "hoja_verde",
+  "t": "tallo",
+  "j": "hoja_naranja"
+ },
+ "portada": [
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkokkkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkokkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkokkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkokkkkkkk",
+  "kkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkk"
+ ],
+ "piezas": [
+  {
+   "nombre": "parches",
+   "en": "frente_tapa",
+   "pivote": [
+    0,
+    0,
+    0
+   ],
+   "cajas": [
+    {
+     "de": [
+      7.5,
+      0,
+      2.5
+     ],
+     "a": [
+      15.5,
+      0.6,
+      7.5
+     ],
+     "mat": "parche",
+     "caras": {
+      "+y": [
+       "aeaeaeae",
+       "aaaaaaaa",
+       "aaaaaaaa",
+       "aaaaaaaa",
+       "eaeaeaea"
+      ]
+     }
+    },
+    {
+     "de": [
+      7.5,
+      0,
+      12.5
+     ],
+     "a": [
+      15.5,
+      0.6,
+      17.5
+     ],
+     "mat": "parche",
+     "caras": {
+      "+y": [
+       "aeaeaeae",
+       "aaaaaaaa",
+       "aaaaaaaa",
+       "aaaaaaaa",
+       "eaeaeaea"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nombre": "raiz_ambar",
+   "en": "frente_tapa",
+   "pivote": [
+    3,
+    0,
+    10
+   ],
+   "cajas": [
+    {
+     "de": [
+      1.5,
+      0,
+      0.5
+     ],
+     "a": [
+      4,
+      1.3,
+      5
+     ],
+     "mat": "ambar"
+    },
+    {
+     "de": [
+      1.5,
+      0,
+      5
+     ],
+     "a": [
+      7,
+      1.3,
+      7.5
+     ],
+     "mat": "ambar"
+    },
+    {
+     "de": [
+      4.5,
+      0,
+      7.5
+     ],
+     "a": [
+      7,
+      1.3,
+      11
+     ],
+     "mat": "ambar"
+    },
+    {
+     "de": [
+      0.5,
+      0,
+      11
+     ],
+     "a": [
+      7,
+      1.3,
+      13.5
+     ],
+     "mat": "ambar"
+    },
+    {
+     "de": [
+      0.5,
+      0,
+      13.5
+     ],
+     "a": [
+      3,
+      1.3,
+      19.5
+     ],
+     "mat": "ambar"
+    },
+    {
+     "de": [
+      -1.7,
+      -1.2,
+      14
+     ],
+     "a": [
+      0.5,
+      1.3,
+      19.5
+     ],
+     "mat": "ambar"
+    }
+   ],
+   "mov": [
+    {
+     "canal": "abrir",
+     "claves": [
+      {
+       "t": 0.1
+      },
+      {
+       "t": 0.5,
+       "esc": [
+        1,
+        1,
+        1.07
+       ],
+       "suave": "sale"
+      },
+      {
+       "t": 0.8,
+       "esc": [
+        1,
+        1,
+        1.03
+       ]
+      }
+     ]
+    },
+    {
+     "canal": "onda",
+     "periodo": 4.6,
+     "brillo": 0.12
+    }
+   ]
+  },
+  {
+   "nombre": "brote_verde",
+   "en": "sobre_frente",
+   "pivote": [
+    5,
+    0,
+    1.8
+   ],
+   "cajas": [
+    {
+     "de": [
+      4.5,
+      0,
+      1.3
+     ],
+     "a": [
+      5.5,
+      5,
+      2.3
+     ],
+     "mat": "tallo"
+    }
+   ],
+   "mov": [
+    {
+     "canal": "abrir",
+     "claves": [
+      {
+       "t": 0.05
+      },
+      {
+       "t": 0.3,
+       "pos": [
+        0,
+        2.5,
+        0
+       ],
+       "suave": "sale"
+      },
+      {
+       "t": 0.7,
+       "pos": [
+        -7.6,
+        3,
+        -5.5
+       ],
+       "rot": [
+        -90,
+        0,
+        0
+       ]
+      },
+      {
+       "t": 0.86,
+       "pos": [
+        -7.6,
+        3,
+        -5.5
+       ],
+       "rot": [
+        -99,
+        0,
+        0
+       ],
+       "suave": "sale"
+      },
+      {
+       "t": 1,
+       "pos": [
+        -7.6,
+        3,
+        -5.5
+       ],
+       "rot": [
+        -90,
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "canal": "lanzar",
+     "claves": [
+      {
+       "t": 0
+      },
+      {
+       "t": 0.3,
+       "esc": [
+        1,
+        1.3,
+        1
+       ],
+       "suave": "sale"
+      },
+      {
+       "t": 1,
+       "esc": [
+        1,
+        1,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "hijos": [
+    {
+     "nombre": "brote_verde_hojas",
+     "pivote": [
+      5,
+      3.5,
+      1.8
+     ],
+     "cajas": [
+      {
+       "de": [
+        0.5,
+        0,
+        1.8
+       ],
+       "a": [
+        9.5,
+        8,
+        1.8
+       ],
+       "mat": "",
+       "caras": {
+        "+z": [
+         "......gg.",
+         ".gg..ggg.",
+         ".ggg.gg..",
+         "..gggg...",
+         "gg..t.gg.",
+         "ggg.tggg.",
+         "..ggtg...",
+         "....t...."
+        ]
+       }
+      },
+      {
+       "de": [
+        5,
+        0,
+        -2.7
+       ],
+       "a": [
+        5,
+        8,
+        6.3
+       ],
+       "mat": "",
+       "caras": {
+        "+x": [
+         "..gg....",
+         "..gg.gg.",
+         ".gg.ggg.",
+         ".g..gg..",
+         "ttttg...",
+         ".gg.ggg.",
+         "..gg.ggg",
+         "..gg..gg",
+         "........"
+        ]
+       }
+      }
+     ],
+     "mov": [
+      {
+       "canal": "onda",
+       "periodo": 2.7,
+       "rot": [
+        0,
+        0,
+        5
+       ],
+       "fase": 0.0
+      },
+      {
+       "canal": "onda",
+       "periodo": 3.9,
+       "rot": [
+        4,
+        0,
+        0
+       ],
+       "fase": 0.3
+      }
+     ]
+    },
+    {
+     "nombre": "brote_verde_espora_1",
+     "pivote": [
+      3.5,
+      7,
+      1.8
+     ],
+     "cajas": [
+      {
+       "de": [
+        3.1,
+        6.6,
+        1.4
+       ],
+       "a": [
+        3.9,
+        7.4,
+        2.2
+       ],
+       "mat": "espora",
+       "brillo": "fijo"
+      }
+     ],
+     "mov": [
+      {
+       "canal": "lanzar",
+       "claves": [
+        {
+         "t": 0,
+         "esc": 0.001
+        },
+        {
+         "t": 0.28,
+         "esc": 0.001
+        },
+        {
+         "t": 0.4,
+         "esc": 1.2,
+         "pos": [
+          0,
+          0.8,
+          0
+         ]
+        },
+        {
+         "t": 0.95,
+         "pos": [
+          -1.7,
+          6.2,
+          -0.7
+         ],
+         "esc": 0.5,
+         "suave": "sale"
+        },
+        {
+         "t": 1,
+         "pos": [
+          -1.7,
+          6.2,
+          -0.7
+         ],
+         "esc": 0.001
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "brote_naranja",
+   "en": "sobre_frente",
+   "pivote": [
+    11,
+    0,
+    1.5
+   ],
+   "cajas": [
+    {
+     "de": [
+      10.5,
+      0,
+      1.0
+     ],
+     "a": [
+      11.5,
+      3.5,
+      2.0
+     ],
+     "mat": "tallo"
+    }
+   ],
+   "mov": [
+    {
+     "canal": "abrir",
+     "claves": [
+      {
+       "t": 0.05
+      },
+      {
+       "t": 0.3,
+       "pos": [
+        0,
+        2.5,
+        0
+       ],
+       "suave": "sale"
+      },
+      {
+       "t": 0.7,
+       "pos": [
+        -13.6,
+        -2,
+        -4.5
+       ],
+       "rot": [
+        -90,
+        0,
+        0
+       ]
+      },
+      {
+       "t": 0.86,
+       "pos": [
+        -13.6,
+        -2,
+        -4.5
+       ],
+       "rot": [
+        -99,
+        0,
+        0
+       ],
+       "suave": "sale"
+      },
+      {
+       "t": 1,
+       "pos": [
+        -13.6,
+        -2,
+        -4.5
+       ],
+       "rot": [
+        -90,
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "canal": "lanzar",
+     "claves": [
+      {
+       "t": 0
+      },
+      {
+       "t": 0.3,
+       "esc": [
+        1,
+        1.3,
+        1
+       ],
+       "suave": "sale"
+      },
+      {
+       "t": 1,
+       "esc": [
+        1,
+        1,
+        1
+       ]
+      }
+     ]
+    }
+   ],
+   "hijos": [
+    {
+     "nombre": "brote_naranja_hojas",
+     "pivote": [
+      11,
+      2.0,
+      1.5
+     ],
+     "cajas": [
+      {
+       "de": [
+        8.5,
+        0.5,
+        1.5
+       ],
+       "a": [
+        13.5,
+        5.5,
+        1.5
+       ],
+       "mat": "",
+       "caras": {
+        "+z": [
+         "j...j",
+         "jj.jj",
+         ".jjj.",
+         "..j..",
+         "..j.."
+        ]
+       }
+      },
+      {
+       "de": [
+        11,
+        0.5,
+        -1.0
+       ],
+       "a": [
+        11,
+        5.5,
+        4.0
+       ],
+       "mat": "",
+       "caras": {
+        "+x": [
+         "...jj",
+         "..jj.",
+         "jjj..",
+         "..jj.",
+         "...jj"
+        ]
+       }
+      }
+     ],
+     "mov": [
+      {
+       "canal": "onda",
+       "periodo": 3.1,
+       "rot": [
+        0,
+        0,
+        5
+       ],
+       "fase": 0.4
+      },
+      {
+       "canal": "onda",
+       "periodo": 3.9,
+       "rot": [
+        4,
+        0,
+        0
+       ],
+       "fase": 0.7
+      }
+     ]
+    },
+    {
+     "nombre": "brote_naranja_espora_1",
+     "pivote": [
+      12.5,
+      4.5,
+      1.5
+     ],
+     "cajas": [
+      {
+       "de": [
+        12.1,
+        4.1,
+        1.1
+       ],
+       "a": [
+        12.9,
+        4.9,
+        1.9
+       ],
+       "mat": "espora",
+       "brillo": "fijo"
+      }
+     ],
+     "mov": [
+      {
+       "canal": "lanzar",
+       "claves": [
+        {
+         "t": 0,
+         "esc": 0.001
+        },
+        {
+         "t": 0.36000000000000004,
+         "esc": 0.001
+        },
+        {
+         "t": 0.48000000000000004,
+         "esc": 1.2,
+         "pos": [
+          0,
+          0.8,
+          0
+         ]
+        },
+        {
+         "t": 0.95,
+         "pos": [
+          1.7,
+          6.2,
+          0.7
+         ],
+         "esc": 0.5,
+         "suave": "sale"
+        },
+        {
+         "t": 1,
+         "pos": [
+          1.7,
+          6.2,
+          0.7
+         ],
+         "esc": 0.001
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sonido": {
+  "abrir": [
+   [
+    "minecraft:item.armor.equip_leather",
+    0.4,
+    1.2
+   ],
+   [
+    "minecraft:block.azalea_leaves.place",
+    0.6,
+    1.1,
+    3
+   ],
+   [
+    "minecraft:item.book.page_turn",
+    0.8,
+    0.9,
+    6
+   ],
+   [
+    "minecraft:block.roots.place",
+    0.5,
+    1.0,
+    13
+   ]
+  ],
+  "cerrar": [
+   [
+    "minecraft:item.book.page_turn",
+    0.55,
+    0.75
+   ],
+   [
+    "minecraft:block.azalea_leaves.break",
+    0.5,
+    1.0,
+    3
+   ],
+   [
+    "minecraft:item.book.put",
+    0.8,
+    0.85,
+    6
+   ]
+  ],
+  "lanzar": [
+   [
+    "minecraft:block.azalea_leaves.hit",
+    0.7,
+    1.3
+   ],
+   [
+    "minecraft:block.moss.place",
+    0.5,
+    1.5,
+    4
+   ]
+  ]
+ },
+ "brasa": [
+  "oficio",
+  "alquimia"
+ ],
+ "dibujos": {
+  "pagina_izq": [
+   "1.112..........",
+   ".12............",
+   "21.2..3........",
+   "..1............",
+   "1..............",
+   "1...........3..",
+   ".1...........3.",
+   ".2.............",
+   "...............",
+   "...............",
+   "...............",
+   "...............",
+   "..............1",
+   "...3..........1",
+   "....3.......1..",
+   ".........332.12",
+   "........333321.",
+   "......3333211.1"
+  ],
+  "pagina_der": [
+   "..........211.1",
+   ".....3......21.",
+   "...........2.12",
+   "..3.........1..",
+   "..............1",
+   "..............1",
+   ".............1.",
+   ".............2.",
+   "...............",
+   "...............",
+   "...............",
+   "...............",
+   "1..............",
+   "1..............",
+   "..1............",
+   "21.2...........",
+   ".12......3.....",
+   "1.112.........."
+  ]
+ },
+ "clase": 11
+}

@@ -1,0 +1,62 @@
+{
+ "nombre": "Libro de retazos",
+ "orden": 0,
+ "tapa_frente": "cuero_a",
+ "tapa_atras": "cuero_oscuro",
+ "lomo": "cuero_oscuro",
+ "costilla": "costilla",
+ "esquinas": "cantonera",
+ "brasa": [
+  "alquimia"
+ ],
+ "leyenda": {
+  "a": "cuero_a",
+  "g": "cuero_gris",
+  "r": "cuero_granate",
+  "d": "cuero_oscuro"
+ },
+ "portada": [
+  "aaaaaaaagggggggg",
+  "aaaaaaaagggggggg",
+  "aaaaaaasgggggggg",
+  "aaaaaaaagggggggg",
+  "aaaaaaasgggggggg",
+  "aaaaaaaagggggggg",
+  "gsgsgsgsrsrsrsrs",
+  "ggggggggrrrrrrrr",
+  "gggggggsrrrrrrrr",
+  "ggggggggrrrrrrrr",
+  "gggggggsrrrrrrrr",
+  "ggggggggrrrrrrrr",
+  "gggggggsrrrrrrrr",
+  "asasasasrsrsrsrs",
+  "aaaaaaaarrrrrrrr",
+  "aaaaaaasrrrrrrrr",
+  "aaaaaaaarrrrrrrr",
+  "aaaaaaasrrrrrrrr",
+  "aaaaaaaarrrrrrrr",
+  "aaaaaaaarrrrrrrr"
+ ],
+ "contraportada": [
+  "rrrrrrrrdddddddd",
+  "rrrrrrrrdddddddd",
+  "rrrrrrrrsddddddd",
+  "rrrrrrrrdddddddd",
+  "rrrrrrrrsddddddd",
+  "rrrrrrrrdddddddd",
+  "rrrrrrrrsddddddd",
+  "rrrrrrrrdddddddd",
+  "rrrrrrrrsddddddd",
+  "rrrrrrrrdddddddd",
+  "asasasasdsdsdsds",
+  "aaaaaaaadddddddd",
+  "aaaaaaasdddddddd",
+  "aaaaaaaadddddddd",
+  "aaaaaaasdddddddd",
+  "aaaaaaaadddddddd",
+  "aaaaaaasdddddddd",
+  "aaaaaaaadddddddd",
+  "aaaaaaasdddddddd",
+  "aaaaaaaadddddddd"
+ ]
+}

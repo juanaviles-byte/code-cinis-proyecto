@@ -1,0 +1,15 @@
+# id|estructura|nombre|donde esta|que tiene|clases que se sienten en casa|lo que regala
+herreros|codecinis:aldea_herreros|Los herreros|Montaña y colinas, bajo tierra|Un Fogón armado y herreros que le dan tu trato al arma por la mitad|43,21,19,16,9,5|minecraft:amethyst_shard
+copas|codecinis:aldea_copas|Las copas|Bosque y jungla|Casas sobre los árboles, unidas por puentes|14,6,8,12|minecraft:honeycomb
+hongal|codecinis:aldea_hongal|El hongal|Bosque oscuro y pantano|Los hongos del mundo crecen ahí|11,22,24,20|minecraft:glow_ink_sac
+islas|codecinis:aldea_islas|Las islas|Sobre el mar|Se sube por una columna de agua|4,13,17,1|minecraft:phantom_membrane
+llanura|minecraft:village_plains|Aldea de la llanura|Llanura y pradera|Huertas, y casas que sumamos|15,18,3,23|minecraft:gold_ingot
+desierto|minecraft:village_desert|Aldea del desierto|Desierto|Pozos y sombra|2,17,10|minecraft:quartz
+sabana|minecraft:village_savanna|Aldea de la sabana|Sabana|Se ve venir a cualquiera|6,21,7|minecraft:copper_ingot
+nieve|minecraft:village_snowy|Aldea de la nieve|Llanura nevada|Fuego siempre prendido|0,15,22|minecraft:diamond
+taiga|minecraft:village_taiga|Aldea de la taiga|Taiga|Madera, lobos y zorros|14,9,8|minecraft:emerald
+palafitos|codecinis:aldea_palafitos|Los palafitos|Pantano y manglar|Casas sobre pilotes y un muelle donde se junta todo|22,24,17,11|minecraft:clay_ball
+caleta|codecinis:aldea_caleta|La caleta|Playa|Botes, un secadero y vidrio de arena|4,6,18,13|minecraft:nautilus_shell
+cerro|codecinis:aldea_cerro|El cerro|Montaña y colinas|Casas de colores en niveles y un mirador|9,15,12,3|minecraft:lapis_lazuli
+socavon|codecinis:aldea_socavon|El socavón|Bajo tierra, junto a las minas|Galerías, rieles y un ascensor de carga|20,21,19,5|minecraft:raw_gold
+cascada|codecinis:aldea_cascada|La cascada|Detrás de una caída de agua|Una cueva con la caída como puerta y una rueda grande|4,14,17,22|minecraft:prismarine_crystals

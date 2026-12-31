@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "I I",
+  "CIC",
+  "B B"
+ ],
+ "key": {
+  "I": {
+   "item": "minecraft:iron_ingot"
+  },
+  "C": {
+   "item": "minecraft:copper_ingot"
+  },
+  "B": {
+   "item": "minecraft:brick"
+  }
+ },
+ "result": {
+  "item": "codecinis:maestro_del_crisol"
+ }
+}

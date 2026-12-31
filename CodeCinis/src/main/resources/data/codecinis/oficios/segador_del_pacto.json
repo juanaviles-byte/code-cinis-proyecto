@@ -1,0 +1,47 @@
+{
+ "recetas": [
+  {
+   "nombre": "trato",
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:ink_sac",
+     "dice": "Pon tinta"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:paper",
+     "dice": "Ahora el papel"
+    },
+    {
+     "gesto": "SIGUE",
+     "puntos": [
+      [
+       4,
+       10
+      ],
+      [
+       8,
+       6
+      ],
+      [
+       12,
+       11
+      ]
+     ],
+     "margen": 4,
+     "dice": "Escribe: mantén R2 y sigue los tres puntos"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Fírmalo con un tajo: R2"
+    }
+   ],
+   "sale": "minecraft:ink_sac",
+   "raroDeCada100": 8,
+   "raro": "minecraft:glow_ink_sac"
+  }
+ ]
+}

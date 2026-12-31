@@ -1,0 +1,4 @@
+package android.graphics; import java.awt.image.BufferedImage;
+public class Bitmap { public enum Config { ARGB_8888, HARDWARE } final BufferedImage b; Bitmap(BufferedImage b) { this.b = b; }
+    public static Bitmap createBitmap(int w, int h, Config c) { return new Bitmap(new BufferedImage(w, h, BufferedImage.TYPE_INT_ARGB)); } public static Bitmap createBitmap(int[] p, int w, int h, Config c) { Bitmap b = createBitmap(w, h, c); b.setPixels(p, 0, w, 0, 0, w, h); return b; }
+    public void setPixels(int[] p, int o, int s, int x, int y, int w, int h) { b.setRGB(x, y, w, h, p, o, s); } public void getPixels(int[] p, int o, int s, int x, int y, int w, int h) { b.getRGB(x, y, w, h, p, o, s); } public Bitmap copy(Config c, boolean m) { return new Bitmap(b); } public void recycle() { } public int getWidth() { return b.getWidth(); } public int getHeight() { return b.getHeight(); } }

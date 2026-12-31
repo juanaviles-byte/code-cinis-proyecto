@@ -1,0 +1,350 @@
+{
+ "_": "Lo escribe tools/experiencia/experiencia.py: cambiar ahí. Cada dibujo mide 194 por 87: arriba el marco vacío, de 194 por 14, y desde el renglón 15 doce muestras del dibujo lleno, de 180 por 6. Sus datos (materia, gesto y color del número) están en experiencia/<datos>.txt. Se carga solo el de la clase que se lleva.",
+ "muestras": 12,
+ "muestras_por_segundo": 8,
+ "sin_clase": {
+  "dibujo": "sin_clase",
+  "datos": "sin_clase",
+  "clase_anterior": null,
+  "deidad": null,
+  "mala_senda": null
+ },
+ "clases": {
+  "heraldo_de_los_dioses": {
+   "nombre": "Heraldo de los Dioses",
+   "dibujo": "heraldo_de_los_dioses",
+   "datos": "heraldo_de_los_dioses",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "monarca_del_abismo": {
+   "nombre": "Monarca del Abismo",
+   "dibujo": "monarca_del_abismo",
+   "datos": "monarca_del_abismo",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "gran_alquimista": {
+   "nombre": "Gran Alquimista",
+   "dibujo": "gran_alquimista",
+   "datos": "gran_alquimista",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "arquitecto_del_sello": {
+   "nombre": "Canciller del Velo",
+   "dibujo": "arquitecto_del_sello",
+   "datos": "arquitecto_del_sello",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "senor_de_los_elementos": {
+   "nombre": "Señor de los Elementos",
+   "dibujo": "senor_de_los_elementos",
+   "datos": "senor_de_los_elementos",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "campeon_del_codice": {
+   "nombre": "Campeón del Códice",
+   "dibujo": "campeon_del_codice",
+   "datos": "campeon_del_codice",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "vigia_del_horizonte": {
+   "nombre": "Vigía del Horizonte",
+   "dibujo": "vigia_del_horizonte",
+   "datos": "vigia_del_horizonte",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "invocador_de_materia": {
+   "nombre": "Invocador de Materia",
+   "dibujo": "invocador_de_materia",
+   "datos": "invocador_de_materia",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "sombra_del_umbral": {
+   "nombre": "Sombra del Umbral",
+   "dibujo": "sombra_del_umbral",
+   "datos": "sombra_del_umbral",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "baluarte_del_temple": {
+   "nombre": "Baluarte del Temple",
+   "dibujo": "baluarte_del_temple",
+   "datos": "baluarte_del_temple",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "juez_crepuscular": {
+   "nombre": "Juez Crepuscular",
+   "dibujo": "juez_crepuscular",
+   "datos": "juez_crepuscular",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "botanico_de_ceniza": {
+   "nombre": "Botánico de Ceniza",
+   "dibujo": "botanico_de_ceniza",
+   "datos": "botanico_de_ceniza",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "inquisidor_del_umbral": {
+   "nombre": "Inquisidor del Umbral",
+   "dibujo": "inquisidor_del_umbral",
+   "datos": "inquisidor_del_umbral",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "filo_tempestuoso": {
+   "nombre": "Filo Tempestuoso",
+   "dibujo": "filo_tempestuoso",
+   "datos": "filo_tempestuoso",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "cazador_de_sombras": {
+   "nombre": "Cazador de Sombras",
+   "dibujo": "cazador_de_sombras",
+   "datos": "cazador_de_sombras",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "caballero_del_alba": {
+   "nombre": "Caballero del Alba",
+   "dibujo": "caballero_del_alba",
+   "datos": "caballero_del_alba",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "caballero_de_la_deuda": {
+   "nombre": "Caballero de la Deuda",
+   "dibujo": "caballero_de_la_deuda",
+   "datos": "caballero_de_la_deuda",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "alquimista_errante": {
+   "nombre": "Alquimista Errante",
+   "dibujo": "alquimista_errante",
+   "datos": "alquimista_errante",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "guardia_del_sello_vivo": {
+   "nombre": "Guardia del Sello Vivo",
+   "dibujo": "guardia_del_sello_vivo",
+   "datos": "guardia_del_sello_vivo",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "maestro_del_crisol": {
+   "nombre": "Maestro del Crisol",
+   "dibujo": "maestro_del_crisol",
+   "datos": "maestro_del_crisol",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "nigromante_de_escoria": {
+   "nombre": "Nigromante de Escoria",
+   "dibujo": "nigromante_de_escoria",
+   "datos": "nigromante_de_escoria",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "artillero_de_forja": {
+   "nombre": "Artillero de Forja",
+   "dibujo": "artillero_de_forja",
+   "datos": "artillero_de_forja",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "boticario_del_alba": {
+   "nombre": "Boticario del Alba",
+   "dibujo": "boticario_del_alba",
+   "datos": "boticario_del_alba",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "segador_del_pacto": {
+   "nombre": "Segador del Pacto",
+   "dibujo": "segador_del_pacto",
+   "datos": "segador_del_pacto",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "destilador_sombrio": {
+   "nombre": "Destilador Sombrío",
+   "dibujo": "destilador_sombrio",
+   "datos": "destilador_sombrio",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "soberano_de_la_sima": {
+   "nombre": "Soberano de la Sima",
+   "dibujo": "soberano_de_la_sima",
+   "datos": "soberano_de_la_sima",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "artifice_del_azogue": {
+   "nombre": "Página cerrada",
+   "dibujo": "artifice_del_azogue",
+   "datos": "artifice_del_azogue",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "redentor_de_ceniza": {
+   "nombre": "Página cerrada",
+   "dibujo": "redentor_de_ceniza",
+   "datos": "redentor_de_ceniza",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "heraldo_caido": {
+   "nombre": "Página cerrada",
+   "dibujo": "heraldo_caido",
+   "datos": "heraldo_caido",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "martir_del_voto": {
+   "nombre": "Página cerrada",
+   "dibujo": "martir_del_voto",
+   "datos": "martir_del_voto",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "usurero_de_almas": {
+   "nombre": "Página cerrada",
+   "dibujo": "usurero_de_almas",
+   "datos": "usurero_de_almas",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "cronista_del_primer_trazo": {
+   "nombre": "Página cerrada",
+   "dibujo": "cronista_del_primer_trazo",
+   "datos": "cronista_del_primer_trazo",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "asesino_del_vapor": {
+   "nombre": "Página cerrada",
+   "dibujo": "asesino_del_vapor",
+   "datos": "asesino_del_vapor",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "templario_elemental": {
+   "nombre": "Página cerrada",
+   "dibujo": "templario_elemental",
+   "datos": "templario_elemental",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "amo_de_la_caceria_salvaje": {
+   "nombre": "Página cerrada",
+   "dibujo": "amo_de_la_caceria_salvaje",
+   "datos": "amo_de_la_caceria_salvaje",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "monje_de_la_ceniza_calma": {
+   "nombre": "Página cerrada",
+   "dibujo": "monje_de_la_ceniza_calma",
+   "datos": "monje_de_la_ceniza_calma",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "ballestero_exorcista": {
+   "nombre": "Página cerrada",
+   "dibujo": "ballestero_exorcista",
+   "datos": "ballestero_exorcista",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "custodio_de_reliquias": {
+   "nombre": "Página cerrada",
+   "dibujo": "custodio_de_reliquias",
+   "datos": "custodio_de_reliquias",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "escultor_de_serafines": {
+   "nombre": "Página cerrada",
+   "dibujo": "escultor_de_serafines",
+   "datos": "escultor_de_serafines",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "tejedor_de_quimeras": {
+   "nombre": "Página cerrada",
+   "dibujo": "tejedor_de_quimeras",
+   "datos": "tejedor_de_quimeras",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "arquitecto_del_golem_hueco": {
+   "nombre": "Página cerrada",
+   "dibujo": "arquitecto_del_golem_hueco",
+   "datos": "arquitecto_del_golem_hueco",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  },
+  "fundidor_de_juramentos": {
+   "nombre": "Página cerrada",
+   "dibujo": "fundidor_de_juramentos",
+   "datos": "fundidor_de_juramentos",
+   "clase_anterior": null,
+   "deidad": null,
+   "mala_senda": null
+  }
+ }
+}

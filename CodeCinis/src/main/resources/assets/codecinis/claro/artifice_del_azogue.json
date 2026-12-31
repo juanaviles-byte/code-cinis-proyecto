@@ -1,0 +1,51 @@
+{
+ "clase": 44,
+ "nota": "Con la mano vacía. El metal se recarga solo si no peleas, o comiendo lingotes.",
+ "cerrado": [
+  {
+   "boton": "abajo+",
+   "hace": "Cúbrete de metal",
+   "cuando": "metal_guardado"
+  },
+  {
+   "boton": "R2",
+   "hace": "Corta con la hoja",
+   "cuando": "metal_puesto+mano_vacia+enemigo"
+  },
+  {
+   "boton": "R2+",
+   "hace": "Dispara con cuatro brazos",
+   "cuando": "metal_puesto+mano_vacia+enemigo"
+  },
+  {
+   "boton": "agachado R2+",
+   "hace": "Todo el metal en un golpe",
+   "cuando": "metal_puesto+mano_vacia+enemigo"
+  },
+  {
+   "boton": "L2",
+   "hace": "Tráelo con hilos y léelo",
+   "cuando": "metal_puesto+mano_vacia+enemigo"
+  },
+  {
+   "boton": "L2+",
+   "hace": "Enciérralo en una jaula",
+   "cuando": "metal_puesto+mano_vacia+enemigo"
+  },
+  {
+   "boton": "izquierda",
+   "hace": "Traje solo, gigante, filo y terminal",
+   "cuando": "metal_puesto"
+  },
+  {
+   "boton": "agachado izquierda",
+   "hace": "Abre tu mazo",
+   "cuando": "con_cartas"
+  },
+  {
+   "boton": "L2",
+   "hace": "Dale ese metal",
+   "cuando": "metal_en_mano"
+  }
+ ]
+}

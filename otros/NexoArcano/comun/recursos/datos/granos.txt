@@ -1,0 +1,6 @@
+# Cómo se mueven los pixeles. Medidas en bloques y ticks (20 por segundo)
+lado 0.0625
+viaje dura 15 a 30, curva de segundo grado, llega frenando
+cae acelera 0.0052 por tick, se apaga a los 28
+respira 0.010 cada 37 ticks
+color plano, veinte escalones por canal

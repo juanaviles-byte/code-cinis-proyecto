@@ -1,0 +1,73 @@
+{
+  "clase": 20,
+  "dificultad": 5,
+  "pilares": [
+    "corrupcion",
+    "naturaleza"
+  ],
+  "habitos": [
+    "USO",
+    "OSCURIDAD",
+    "NOCHE"
+  ],
+  "eje": 4,
+  "oferta": "Usas las cosas hasta que no queda cosa. Y después guardas el palo. Me parece respetuoso.",
+  "frase": "Lo que botan los demás todavía se acuerda de para qué servía.",
+  "objeto": "Herramienta Vencida",
+  "lugar": "Un montón de cosas rotas",
+  "vivencia": {
+    "hecho": "QUIEBRA",
+    "veces": 5,
+    "dias": 3,
+    "distinto": "herramienta"
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "PON",
+        "que": "#codecinis:roto",
+        "dice": "Algo roto"
+      },
+      {
+        "gesto": "PON",
+        "que": "minecraft:string",
+        "dice": "Una amarra"
+      },
+      {
+        "gesto": "GOLPEA",
+        "veces": 3,
+        "ticks": 14,
+        "dice": "Dale su último uso"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "VENCE",
+    "veces": 1,
+    "cuando": [
+      "herramienta_gastada"
+    ]
+  },
+  "otra": {
+    "hecho": "HACE",
+    "veces": 1,
+    "cuando": [
+      "de_restos",
+      "para_otro"
+    ]
+  },
+  "eco": {
+    "dice": "Lo que se te rompe en la mano da un último golpe.",
+    "hecho": "QUIEBRA",
+    "cuando": [],
+    "efecto": "golpe",
+    "cuanto": 30,
+    "descanso": 0
+  },
+  "despide": "El costal se queda. Hay una azada que insiste en despedirse.",
+  "recibe": "No botes nada. Nada. Ni eso. Eso menos."
+}

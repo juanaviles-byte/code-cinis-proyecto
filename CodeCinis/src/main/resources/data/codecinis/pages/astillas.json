@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:astillas",
+  "index": 840,
+  "type": "conjuro",
+  "pillar": "sombras",
+  "margin": "lejos",
+  "cost": 10,
+  "effect": "codecinis:astillas",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

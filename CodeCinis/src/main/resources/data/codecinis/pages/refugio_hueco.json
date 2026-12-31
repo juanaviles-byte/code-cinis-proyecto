@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:refugio_hueco",
+ "index": 877,
+ "type": "conjuro",
+ "pillar": "temple",
+ "margin": "lejos",
+ "cost": 14,
+ "effect": "codecinis:refugio_hueco",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

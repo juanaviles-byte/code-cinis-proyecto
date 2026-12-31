@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:farol",
+ "index": 873,
+ "type": "conjuro",
+ "pillar": "oficio",
+ "margin": "lejos",
+ "cost": 14,
+ "effect": "codecinis:farol",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

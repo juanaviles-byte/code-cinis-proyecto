@@ -1,0 +1,4 @@
+id redentor_de_ceniza
+material experiencia polvo color=1a181a,787470
+gesto onda
+numero ededf0

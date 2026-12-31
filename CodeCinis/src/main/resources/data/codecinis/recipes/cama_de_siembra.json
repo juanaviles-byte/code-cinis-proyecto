@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "show_notification": false,
+ "pattern": [
+  "HTH",
+  "PPP"
+ ],
+ "key": {
+  "H": {
+   "tag": "forge:mushrooms"
+  },
+  "T": {
+   "item": "minecraft:dirt"
+  },
+  "P": {
+   "tag": "minecraft:planks"
+  }
+ },
+ "result": {
+  "item": "codecinis:cama_de_siembra"
+ }
+}

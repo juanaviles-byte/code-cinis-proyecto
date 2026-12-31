@@ -1,0 +1,80 @@
+{
+  "clase": 3,
+  "dificultad": 3,
+  "pilares": [
+    "vigilia"
+  ],
+  "habitos": [
+    "CUMPLE",
+    "ALDEA",
+    "TRATO"
+  ],
+  "eje": 2,
+  "oferta": "El desorden es un lugar al que todavía nadie le puso esquinas.",
+  "frase": "El desorden es un lugar al que todavía nadie le puso esquinas.",
+  "objeto": "Esquina Exacta",
+  "lugar": "Cualquier suelo firme",
+  "vivencia": {
+    "hecho": "INTERCAMBIA",
+    "veces": 4,
+    "distinto": "trato",
+    "dias": 2
+  },
+  "tambien": {
+    "hecho": "CUMPLE",
+    "veces": 4,
+    "distinto": "trato",
+    "dias": 2
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "TOCA",
+        "que": "",
+        "veces": 4,
+        "dice": "Marca cuatro esquinas"
+      },
+      {
+        "gesto": "PON",
+        "que": "minecraft:paper",
+        "dice": "Escribe la ley: papel"
+      },
+      {
+        "gesto": "MANTEN",
+        "ticks": 40,
+        "dice": "La plomada, quieta"
+      },
+      {
+        "gesto": "GOLPEA",
+        "veces": 1,
+        "ticks": 0,
+        "dice": "Cierra"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "CUMPLE",
+    "veces": 1
+  },
+  "otra": {
+    "hecho": "VENCE",
+    "veces": 2,
+    "cuando": [
+      "dentro_de_lo_suyo"
+    ]
+  },
+  "eco": {
+    "dice": "Quieto dentro de tu casa, recibes menos empujones.",
+    "hecho": "QUIETO",
+    "cuando": [],
+    "efecto": "firme",
+    "cuanto": 1,
+    "descanso": 0
+  },
+  "despide": "Me dejaste derecho. Va a costar volver a arrugarme.",
+  "recibe": "¿Mides antes o después? Aquí es antes. Lo otro se llama agujero."
+}

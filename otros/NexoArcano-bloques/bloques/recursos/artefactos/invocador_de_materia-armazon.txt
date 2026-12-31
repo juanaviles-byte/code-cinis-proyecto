@@ -1,0 +1,43 @@
+# Ficha común: vale para la versión base (libro) y la cúbica (Bloques).
+id invocador_de_materia-armazon
+nombre Armazón
+clase invocador_de_materia
+pilares oficio
+pedido constructo | propuesta: el juego todavía no lo tiene | cinco bytes, qué bloque va en la cabeza, el torso, el brazo corto, el brazo largo y la base: 0 hierro, 1 cobre, 2 piedra
+
+[gesto] igual en las dos
+Tomar bloques de tres pilas y encajarlos en los cinco huecos. También sirve tocar una pila: el bloque va al hueco que sigue, de abajo hacia arriba. Después, dar el golpe.
+No usa ninguno de los siete gestos comunes: su acción es encajar.
+Se puede deshacer: un bloque se saca o se cambia las veces que quieras, y el golpe se detiene hasta 1,4 segundos después de pedirlo. Repetirlo no da nada.
+
+[estados] iguales en las dos
+quieto            el armazón vacío, un poco inclinado, con el bloque morado flotando encima
+tomado            cada bloque toma la forma de su hueco y suelta su polvo al calzar
+listo             el bloque morado gira rápido y suelta chispas; todavía se puede detener
+aceptado          el bloque morado baja y golpea; el cuerpo se endereza y sus juntas brillan verde claro
+faltan materiales el último bloque puesto se vuelve arena y cae
+aquí no se puede  se desarma en orden y cada bloque vuelve a su pila
+mala senda        de las juntas crecen raíces oscuras que lo tuercen
+
+[materia viva] recursos/materia/invocador_de_materia.txt
+suelta     polvo de hierro, de cobre o de piedra, chispas moradas y luz verde
+reacciona  nada: cada polvo cae, se apila y se deshace
+deja       polvo y arena en el suelo: se deshacen solos
+barrido    un borde verde y morado que deja polvo de los tres bloques
+
+[diseño base] base/nexo/motor/ArmazonBase.java
+Un armazón de madera de pie sobre la mesa, tres pilas a la izquierda y el bloque morado encima.
+colores madera 7a5a38 94704a · hierro c4ccd2 · cobre c87848 · piedra 868b92 · morado 9a50d8 4a2470 · juntas b4ffa4
+Por ahora muestra los estados con un solo cuerpo; en ella el bloque que se vuelve arena es el torso. Falta unirla al dedo.
+
+[diseño cúbico] src/nexo/bloques/ArmazonBloques.java
+El mismo cuerpo en cubos. No es un gólem: la cabeza está corrida, un brazo es corto y el otro casi llega al suelo, y no tiene piernas.
+colores madera 7c5e3c b49468 · hierro b4bcc4 eef2f4 · cobre b8683c eaa87c · piedra 6a6f76 a4a9b0 · morado 9a54dc dcb4ff · juntas b0f8a0
+
+[en el juego] propuesta, sin construir
+El cuerpo aparece delante de la persona, hecho con los mismos bloques y en el mismo lugar.
+Qué hace cada bloque, cuánto dura y cuánto cuesta lo decide el juego.
+
+[peso de dibujo] medido en el PC
+cúbico  de 10 a 16 llamadas y unos 5.860 triángulos en toda la pantalla; 2.750 son del armazón, los bloques y las pilas. Un cuadro en uso tarda unos 0,6 ms
+base    unos 5.700 triángulos del artefacto, sumados a los del libro

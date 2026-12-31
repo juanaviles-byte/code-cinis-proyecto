@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id nigromante_de_escoria
+nombre Nigromante de Escoria
+pilares corrupcion oficio
+frase Eso que ibas a botar todavía tiene una fuerza, la última. Huele pésimo. Sirve.
+artefacto Urna de escoria
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 14160f 22261a a01c3c 78d048 f0ffd0
+brasa apagada 45423f 5d5a57 3a3735 4c4845 605b57
+brasa mala 0c0a0a 1a1214 2c0e18 541a2c 8a2840

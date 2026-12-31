@@ -1,0 +1,5 @@
+# Guardia del Sello Vivo: polvo de runa entre dos luces
+id guardia_del_sello_vivo
+material experiencia polvo color=5fa8c9,9fd8ee,d6f3fc,ffffff
+gesto onda
+numero d6f3fc

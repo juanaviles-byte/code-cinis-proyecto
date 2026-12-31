@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:arco",
+  "index": 826,
+  "type": "conjuro",
+  "pillar": "temple",
+  "margin": "lejos",
+  "cost": 14,
+  "effect": "codecinis:arco",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

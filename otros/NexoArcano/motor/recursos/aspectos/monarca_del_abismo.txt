@@ -1,0 +1,377 @@
+# Pura de Sombras. Pieza grande: lámina 3, libro 2. Tinta clara sobre papel oscuro; mandan las torres, los escalones y las cadenas.
+gesto corte
+signos quiebre
+papel 252021 292425
+tinta f2e7e9 f2e7e9
+cuero 1c0a0f
+metal 841e34
+canto 383233
+brasa viva roca=190c0f calor=1
+brasa apagada roca=5e5a56 calor=0.05
+brasa mala roca=100e0e calor=0.03
+chispas d02a4a eedfe2
+flota polvo 12 a01c38 d02a4a
+pagina Lleva cada sombra a su fila: adelante, detrás o a descansar. | Toca una torre para dar la orden. Si dudas, detenla enseguida.
+arbol 380f18 d8305a 8c273c eedfe2
+senda 7c6f72 aa9c9f 671627 27080f
+marca 8 .3 2 4.0
+# tapa cerrada: piedra negra y vino con cuadritos encendidos y dos torres en escalones
+tapa cuero 8 0.02 0 15.6 0.12 20.6 1e0c11
+tapa cuero 4.4 0.09 -3.2 2 0.12 1.6 12060a
+tapa cuero 9.4 0.09 -1.6 2.4 0.12 1.8 341019
+tapa cuero 6.2 0.09 1.4 2 0.12 2 341019
+tapa cuero 2.2 0.09 1.2 1.6 0.12 1.4 12060a
+tapa cuero 10.6 0.09 3.2 1.8 0.12 1.4 12060a
+tapa cuero 8 0.09 -7.8 2.2 0.12 1.8 12060a
+tapa cuero 13.6 0.09 3.8 1.6 0.12 1.8 341019
+tapa cuero 7.4 0.14 -4.6 0.95 0.14 0.95 b81c3c 0.25
+tapa cuero 4.2 0.14 -0.9 0.95 0.14 0.95 b81c3c 0.25
+tapa cuero 9.8 0.14 1 0.95 0.14 0.95 b81c3c 0.25
+tapa cuero 6.6 0.14 3 0.95 0.14 0.95 b81c3c 0.25
+tapa cuero 1.7 0.14 3.2 0.95 0.14 0.95 b81c3c 0.25
+tapa cuero 14.4 0.14 5.4 0.95 0.14 0.95 b81c3c 0.25
+tapa cuero 11.6 0.14 -2.9 0.95 0.14 0.95 b81c3c 0.25
+tapa cuero 8.6 0.14 -3 0.7 0.14 0.7 d02a4a 0.55
+tapa cuero 3.1 0.14 2 0.7 0.14 0.7 d02a4a 0.55
+tapa cuero 2.7 0.55 -7.2 5.4 1.12 5.4 1c0a0f
+tapa cuero 2.6 1.67 -7.16 4.3 1.12 4.3 280e16
+tapa cuero 2.5 2.79 -7.12 3.3 1.12 3.3 3a121e
+tapa cuero 2.4 3.91 -7.08 2.3 1.12 2.3 521628
+tapa cuero 2.3 5.03 -7.04 1.5 1.12 1.5 6e1a2e
+tapa cuero 2.25 5.8 -7.05 1.5 0.4 1.5 d02a4a 0.9
+tapa cuero 2.25 6.5 -7.05 1.1 1.1 1.1 0c0408
+tapa cuero 2.35 7.3 -7.15 0.66 0.8 0.66 14060a
+tapa cuero 1.75 6.75 -6.65 0.36 0.7 0.36 b81c3c 0.6
+tapa cuero 2.8 6.95 -7.35 0.3 0.6 0.3 0c0408
+tapa cuero 2.7 0.6 -4.5 0.7 0.55 0.2 d02a4a 0.7
+tapa cuero 2.5 2.84 -5.47 0.7 0.55 0.2 d02a4a 0.7
+tapa cuero 13.2 0.55 -7.2 5.4 1.12 5.4 1c0a0f
+tapa cuero 13.3 1.67 -7.16 4.3 1.12 4.3 280e16
+tapa cuero 13.4 2.79 -7.12 3.3 1.12 3.3 3a121e
+tapa cuero 13.5 3.91 -7.08 2.3 1.12 2.3 521628
+tapa cuero 13.6 5.03 -7.04 1.5 1.12 1.5 6e1a2e
+tapa cuero 13.65 5.8 -7.05 1.5 0.4 1.5 d02a4a 0.9
+tapa cuero 13.65 6.5 -7.05 1.1 1.1 1.1 0c0408
+tapa cuero 13.75 7.3 -7.15 0.66 0.8 0.66 14060a
+tapa cuero 13.15 6.75 -6.65 0.36 0.7 0.36 b81c3c 0.6
+tapa cuero 14.2 6.95 -7.35 0.3 0.6 0.3 0c0408
+tapa cuero 13.2 0.6 -4.5 0.7 0.55 0.2 d02a4a 0.7
+tapa cuero 13.4 2.84 -5.47 0.7 0.55 0.2 d02a4a 0.7
+# la sombra derramada y sus dos cadenas
+tapa cuero 4.05 0.13 5.033 1.8 0.16 0.9 a81c38 0.15
+tapa cuero 4.1 0.13 5.833 3.3 0.16 0.9 a81c38 0.15
+tapa cuero 10.45 0.13 5.833 2 0.16 0.9 a81c38 0.15
+tapa cuero 4.4 0.13 6.633 5.1 0.16 0.9 a81c38 0.15
+tapa cuero 10.5 0.13 6.633 3.7 0.16 0.9 a81c38 0.15
+tapa cuero 7.15 0.13 7.433 11.6 0.16 0.9 a81c38 0.15
+tapa cuero 7.6 0.13 8.333 13.9 0.16 0.9 a81c38 0.15
+tapa cuero 7.85 0.13 9.333 15.2 0.16 0.9 a81c38 0.15
+tapa cuero 7.45 0.13 4.7 1 0.16 1 a81c38 0.15
+tapa cuero 13.7 0.13 6.5 1.1 0.16 1.1 a81c38 0.15
+tapa cuero 11.85 0.13 4.3 0.8 0.16 0.8 a81c38 0.15
+tapa cuero 4.05 0.2 5.2 1.3 0.18 0.95 0a0305
+tapa cuero 4.1 0.2 6 2.8 0.18 0.95 0a0305
+tapa cuero 10.45 0.2 6 1.5 0.18 0.95 0a0305
+tapa cuero 4.4 0.2 6.8 4.6 0.18 0.95 0a0305
+tapa cuero 10.5 0.2 6.8 3.2 0.18 0.95 0a0305
+tapa cuero 7.15 0.2 7.6 11.1 0.18 0.95 0a0305
+tapa cuero 7.6 0.2 8.5 13.4 0.18 0.95 0a0305
+tapa cuero 7.85 0.2 9.5 14.7 0.18 0.95 0a0305
+tapa cuero 7.45 0.2 4.8 0.7 0.18 0.7 0a0305
+tapa cuero 13.7 0.2 6.6 0.8 0.18 0.8 0a0305
+tapa cuero 11.85 0.2 4.4 0.5 0.18 0.5 0a0305
+tapa metal 4.4 0.4 6.5 1.5 0.5 0.8 aaa4a5
+tapa metal 3.98 0.42 7.3 0.26 0.3 1.3 908a8b
+tapa metal 4.4 0.42 6.78 1.1 0.3 0.26 908a8b
+tapa metal 4.82 0.42 7.3 0.26 0.3 1.3 908a8b
+tapa metal 4.4 0.42 7.82 1.1 0.3 0.26 908a8b
+tapa metal 4.4 0.6 8.1 0.28 0.36 1 aaa4a5
+tapa metal 3.98 0.42 8.9 0.26 0.3 1.3 908a8b
+tapa metal 4.4 0.42 8.38 1.1 0.3 0.26 908a8b
+tapa metal 4.82 0.42 8.9 0.26 0.3 1.3 908a8b
+tapa metal 4.4 0.42 9.42 1.1 0.3 0.26 908a8b
+tapa metal 4.4 0.6 9.7 0.28 0.36 1 aaa4a5
+tapa metal 11.2 0.4 6.5 1.5 0.5 0.8 aaa4a5
+tapa metal 10.78 0.42 7.3 0.26 0.3 1.3 908a8b
+tapa metal 11.2 0.42 6.78 1.1 0.3 0.26 908a8b
+tapa metal 11.62 0.42 7.3 0.26 0.3 1.3 908a8b
+tapa metal 11.2 0.42 7.82 1.1 0.3 0.26 908a8b
+tapa metal 11.2 0.6 8.1 0.28 0.36 1 aaa4a5
+tapa metal 10.78 0.42 8.9 0.26 0.3 1.3 908a8b
+tapa metal 11.2 0.42 8.38 1.1 0.3 0.26 908a8b
+tapa metal 11.62 0.42 8.9 0.26 0.3 1.3 908a8b
+tapa metal 11.2 0.42 9.42 1.1 0.3 0.26 908a8b
+tapa metal 11.2 0.6 9.7 0.28 0.36 1 aaa4a5
+# abierto: el dintel del portón sobre el lomo, con tres cristales bajos; las torres se apartan a los lados con su reja
+grupo 1 0 .9 1.9 .3
+pieza torre 1 0 0.3 0 2.6 0.5 0.6 5e5254
+pieza torre 1 0 0.55 -0.35 2 0.5 0.5 6e1a2e
+pieza torre 1 -1.15 0.35 0.35 0.45 0.6 0.5 998d8f
+pieza torre 1 1.15 0.35 0.35 0.45 0.6 0.5 998d8f
+pieza torre 1 0 0.47 -0.75 0.81 0.21 0.81 d02a4a 0.9
+pieza torre 1 0 0.82 -0.75 0.6 0.63 0.6 0c0408
+pieza torre 1 0.12 1.24 -0.81 0.3 0.35 0.3 1a070c
+pieza torre 1 -0.75 0.65 -0.65 0.42 0.5 0.45 b81c3c 0.6
+pieza torre 1 0.75 0.65 -0.65 0.42 0.5 0.45 b81c3c 0.6
+pieza torre 1 0 0.7 0.05 0.42 0.3 0.36 d02a4a 0.8
+pieza torre 1 -0.6 0.25 0.65 0.16 0.2 0.75 aaa4a5
+pieza torre 1 0 0.25 0.65 0.16 0.2 0.75 aaa4a5
+pieza torre 1 0.6 0.25 0.65 0.16 0.2 0.75 aaa4a5
+grupo 2 -3.6 2.5 .95 .3
+pieza torre 2 0 0.1 0 1.15 0.22 1.15 280e16
+pieza torre 2 0 0.3 0 0.88 0.22 0.88 3a121e
+pieza torre 2 0 0.5 0 0.62 0.22 0.62 521628
+pieza torre 2 0 0.7 0 0.4 0.22 0.4 6e1a2e
+pieza torre 2 0 0.832 0 0.351 0.096 0.351 d02a4a 0.9
+pieza torre 2 0 0.992 0 0.26 0.288 0.26 0c0408
+pieza torre 2 0.052 1.184 -0.026 0.13 0.16 0.13 1a070c
+pieza torre 2 0 0.16 0.58 0.24 0.22 0.08 d02a4a 0.8
+pieza torre 2 0.72 0.1 0.05 0.11 0.12 0.84 aaa4a5
+pieza torre 2 0.96 0.1 0.05 0.11 0.12 0.84 aaa4a5
+pieza torre 2 1.2 0.1 0.05 0.11 0.12 0.84 aaa4a5
+pieza torre 2 0.95 0.13 -0.18 0.7 0.1 0.11 908a8b
+pieza torre 2 0.95 0.13 0.28 0.7 0.1 0.11 908a8b
+grupo 3 3.6 2.5 .95 .3
+pieza torre 3 0 0.1 0 1.15 0.22 1.15 280e16
+pieza torre 3 0 0.3 0 0.88 0.22 0.88 3a121e
+pieza torre 3 0 0.5 0 0.62 0.22 0.62 521628
+pieza torre 3 0 0.7 0 0.4 0.22 0.4 6e1a2e
+pieza torre 3 0 0.832 0 0.351 0.096 0.351 d02a4a 0.9
+pieza torre 3 0 0.992 0 0.26 0.288 0.26 0c0408
+pieza torre 3 0.052 1.184 -0.026 0.13 0.16 0.13 1a070c
+pieza torre 3 0 0.16 0.58 0.24 0.22 0.08 d02a4a 0.8
+pieza torre 3 -0.72 0.1 0.05 0.11 0.12 0.84 aaa4a5
+pieza torre 3 -0.96 0.1 0.05 0.11 0.12 0.84 aaa4a5
+pieza torre 3 -1.2 0.1 0.05 0.11 0.12 0.84 aaa4a5
+pieza torre 3 -0.95 0.13 -0.18 0.7 0.1 0.11 908a8b
+pieza torre 3 -0.95 0.13 0.28 0.7 0.1 0.11 908a8b
+# dibujo vivo: una sombra coronada que gotea y ondula; no tiene cara
+color c d02a4a .8 .9 2
+color w ff8098 1 1 2
+color r ffd0d8 1 .6 2
+color l b01c3a .55 .9 1
+color s 0c0407 0 .75 1
+color d 4a0e1c .12 .55 1
+color e 1c080e 0 .5 1
+color g b81c3c .5 .5 2
+color p 2c0a13 .1 0 0
+color q 1a060c .05 0 0
+color v d02a4a .5 .6 1
+dibujo
+................................
+...............ww...............
+...........c...ww...c...........
+...........cc.cccc.cc.....v.....
+...........cccccccccc...........
+...........ccccrrcccc...........
+...........cccccccccc...........
+............lsssssdd............
+...v.......lssssssssd...........
+...........lssddddssd...........
+...........lssddddssd......v....
+............lssddssd............
+..........llssssssssdd..........
+.......lllsssssssssssddd........
+.....llssssssssssssssssddd......
+....llssssdssssssssdssssddd.....
+....lsssddssssssssssddsssdd.....
+...llssddsssssdssssssddssddd....
+...lssdddssssddsssssssddssdd....
+..llsd.ddsssddssssssssdd.sdd....
+..lsd..dssssddssssssssdd..sdd...
+..ls...dsssddsssssdsssdde..dd...
+..g...ddsssddssssddsssdde...d...
+......dssssdsssssddssssdee..g...
+..g..ddsssddssssddsssssddee.....
+.....dsssdd.sssdd.sssssddeee....
+....ddssdd..ssdd..ssssddd.eee...
+....dssdd...sdd....sssdd...eee..
+....ssd..g..sd..g..ssdd..g...ee.
+...ssd......g.......sd........e.
+...pppp.ppppppppppppppppp.pppp..
+.....pppppppppppppppppppppp.....
+........qqqqqqq..qqqqqqqqq......
+fin
+# ==== objetos y tapa abierta (los escribe herramientas/vestir.py) ====
+cubierta cuero 180a0e 180a0e
+farol d8385a
+eje 80 0 0 2 .02
+# Guía: un farol de cristal vino con techo de torre
+ficha farol 5.6 0 0.2 0
+objeto farol roca caja 726568 0 0 0.6 0 7.6 1.2 6.6
+objeto farol roca caja 998d8f 0 0 1.5 0 6.2 0.7 5.2
+objeto farol llama caja b81c3c 0.75 0 4.2 0 4.4 4.8 3.8 0.2
+objeto farol llama caja ffb4c0 1 0 3.7 1.5 1.7 2.8 1 0.2
+objeto farol llama caja d02a4a 0.8 0 2.4 1.8 2.7 0.8 0.8 0.1
+objeto farol roca caja 998d8f 0 -2.5 4.2 -1.9 0.9 4.8 0.9
+objeto farol roca caja 998d8f 0 -2.5 4.2 2.1 0.9 4.8 0.9
+objeto farol roca caja 998d8f 0 2.5 4.2 -1.9 0.9 4.8 0.9
+objeto farol roca caja 998d8f 0 2.5 4.2 2.1 0.9 4.8 0.9
+objeto farol roca caja 998d8f 0 0 7.1 0 7.6 1.1 6.46
+objeto farol roca caja 726568 0 0 8.2 0 5.8 1.1 4.93
+objeto farol roca caja 998d8f 0 0 9.3 0 4 1.1 3.4
+objeto farol roca caja 726568 0 0 10.4 0 2.4 1.1 2.04
+objeto farol llama caja f04a66 0.8 0 11.8 0 1.3 1.9 1.3 0.2
+# Misión: una brújula de seis lados con aguja de cristal
+ficha brujula 0.7 0 0.24 42
+objeto brujula roca torno 998d8f 0 0 0 0 0 6 0 0 4.3 0 4.5 0.5 4.3 1.5 3.4 1.5 3.3 0.9
+objeto brujula cuero torno 1f070c 0 0 0 0 0 6 3.4 0.95 0 1
+objeto brujula luz caja f04a66 0.6 0 1.1 -2.6 0.5 0.2 0.9 0.04 1 0
+objeto brujula luz caja d02a4a 0.6 2.25 1.1 -1.3 0.5 0.2 0.9 0.04 1 -60
+objeto brujula luz caja d02a4a 0.6 2.25 1.1 1.3 0.5 0.2 0.9 0.04 1 -120
+objeto brujula luz caja d02a4a 0.6 0 1.1 2.6 0.5 0.2 0.9 0.04 1 -180
+objeto brujula luz caja d02a4a 0.6 -2.25 1.1 1.3 0.5 0.2 0.9 0.04 1 -240
+objeto brujula luz caja d02a4a 0.6 -2.25 1.1 -1.3 0.5 0.2 0.9 0.04 1 -300
+objeto brujula gira caja ffb4c0 0.75 0 1.75 -2.75 0.5 0.5 0.57 0.06
+objeto brujula gira caja aaa4a5 0.05 0 1.7 0.4 1.4 0.4 0.52 0.05
+objeto brujula gira caja f04a66 0.75 0 1.75 -2.2 0.82 0.5 0.57 0.06
+objeto brujula gira caja aaa4a5 0.05 0 1.7 0.9 1.16 0.4 0.52 0.05
+objeto brujula gira caja f04a66 0.75 0 1.75 -1.65 1.14 0.5 0.57 0.06
+objeto brujula gira caja aaa4a5 0.05 0 1.7 1.4 0.92 0.4 0.52 0.05
+objeto brujula gira caja f04a66 0.75 0 1.75 -1.1 1.46 0.5 0.57 0.06
+objeto brujula gira caja aaa4a5 0.05 0 1.7 1.9 0.68 0.4 0.52 0.05
+objeto brujula gira caja f04a66 0.75 0 1.75 -0.55 1.78 0.5 0.57 0.06
+objeto brujula gira caja 6f6a6b 0.05 0 1.7 2.4 0.44 0.4 0.52 0.05
+objeto brujula gira caja d02a4a 0.6 0 2.05 0 0.9 0.4 0.9 0.08 1 45
+# Dibujar: un tintero de piedra en escalones; la tinta sube sola y la pluma es rojo vino
+ficha tintero 5.6 -0.3 0.2 0
+objeto tintero roca caja 5e5254 0 0 0.6 0 8 1.2 6.56
+objeto tintero roca caja 726568 0 0 1.8 0 6.8 1.2 5.58
+objeto tintero roca caja 5e5254 0 0 3 0 5.6 1.2 4.59
+objeto tintero roca caja 998d8f 0 0 4.3 0 6.4 1.3 5.25
+objeto tintero luz caja b81c3c 0.6 0 5 0 4.8 0.3 3.8 0.05
+objeto tintero luz caja f04a66 0.8 0 3 2.35 1.1 0.7 0.3 0.05
+objeto tintero luz caja a11d39 0.25 -1.3 5.9 0 2.6 1.6 2.08 0.15
+objeto tintero luz caja a11d39 0.25 -1.9 7.3 0 2.1 1.4 1.68 0.15
+objeto tintero luz caja a11d39 0.25 -1.4 8.5 0 1.7 1.2 1.36 0.15
+objeto tintero luz caja b81c3c 0.25 -2.1 9.6 0 1.4 1.1 1.12 0.15
+objeto tintero luz caja b81c3c 0.25 -2.9 10.6 0 1 1 0.8 0.15
+objeto tintero papel tubo e8c8d0 0 0.24 0.9 5 0.4 1.8 8 0.1 3.3 11.4 -0.3
+objeto tintero tela caja b02a48 0.15 1.7 7.6 0.1 1.5 1.15 0.4 0.06 2 -24
+objeto tintero tela caja e04a68 0.15 2.1 8.6 0 2.3 1.15 0.4 0.06 2 -25.2
+objeto tintero tela caja b02a48 0.15 2.5 9.6 -0.1 2.7 1.15 0.4 0.06 2 -26.4
+objeto tintero tela caja e04a68 0.15 2.9 10.6 -0.2 2.6 1.15 0.4 0.06 2 -27.6
+objeto tintero tela caja b02a48 0.15 3.3 11.6 -0.3 2 1.15 0.4 0.06 2 -28.8
+objeto tintero tela caja e04a68 0.15 3.7 12.6 -0.4 1.1 1.15 0.4 0.06 2 -30
+# Accesos: el cofre de la corte, con tapa en escalones y una cadena que lo cruza
+ficha mochila 4.8 0 0.21 0
+objeto mochila roca caja 5e5254 0 0 0.5 0 9.6 1 6
+objeto mochila roca caja 726568 0 0 2.9 0 8.8 3.9 5.4
+objeto mochila luz caja b81c3c 0.75 0 4.95 0 8.4 0.4 5.1 0.05
+objeto mochila roca caja 998d8f 0 0 5.7 0 9.6 1.15 5.95
+objeto mochila roca caja 726568 0 0 6.8 0 7.6 1.15 4.71
+objeto mochila roca caja 998d8f 0 0 7.9 0 5.4 1.15 3.35
+objeto mochila metal aro aaa4a5 0 -3.9 5.7 3.2 0.8 0.8 0.38 0
+objeto mochila metal caja aaa4a5 0 -2.85 4.98 3.3 1.59 0.55 0.5 0.12 2 -34.44
+objeto mochila metal aro aaa4a5 0 -1.8 4.26 3.2 0.8 0.8 0.38 0
+objeto mochila metal caja aaa4a5 0 -0.75 3.54 3.3 1.59 0.55 0.5 0.12 2 -34.44
+objeto mochila metal aro aaa4a5 0 3.9 5.7 3.2 0.8 0.8 0.38 0
+objeto mochila metal caja aaa4a5 0 2.85 4.98 3.3 1.59 0.55 0.5 0.12 2 -145.56
+objeto mochila metal aro aaa4a5 0 1.8 4.26 3.2 0.8 0.8 0.38 0
+objeto mochila metal caja aaa4a5 0 0.75 3.54 3.3 1.59 0.55 0.5 0.12 2 -145.56
+objeto mochila metal caja aaa4a5 0 0 2.7 3.3 2.7 2.7 0.9 0.25
+objeto mochila luz caja d02a4a 0.8 0 2.7 3.85 1.3 1.3 0.3 0.1 2 45
+# PC: una reja entre dos torrecitas; baja al apagar
+ficha palanca 4.2 0 0.18 0
+objeto palanca roca caja 5e5254 0 0 0.5 0 9.6 1 4.6
+objeto palanca roca caja 726568 0 -3.4 3.4 0 2.6 4.8 2.86
+objeto palanca roca caja 998d8f 0 -3.4 6.2 0 3.2 1 3.52
+objeto palanca roca caja 726568 0 -3.4 7.4 0 2.4 1.4 2.64
+objeto palanca roca caja 998d8f 0 -3.4 8.6 0 1.6 1.1 1.76
+objeto palanca luz caja f04a66 0.8 -3.4 9.9 0 0.95 1.6 0.95 0.15
+objeto palanca luz caja d02a4a 0.75 -3.4 3.8 1.5 0.7 1.7 0.3 0.05
+objeto palanca roca caja 726568 0 3.4 3.4 0 2.6 4.8 2.86
+objeto palanca roca caja 998d8f 0 3.4 6.2 0 3.2 1 3.52
+objeto palanca roca caja 726568 0 3.4 7.4 0 2.4 1.4 2.64
+objeto palanca roca caja 998d8f 0 3.4 8.6 0 1.6 1.1 1.76
+objeto palanca luz caja f04a66 0.8 3.4 9.9 0 0.95 1.6 0.95 0.15
+objeto palanca luz caja d02a4a 0.75 3.4 3.8 1.5 0.7 1.7 0.3 0.05
+objeto palanca roca caja 998d8f 0 0 7.2 -0.3 4.6 1.2 2.4
+objeto palanca llama caja b81c3c 0.75 0 3.8 -1 4.4 5.8 0.3 0.05
+objeto palanca llama caja ffb4c0 0.9 0 2.6 -0.8 1.8 2.2 0.2 0.05
+objeto palanca gira caja aaa4a5 0.1 -81.5 5.5 0.3 0.8 4.6 0.6 0.1
+objeto palanca gira caja f04a66 0.4 -81.5 2.95 0.3 0.35 0.6 0.35 0.1
+objeto palanca gira caja aaa4a5 0.1 -80 5.5 0.3 0.8 4.6 0.6 0.1
+objeto palanca gira caja f04a66 0.4 -80 2.95 0.3 0.35 0.6 0.35 0.1
+objeto palanca gira caja aaa4a5 0.1 -78.5 5.5 0.3 0.8 4.6 0.6 0.1
+objeto palanca gira caja f04a66 0.4 -78.5 2.95 0.3 0.35 0.6 0.35 0.1
+objeto palanca gira caja aaa4a5 0.1 -80 4.1 0.4 4.4 0.7 0.5 0.1
+objeto palanca gira caja aaa4a5 0.1 -80 6.2 0.4 4.4 0.7 0.5 0.1
+# Apoyar: ficha de la corte, con su corona de torres
+ficha broche 0.8 0 0.24 42
+objeto broche roca torno 998d8f 0 0 0 0 0 8 0 0 4.3 0 4.5 0.5 4.3 1.3 3.7 1.3 3.6 1
+objeto broche roca torno 311a1f 0 0 0 0 0 8 3.7 1.05 0 1.1
+objeto broche metal caja 6e1a2e 0.1 0 1.45 1.7 5 0.8 1.3
+objeto broche metal caja 6e1a2e 0.1 0 1.4 0.6 4.8 0.7 1
+objeto broche metal caja 6e1a2e 0.15 -1.9 1.45 0.1 1.45 0.8 1.1
+objeto broche metal caja b81c3c 0.3 -1.9 1.45 -0.9 0.95 0.8 0.9
+objeto broche luz caja f04a66 0.8 -1.9 1.55 -1.6 0.6 0.8 0.7 0.1
+objeto broche metal caja 6e1a2e 0.15 0 1.45 -0.2 1.45 0.8 1.7
+objeto broche metal caja b81c3c 0.3 0 1.45 -1.5 0.95 0.8 0.9
+objeto broche luz caja f04a66 0.8 0 1.55 -2.2 0.6 0.8 0.7 0.1
+objeto broche metal caja 6e1a2e 0.15 1.9 1.45 0.1 1.45 0.8 1.1
+objeto broche metal caja b81c3c 0.3 1.9 1.45 -0.9 0.95 0.8 0.9
+objeto broche luz caja f04a66 0.8 1.9 1.55 -1.6 0.6 0.8 0.7 0.1
+objeto broche luz caja d02a4a 0.8 -1.6 1.9 1.7 0.75 0.25 0.65 0.08
+objeto broche luz caja d02a4a 0.8 0 1.9 1.7 0.75 0.25 0.65 0.08
+objeto broche luz caja d02a4a 0.8 1.6 1.9 1.7 0.75 0.25 0.65 0.08
+# tapa abierta: una torre a cada lado, cadena en el borde y llamas negras
+marco borde/2.4 * roca caja 71182a 0 0 0.08 0.26 1.7 0.16 0.46
+marco borde/2.4 * roca caja 6e1a2e 0 0 0.18 0.27 0.95 0.3 0.38 0.05
+marco borde/2.4 * luz caja f04a66 0.6 0 0.34 0.27 0.26 0.2 0.24 0.04
+marco borde/2.4 * metal caja 6f6a6b 0 1.2 0.1 0.27 0.6 0.14 0.16 0.04
+marco columna i roca caja 6e1a2e 0 0 0.25 2.35 0.95 0.5 0.7 0.07
+marco columna i roca caja 8b2339 0 0 0.3 3.05 1.35 0.6 0.8 0.07
+marco columna i roca caja 71182a 0 0 0.35 3.9 1.75 0.7 1 0.07
+marco columna i roca caja 6e1a2e 0 0 0.42 4.7 2.2 0.85 0.7 0.07
+marco columna i roca caja 71182a 0 0 0.3 6.5 1.75 0.6 3 0.07
+marco columna i roca caja 8b2339 0 0 0.38 8.4 2.1 0.75 0.9 0.07
+marco columna i roca caja 6e1a2e 0 0 0.45 9.6 2.5 0.9 1.5 0.07
+marco columna i luz caja b81c3c 0.6 0 0.4 1.75 0.6 0.6 0.6 0.08
+marco columna i luz caja f04a66 0.85 0 0.5 1.3 0.34 0.5 0.4 0.06
+marco columna i roca caja 8b2339 0 -0.48 0.62 5.6 0.7 0.12 0.7 0.05
+marco columna i roca caja 8b2339 0 0.42 0.62 6.9 0.8 0.12 0.6 0.05
+marco columna i roca caja 8b2339 0 -0.4 0.62 7.6 0.8 0.12 0.5 0.05
+marco columna d roca caja 6e1a2e 0 0 0.25 2.35 0.95 0.5 0.7 0.07
+marco columna d roca caja 8b2339 0 0 0.3 3.05 1.35 0.6 0.8 0.07
+marco columna d roca caja 71182a 0 0 0.35 3.9 1.75 0.7 1 0.07
+marco columna d roca caja 6e1a2e 0 0 0.42 4.7 2.2 0.85 0.7 0.07
+marco columna d roca caja 71182a 0 0 0.3 6.5 1.75 0.6 3 0.07
+marco columna d roca caja 8b2339 0 0 0.38 8.4 2.1 0.75 0.9 0.07
+marco columna d roca caja 6e1a2e 0 0 0.45 9.6 2.5 0.9 1.5 0.07
+marco columna d luz caja b81c3c 0.6 0 0.4 1.75 0.6 0.6 0.6 0.08
+marco columna d luz caja f04a66 0.85 0 0.5 1.3 0.34 0.5 0.4 0.06
+marco columna d roca caja 8b2339 0 0.48 0.62 5.6 0.7 0.12 0.7 0.05
+marco columna d roca caja 8b2339 0 -0.42 0.62 6.9 0.8 0.12 0.6 0.05
+marco columna d roca caja 8b2339 0 0.4 0.62 7.6 0.8 0.12 0.5 0.05
+marco columna i luz caja d02a4a 0.8 0 0.7 3.9 0.3 0.16 0.5 0.04
+marco columna i luz caja d02a4a 0.8 0 0.7 6.2 0.3 0.16 1.2 0.04
+marco columna i metal caja aaa4a5 0 -1.09 1.05 8.5 0.2 0.2 0.7
+marco columna i metal caja aaa4a5 0 -0.72 1.05 8.25 0.95 0.2 0.2
+marco columna i metal caja aaa4a5 0 -0.34 1.05 8.5 0.2 0.2 0.7
+marco columna i metal caja aaa4a5 0 -0.72 1.05 8.75 0.95 0.2 0.2
+marco columna i metal caja aaa4a5 0 0.34 1.05 8.5 0.2 0.2 0.7
+marco columna i metal caja aaa4a5 0 0.72 1.05 8.25 0.95 0.2 0.2
+marco columna i metal caja aaa4a5 0 1.09 1.05 8.5 0.2 0.2 0.7
+marco columna i metal caja aaa4a5 0 0.72 1.05 8.75 0.95 0.2 0.2
+marco columna i metal caja aaa4a5 0 0 1.15 8.5 0.95 0.24 0.22 0.06
+marco columna d cuero caja 1f070c 0 0 0.93 9.3 1.3 0.12 1.1 0.03
+marco columna d cuero caja 1f070c 0 0 0.81 8.4 1 0.12 0.8 0.03
+marco columna d metal caja aaa4a5 0 -0.36 1.02 9.1 0.11 0.1 1.5 0.03
+marco columna d metal caja aaa4a5 0 0 1.02 9.1 0.11 0.1 1.5 0.03
+marco columna d metal caja aaa4a5 0 0.36 1.02 9.1 0.11 0.1 1.5 0.03
+marco columna d luz caja d02a4a 0.8 0 0.7 3.9 0.3 0.16 0.5 0.04
+marco columna d luz caja d02a4a 0.8 0 0.7 6.3 0.3 0.16 0.8 0.04
+marco alta * roca caja 71182a 0 0.95 0.14 0.75 2 0.26 1.7 0.06
+marco alta * roca caja 8b2339 0 0.95 0.32 0.75 1.45 0.26 1.23 0.06
+marco alta * roca caja 6e1a2e 0 0.95 0.5 0.75 0.95 0.26 0.81 0.06
+marco alta * luz caja b81c3c 0.5 0.95 0.7 0.75 0.46 0.34 0.42 0.07
+marco alta * metal caja 6f6a6b 0 2.3 0.12 0.55 0.8 0.16 0.24 0.05
+# entre los objetos: una torrecita con su punta
+marco entre * roca caja 6e1a2e 0 0 0.15 0.75 0.62 0.24 0.3 0.04
+marco entre * roca caja 8b2339 0 0 0.15 0.42 0.5 0.24 0.36 0.04
+marco entre * roca caja 71182a 0 0 0.15 -0.15 0.4 0.24 0.8 0.04
+marco entre * roca caja 6e1a2e 0 0 0.15 -0.65 0.52 0.24 0.2 0.04
+marco entre * roca caja 8b2339 0 0 0.15 -0.95 0.3 0.24 0.4 0.04
+marco entre * luz caja f04a66 0.8 0 0.17 -1.35 0.2 0.22 0.36 0.04
+marco entre * luz caja d02a4a 0.8 0 0.29 -0.15 0.12 0.1 0.4 0.03

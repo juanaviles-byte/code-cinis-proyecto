@@ -1,0 +1,1 @@
+{"variants": {"facing=north": {"model": "codecinis:block/mesa_de_costura", "y": 0}, "facing=east": {"model": "codecinis:block/mesa_de_costura", "y": 90}, "facing=south": {"model": "codecinis:block/mesa_de_costura", "y": 180}, "facing=west": {"model": "codecinis:block/mesa_de_costura", "y": 270}}}

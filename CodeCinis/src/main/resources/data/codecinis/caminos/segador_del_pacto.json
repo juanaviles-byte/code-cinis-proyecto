@@ -1,0 +1,95 @@
+{
+  "clase": 23,
+  "dificultad": 6,
+  "pilares": [
+    "sombras",
+    "corrupcion"
+  ],
+  "habitos": [
+    "TRATO",
+    "CUMPLE",
+    "NOCHE"
+  ],
+  "eje": 2,
+  "oferta": "Llegas el día que dijiste, a la hora que dijiste. El aldeano se pone pálido. Yo me pongo cómodo.",
+  "frase": "Todo pasa a su hora, y la hora se puede escribir.",
+  "objeto": "Pagaré Cumplido",
+  "lugar": "Un escritorio con un reloj",
+  "vivencia": {
+    "hecho": "CUMPLE",
+    "veces": 6,
+    "dias": 4,
+    "cuando": [
+      "antes_del_plazo"
+    ]
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "PON",
+        "que": "minecraft:paper",
+        "dice": "Papel"
+      },
+      {
+        "gesto": "PON",
+        "que": "minecraft:ink_sac",
+        "dice": "Tinta"
+      },
+      {
+        "gesto": "SIGUE",
+        "puntos": [
+          [
+            3,
+            4
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            13,
+            4
+          ]
+        ],
+        "margen": 3,
+        "dice": "Firma"
+      },
+      {
+        "gesto": "ESPERA",
+        "ticks": 60,
+        "margen": 10,
+        "dice": "Justo a la hora"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "VENCE",
+    "veces": 2,
+    "cuando": [
+      "dentro_del_plazo"
+    ]
+  },
+  "otra": {
+    "hecho": "PERDONA",
+    "veces": 1,
+    "cuando": [
+      "le_corre_la_fecha"
+    ]
+  },
+  "eco": {
+    "dice": "El tercer golpe al mismo enemigo le llega un segundo después, y pega más.",
+    "hecho": "GOLPEA",
+    "cuando": [
+      "seguidos"
+    ],
+    "efecto": "tarde",
+    "cuanto": 20,
+    "descanso": 300
+  },
+  "despide": "Quedan dos plazos corriendo. Los cierro yo.",
+  "recibe": "Lee la letra chica. Después la más chica."
+}

@@ -1,0 +1,53 @@
+{
+ "recetas": [
+  {
+   "nombre": "veta",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:gold_nugget",
+     "cuantos": 1,
+     "dice": "Apoya el escudo en la pared, con oro"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 3,
+     "ticks": 14,
+     "margen": 6,
+     "dice": "Aplasta el oro: tres golpes parejos"
+    },
+    {
+     "gesto": "SIGUE",
+     "puntos": [
+      [
+       3,
+       13
+      ],
+      [
+       6,
+       9
+      ],
+      [
+       10,
+       8
+      ],
+      [
+       13,
+       3
+      ]
+     ],
+     "margen": 3,
+     "dice": "Mantén y sigue la grieta con la mirada"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "QUIETO",
+     "veces": 2,
+     "dice": "No te muevas: el oro está agarrando"
+    }
+   ],
+   "sale": "minecraft:gold_nugget",
+   "cuantos": 1
+  }
+ ]
+}

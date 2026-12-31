@@ -1,0 +1,5 @@
+# Sin clase: ceniza de tu fogata
+id sin_clase
+material experiencia polvo color=55555b,7e7e86,a9a9b1,d4d4da
+gesto quema
+numero fdba4d

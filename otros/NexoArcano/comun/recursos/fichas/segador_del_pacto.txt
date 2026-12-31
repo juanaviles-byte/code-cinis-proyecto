@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id segador_del_pacto
+nombre Segador del Pacto
+pilares sombras corrupcion
+frase Le pusiste hora a una presa. Ahora el reloj es de los dos, y a ti también te apura.
+artefacto Reloj de arena
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 18121c 2a2030 8e1236 a452f0 f0c4ff
+brasa apagada 444048 5e5a62 38343c 4c4850 625e66
+brasa mala 0a080c 161218 1e0a26 4a1a2a 7a2a3a

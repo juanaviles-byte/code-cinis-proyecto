@@ -1,0 +1,219 @@
+{
+  "recetas": [
+    {
+      "nombre": "flor",
+      "pasos": [
+        {
+          "gesto": "PON",
+          "que": "#minecraft:small_flowers",
+          "cuantos": 3,
+          "dice": "Ofrece tres flores"
+        },
+        {
+          "gesto": "SIGUE",
+          "puntos": [
+            [
+              2,
+              2
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "margen": 4,
+          "dice": "Mantén y lleva el fuego de punta a punta"
+        },
+        {
+          "gesto": "PON",
+          "que": "#forge:seeds",
+          "cuantos": 1,
+          "dice": "Siembra: pon una semilla"
+        }
+      ],
+      "sale": "codecinis:planta_de_ceniza",
+      "cuantos": 1,
+      "dura": 90
+    },
+    {
+      "nombre": "hueso",
+      "pasos": [
+        {
+          "gesto": "PON",
+          "que": "minecraft:bone",
+          "cuantos": 3,
+          "dice": "Ofrece tres huesos"
+        },
+        {
+          "gesto": "SIGUE",
+          "puntos": [
+            [
+              2,
+              2
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "margen": 4,
+          "dice": "Mantén y lleva el fuego de punta a punta"
+        },
+        {
+          "gesto": "PON",
+          "que": "#forge:seeds",
+          "cuantos": 1,
+          "dice": "Siembra: pon una semilla"
+        }
+      ],
+      "sale": "codecinis:planta_de_ceniza",
+      "cuantos": 1,
+      "dura": 90
+    },
+    {
+      "nombre": "lana",
+      "pasos": [
+        {
+          "gesto": "PON",
+          "que": "#minecraft:wool",
+          "cuantos": 2,
+          "dice": "Ofrece dos lanas"
+        },
+        {
+          "gesto": "SIGUE",
+          "puntos": [
+            [
+              2,
+              2
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "margen": 4,
+          "dice": "Mantén y lleva el fuego de punta a punta"
+        },
+        {
+          "gesto": "PON",
+          "que": "#forge:seeds",
+          "cuantos": 1,
+          "dice": "Siembra: pon una semilla"
+        }
+      ],
+      "sale": "codecinis:planta_de_ceniza",
+      "cuantos": 1,
+      "dura": 90
+    },
+    {
+      "nombre": "hoja",
+      "pasos": [
+        {
+          "gesto": "PON",
+          "que": "#minecraft:leaves",
+          "cuantos": 4,
+          "dice": "Ofrece cuatro hojas"
+        },
+        {
+          "gesto": "SIGUE",
+          "puntos": [
+            [
+              2,
+              2
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "margen": 4,
+          "dice": "Mantén y lleva el fuego de punta a punta"
+        },
+        {
+          "gesto": "PON",
+          "que": "#forge:seeds",
+          "cuantos": 1,
+          "dice": "Siembra: pon una semilla"
+        }
+      ],
+      "sale": "codecinis:planta_de_ceniza",
+      "cuantos": 1,
+      "dura": 90
+    },
+    {
+      "nombre": "madera",
+      "pasos": [
+        {
+          "gesto": "PON",
+          "que": "#minecraft:planks",
+          "cuantos": 4,
+          "dice": "Ofrece cuatro tablas"
+        },
+        {
+          "gesto": "SIGUE",
+          "puntos": [
+            [
+              2,
+              2
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "margen": 4,
+          "dice": "Mantén y lleva el fuego de punta a punta"
+        },
+        {
+          "gesto": "PON",
+          "que": "#forge:seeds",
+          "cuantos": 1,
+          "dice": "Siembra: pon una semilla"
+        }
+      ],
+      "sale": "codecinis:planta_de_ceniza",
+      "cuantos": 1,
+      "dura": 90
+    }
+  ]
+}

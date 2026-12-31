@@ -1,0 +1,51 @@
+# id|nombre|que hace
+hierro|Hierro|Afirma: el golpe que recibes pesa menos
+cobre|Cobre|Le pasa al enemigo lo malo tuyo
+oro|Oro|Lo vencido deja más experiencia
+netherita|Netherita|Aparta de un empujón
+diamante|Diamante|Atraviesa la coraza
+cuarzo|Cuarzo|Pega más si llevas el ritmo
+amatista|Amatista|Corta lo que el enemigo preparaba
+hueso|Hueso|Deja una astilla que hiere al moverse
+madera|Madera|Te suelta el paso después de golpear
+cuero|Cuero|Te quita lo que te frena
+cinisita|Cinisita|Quema
+vigilita|Vigilita|Deja a la vista a quien golpeas
+umbrio|Umbrío|Castiga por la espalda
+ambar_de_raiz|Ámbar de Raíz|Cura a tu bestia al golpear
+fulgurio|Fulgurio|La energía salta a otro enemigo
+resonita|Resonita|Avisa con un sonido lo que viene
+gravita|Gravita|Atrae a quien golpeas
+azogue|Azogue|Cambia de forma en medio del golpe
+verdacero|Verdacero|Se arregla con sol o con agua
+nubarita|Nubarita|Caes lento y saltas más
+vacuita|Vacuita|Un tiro te atraviesa sin tocarte
+rencorio|Rencorio|Guarda un golpe y lo devuelve
+espejuela|Espejuela|Devuelve parte de un proyectil
+escarchina|Escarchina|El primer golpe de cada pelea frena
+salobrina|Salobrina|Pega más mojada
+ceralita|Ceralita|Alarga lo que dejan los demás efectos
+moholita|Moholita|Se arregla en lo oscuro y húmedo
+turbalita|Turbalita|Quien te pega queda embarrado
+lunaria|Lunaria|Cambia de fuerza con la luna
+campanil|Campanil|Protege a quien tengas al lado
+solera|Solera|Mejora con los días que la llevas
+goterita|Goterita|Junta de a poco; al quinto, cae todo
+sordina|Sordina|Tus pasos no se oyen
+glosita|Glosita|Repite tu encantamiento a la mitad
+votivita|Votivita|Pega más mientras no retrocedas
+grana|Grana|Sube con golpes seguidos
+hilvana|Hilvana|Dos enemigos comparten parte del daño
+tizna|Tizna|Deja una marca que aviva el fuego
+retorna|Retorna|Si se rompe, vuelve una vez
+apretina|Apretina|Más firme mientras más cerca estén
+carmina|Carmina|Vencer te devuelve un poco de vida
+deslada|Deslada|Corre al enemigo un paso al lado
+lavaria|Lavaria|Se afila al usarla; admite más martillo
+codicia|Codicia|Los vencidos dejan más botín
+ladrilla|Ladrilla|Absorbe el primer golpe de cada pelea
+corolina|Corolina|Cargado, alcanza también al de atrás
+perlada|Perlada|El golpe da vuelta al enemigo
+crepuscina|Crepuscina|Más fuerte al amanecer y al anochecer
+espinela|Espinela|Quien te pega se pincha
+ventolina|Ventolina|El golpe cargado levanta

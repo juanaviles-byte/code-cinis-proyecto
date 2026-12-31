@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id botanico_de_ceniza
+nombre Botánico de Ceniza
+pilares alquimia oficio
+frase Aquí hubo fuego y ahora hay trabajo. Trae semillas. Las rodillas, también.
+artefacto Jardín de ceniza
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 242c18 35421f 3f8a1a ff9a1e ffe27a
+brasa apagada 45423f 5d5a57 3a3735 4c4845 605b57
+brasa mala 231a0e 5b4527 332515 4a3820 6b522e

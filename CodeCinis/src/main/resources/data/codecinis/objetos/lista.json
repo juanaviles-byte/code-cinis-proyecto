@@ -1,0 +1,249 @@
+{
+ "instrumentos": {
+  "heraldo_de_los_dioses": 0,
+  "monarca_del_abismo": 1,
+  "arquitecto_del_sello": 3,
+  "senor_de_los_elementos": 4,
+  "campeon_del_codice": 5,
+  "vigia_del_horizonte": 6,
+  "invocador_de_materia": 7,
+  "sombra_del_umbral": 8,
+  "baluarte_del_temple": 9,
+  "juez_crepuscular": 10,
+  "botanico_de_ceniza": 11,
+  "inquisidor_del_umbral": 12,
+  "filo_tempestuoso": 13,
+  "cazador_de_sombras": 14,
+  "caballero_del_alba": 15,
+  "caballero_de_la_deuda": 16,
+  "alquimista_errante": 17,
+  "guardia_del_sello_vivo": 18,
+  "maestro_del_crisol": 19,
+  "nigromante_de_escoria": 20,
+  "artillero_de_forja": 21,
+  "boticario_del_alba": 22,
+  "segador_del_pacto": 23,
+  "destilador_sombrio": 24
+ },
+ "encaje": {
+  "heraldo_de_los_dioses": [
+   -1.0,
+   0.4,
+   -2.2,
+   0.8
+  ],
+  "arquitecto_del_sello": [
+   0,
+   0,
+   0,
+   0.8
+  ],
+  "senor_de_los_elementos": [
+   0,
+   0,
+   0,
+   0.8
+  ],
+  "inquisidor_del_umbral": [
+   1.9,
+   3.8,
+   -2.6,
+   0.42
+  ],
+  "caballero_de_la_deuda": [
+   0,
+   0.4,
+   0,
+   0.55
+  ],
+  "maestro_del_crisol": [
+   3.3,
+   2.0,
+   -1.0,
+   0.4
+  ],
+  "campeon_del_codice": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "vigia_del_horizonte": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "baluarte_del_temple": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "filo_tempestuoso": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "caballero_del_alba": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "artillero_de_forja": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "segador_del_pacto": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "cosas": {
+  "prenda_saldada": {
+   "clase": 16,
+   "familia": "GOLPE",
+   "estado": "QUEBRADO",
+   "pareja": [
+    0,
+    23
+   ],
+   "color": 12999214
+  },
+  "trapo_con_rastro": {
+   "clase": 14,
+   "familia": "HUELE",
+   "estado": "SUJETO",
+   "pareja": [
+    12,
+    10
+   ],
+   "color": 10795979
+  },
+  "piedra_de_encuentro": {
+   "clase": 4,
+   "familia": "GOLPE",
+   "estado": "IMPREGNADO",
+   "pareja": [
+    13,
+    17
+   ],
+   "color": 9425896
+  },
+  "lamina_suelta": {
+   "clase": 5,
+   "familia": "GOLPE",
+   "estado": "QUEBRADO",
+   "pareja": [
+    9,
+    14
+   ],
+   "color": 14212578
+  },
+  "nudo_de_viento": {
+   "clase": 6,
+   "familia": "LANZA",
+   "estado": "SENALADO",
+   "pareja": [
+    17,
+    15
+   ],
+   "color": 13626101
+  },
+  "nudo_de_cobre": {
+   "clase": 13,
+   "familia": "GOLPE",
+   "estado": "QUEBRADO",
+   "pareja": [
+    4,
+    19
+   ],
+   "color": 16770667
+  },
+  "frasco_del_lugar": {
+   "clase": 17,
+   "familia": "LANZA",
+   "estado": "IMPREGNADO",
+   "pareja": [
+    6,
+    4
+   ],
+   "color": 8372128
+  },
+  "vaciado": {
+   "clase": 19,
+   "familia": "GOLPE",
+   "estado": "QUEBRADO",
+   "pareja": [
+    7
+   ],
+   "color": 15769674,
+   "receta": {
+    "pluma": 0,
+    "flor": 1,
+    "hueso": 2,
+    "flecha": 0
+   }
+  },
+  "apano": {
+   "clase": 20,
+   "familia": "LANZA",
+   "estado": "IMPREGNADO",
+   "pareja": [
+    1,
+    21
+   ],
+   "color": 10199946,
+   "receta": {
+    "cavar": 0,
+    "tapar": 0,
+    "arar": 0,
+    "cortar": 1,
+    "tirar": 1,
+    "alumbrar": 2,
+    "juntar": 2
+   }
+  },
+  "capsula": {
+   "clase": 21,
+   "familia": "LANZA",
+   "estado": "QUEBRADO",
+   "pareja": [
+    9,
+    20
+   ],
+   "color": 15905372
+  },
+  "sahumerio": {
+   "clase": 22,
+   "familia": "RESPIRA",
+   "estado": "RESPALDADO",
+   "pareja": [
+    11,
+    15
+   ],
+   "color": 15392680
+  },
+  "niebla_cebada": {
+   "clase": 24,
+   "familia": "LANZA",
+   "estado": "IMPREGNADO",
+   "pareja": [
+    8,
+    2
+   ],
+   "color": 9676698,
+   "receta": {
+    "luz": 0,
+    "ruido": 1,
+    "muda": 2
+   }
+  }
+ }
+}

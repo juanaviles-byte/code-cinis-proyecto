@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft:villager",
+    "minecraft:wandering_trader",
+    { "id": "slimpatch:male_villager", "required": false },
+    { "id": "slimpatch:female_villager", "required": false },
+    { "id": "slimpatch:human_trader", "required": false },
+    { "id": "slimpatch:wandering_trader", "required": false }
+  ]
+}

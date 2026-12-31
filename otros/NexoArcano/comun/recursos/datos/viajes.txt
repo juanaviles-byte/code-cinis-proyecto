@@ -1,0 +1,27 @@
+# numero de clase|base|nombre de su marca|que se ve al viajar|como es su mapa
+0|llamado|Ata un nudo en un altar o una campana|Tira del nudo y lo llaman de allá|Pergamino con sellos: altares y encargos
+1|rastro|Deja una de sus sombras de guardia|Se hunde en su sombra y sale por la otra|Mancha negra que se aclara donde tuvo sombras
+2|brote|Entierra una redoma sellada|Bebe la otra mitad: se disuelve y se cuaja allá|Papel químico: el color dice qué materiales hay
+3|puerta|Traza una puerta en una cara plana|Cruza la línea|Plano con medidas y muros
+4|llamado|Marca un lugar por elemento, cuatro en total|Lo lleva el elemento de ese lugar|Cuatro capas: agua, fuego, aire y tierra
+5|llamado|Vence un duelo y deja la ficha clavada|Relee la ficha del duelo|Fichas: qué criatura vive en cada zona
+6|puerta|Sus puestos, los mismos de su carga|Mira a lo lejos y camina hacia el puesto|El más grande: alturas y rutas
+7|brote|Planta un bloque hueco|El bloque de allá se abre y sale él|Bloques en miniatura que se levantan
+8|salto|Marca un rincón oscuro|De noche, de rincón en rincón, sin ruido|Solo aparece a oscuras. Marca quién lo vio
+9|rastro|Clava un hito de hierro|Carga con el escudo por el camino marcado|Líneas de defensa y pasos angostos
+10|puerta|Marca un borde de luz y sombra|Cruza al amanecer o al atardecer, o paga Brasa|Dos mapas: el de día y el de noche
+11|brote|Planta una semilla en tierra quemada|La raíz lo traga y el brote lo devuelve|Crece como musgo donde plantó algo
+12|rastro|Deja su linterna encendida|Sigue la luz por su propio rastro|Pistas unidas con hilo
+13|salto|Planta una barra de cobre|Es un rayo: rápido y ruidoso|Líneas de corriente y tormentas
+14|llamado|La bestia aprende un refugio|Monta y ella lo lleva por el monte|Huellas y olores frescos
+15|llamado|Promete volver a un lugar|La promesa lo lleva; más rápido si hay un herido|Lo que falta por iluminar
+16|puerta|Empeña una llave en cada lugar|Pasa ahora y paga después, con Deuda|Lo que debe en cada lugar
+17|brote|Guarda aire de un bioma en un frasco|Rompe el frasco y ese aire lo lleva|Frascos de colores, uno por bioma
+18|puerta|Clava la estaca de su campamento|Pisa su frontera y sale en otra|Fronteras propias y quién las cruzó
+19|puerta|Funde un anillo en el suelo|Cruza el metal caliente|Relieve de metal, con las vetas a la vista
+20|brote|Entierra un hueso suyo|Se arma allá con restos y vuelve al irse|Tumbas y lugares donde murió algo
+21|salto|Pone un blanco de cobre|Se dispara a sí mismo y cae en el blanco|Distancias y ángulos
+22|llamado|Cura a alguien y le deja una hierba|Vuelve donde el que curó|Quién está enfermo y dónde hay hierbas
+23|llamado|Firma un lugar con plazo|A la hora fijada, el pacto lo cobra allá|Plazos y contratos, con hora
+24|brote|Deja niebla en un frasco enterrado|Respira la niebla y sale en la otra|Se empaña donde hay peligro
+43|puerta|Arma una baliza con dos aros de metal|Los aros giran y la piel lo protege al pasar|Mesa de clavijas que toma el relieve

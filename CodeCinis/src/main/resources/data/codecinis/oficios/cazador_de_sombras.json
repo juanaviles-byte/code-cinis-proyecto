@@ -1,0 +1,160 @@
+{
+ "recetas": [
+  {
+   "nombre": "patas",
+   "dura": 120,
+   "lejos": 12,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:rotten_flesh",
+     "dice": "Pon algo de la presa"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:wool",
+     "dice": "Ahora lana, para armar el señuelo"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "PROPIO_A",
+     "veces": 3,
+     "dice": "Mantén R2 y suelta cuando ella salte, tres veces"
+    }
+   ],
+   "sale": "minecraft:string",
+   "raroDeCada100": 8,
+   "raro": "minecraft:name_tag"
+  },
+  {
+   "nombre": "espalda",
+   "dura": 120,
+   "lejos": 12,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:bone",
+     "dice": "Pon algo de la presa"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:wool",
+     "dice": "Ahora lana, para armar el señuelo"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "PROPIO_A",
+     "veces": 3,
+     "dice": "Mantén R2 y suelta cuando ella salte, tres veces"
+    }
+   ],
+   "sale": "minecraft:string",
+   "raroDeCada100": 8,
+   "raro": "minecraft:name_tag"
+  },
+  {
+   "nombre": "espanta",
+   "dura": 120,
+   "lejos": 12,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:gunpowder",
+     "dice": "Pon algo de la presa"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:wool",
+     "dice": "Ahora lana, para armar el señuelo"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "PROPIO_A",
+     "veces": 3,
+     "dice": "Mantén R2 y suelta cuando ella salte, tres veces"
+    }
+   ],
+   "sale": "minecraft:string",
+   "raroDeCada100": 8,
+   "raro": "minecraft:name_tag"
+  },
+  {
+   "nombre": "trae",
+   "dura": 120,
+   "lejos": 12,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:feather",
+     "dice": "Pon algo de la presa"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:wool",
+     "dice": "Ahora lana, para armar el señuelo"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "PROPIO_A",
+     "veces": 3,
+     "dice": "Mantén R2 y suelta cuando ella salte, tres veces"
+    }
+   ],
+   "sale": "minecraft:string",
+   "raroDeCada100": 8,
+   "raro": "minecraft:name_tag"
+  },
+  {
+   "nombre": "rodea",
+   "dura": 120,
+   "lejos": 12,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:string",
+     "dice": "Pon algo de la presa"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:wool",
+     "dice": "Ahora lana, para armar el señuelo"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "PROPIO_A",
+     "veces": 3,
+     "dice": "Mantén R2 y suelta cuando ella salte, tres veces"
+    }
+   ],
+   "sale": "minecraft:string",
+   "raroDeCada100": 8,
+   "raro": "minecraft:name_tag"
+  },
+  {
+   "nombre": "espera",
+   "dura": 120,
+   "lejos": 12,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:spider_eye",
+     "dice": "Pon algo de la presa"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:wool",
+     "dice": "Ahora lana, para armar el señuelo"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "PROPIO_A",
+     "veces": 3,
+     "dice": "Mantén R2 y suelta cuando ella salte, tres veces"
+    }
+   ],
+   "sale": "minecraft:string",
+   "raroDeCada100": 8,
+   "raro": "minecraft:name_tag"
+  }
+ ]
+}

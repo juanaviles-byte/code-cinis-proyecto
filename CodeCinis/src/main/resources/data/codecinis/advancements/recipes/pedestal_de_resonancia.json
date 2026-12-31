@@ -1,0 +1,24 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "tiene_cobre": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": ["minecraft:copper_ingot"] }
+        ]
+      }
+    },
+    "tiene_la_receta": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": { "recipe": "codecinis:pedestal_de_resonancia" }
+    }
+  },
+  "requirements": [
+    ["tiene_cobre", "tiene_la_receta"]
+  ],
+  "rewards": {
+    "recipes": ["codecinis:pedestal_de_resonancia"]
+  },
+  "sends_telemetry_event": false
+}

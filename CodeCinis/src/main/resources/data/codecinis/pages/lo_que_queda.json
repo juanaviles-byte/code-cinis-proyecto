@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:lo_que_queda",
+ "index": 803,
+ "type": "conjuro",
+ "pillar": "corrupcion",
+ "margin": "ancho",
+ "cost": 10,
+ "effect": "codecinis:lo_que_queda",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+"chi_curar": [
+ {"id": "chu_hierba", "donde": "rincon", "plano": [["m"], ["o"]]},
+ {"id": "chu_frasco", "donde": "rincon", "plano": [["m"], ["1"]], "es": {"1": "marco[facing=up]|item:glass_bottle"}},
+ {"id": "chu_agua", "donde": "rincon", "plano": [["U"]]},
+ {"id": "chu_panos", "donde": "rincon", "plano": [["1"], ["2"]], "es": {"1": "white_wool", "2": "white_carpet"}}
+],
+"cambio_duelo": [
+ {"id": "cam_flor_seca", "donde": "rincon", "plano": [["m"], ["1"]], "es": {"1": "$seco"}},
+ {"id": "cam_silla_al_muro", "donde": "muro", "plano": [["f"]], "peso": 8},
+ {"id": "cam_vela_sin_luz", "donde": "rincon", "plano": [["m"], ["1"]], "es": {"1": "$apagada"}}
+],
+"cambio_nace": [
+ {"id": "cam_cuna", "donde": "muro", "peso": 20, "plano": [["1w2", " 3 "], ["_g_"]], "es": {"w": "$cuna", "1": "{m}_trapdoor[open=true,facing=@izq]", "2": "{m}_trapdoor[open=true,facing=@der]", "3": "{m}_trapdoor[open=true,facing=@frente]"}},
+ {"id": "cam_cuna_chica", "donde": "rincon", "peso": 3, "plano": [["1", "2"], ["g"]], "es": {"1": "$cuna", "2": "{m}_trapdoor[open=true,facing=@frente]"}}
+],
+"cambio_mal": [
+ {"id": "cam_telarana", "donde": "rincon", "plano": [["b"], ["1"]], "es": {"1": "cobweb"}},
+ {"id": "cam_plato_en_el_piso", "donde": "rincon", "plano": [["1"]], "es": {"1": "marco[facing=up]|item:bowl"}},
+ {"id": "cam_botellas", "donde": "rincon", "plano": [["m"], ["1"]], "es": {"1": "marco[facing=up]|item:glass_bottle"}}
+],
+"cambio_bien": [
+ {"id": "cam_flores", "donde": "ventana", "plano": [["m"], ["o"]]},
+ {"id": "cam_torta", "donde": "rincon", "plano": [["m"], ["1"]], "es": {"1": "cake[bites=1]"}},
+ {"id": "cam_tapiz", "donde": "pared", "plano": [[" "], [" "], ["R"]]},
+ {"id": "cam_flor", "donde": "rincon", "plano": [["m"], ["o"]], "peso": 6}
+],
+"cambio_ayuda": [
+ {"id": "cam_flor_gracias", "donde": "rincon", "plano": [["m"], ["1"]], "es": {"1": "potted_poppy"}},
+ {"id": "cam_vela_gracias", "donde": "rincon", "plano": [["m"], ["1"]], "es": {"1": "{c}_candle_cake[lit=true]"}},
+ {"id": "cam_dibujo_gracias", "donde": "pared", "plano": [[" "], [" "], ["1"]], "es": {"1": "marco[facing=@frente]|item:poppy"}}
+],
+"cambio_golpe": [
+ {"id": "cam_barrica_a_mano", "donde": "rincon", "plano": [["1"], ["2"]], "es": {"1": "barrel[facing=up]", "2": "lantern"}},
+ {"id": "cam_palo", "donde": "pared", "plano": [[" "], [" "], ["1"]], "es": {"1": "marco[facing=@frente]|item:wooden_sword"}}
+],
+"cambio_familia": [
+ {"id": "cam_otra_silla", "donde": "rincon", "plano": [["a"]]},
+ {"id": "cam_otro_baul", "donde": "rincon", "plano": [["K"]]}
+]
+}

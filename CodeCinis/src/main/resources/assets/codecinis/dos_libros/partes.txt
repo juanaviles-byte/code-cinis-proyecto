@@ -1,0 +1,108 @@
+# id|nombre|criatura|lugar|que aporta|puntos|valor|rasgo
+# Los puntos salen de una simulacion: cuanto mas aguanta y pega un cuerpo comun al ponersela. Tope por cuerpo: 18
+zombie_torso|Torso de zombi|zombie|torso|20 de vida|3|20|
+zombie_cabeza|Cabeza de zombi|zombie|cabeza|Cada vez que vence, se cura|4|0|come
+zombie_brazo|Brazo de zombi|zombie|brazo|Pega: 3 de daño|3|3|
+zombie_patas|Patas de zombi|zombie|patas|Camina|3|0.23|
+husk_torso|Torso de zombi del desierto|husk|torso|22 de vida. El fuego le hace la mitad|4|22|husk
+husk_cabeza|Cabeza de zombi del desierto|husk|cabeza|Ve de lejos: encuentra enemigos a 24 bloques|3|0|mira
+husk_brazo|Brazo de zombi del desierto|husk|brazo|Pega: 3 de daño|3|3|
+husk_patas|Patas de zombi del desierto|husk|patas|Camina|3|0.23|
+drowned_torso|Torso de ahogado|drowned|torso|20 de vida|3|20|
+drowned_cabeza|Cabeza de ahogado|drowned|cabeza|Ve de lejos: encuentra enemigos a 24 bloques|3|0|mira
+drowned_brazo|Brazo de ahogado|drowned|brazo|Pega: 3 de daño|3|3|
+drowned_patas|Patas de ahogado|drowned|patas|Nada rápido y no se ahoga|4|0.22|nada
+skeleton_torso|Torso de esqueleto|skeleton|torso|14 de vida|1|14|
+skeleton_cabeza|Cabeza de esqueleto|skeleton|cabeza|Ve de lejos: encuentra enemigos a 24 bloques|3|0|mira
+skeleton_brazo|Brazo de esqueleto|skeleton|brazo|Lanza huesos de lejos: 2 de daño|2|2|lanza
+skeleton_patas|Patas de esqueleto|skeleton|patas|Camina|3|0.25|
+stray_torso|Torso de esqueleto de la nieve|stray|torso|14 de vida|1|14|
+stray_cabeza|Cabeza de esqueleto de la nieve|stray|cabeza|Ve de lejos: encuentra enemigos a 24 bloques|3|0|mira
+stray_brazo|Brazo de esqueleto de la nieve|stray|brazo|Pega y deja lento: 2 de daño|4|2|frena
+stray_patas|Patas de esqueleto de la nieve|stray|patas|Camina|3|0.25|
+wither_skeleton_torso|Torso de esqueleto del Wither|wither_skeleton|torso|24 de vida|4|24|
+wither_skeleton_cabeza|Cabeza de esqueleto del Wither|wither_skeleton|cabeza|Ve de lejos: encuentra enemigos a 24 bloques|3|0|mira
+wither_skeleton_brazo|Brazo de esqueleto del Wither|wither_skeleton|brazo|Pega y marchita: 4 de daño|5|4|marchita
+wither_skeleton_patas|Patas de esqueleto del Wither|wither_skeleton|patas|Camina|3|0.25|
+spider_torso|Torso de araña|spider|torso|16 de vida|2|16|
+spider_cabeza|Cabeza de araña|spider|cabeza|Embiste y empuja|5|0|embiste
+spider_patas|Patas de araña|spider|patas|Trepa paredes, y rápido|4|0.3|trepa
+cave_spider_torso|Torso de araña de cueva|cave_spider|torso|12 de vida|1|12|
+cave_spider_cabeza|Cabeza de araña de cueva|cave_spider|cabeza|Su mordida envenena|4|0|veneno
+cave_spider_patas|Patas de araña de cueva|cave_spider|patas|Trepa paredes, y rápido|4|0.3|trepa
+creeper_torso|Torso de creeper|creeper|torso|18 de vida. Al caer revienta, sin romper bloques|4|18|creeper
+creeper_cabeza|Cabeza de creeper|creeper|cabeza|Ve de lejos: encuentra enemigos a 24 bloques|3|0|mira
+creeper_patas|Patas de creeper|creeper|patas|Camina|3|0.25|
+enderman_torso|Torso de enderman|enderman|torso|26 de vida|4|26|
+enderman_cabeza|Cabeza de enderman|enderman|cabeza|Ve de lejos: encuentra enemigos a 24 bloques|3|0|mira
+enderman_brazo|Brazo de enderman|enderman|brazo|Pega de más lejos: 4 de daño|4|4|largo
+enderman_patas|Patas de enderman|enderman|patas|Si se queda atrás, aparece a tu lado, y rápido|4|0.3|aparece
+slime_torso|Torso de slime|slime|torso|22 de vida. Quien lo golpea queda lento|4|22|slime
+magma_cube_torso|Torso de cubo de magma|magma_cube|torso|24 de vida. Quien lo golpea se quema|5|24|magma_cube
+blaze_cabeza|Cabeza de blaze|blaze|cabeza|Escupe fuego. No incendia bloques|7|0|fuego
+phantom_cabeza|Cabeza de fantasma nocturno|phantom|cabeza|Ve de lejos: encuentra enemigos a 24 bloques|3|0|mira
+phantom_espalda|Espalda de fantasma nocturno|phantom|espalda|Salta lejos y cae sin daño|5|0|vuela
+guardian_cabeza|Cabeza de guardián|guardian|cabeza|Dispara un rayo lento, que avisa antes|5|0|rayo
+hoglin_torso|Torso de hoglin|hoglin|torso|34 de vida. Atrae los golpes|6|34|hoglin
+hoglin_cabeza|Cabeza de hoglin|hoglin|cabeza|Embiste y empuja|5|0|embiste
+hoglin_patas|Patas de hoglin|hoglin|patas|Camina, y rápido|3|0.28|
+ravager_torso|Torso de devastador|ravager|torso|40 de vida. Atrae los golpes|7|40|ravager
+ravager_cabeza|Cabeza de devastador|ravager|cabeza|Embiste y empuja|5|0|embiste
+ravager_patas|Patas de devastador|ravager|patas|Acepta que lo montes|4|0.26|carga
+shulker_torso|Torso de shulker|shulker|torso|22 de vida. Con poca vida, se cierra y aguanta|4|22|shulker
+iron_golem_torso|Torso de gólem de hierro|iron_golem|torso|36 de vida. Atrae los golpes|6|36|iron_golem
+iron_golem_cabeza|Cabeza de gólem de hierro|iron_golem|cabeza|Ve de lejos: encuentra enemigos a 24 bloques|3|0|mira
+iron_golem_brazo|Brazo de gólem de hierro|iron_golem|brazo|Pega y levanta por el aire: 6 de daño|5|6|levanta
+iron_golem_patas|Patas de gólem de hierro|iron_golem|patas|Nada lo empuja, despacio|4|0.2|firme
+horno_torso|Torso de horno|horno|torso|30 de vida|5|30|
+horno_cabeza|Cabeza de horno|horno|cabeza|Escupe fuego. No incendia bloques|7|0|fuego
+horno_brazo|Brazo de horno|horno|brazo|Pega: 5 de daño|5|5|
+horno_patas|Patas de horno|horno|patas|Nada lo empuja, despacio|4|0.21|firme
+yunque_torso|Torso de yunque|yunque|torso|38 de vida|7|38|
+yunque_cabeza|Cabeza de yunque|yunque|cabeza|Ve de lejos: encuentra enemigos a 24 bloques|3|0|mira
+yunque_brazo|Brazo de yunque|yunque|brazo|Pega y levanta por el aire: 6 de daño|5|6|levanta
+yunque_patas|Patas de yunque|yunque|patas|Nada lo empuja, despacio|4|0.19|firme
+escriba_torso|Torso de pergamino|escriba|torso|18 de vida|2|18|
+escriba_cabeza|Cabeza de pergamino|escriba|cabeza|Ve de lejos: encuentra enemigos a 24 bloques|3|0|mira
+escriba_patas|Patas de pergamino|escriba|patas|Trepa paredes, y rápido|4|0.28|trepa
+escriba_espalda|Espalda de pergamino|escriba|espalda|Recoge lo que cae cerca y te lo trae|2|0|carga
+geoda_torso|Torso de geoda|geoda|torso|28 de vida|5|28|
+geoda_cabeza|Cabeza de geoda|geoda|cabeza|Dispara un rayo lento, que avisa antes|5|0|rayo
+geoda_brazo|Brazo de geoda|geoda|brazo|Pega: 4 de daño|4|4|
+geoda_patas|Patas de geoda|geoda|patas|Nada lo empuja, despacio|4|0.21|firme
+cobre_torso|Torso de cobre|cobre|torso|24 de vida|4|24|
+cobre_cabeza|Cabeza de cobre|cobre|cabeza|Ve de lejos: encuentra enemigos a 24 bloques|3|0|mira
+cobre_brazo|Brazo de cobre|cobre|brazo|Pega y deja lento: 4 de daño|7|4|frena
+cobre_patas|Patas de cobre|cobre|patas|Nada lo empuja|4|0.24|firme
+rodador_torso|Torso de rueda|rodador|torso|26 de vida|4|26|
+rodador_cabeza|Cabeza de rueda|rodador|cabeza|Embiste y empuja|5|0|embiste
+rodador_brazo|Brazo de rueda|rodador|brazo|Pega: 4 de daño|4|4|
+rodador_patas|Patas de rueda|rodador|patas|Camina, y rápido|3|0.3|
+enjambre_torso|Torso de enjambre|enjambre|torso|14 de vida|1|14|
+enjambre_cabeza|Cabeza de enjambre|enjambre|cabeza|Su mordida envenena|4|0|veneno
+enjambre_brazo|Brazo de enjambre|enjambre|brazo|Pega y marchita: 2 de daño|3|2|marchita
+enjambre_espalda|Espalda de enjambre|enjambre|espalda|Salta lejos y cae sin daño|5|0|vuela
+vaina_torso|Torso de vaina|vaina|torso|24 de vida|4|24|
+vaina_cabeza|Cabeza de vaina|vaina|cabeza|Cada vez que vence, se cura|4|0|come
+vaina_brazo|Brazo de vaina|vaina|brazo|Pega y deja lento: 3 de daño|5|3|frena
+vaina_patas|Patas de vaina|vaina|patas|Trepa paredes|4|0.24|trepa
+marea_torso|Torso de marea|marea|torso|24 de vida|4|24|
+marea_cabeza|Cabeza de marea|marea|cabeza|Ve de lejos: encuentra enemigos a 24 bloques|3|0|mira
+marea_brazo|Brazo de marea|marea|brazo|Pega y deja lento: 4 de daño|7|4|frena
+marea_patas|Patas de marea|marea|patas|Nada rápido y no se ahoga|4|0.23|nada
+velo_torso|Torso de velo|velo|torso|16 de vida|2|16|
+velo_cabeza|Cabeza de velo|velo|cabeza|Ve de lejos: encuentra enemigos a 24 bloques|3|0|mira
+velo_brazo|Brazo de velo|velo|brazo|Pega de más lejos: 3 de daño|3|3|largo
+velo_patas|Patas de velo|velo|patas|Si se queda atrás, aparece a tu lado|4|0.27|aparece
+rastro_torso|Torso de rastro|rastro|torso|22 de vida|4|22|
+rastro_cabeza|Cabeza de rastro|rastro|cabeza|Embiste y empuja|5|0|embiste
+rastro_patas|Patas de rastro|rastro|patas|Camina, y rápido|3|0.32|
+rastro_espalda|Espalda de rastro|rastro|espalda|Recoge lo que cae cerca y te lo trae|2|0|carga
+torre_torso|Torso de torre|torre|torso|40 de vida|7|40|
+torre_cabeza|Cabeza de torre|torre|cabeza|Ve de lejos: encuentra enemigos a 24 bloques|3|0|mira
+torre_brazo|Brazo de torre|torre|brazo|Pega y levanta por el aire: 5 de daño|5|5|levanta
+torre_patas|Patas de torre|torre|patas|Nada lo empuja, despacio|3|0.18|firme
+bloque_torso|Torso del bloque|bloque|torso|24 de vida|4|24|
+bloque_cabeza|Cabeza del bloque|bloque|cabeza|Ve de lejos: encuentra enemigos a 24 bloques|3|0|mira
+bloque_brazo|Brazo del bloque|bloque|brazo|Pega: 4 de daño|4|4|
+bloque_patas|Patas del bloque|bloque|patas|Nada lo empuja|3|.23|firme

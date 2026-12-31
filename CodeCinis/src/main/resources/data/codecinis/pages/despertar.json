@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:despertar",
+ "index": 815,
+ "type": "conjuro",
+ "pillar": "oficio",
+ "margin": "ancho",
+ "cost": 10,
+ "effect": "codecinis:despertar",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

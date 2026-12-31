@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:devolver",
+ "index": 810,
+ "type": "conjuro",
+ "pillar": "temple",
+ "margin": "lejos",
+ "cost": 12,
+ "effect": "codecinis:devolver",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

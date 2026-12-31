@@ -1,0 +1,73 @@
+{
+  "clase": 15,
+  "dificultad": 4,
+  "pilares": [
+    "temple",
+    "virtud"
+  ],
+  "habitos": [
+    "PROTEGE",
+    "CARRERA",
+    "FILO"
+  ],
+  "eje": 0,
+  "oferta": "Oíste un grito y ya ibas corriendo. Ni guardaste la comida. Se te cayó un pan, por si lo buscas.",
+  "frase": "Casi todas las desgracias son alguien que no alcanzó a llegar.",
+  "objeto": "Pendón Rasgado",
+  "lugar": "Un camino despejado",
+  "vivencia": {
+    "hecho": "PROTEGE",
+    "veces": 4,
+    "dias": 2
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "PON",
+        "que": "#minecraft:banners",
+        "dice": "Un pendón"
+      },
+      {
+        "gesto": "CAMINA",
+        "veces": 24,
+        "dice": "Corre, sin parar"
+      },
+      {
+        "gesto": "MANTEN",
+        "ticks": 16,
+        "dice": "Clávalo"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "PROTEGE",
+    "veces": 1,
+    "cuando": [
+      "corriendo"
+    ]
+  },
+  "otra": {
+    "hecho": "CURA",
+    "veces": 1,
+    "cuando": [
+      "tras_correr",
+      "a_otro"
+    ]
+  },
+  "eco": {
+    "dice": "Corres más si hay alguien herido cerca.",
+    "hecho": "CORRE",
+    "cuando": [
+      "herido_cerca"
+    ],
+    "efecto": "rapidez",
+    "cuanto": 3,
+    "descanso": 200
+  },
+  "despide": "El pendón se queda colgado. Los colores son de ellos, no nuestros.",
+  "recibe": "Suelta la mochila. Lo primero que se aprende es a llegar sin aire."
+}

@@ -1,0 +1,13 @@
+# id|nombre|R2|L2|cuánto duele|cómo se consigue. El dolor baja con la confianza: 0, dos corazones; 1, menos; 2, apenas uno.
+horno|El Horno|Quema al golpear|Llamarada al frente|Fuego|Se abre con la clase
+yunque|Cuatro Yunques|Golpea con dos yunques|Pisotón que levanta|Fuerza|Se abre con la clase
+escriba|El Escriba|Pellizca|Marca a los enemigos cercanos|Ingenio|Se abre con la clase
+geoda|La Geoda|Corta con el brazo hoja|Se cubre con el escudo|Cristal|Se abre con la clase
+cobre|El Títere|Azota con sus cables|Descarga que salta entre enemigos|Máquina|Se abre con la clase
+rodador|El Rodador|Aplasta|Embiste hecho una bola|Defensa|Se abre con la clase
+enjambre|Cuatro Alas|Clava el aguijón|Polvo que ciega y envenena|Aire|Se abre con la clase
+vaina|La Vaina|Latigazo largo|Revienta una vaina donde miras|Planta|Se abre con la clase
+marea|La Corriente|Golpea con chorro|Chorro que empuja lejos|Agua|Se abre con la clase
+velo|El Pellejo|Araña con los ganchos|Aparece detrás de quien miras|Espanto|Se abre con la clase
+rastro|El Rastro|Muerde|Oye a los enemigos a través de la piedra|Rastreo|Se abre con la clase
+torre|La Torre|Derriba|Hunde el suelo y los levanta|La mayor|Se abre con la clase

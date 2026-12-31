@@ -1,0 +1,15 @@
+{
+ "parent": "builtin/entity",
+ "gui_light": "side",
+ "textures": {"particle": "minecraft:block/redstone_block"},
+ "display": {
+  "gui": {"rotation": [20, 145, 0], "scale": [0.82, 0.82, 0.82]},
+  "ground": {"translation": [0, 2, 0], "scale": [0.42, 0.42, 0.42]},
+  "fixed": {"rotation": [0, 180, 0], "scale": [0.8, 0.8, 0.8]},
+  "head": {"translation": [0, 14, 0]},
+  "thirdperson_righthand": {"rotation": [70, 160, 0], "translation": [0, 2.5, 0], "scale": [0.42, 0.42, 0.42]},
+  "thirdperson_lefthand": {"rotation": [70, 160, 0], "translation": [0, 2.5, 0], "scale": [0.42, 0.42, 0.42]},
+  "firstperson_righthand": {"rotation": [0, 150, 0], "translation": [0, 3, 0], "scale": [0.4, 0.4, 0.4]},
+  "firstperson_lefthand": {"rotation": [0, 210, 0], "translation": [0, 3, 0], "scale": [0.4, 0.4, 0.4]}
+ }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "codecinis:primeros_dias",
+  "lines": [
+    { "age": "mentor", "intent": "aconsejar", "when": { "has": ["entra_en_cueva"] }, "text": "Lleva luz. Y pan. Los héroes con hambre duran poco." },
+    { "age": "mentor", "nature": "guia", "intent": "reprochar", "meaning": "crueldad", "text": "Tenías pan en el morral. Ella solo tenía el prado." },
+    { "age": "mentor", "intent": "consolar", "meaning": "prudencia", "text": "Volver con vida también es volver con algo." },
+    { "intent": "recordar", "when": { "range": { "dias": { "min": 7 } } }, "text": "Hace {dias} días pasamos por {lugar}. Olía distinto." }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:pisadas",
+  "index": 825,
+  "type": "conjuro",
+  "pillar": "sombras",
+  "margin": "lejos",
+  "cost": 8,
+  "effect": "codecinis:pisadas",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

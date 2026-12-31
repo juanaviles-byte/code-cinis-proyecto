@@ -1,0 +1,4 @@
+# solo la edicion del autor. numero|id del trato|nombre|cuando actua|que le hace a un brebaje
+41|miceliado|Miceliado|Pasa a otro enemigo que lo toque|También lo beben los tuyos, y se curan
+42|materia_viva|Materia viva|Sale en granos y llega más lejos|Lo que cobra, lo paga el enemigo
+44|enjambrado|Enjambrado|Cada golpe cambia: quema, frena o afirma|Lo bebe el traje: toma su color, y lo que cobra lo paga el metal

@@ -1,0 +1,14 @@
+{
+  "moments": {
+    "entra_a_un_bioma": "Entra a un bioma. La marca bioma.<nombre> dice a cuál.",
+    "se_queda_en_un_bioma": "Lleva tres minutos seguidos en el mismo bioma. Misma marca.",
+    "llega_a_una_aldea": "Llega a una aldea. La marca aldea.<nombre> dice a cuál.",
+    "abre_su_carga": "Abre su carga propia."
+  },
+  "marks": {
+    "carga_cerrada": "Su carga está cerrada desde que cayó"
+  },
+  "families": {
+    "aldea": "A qué aldea llegó: aldea.village_plains, aldea.aldea_copas…"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:punto_justo",
+  "index": 839,
+  "type": "conjuro",
+  "pillar": "alquimia",
+  "margin": "lejos",
+  "cost": 10,
+  "effect": "codecinis:punto_justo",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

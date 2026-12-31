@@ -1,0 +1,15 @@
+# La materia del Monarca del Abismo: sombra que pesa como humo denso y escurre por los escalones, chispa de cristal, llama negra y polvo sin vida.
+material sombra liquido color=21050b,2d0810,460d19,651324 cresta=811e33 densidad=6 reparte=20 lento=.35
+reaccion sombra vacio -> vacio vacio .007
+material jiron gas color=380f18c0,2d0810a0,67162790,21050b70 vida=46 lento=.5
+material chispa_cristal fuego color=ffffff,ebd9dd,f66684,d5284c vida=22
+material luz_cristal gas color=eedfe2,f66684,d5284cc0 vida=34 lento=.5
+material llama_vino fuego color=ff6a8a,d8305a,a01c40,5a0e24,1a0610 vida=30 muere=jiron:.06
+material llama_honda fuego color=0a0204,160307,2a0a16,000000 vida=36 muere=jiron:.10
+material polvo_gris polvo color=8b8788,777374,9d999a,6a6566 densidad=9 resbala=.4
+reaccion polvo_gris vacio -> vacio vacio .006
+
+# El barrido: cristal encendido que deja sombra.
+material barrido_vivo fuego color=faf4f5,d5b6bd,e8355b,671627 vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=380f18,2d0810,671627,21050b densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

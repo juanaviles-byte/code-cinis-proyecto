@@ -1,0 +1,365 @@
+# Híbrida de Sombras y Alquimia. Imagen: 08, libro 5. Pieza grande: lámina 7, libro 5: el serpentín que se dobla hacia atrás, la gota y la ventana de niebla.
+gesto niebla
+signos tubos
+papel dce2e0 ecf0ee
+tinta 141c22 141c22
+cuero 24404a
+metal a4b4b8
+canto b8c4c4
+brasa viva roca=202c34 calor=.8
+brasa apagada roca=585f63 calor=0.05
+brasa mala roca=120c12 calor=0.03
+chispas b07af0 ff9a30
+flota polvo 14 b48af0 a8d0d8
+pagina Empuja la niebla con el dedo: nada se pierde. | Abre la llave y saldrá por el pico con tu forma.
+arbol 24404a 8c5cd0 a4b4b8 ecdcff
+senda 8c5cd0 a4b4b8 2e424a 18242a
+marca 4 .14 7.45 4.0
+hebilla no
+# tapa cerrada: la ventana de niebla a la derecha y el serpentín de estaño, que da la vuelta por el lomo, pasa por arriba y gotea adentro
+tapa cuero 8 0.02 0 15.7 0.12 20.6 1c343e
+tapa cuero 3.6 0.1 -6.6 5.4 0.1 3 2c4c58
+tapa cuero 5.6 0.1 3.6 3.4 0.1 2.2 16282f
+tapa cuero 13.4 0.1 -7 3.6 0.1 3.2 2c4c58
+tapa cuero 2 0.1 2.9 2.6 0.1 2 2c4c58
+tapa cuero 9.2 0.1 -6.4 2.6 0.1 2.2 16282f
+tapa metal 14.7 0.2 -9.3 2.3 0.32 2 5c7076
+tapa metal 13.1 0.18 -9.75 1.1 0.28 1.1 5c7076
+tapa metal 15.15 0.18 -7.8 1.3 0.28 1.1 5c7076
+tapa metal 15 0.4 -9.55 0.6 0.24 0.6 d8e4e6
+tapa metal 14.7 0.2 9.3 2.3 0.32 2 5c7076
+tapa metal 13.1 0.18 9.75 1.1 0.28 1.1 5c7076
+tapa metal 15.15 0.18 7.8 1.3 0.28 1.1 5c7076
+tapa metal 15 0.4 9.55 0.6 0.24 0.6 d8e4e6
+tapa metal 1.3 0.2 9.3 2.3 0.32 2 5c7076
+tapa metal 2.9 0.18 9.75 1.1 0.28 1.1 5c7076
+tapa metal 0.85 0.18 7.8 1.3 0.28 1.1 5c7076
+tapa metal 1 0.4 9.55 0.6 0.24 0.6 d8e4e6
+tapa metal 1.3 0.2 -9.3 2.3 0.32 2 5c7076
+tapa metal 2.9 0.18 -9.75 1.1 0.28 1.1 5c7076
+tapa metal 0.85 0.18 -7.8 1.3 0.28 1.1 5c7076
+tapa metal 1 0.4 -9.55 0.6 0.24 0.6 d8e4e6
+tapa metal 4.2 0.42 -2.9 0.7 0.3 10.4 5c7076
+tapa metal 6.8 1 -9.5 10.8 1.1 1.1 a497c4
+tapa metal 6.8 1.58 -9.74 10.5 0.1 0.3 d6ccee
+tapa metal 6.8 0.9 -8.9 10.6 0.8 0.14 6c608e
+tapa metal 1.9 1 -8.65 1.1 1.1 2.7 a497c4
+tapa metal 1.66 1.58 -8.65 0.3 0.1 2.4 d6ccee
+tapa metal 4.15 1 -7.3 5.5 1.1 1.1 a497c4
+tapa metal 4.15 1.58 -7.54 5.2 0.1 0.3 d6ccee
+tapa metal 4.15 0.9 -6.7 5.3 0.8 0.14 6c608e
+tapa metal 6.4 1 -6.2 1.1 1.1 3.2 a497c4
+tapa metal 6.16 1.58 -6.2 0.3 0.1 2.9 d6ccee
+tapa metal 2.8 1 -5.1 8.2 1.1 1.1 a497c4
+tapa metal 2.8 1.58 -5.34 7.9 0.1 0.3 d6ccee
+tapa metal 2.8 0.9 -4.5 8 0.8 0.14 6c608e
+tapa metal -0.85 0.5 -4 1.1 2 3.2 a497c4
+tapa metal -1.09 1.53 -4 0.3 0.1 2.9 d6ccee
+tapa metal 2.8 1 -2.9 8.2 1.1 1.1 a497c4
+tapa metal 2.8 1.58 -3.14 7.9 0.1 0.3 d6ccee
+tapa metal 2.8 0.9 -2.3 8 0.8 0.14 6c608e
+tapa metal 6.4 1 -1.8 1.1 1.1 3.2 a497c4
+tapa metal 6.16 1.58 -1.8 0.3 0.1 2.9 d6ccee
+tapa metal 2.8 1 -0.7 8.2 1.1 1.1 a497c4
+tapa metal 2.8 1.58 -0.94 7.9 0.1 0.3 d6ccee
+tapa metal 2.8 0.9 -0.1 8 0.8 0.14 6c608e
+tapa metal -0.85 0.5 0.4 1.1 2 3.2 a497c4
+tapa metal -1.09 1.53 0.4 0.3 0.1 2.9 d6ccee
+tapa metal 3.45 1 1.5 9.5 1.1 1.1 a497c4
+tapa metal 3.45 1.58 1.26 9.2 0.1 0.3 d6ccee
+tapa metal 3.45 0.9 2.1 9.3 0.8 0.14 6c608e
+tapa metal 4.2 1.05 -7.3 0.6 1.5 1.5 a4b4b8
+tapa metal 4.2 1.05 -5.1 0.6 1.5 1.5 a4b4b8
+tapa metal 4.2 1.05 -2.9 0.6 1.5 1.5 a4b4b8
+tapa metal 4.2 1.05 -0.7 0.6 1.5 1.5 a4b4b8
+tapa metal 4.2 1.05 1.5 0.6 1.5 1.5 a4b4b8
+tapa metal 3.4 1.05 -9.5 0.6 1.5 1.5 a4b4b8
+tapa metal 8.6 1.05 -9.5 0.6 1.5 1.5 a4b4b8
+tapa metal 7.6 1.05 1.5 0.7 1.7 1.9 d8e4e6
+tapa metal 11.65 1 -8.8 1.1 1.1 2.4 a497c4
+tapa metal 11.41 1.58 -8.8 0.3 0.1 2.1 d6ccee
+tapa metal 11.65 1.05 -7.5 1.7 1.5 0.55 a4b4b8
+tapa metal 11.65 1 -7.1 1 1 0.4 d8e4e6
+tapa cuero 11.65 1 -6.4 0.45 0.6 0.5 dcc4ff 0.7
+tapa cuero 11.65 1 -5.9 0.9 0.8 0.6 dcc4ff 0.7
+tapa cuero 11.65 1 -5.3 1.3 0.9 0.8 b48af0 0.7
+tapa cuero 11.3 1.45 -5.35 0.35 0.1 0.5 ffffff 0.7
+tapa cuero 11.6 0.6 2.3 6 0.84 12.8 0c1a22
+tapa cuero 11.6 1.04 7.4 5.4 0.3 2 6a3ca8 0.25
+tapa cuero 10.1 1.04 6 2.4 0.3 1.3 6a3ca8 0.25
+tapa cuero 13.3 1.04 5.9 2 0.3 1.4 6a3ca8 0.25
+tapa cuero 9.9 1.12 6.5 1.8 0.3 1.2 8c5cd0 0.35
+tapa cuero 12.9 1.12 7 2.4 0.3 1.2 8c5cd0 0.35
+tapa cuero 11.5 1.12 5.6 2 0.3 1.1 8c5cd0 0.35
+tapa cuero 11.6 1.2 6.1 1.3 0.3 0.6 b48af0 0.45
+tapa cuero 9.6 1.2 7 0.9 0.3 0.5 b48af0 0.45
+tapa cuero 13.3 1.2 6.7 1.2 0.3 0.5 b48af0 0.45
+tapa cuero 12.6 1.12 4.7 1.7 0.3 1.1 8c5cd0 0.35
+tapa cuero 13.3 1.2 3.8 1.4 0.3 1.2 b48af0 0.45
+tapa cuero 13.6 1.28 3.4 0.7 0.3 0.7 dcc4ff 0.55
+tapa cuero 12.6 1.12 2.8 1.5 0.3 1.1 8c5cd0 0.35
+tapa cuero 11.4 1.2 2.3 1.6 0.3 1.1 b48af0 0.45
+tapa cuero 10.3 1.12 1.8 1.5 0.3 1.1 8c5cd0 0.35
+tapa cuero 9.8 1.2 1 1 0.3 1.2 b48af0 0.45
+tapa cuero 9.7 1.28 0.7 0.5 0.3 0.6 dcc4ff 0.55
+tapa cuero 10.6 1.12 0.1 1.4 0.3 0.9 8c5cd0 0.35
+tapa cuero 11.6 1.2 -0.4 1.1 0.3 0.8 b48af0 0.45
+tapa cuero 12.4 1.12 -0.9 0.9 0.3 0.8 8c5cd0 0.35
+tapa cuero 12.9 1.04 -1.6 0.6 0.3 0.6 6a3ca8 0.3
+tapa cuero 9.3 1.04 4 0.8 0.3 1.1 6a3ca8 0.3
+tapa cuero 9.5 1.12 3.3 0.5 0.3 0.5 8c5cd0 0.4
+tapa cuero 11.2 1.04 3.9 0.6 0.3 0.5 6a3ca8 0.3
+tapa cuero 13.9 1.04 0.8 0.6 0.3 0.8 6a3ca8 0.3
+tapa cuero 13.6 1.12 0.2 0.5 0.3 0.5 8c5cd0 0.4
+tapa cuero 11.65 1.2 -3 0.45 0.3 0.7 dcc4ff 0.7
+tapa cuero 9.2 1.4 -2.2 0.24 0.08 1.5 cfe4ea 0.1
+tapa cuero 9.6 1.4 -1.9 0.24 0.08 0.8 cfe4ea 0.1
+tapa metal 8.4 1.05 2.3 0.9 1.5 13.4 a4b4b8
+tapa metal 8.18 1.83 2.3 0.24 0.1 12.8 d8e4e6
+tapa metal 14.8 1.05 2.3 0.9 1.5 13.4 a4b4b8
+tapa metal 14.58 1.83 2.3 0.24 0.1 12.8 d8e4e6
+tapa metal 11.6 1.05 8.9 7.3 1.5 0.9 a4b4b8
+tapa metal 11.6 1.83 8.7 6.6 0.1 0.24 d8e4e6
+tapa metal 9.1 1.05 -4.2 2.3 1.5 0.9 a4b4b8
+tapa metal 10.25 1.25 -4.35 0.5 1.8 1.3 d8e4e6
+tapa metal 14.1 1.05 -4.2 2.3 1.5 0.9 a4b4b8
+tapa metal 12.95 1.25 -4.35 0.5 1.8 1.3 d8e4e6
+tapa metal 8.4 1.15 -4.2 1.3 1.8 1.3 5c7076
+tapa metal 14.8 1.15 -4.2 1.3 1.8 1.3 5c7076
+tapa metal 8.4 1.15 8.9 1.3 1.8 1.3 5c7076
+tapa metal 14.8 1.15 8.9 1.3 1.8 1.3 5c7076
+tapa metal 15.4 0.9 0 0.8 1.3 3 5c7076
+tapa metal 15.4 1.6 0 0.5 0.3 1.5 d8e4e6
+tapa cuero 10.4 0.5 9.85 0.7 0.4 0.4 ff8a1c 0.8
+tapa cuero 11.6 0.5 9.85 0.7 0.4 0.4 ff8a1c 0.8
+tapa cuero 12.8 0.5 9.85 0.7 0.4 0.4 ff8a1c 0.8
+tapa cuero 13.6 1 -6.4 0.8 0.6 0.8 b48af0 0.4
+tapa cuero 14.3 1 -7.5 0.6 0.6 0.6 dcc4ff 0.4
+tapa cuero 13.7 1 -8.3 0.45 0.6 0.45 b48af0 0.4
+# abierto: el serpentín quedó en la cabeza del lomo, tres vueltas y una gota; a un lado el tubo que vuelve sobre sí mismo, al otro la niebla que sale
+grupo 1 0 1.3 .45 2
+pieza serpentin 1 0 1.15 0.3 2.2 0.36 0.36 a497c4
+pieza serpentin 1 0 1.35 0.23 2.1 0.05 0.12 d6ccee
+pieza serpentin 1 0.95 0.98 0.62 0.36 0.7 1 a497c4
+pieza serpentin 1 0 0.85 0.95 2.2 0.36 0.36 a497c4
+pieza serpentin 1 0 1.05 0.88 2.1 0.05 0.12 d6ccee
+pieza serpentin 1 -0.95 0.68 1.28 0.36 0.7 1 a497c4
+pieza serpentin 1 -0.46 0.55 1.6 1.28 0.36 0.36 a497c4
+pieza serpentin 1 -0.46 0.75 1.53 1.18 0.05 0.12 d6ccee
+pieza serpentin 1 0 0.55 1.85 0.36 0.36 0.5 a497c4
+pieza serpentin 1 0.3 1.15 0.3 0.2 0.5 0.5 a4b4b8
+pieza serpentin 1 0.3 0.85 0.95 0.2 0.5 0.5 a4b4b8
+pieza serpentin 1 -0.45 0.55 1.6 0.2 0.5 0.5 a4b4b8
+pieza serpentin 1 0 0.58 2.1 0.56 0.5 0.16 d8e4e6
+pieza serpentin 1 0 0.6 2.36 0.16 0.24 0.2 dcc4ff 0.75
+pieza serpentin 1 0 0.6 2.54 0.32 0.3 0.2 dcc4ff 0.75
+pieza serpentin 1 0 0.6 2.76 0.46 0.34 0.28 b48af0 0.75
+grupo 2 -3.6 2.5 .95 1
+pieza serpentin 2 0.03 0.34 -0.34 2.05 0.36 0.36 a497c4
+pieza serpentin 2 0.03 0.54 -0.41 1.95 0.05 0.12 d6ccee
+pieza serpentin 2 0.03 0.3 0.34 2.05 0.36 0.36 a497c4
+pieza serpentin 2 0.03 0.5 0.27 1.95 0.05 0.12 d6ccee
+pieza serpentin 2 -0.9 0.32 0 0.36 0.38 0.9 a497c4
+pieza serpentin 2 -0.98 0.53 0 0.12 0.05 0.8 d6ccee
+pieza serpentin 2 0.95 0.34 -0.34 0.2 0.5 0.5 a4b4b8
+pieza serpentin 2 -0.5 0.34 -0.34 0.16 0.48 0.48 a4b4b8
+pieza serpentin 2 0.95 0.34 0.34 0.2 0.5 0.5 a4b4b8
+pieza serpentin 2 -0.5 0.34 0.34 0.16 0.48 0.48 a4b4b8
+pieza serpentin 2 0.22 0.36 0.34 0.9 0.42 0.38 8c5cd0 0.45
+pieza serpentin 2 0.22 0.58 0.28 0.7 0.05 0.12 dcc4ff 0.6
+grupo 3 3.6 2.5 .95 -2.5
+pieza serpentin 3 -1 0.3 0.12 0.5 0.36 0.36 a497c4
+pieza serpentin 3 -0.72 0.32 0.12 0.16 0.52 0.52 a4b4b8
+pieza serpentin 3 -0.4 0.3 0.1 0.4 0.34 0.44 dcc4ff 0.5
+pieza serpentin 3 -0.08 0.34 -0.02 0.44 0.34 0.62 b48af0 0.42
+pieza serpentin 3 0.34 0.32 -0.16 0.5 0.34 0.6 8c5cd0 0.35
+pieza serpentin 3 0.3 0.26 0.3 0.56 0.34 0.34 6a3ca8 0.3
+pieza serpentin 3 0.78 0.36 0.04 0.46 0.34 0.56 b48af0 0.42
+pieza serpentin 3 1.1 0.32 -0.26 0.3 0.34 0.34 8c5cd0 0.35
+pieza serpentin 3 0.72 0.36 -0.46 0.36 0.34 0.24 dcc4ff 0.5
+pieza serpentin 3 1.18 0.3 0.22 0.24 0.34 0.24 dcc4ff 0.45
+pieza serpentin 0 -1.05 0.24 4.98 0.14 0.24 0.24 dcc4ff 0.6
+pieza serpentin 0 -1.05 0.26 5.24 0.32 0.3 0.3 b48af0 0.6
+pieza serpentin 0 -1.05 0.26 5.56 0.5 0.32 0.38 8c5cd0 0.6
+pieza serpentin 0 -1.17 0.44 5.52 0.12 0.06 0.2 ffffff 0.7
+pieza serpentin 0 1.05 0.24 8.68 0.14 0.24 0.24 dcc4ff 0.6
+pieza serpentin 0 1.05 0.26 8.94 0.32 0.3 0.3 b48af0 0.6
+pieza serpentin 0 1.05 0.26 9.26 0.5 0.32 0.38 8c5cd0 0.6
+pieza serpentin 0 0.93 0.44 9.22 0.12 0.06 0.2 ffffff 0.7
+pieza serpentin 0 -1.05 0.24 12.38 0.14 0.24 0.24 dcc4ff 0.6
+pieza serpentin 0 -1.05 0.26 12.64 0.32 0.3 0.3 b48af0 0.6
+pieza serpentin 0 -1.05 0.26 12.96 0.5 0.32 0.38 8c5cd0 0.6
+pieza serpentin 0 -1.17 0.44 12.92 0.12 0.06 0.2 ffffff 0.7
+pieza serpentin 0 1.05 0.24 16.08 0.14 0.24 0.24 dcc4ff 0.6
+pieza serpentin 0 1.05 0.26 16.34 0.32 0.3 0.3 b48af0 0.6
+pieza serpentin 0 1.05 0.26 16.66 0.5 0.32 0.38 8c5cd0 0.6
+pieza serpentin 0 0.93 0.44 16.62 0.12 0.06 0.2 ffffff 0.7
+# dibujo vivo: el tubo que se dobla dos veces hacia atrás, su gota y la niebla que levanta al caer. Letra, color, luz, relieve y movimiento (1 se mece, 2 late)
+color a d6ccee .06 1.3 0
+color b a497c4 .03 1.1 0
+color c 6c608e 0 .9 0
+color e d8e4e6 .06 1.6 0
+color f 8a9ca2 0 1.4 0
+color g dcc4ff .75 1.2 2
+color h b48af0 .65 1 2
+color i 8c5cd0 .55 .8 2
+color w ffffff .8 1.4 2
+color m 4a2a78 .1 .2 1
+color n 6a3ca8 .2 .35 1
+color o 8c5cd0 .3 .5 1
+color p b48af0 .4 .7 1
+color q dcc4ff .5 .9 1
+dibujo
+.......efaaaaaaefaaaaaaaaaaaa.........
+.......efbbbbbbefbbbbbbbbbbabc........
+.......efccccccefccccccccccabc........
+.......ef......ef.....ef...abc........
+..........aaaaaaaaaaaaefaaaaaa........
+.........abbbbbbbbbbbbefbbbbbb........
+.........abcccccccccccefccccc.........
+.........abc..........ef..............
+.........abc.ef.......................
+.........aaaaefaaaaa..................
+..........bbbefbbbabc.................
+..........cccefcccabc.................
+.............ef...abc.................
+................eeeeeee...............
+...................g..................
+...................h..................
+..................ggh.................
+..................ggh.................
+.................gwghi................
+.................gghhi................
+..................hii.................
+........q................q............
+......pp......q.....q...ppq...........
+.....pqqp....q..qqq..q.ppqqp..pp......
+..oppoqqpo.pp.qqqqqqqppoppqppoqpp.o...
+.nooppoopnoqppqqqqqqpppnooppooonoopo..
+..mnnonnnmnooopppppppooonmnnoonnnmn...
+fin
+# ==== objetos y tapa abierta (los escribe herramientas/vestir.py) ====
+cubierta cuero 1e3842 1e3842
+farol d0a8ff
+eje .2 6.2 .3 2 .45
+# Guía: una gota encendida que cuelga de un tubo doblado hacia atrás
+ficha farol 5.9 -0.3 0.2 0
+objeto farol luz torno a4b4b8 0.03 0 0 0 0 16 3.9 0 3.9 0.7 3.2 1.2 1.4 1.5 0 1.6
+objeto farol metal torno a4b4b8 0 -2.4 1 0 0 10 1.3 0 1.3 1 0.9 1.3
+objeto farol luz tubo a497c4 0 0.62 -2.4 1.4 0 -2.6 7.4 0 -2.2 9.7 0 -0.8 11.3 0 1 11.4 0 2.2 10.4 0 2.4 9.2 0
+objeto farol luz torno d8e4e6 0 2.4 8.4 0 0 10 0 0 1.3 0 1.3 0.9 0 0.9
+objeto farol luz torno d8e4e6 0 -2.5 5 0 0 10 0.95 0 0.95 0.7
+objeto farol llama torno b48af0 0.8 2.4 2.1 0 0 12 0 0 1.28 0.26 2 1.28 1.92 2.43 1.2 3.97 0.48 5.38 0 6.4
+objeto farol llama caja ffffff 1 1.6 4 1.5 0.5 1.5 0.4 0.1
+# Misión: una gota larga flota en su bandeja cuadrada y señala
+ficha brujula 0.7 0 0.23 42
+objeto brujula metal caja 5c7076 0 0 0.4 0 8 0.8 8 0.25
+objeto brujula luz caja 183440 0.05 0 0.85 0 6.6 0.2 6.6 0.05
+objeto brujula luz torno a497c4 0 -3.7 1.1 0 1 8 0.62 -3.6 0.62 3.6
+objeto brujula luz torno a497c4 0 0 1.1 -3.7 2 8 0.62 -3.6 0.62 3.6
+objeto brujula luz torno a497c4 0 3.7 1.1 0 1 8 0.62 -3.6 0.62 3.6
+objeto brujula luz torno a497c4 0 0 1.1 3.7 2 8 0.62 -3.6 0.62 3.6
+objeto brujula metal caja d8e4e6 0 -3.7 1.1 -3.7 1.7 1.6 1.7 0.35
+objeto brujula metal caja d8e4e6 0 -3.7 1.1 3.7 1.7 1.6 1.7 0.35
+objeto brujula metal caja d8e4e6 0 3.7 1.1 -3.7 1.7 1.6 1.7 0.35
+objeto brujula metal caja d8e4e6 0 3.7 1.1 3.7 1.7 1.6 1.7 0.35
+objeto brujula luz caja d6ccee 0.2 0 1 -2.7 0.4 0.14 0.8 0.04
+objeto brujula luz caja d6ccee 0.2 0 1 2.7 0.4 0.14 0.8 0.04
+objeto brujula luz caja d6ccee 0.2 -2.7 1 0 0.8 0.14 0.4 0.04
+objeto brujula luz caja d6ccee 0.2 2.7 1 0 0.8 0.14 0.4 0.04
+objeto brujula gira torno b48af0 0.55 0 1.5 0 1 10 0 -2.9 0.22 -2.3 0.55 -1.3 1.1 -0.1 1.3 0.8 1.05 1.6 0.5 2.05 0 2.15
+objeto brujula gira caja ffffff 0.7 -0.35 2.65 0.5 0.3 0.2 1.1 0.06
+# Dibujar: un frasco chato de tinta violeta y un cuentagotas por pluma
+ficha tintero 5.6 -0.3 0.2 0
+objeto tintero luz torno 8c5cd0 0.42 0 0 0 0 16 0 0.3 3.9 0.3 4 1 3.4 3 0 3.1
+objeto tintero vidrio torno d4e8ee 0 0 0 0 0 16 0 0 4.2 0.1 4.3 1 3.5 3.6 1.8 4.7 1.7 5.4
+objeto tintero metal torno a4b4b8 0 0 0 0 0 16 1.9 5 2.2 5.1 2.2 6 1.5 6 1.4 5.4
+objeto tintero luz tubo d8e4e6 0 0.5 0.1 5.2 0 1.6 9.2 -0.2
+objeto tintero luz tubo b48af0 0.5 0.34 0.15 5.2 0.28 1.1 7.8 0.12
+objeto tintero metal tubo a4b4b8 0 0.85 1.55 9 -0.2 1.85 9.8 -0.25
+objeto tintero cuero tubo 7a4c98 0 1.15 1.9 9.9 -0.25 2.5 11.4 -0.3 2.8 12.2 -0.35
+objeto tintero cuero caja 9a68ba 0 2.9 12.6 -0.35 1.6 1.1 1.6 0.4 2 -20
+objeto tintero luz caja dcc4ff 0.5 -2.3 2 3.05 0.5 1.6 0.3 0.08 2 -14
+objeto tintero luz caja dcc4ff 0.5 -1.5 2.6 3.1 0.4 0.7 0.3 0.08 2 -14
+# Accesos: la mochila de destilar, un tanque de estaño y otro de vidrio, unidos por un tubo
+ficha mochila 5.2 0 0.2 0
+objeto mochila luz torno a4b4b8 0.03 -2.3 0 0 0 16 0 0 1.9 0.2 2.15 0.8 2.15 6.2
+objeto mochila luz torno d8e4e6 0.03 -2.3 0 0 0 16 2.15 6.1 1.8 7.2 0.8 7.8 0 7.9
+objeto mochila luz torno 5c7076 0 -2.3 0 0 0 10 0.7 7.6 0.7 8.7 0 8.7
+objeto mochila luz torno 8c5cd0 0.45 2.3 0 0 0 16 0 0 1.9 0.2 2.05 0.8 2.05 4.4 0 4.5
+objeto mochila luz torno 31505c 0.03 2.3 0 0 0 16 2.05 4.4 2.05 6.2
+objeto mochila luz caja dcc4ff 0.55 1.5 3 1.95 0.45 2.2 0.3 0.08
+objeto mochila luz torno a4b4b8 0.03 2.3 0 0 0 16 2.15 6.1 1.8 7.2 0.8 7.8 0 7.9
+objeto mochila luz torno 5c7076 0 2.3 0 0 0 10 0.7 7.6 0.7 8.7 0 8.7
+objeto mochila luz aro 5c7076 0 -2.3 2.6 0 2.15 2.15 0.2 1
+objeto mochila luz aro 5c7076 0 -2.3 4.4 0 2.15 2.15 0.2 1
+objeto mochila cuero caja 5a8494 0 0 0.8 0.2 9 0.8 4.4 0.25
+objeto mochila cuero caja 5a8494 0 0 6.4 0.2 9 0.8 4.4 0.25
+objeto mochila luz tubo a497c4 0 0.5 -2.3 8.6 0 -2.3 10.2 0 -1.4 11.1 0 1.4 11.1 0 2.3 10.2 0 2.3 8.6 0
+objeto mochila metal caja d8e4e6 0 0 11.1 0 1.3 1.5 1.5 0.2
+# PC: la llave de paso; se gira y cae la gota
+ficha palanca 4.6 0 0.19 0
+objeto palanca luz torno 5c7076 0 -3.9 4.2 0 2 12 0 -0.6 2.2 -0.6 2.2 0.3 0 0.3
+objeto palanca luz torno a4b4b8 0 0 4.2 0 2 12 1.15 -3.8 1.15 2.6
+objeto palanca luz torno a4b4b8 0 0.2 3 0 0 10 1.6 0 1.6 2.2 1 2.6 1 3.3 0 3.3
+objeto palanca luz tubo a4b4b8 0 1.12 2.4 4.2 0 3.3 3.9 0 3.7 3 0 3.7 1.9 0
+objeto palanca luz torno d8e4e6 0 3.7 1.5 0 0 10 0 0 1.4 0 1.4 0.7 0 0.7
+objeto palanca luz torno b48af0 0.7 3.7 -1.4 0 0 12 0 0 0.61 0.11 0.95 0.56 0.91 1.06 0.57 1.74 0.23 2.35 0 2.8
+objeto palanca gira caja a497c4 0.05 0 0.9 0 7.4 1.2 1.3 0.3
+objeto palanca gira caja d6ccee 0.06 -3.6 0.9 0 1.5 1.8 1.8 0.4
+objeto palanca gira caja d6ccee 0.06 3.6 0.9 0 1.5 1.8 1.8 0.4
+objeto palanca gira torno d8e4e6 0 0 0 0 0 10 0.9 0 0.9 1.8 0 2
+# Apoyar: un serpentín chico, de pie, con su salida
+ficha broche 5.2 0 0.2 0
+objeto broche luz torno 7a9098 0 0 0 0 0 16 3.9 0 3.9 0.7 3.3 1.1 0 1.1
+objeto broche luz torno 5c7076 0 0 0 0 0 10 0.75 1 0.75 10.2 1.2 10.4 1.2 11.2 0 11.4
+objeto broche luz tubo a497c4 0 0.52 2.9 2.6 0 2.05 2.81 1.7 0 3.03 2.4 -2.05 3.25 1.7 -2.9 3.46 0 -2.05 3.67 -1.7 -0 3.89 -2.4 2.05 4.11 -1.7 2.9 4.32 -0 2.05 4.54 1.7 0 4.75 2.4 -2.05 4.96 1.7 -2.9 5.18 0 -2.05 5.39 -1.7 -0 5.61 -2.4 2.05 5.83 -1.7 2.9 6.04 -0 2.05 6.25 1.7 0 6.47 2.4 -2.05 6.69 1.7 -2.9 6.9 0 -2.05 7.12 -1.7 -0 7.33 -2.4 2.05 7.54 -1.7 2.9 7.76 -0 2.05 7.97 1.7 -0 8.19 2.4 -2.05 8.4 1.7 -2.9 8.62 0 -2.05 8.84 -1.7 -0 9.05 -2.4 2.05 9.27 -1.7 2.9 9.48 -0 1.6 9.8 0 0.6 9.9 0
+objeto broche luz tubo a497c4 0 0.52 2.9 2.6 0 3.9 2.4 0.8 4.3 1.6 0.9
+objeto broche luz caja b48af0 0.7 4.3 0.7 0.9 1.1 1.2 1 0.35
+# tapa abierta: greca de tubo en la orilla; a un lado el serpentín que baja goteando, al otro la ventana por donde sube la niebla
+marco borde/2.4 * metal tubo a497c4 0 0.1 -1.2 0.16 0.14 -0.6 0.16 0.14 -0.6 0.16 0.5 0 0.16 0.5 0 0.16 0.14 0.6 0.16 0.14 0.6 0.16 0.5 1.2 0.16 0.5 1.2 0.16 0.14
+marco borde/2.4 * metal caja a4b4b8 0 -0.3 0.16 0.5 0.2 0.28 0.28 0.05
+marco borde/2.4 * metal caja a4b4b8 0 0.3 0.16 0.14 0.2 0.28 0.28 0.05
+marco columna i cuero caja 10222a 0 0 0.08 5.7 2.4 0.16 9.4
+marco columna i metal caja 5c7076 0 -0.5 0.22 4.3 0.2 0.2 6.2 0.04
+marco columna i metal caja 5c7076 0 0.5 0.22 4.3 0.2 0.2 6.2 0.04
+marco columna i metal tubo a497c4 0 0.25 0 0.5 1.1 0 0.5 1.45 -0.7 0.5 1.75 -0.95 0.5 1.97 -0.95 0.5 2.58 -0.7 0.5 2.8 0.7 0.5 2.8 0.95 0.5 3.02 0.95 0.5 3.63 0.7 0.5 3.85 -0.7 0.5 3.85 -0.95 0.5 4.07 -0.95 0.5 4.68 -0.7 0.5 4.9 0.7 0.5 4.9 0.95 0.5 5.12 0.95 0.5 5.73 0.7 0.5 5.95 -0.7 0.5 5.95 -0.95 0.5 6.17 -0.95 0.5 6.78 -0.7 0.5 7 -0.25 0.5 7 0 0.5 7.2 0 0.5 7.7
+marco columna i metal caja a4b4b8 0 -0.35 0.52 1.75 0.22 0.7 0.7 0.1
+marco columna i metal caja a4b4b8 0 0.35 0.52 2.8 0.22 0.7 0.7 0.1
+marco columna i metal caja a4b4b8 0 -0.35 0.52 3.85 0.22 0.7 0.7 0.1
+marco columna i metal caja a4b4b8 0 0.35 0.52 4.9 0.22 0.7 0.7 0.1
+marco columna i metal caja a4b4b8 0 -0.35 0.52 5.95 0.22 0.7 0.7 0.1
+marco columna i metal caja d8e4e6 0 0 0.5 7.75 0.85 0.75 0.3 0.1
+marco columna i luz torno dcc4ff 0.65 0 0.5 8.15 1 10 0 0 0.1 0.15 0.34 0.55 0.4 0.8 0.3 1 0 1.08
+marco columna i metal caja 5c7076 0 0 0.3 10 1.9 0.5 0.7
+marco columna i luz caja 8c5cd0 0.5 0 0.5 9.75 1.4 0.24 0.4 0.08
+marco columna d luz caja 0c1a22 0.02 0 0.1 5.7 2.2 0.2 9.2
+marco columna d metal caja a4b4b8 0 -1.08 0.3 5.75 0.3 0.6 9.4 0.06
+marco columna d metal caja a4b4b8 0 1.08 0.3 5.75 0.3 0.6 9.4 0.06
+marco columna d metal caja 5c7076 0 0 0.34 1.15 2.7 0.7 0.6
+marco columna d metal caja 5c7076 0 0 0.34 10.3 2.7 0.7 0.6
+marco columna d luz caja 6a3ca8 0.3 0 0.32 9.35 1.7 0.3 1.2 0.06
+marco columna d luz caja 8c5cd0 0.4 -0.4 0.32 8.5 0.9 0.3 0.8 0.06
+marco columna d luz caja b48af0 0.45 0.45 0.32 8.1 0.8 0.3 0.9 0.06
+marco columna d luz caja dcc4ff 0.55 -0.1 0.32 7.4 0.8 0.3 0.6 0.06
+marco columna d luz caja b48af0 0.45 -0.5 0.32 6.7 0.7 0.3 0.8 0.06
+marco columna d luz caja 8c5cd0 0.4 0.2 0.32 5.9 0.9 0.3 0.6 0.06
+marco columna d luz caja 6a3ca8 0.35 0.55 0.32 5.2 0.5 0.3 0.7 0.06
+marco columna d luz caja b48af0 0.45 -0.05 0.32 4.6 0.6 0.3 0.5 0.06
+marco columna d luz caja 8c5cd0 0.4 -0.5 0.32 3.9 0.5 0.3 0.6 0.06
+marco columna d luz caja dcc4ff 0.5 0 0.32 3.2 0.5 0.3 0.4 0.06
+marco columna d luz caja b48af0 0.4 0.35 0.32 2.5 0.4 0.3 0.4 0.06
+marco columna d luz caja d4e8ee 0.12 -0.66 0.55 2.3 0.14 0.06 1.2 0.02
+marco columna d luz caja d4e8ee 0.12 -0.42 0.55 2.1 0.12 0.06 0.6 0.02
+marco columna d metal caja d8e4e6 0 0.78 0.56 3 0.4 0.12 0.16 0.03
+marco columna d metal caja d8e4e6 0 0.78 0.56 4.8 0.4 0.12 0.16 0.03
+marco columna d metal caja d8e4e6 0 0.78 0.56 6.6 0.4 0.12 0.16 0.03
+marco columna d metal caja d8e4e6 0 0.78 0.56 8.4 0.4 0.12 0.16 0.03
+marco alta * cuero caja 3a6070 0 1.15 0.08 0.5 2.3 0.16 0.95 0.05
+marco alta * cuero caja 3a6070 0 0.5 0.08 1.3 0.95 0.16 1 0.05
+marco alta * metal tubo a497c4 0 0.26 2.1 0.36 0.5 0.8 0.36 0.5 0.5 0.36 0.8 0.5 0.36 1.7
+marco alta * metal caja a4b4b8 0 1.6 0.36 0.5 0.3 0.72 0.8 0.1
+marco alta * metal caja a4b4b8 0 0.5 0.36 1.4 0.8 0.72 0.3 0.1
+marco entre * metal tubo a497c4 0 0.1 0.24 0.16 -1.7 -0.2 0.16 -1.7 -0.26 0.16 -1.6 -0.26 0.16 -1.3 -0.2 0.16 -1.2 0.2 0.16 -1.2 0.26 0.16 -1.1 0.26 0.16 -0.8 0.2 0.16 -0.7 0 0.16 -0.7 0 0.16 -0.3
+marco entre * metal caja d8e4e6 0 0 0.16 -0.3 0.34 0.28 0.14 0.04
+marco entre * luz torno b48af0 0.7 0 0.14 -0.1 1 8 0 0 0.06 0.1 0.17 0.4 0.2 0.55 0.14 0.7 0 0.75

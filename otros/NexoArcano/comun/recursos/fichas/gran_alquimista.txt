@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id gran_alquimista
+nombre Gran Alquimista
+pilares alquimia
+frase Dos cosas que no se conocen entran a un frasco. Lo que sale no estaba en los planes. Anótalo antes de correr.
+artefacto Mezcla
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 1c1816 2c2624 b02c08 ff7a14 ffd564
+brasa apagada 45423f 5d5a57 3a3735 4c4845 605b57
+brasa mala 0a0909 171616 0e0d0d 232020 34302e

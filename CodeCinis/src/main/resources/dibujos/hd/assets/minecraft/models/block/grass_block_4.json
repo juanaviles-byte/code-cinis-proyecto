@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/grass_block","textures":{"particle":"minecraft:block/dirt_4","bottom":"minecraft:block/dirt_4","top":"minecraft:block/grass_block_top_4","side":"minecraft:block/grass_block_side_1","overlay":"minecraft:block/grass_block_side_overlay_1"}}

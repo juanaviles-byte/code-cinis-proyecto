@@ -1,0 +1,56 @@
+{
+  "recetas": [
+    {
+      "nombre": "calco",
+      "pasos": [
+        {
+          "gesto": "PON",
+          "que": "minecraft:paper",
+          "cuantos": 1,
+          "dice": "Pon el papel sobre la cara"
+        },
+        {
+          "gesto": "PON",
+          "que": "#minecraft:coals",
+          "cuantos": 1,
+          "dice": "Toma carbón: L2 para empezar a frotar"
+        },
+        {
+          "gesto": "SIGUE",
+          "puntos": [
+            [
+              2,
+              13
+            ],
+            [
+              13,
+              12
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              13,
+              5
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "margen": 4,
+          "dice": "Mantén y frota de lado a lado"
+        },
+        {
+          "gesto": "GOLPEA",
+          "veces": 1,
+          "dice": "Un golpe para despegarlo"
+        }
+      ],
+      "sale": "minecraft:paper",
+      "cuantos": 1,
+      "dura": 90
+    }
+  ]
+}

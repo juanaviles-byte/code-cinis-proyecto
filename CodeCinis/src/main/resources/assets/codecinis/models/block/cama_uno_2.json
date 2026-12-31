@@ -1,0 +1,99 @@
+{
+ "ambientocclusion": false,
+ "textures": {
+  "particle": "minecraft:block/rooted_dirt",
+  "tierra": "minecraft:block/rooted_dirt",
+  "luz": "minecraft:block/warped_wart_block",
+  "cuerpo": "codecinis:block/cama_cuerpo",
+  "cara": "codecinis:block/cama_cara"
+ },
+ "elements": [
+  {
+   "from": [
+    4.0,
+    6,
+    6.5
+   ],
+   "to": [
+    7.0,
+    7,
+    9.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#tierra"
+    },
+    "south": {
+     "texture": "#tierra"
+    },
+    "east": {
+     "texture": "#tierra"
+    },
+    "west": {
+     "texture": "#tierra"
+    },
+    "up": {
+     "texture": "#tierra"
+    }
+   }
+  },
+  {
+   "from": [
+    4.5,
+    7,
+    7
+   ],
+   "to": [
+    6.5,
+    8.5,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#cuerpo"
+    },
+    "south": {
+     "texture": "#cuerpo"
+    },
+    "east": {
+     "texture": "#cuerpo"
+    },
+    "west": {
+     "texture": "#cuerpo"
+    }
+   }
+  },
+  {
+   "from": [
+    4.0,
+    8.5,
+    6.5
+   ],
+   "to": [
+    7.0,
+    9.5,
+    9.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#luz"
+    },
+    "south": {
+     "texture": "#luz"
+    },
+    "east": {
+     "texture": "#luz"
+    },
+    "west": {
+     "texture": "#luz"
+    },
+    "up": {
+     "texture": "#luz"
+    },
+    "down": {
+     "texture": "#luz"
+    }
+   }
+  }
+ ]
+}

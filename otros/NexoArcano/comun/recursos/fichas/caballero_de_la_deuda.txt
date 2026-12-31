@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id caballero_de_la_deuda
+nombre Caballero de la Deuda
+pilares corrupcion temple
+frase Hoy peleaste con fuerzas de mañana. Mañana va a venir a buscarlas. Conviene estar en pie.
+artefacto Lo primero
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 241614 3a2420 7a0c2c dc5628 ffb48c
+brasa apagada 48443f 64605c 38342f 524d49 66605b
+brasa mala 0c0a0a 1a1414 2a0a08 5e2a18 8a4022

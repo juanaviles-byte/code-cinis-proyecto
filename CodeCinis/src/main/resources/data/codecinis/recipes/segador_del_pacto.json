@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "  P",
+  " IT",
+  "R  "
+ ],
+ "key": {
+  "P": {
+   "item": "minecraft:feather"
+  },
+  "I": {
+   "item": "minecraft:iron_ingot"
+  },
+  "T": {
+   "item": "minecraft:ink_sac"
+  },
+  "R": {
+   "item": "minecraft:red_dye"
+  }
+ },
+ "result": {
+  "item": "codecinis:segador_del_pacto"
+ }
+}

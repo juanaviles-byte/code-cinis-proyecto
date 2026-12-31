@@ -1,0 +1,5 @@
+# Artillero de Forja: pólvora tras ventanas al rojo
+id artillero_de_forja
+material experiencia polvo color=35353a,232326,c9a24a
+gesto recorre
+numero fdba4d

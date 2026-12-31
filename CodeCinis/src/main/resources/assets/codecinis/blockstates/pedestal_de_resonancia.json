@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "lit=false": { "model": "codecinis:block/pedestal_de_resonancia" },
+    "lit=true": { "model": "codecinis:block/pedestal_de_resonancia_despierto" }
+  }
+}

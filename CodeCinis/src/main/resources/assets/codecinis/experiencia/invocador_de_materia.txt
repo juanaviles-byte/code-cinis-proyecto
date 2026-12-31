@@ -1,0 +1,5 @@
+# Invocador de Materia: piezas que se arman en bloques
+id invocador_de_materia
+material experiencia polvo color=99a3b0,c4753b,a987e0,86c84a
+gesto sube
+numero bdeb7e

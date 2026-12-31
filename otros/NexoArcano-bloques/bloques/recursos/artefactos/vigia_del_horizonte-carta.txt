@@ -1,0 +1,43 @@
+# Ficha común: vale para la versión base (libro) y la cúbica (Bloques).
+id vigia_del_horizonte-carta
+nombre Carta de estrellas
+clase vigia_del_horizonte
+pilares vigilia
+pedido senal | propuesta: el juego todavía no lo tiene | un byte de nota (0 Camino, 1 Peligro, 2 Refugio, 3 Mira esto) y de 2 a 7 estrellas, una casilla de 16×16 cada una (y·16+x), en el orden en que se unen
+
+[gesto] igual en las dos
+Unir estrellas con el dedo, elegir un banderín y enviar la señal.
+No usa ninguno de los siete gestos comunes: su acción es unir puntos.
+Se puede deshacer: volver a la estrella anterior suelta la última, tocar una ya unida corta la línea ahí, y la señal se detiene hasta 1,4 segundos después de enviarla. Repetirla no da nada.
+
+[estados] iguales en las dos
+quieto            catorce estrellas claras y el catalejo mirando la noche
+tomado            las estrellas unidas crecen y se vuelven doradas; entre ellas queda un hilo de polvo de luz
+listo             el hilo espera; todavía se puede detener
+aceptado          una luz sube desde el horizonte y se queda encendida
+faltan materiales las estrellas unidas se apagan y el hilo cae gris
+aquí no se puede  unas nubes tapan la señal
+mala senda        las estrellas se corren de su sitio y el hilo se rompe
+
+[materia viva] recursos/materia/vigia_del_horizonte.txt
+suelta     polvo de luz, que cae despacio
+reacciona  la centella que se apaga queda en polvo de luz; el hilo que se suelta también
+deja       polvo de luz sobre los montes: se deshace solo
+barrido    un borde de luz que deja noche, cobre y estrellas
+
+[diseño base] base/nexo/motor/CartaBase.java
+Un cielo de noche de pie con marco de cobre, montes en relieve delante, un catalejo torneado sobre tres patas y un mástil.
+colores noche 141c44 24336a · montes 33437a 1c2848 · cobre b86a42 · latón dcb050 · estrella ffdc80
+Por ahora muestra los estados con seis estrellas y la nota Camino; falta unirla al dedo.
+
+[diseño cúbico] src/nexo/bloques/CartaBloques.java
+La misma noche en escalones de píxeles. El catalejo sigue al dedo; el banderín elegido sube por el mástil. Las nubes son cajas.
+colores noche 0c1230 1c2a58 4a5488 · cobre b8683e f0b080 · latón c89838 · banderines 2f8f50 c83038 3a6cc8 f0c040
+
+[en el juego] propuesta, sin construir
+Los demás ven la señal en el cielo, con la misma forma y su banderín.
+Quién la ve, desde dónde y cuánto dura lo decide el juego.
+
+[peso de dibujo] medido en el PC
+cúbico  de 9 a 13 llamadas y unos 5.860 triángulos en toda la pantalla; 1.292 son del catalejo, el mástil y el banderín. Un cuadro en uso tarda unos 0,6 ms
+base    unos 8.450 triángulos del artefacto, sumados a los del libro

@@ -1,0 +1,22 @@
+{
+ "maderas": ["mangrove", "mangrove", "jungle", "oak"],
+ "colores": ["green brown", "yellow green", "orange green", "lime brown", "cyan brown", "brown yellow", "green orange"],
+ "cosas": {
+  "mesa": ["{m}_slab[type=top] ~2", "{m}_trapdoor[half=top,open=false] ~2", "mud_brick_slab[type=top]"],
+  "velador": ["mud_bricks", "packed_mud", "{m}_planks", "barrel[facing=up]"],
+  "taburete": ["{m}_slab[type=bottom]", "mud_brick_slab[type=bottom]"],
+  "barrica": ["farmersdelight:wooden_basket ~2", "barrel ~2", "barrel[facing=up]", "decorated_pot ~2"],
+  "saco": ["packed_mud", "farmersdelight:rice_bag", "dried_kelp_block", "clay"],
+  "poste": ["{m}_fence ~3", "mangrove_roots"],
+  "ladrillo": ["mud_bricks ~3", "bricks"],
+  "viga": ["stripped_{m}_log", "muddy_mangrove_roots"],
+  "luz_mesa": ["{c}_candle[candles=2,lit=true]", "lantern ~2"],
+  "maceta": ["potted_mangrove_propagule", "potted_blue_orchid", "potted_fern", "potted_azalea_bush"],
+  "planta": ["potted_azalea_bush", "mangrove_roots", "potted_mangrove_propagule", "potted_blue_orchid"],
+  "comida": ["marco[facing=up]|item:cooked_cod", "marco[facing=up]|item:tropical_fish", "marco[facing=up]|item:cooked_salmon", "marco[facing=up]|item:bowl", "marco[facing=up]|item:dried_kelp"],
+  "colgado": ["marco|item:fishing_rod", "marco|item:cod", "marco|item:salmon", "marco|item:lead", "marco|item:dried_kelp", "marco|item:tropical_fish"],
+  "recuerdo": ["mud_bricks", "potted_mangrove_propagule", "potted_blue_orchid"]
+ },
+ "puede": ["mangrove_*", "stripped_mangrove_*", "muddy_mangrove_roots", "jungle_*", "stripped_jungle_*", "mud_brick*", "packed_mud", "clay", "scaffolding", "dried_kelp_block", "azalea", "moss_carpet", "lily_pad", "*_froglight", "farmersdelight:rice_bag", "vine"],
+ "jamas": ["*sandstone*", "potted_cactus", "*ice", "snow*", "*copper*", "deepslate*", "*blackstone*", "anvil", "*_mushroom_block", "mushroom_stem", "shroomlight", "coal_block", "raw_*"]
+}

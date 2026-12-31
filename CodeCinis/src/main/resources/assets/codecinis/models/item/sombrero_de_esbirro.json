@@ -1,0 +1,14 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "codecinis:item/sombrero_de_esbirro_risueno"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "codecinis:hongo": 1
+   },
+   "model": "codecinis:item/sombrero_de_esbirro_manso"
+  }
+ ]
+}

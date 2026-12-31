@@ -1,0 +1,77 @@
+{
+  "clase": 16,
+  "dificultad": 5,
+  "pilares": [
+    "temple",
+    "corrupcion"
+  ],
+  "habitos": [
+    "DEUDA",
+    "FIRME",
+    "TRATO"
+  ],
+  "eje": 4,
+  "oferta": "Pides prestado y devuelves. Siempre. El que presta no sabe si reírse o contratarte.",
+  "frase": "Todo se puede tener ahora; la pregunta es con qué cara se vuelve mañana.",
+  "objeto": "Eslabón Pagado",
+  "lugar": "Un yunque con cadenas",
+  "vivencia": {
+    "hecho": "PAGA",
+    "veces": 5,
+    "dias": 3,
+    "cuando": [
+      "antes_de_anochecer"
+    ]
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "PON",
+        "que": "minecraft:chain",
+        "dice": "Una cadena"
+      },
+      {
+        "gesto": "MANTEN",
+        "ticks": 50,
+        "dice": "Levanta más de lo que puedes"
+      },
+      {
+        "gesto": "GOLPEA",
+        "veces": 1,
+        "ticks": 0,
+        "dice": "Cierra el eslabón"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "VENCE",
+    "veces": 2,
+    "cuando": [
+      "con_deuda",
+      "vida_baja"
+    ]
+  },
+  "otra": {
+    "hecho": "PAGA",
+    "veces": 1,
+    "cuando": [
+      "deuda_de_otro"
+    ]
+  },
+  "eco": {
+    "dice": "Una vez al día, un golpe que te botaría se cobra después, por partes.",
+    "hecho": "RECIBE",
+    "cuando": [
+      "golpe_mortal"
+    ],
+    "efecto": "fia",
+    "cuanto": 10,
+    "descanso": 24000
+  },
+  "despide": "Las cuentas quedan cerradas. Las revisé dos veces, por costumbre.",
+  "recibe": "¿Debes algo? Todos deben algo. Empieza por la más vieja."
+}

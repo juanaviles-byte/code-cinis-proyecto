@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:boquete",
+  "index": 843,
+  "type": "conjuro",
+  "pillar": "oficio",
+  "margin": "lejos",
+  "cost": 10,
+  "effect": "codecinis:boquete",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

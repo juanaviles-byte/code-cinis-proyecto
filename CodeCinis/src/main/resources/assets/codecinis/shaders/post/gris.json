@@ -1,0 +1,19 @@
+{
+    "_": "Solo para el Muestrario: «Ver en gris». Usa el filtro de color que ya trae Minecraft, con la saturación en cero. No es parte del juego final: gradlew build -PsinMuestrario lo deja fuera.",
+    "targets": [ "swap" ],
+    "passes": [
+        {
+            "name": "color_convolve",
+            "intarget": "minecraft:main",
+            "outtarget": "swap",
+            "uniforms": [
+                { "name": "Saturation", "values": [ 0.0 ] }
+            ]
+        },
+        {
+            "name": "blit",
+            "intarget": "swap",
+            "outtarget": "minecraft:main"
+        }
+    ]
+}

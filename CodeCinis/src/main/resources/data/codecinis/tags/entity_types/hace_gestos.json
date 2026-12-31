@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "codecinis:lobo_de_cinis",
+    "minecraft:wolf",
+    "minecraft:cat",
+    "minecraft:horse",
+    "minecraft:parrot",
+    "minecraft:fox",
+    "minecraft:bee",
+    "minecraft:goat",
+    "minecraft:sheep",
+    "minecraft:cow"
+  ]
+}

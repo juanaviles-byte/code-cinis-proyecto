@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:lazo",
+  "index": 828,
+  "type": "conjuro",
+  "pillar": "sombras",
+  "margin": "lejos",
+  "cost": 10,
+  "effect": "codecinis:lazo",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+# numero de clase|id|nombre|cuando actua
+0|consagrado|Consagrado|Más si alguien tuyo está a salvo
+1|avasallado|Avasallado|Suma un rasgo del último vencido
+2|fermentado|Fermentado|Junta al moverte y sale todo junto
+3|delineado|Delineado|Más fuerte cerca de donde se trazó
+4|encauzado|Encauzado|Suma el elemento del suelo que pisas
+5|estudiado|Estudiado|Aprende contra un tipo de enemigo
+6|divisado|Divisado|Más mientras más lejos partiste
+7|labrado|Labrado|Clavada en el suelo, actúa sola
+8|olvidado|Olvidado|Si el enemigo no te había notado
+9|dorado|Dorado|Más con cada arreglo
+10|pesado|Pesado|De día una cosa, de noche la contraria
+11|injertado|Injertado|Si se quema, rebrota más fuerte
+12|calcado|Calcado|Suma lo último que te hicieron
+13|cargado|Cargado|Junta al correr y suelta por golpes
+14|acechado|Acechado|El primer golpe agachado
+15|prestado|Prestado|Va a quien más lo necesita
+16|fiado|Fiado|Doble ahora, la mitad después
+17|recogido|Recogido|Suma el clima del último lugar
+18|rondado|Rondado|Cada cuatro pasos
+19|a_punto|A punto|Turna los dos metales de su mezcla
+20|apanado|Apañado|Más cuando está por romperse
+21|cebado|Cebado|Todo de una vez, y a esperar
+22|sahumado|Sahumado|Una parte del efecto cura
+23|aplazado|Aplazado|Ocurre cinco segundos después
+24|velado|Velado|Queda un rato en el aire
+43|reglado|Reglado|Solo el efecto que elijas

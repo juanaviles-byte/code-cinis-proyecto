@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:costura_viva",
+ "index": 874,
+ "type": "conjuro",
+ "pillar": "corrupcion",
+ "margin": "lejos",
+ "cost": 10,
+ "effect": "codecinis:costura_viva",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

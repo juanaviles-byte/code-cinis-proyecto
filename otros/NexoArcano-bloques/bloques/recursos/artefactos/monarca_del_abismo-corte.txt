@@ -1,0 +1,43 @@
+# Ficha común: vale para la versión base (libro) y la cúbica (Bloques).
+id monarca_del_abismo-corte
+nombre Corte de sombras
+clase monarca_del_abismo
+pilares corrupcion
+pedido formacion | propuesta: el juego todavía no lo tiene | cinco bytes, uno por sombra (alta, ancha, encorvada, con cuernos, pequeña): 0 adelante, 1 detrás, 2 descansa
+
+[gesto] igual en las dos
+Arrastrar cada sombra a una de las tres filas y dar la orden.
+No usa ninguno de los siete gestos comunes: su acción es repartir.
+Se puede deshacer: una sombra cambia de fila las veces que quieras, y la orden se detiene hasta 1,4 segundos después de darla. Repetirlo no da nada.
+
+[estados] iguales en las dos
+quieto            las cinco descansan arriba, hundidas en la piedra y con los ojos cerrados
+tomado            la que se lleva se levanta, abre los ojos y gotea sombra; las que ya están en su fila la derraman por los escalones
+listo             la formación queda puesta; todavía se puede detener
+aceptado          la fila de adelante avanza un paso y sus coronas se encienden
+faltan materiales una sombra se vacía en polvo gris y queda solo su corona
+aquí no se puede  el tablero las devuelve arriba a descansar, más hundidas que antes
+mala senda        llamas negras de orilla vino trepan por ellas
+
+[materia viva] recursos/materia/monarca_del_abismo.txt
+suelta     sombra que pesa: se apila, corre por el escalón y cae por las canaletas
+reacciona  la sombra se deshace al aire; la llama negra la vuelve jirones
+deja       nada: el polvo gris también se deshace solo
+barrido    cristal encendido que deja sombra
+
+[diseño base] base/nexo/motor/CorteBase.java
+Tres escalones de piedra negra entre dos torres moradas con punta de cristal, en una mesa de la página izquierda. Las cinco sombras son figuras de cantos suaves con las mismas siluetas de Bloques.
+colores piedra 4c435c 948aac · torre 40286a 7c52a6 · cristal 9a5ad8 e0b8ff · sombra 150d20
+Por ahora muestra los estados; falta unirla al dedo.
+
+[diseño cúbico] src/nexo/bloques/CorteBloques.java
+La misma corte en cubos, con cinco nichos morados detrás y una cadena en cada torre. El panel repite las tres filas con la silueta de cada sombra.
+colores piedra 37303f 6a607e · torre 40286a 7c52a6 · cristal 8a4ac0 c088f4 · sombra 120b1c · llama a01c40
+
+[en el juego] propuesta, sin construir
+Las sombras que siguen a la persona toman ese lugar: unas delante, otras detrás. Las que descansan no aparecen.
+Cuántas hay y qué hacen lo decide el juego.
+
+[peso de dibujo] medido en el PC
+cúbico  11 llamadas y unos 7.800 triángulos en toda la pantalla; 3.804 son de la corte y sus sombras. Un cuadro quieto tarda 0,1 ms y uno en uso 0,3 ms
+base    unos 6.300 triángulos del artefacto, sumados a los del libro

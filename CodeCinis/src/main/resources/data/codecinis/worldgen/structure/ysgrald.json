@@ -1,0 +1,17 @@
+{
+ "type": "codecinis:aldea_firme",
+ "biomes": "#codecinis:pulso/ysgrald",
+ "size": 1,
+ "spawn_overrides": {},
+ "start_height": {
+  "absolute": 0
+ },
+ "start_pool": "codecinis:pulso/ysgrald",
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "sobre_el_suelo": true,
+ "radio": 8,
+ "desnivel": 4,
+ "agua": false,
+ "cimientos": 12
+}

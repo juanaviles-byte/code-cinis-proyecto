@@ -1,0 +1,20 @@
+{
+ "maderas": ["spruce", "oak", "birch", "acacia"],
+ "colores": ["red yellow", "light_blue yellow", "green red", "orange light_blue", "pink yellow", "cyan orange", "yellow red", "light_blue red", "lime orange"],
+ "cosas": {
+  "mesa": ["{m}_slab[type=top] ~2", "{m}_planks", "polished_andesite_slab[type=top]", "{m}_trapdoor[half=top,open=false]"],
+  "velador": ["{c}_wool", "{m}_planks", "polished_andesite"],
+  "taburete": ["{m}_slab[type=bottom]", "{d}_wool", "{c}_wool"],
+  "saco": ["{c}_wool", "{d}_wool", "hay_block ~2", "farmersdelight:potato_crate ~2"],
+  "ladrillo": ["cobblestone", "andesite", "stone_bricks", "granite"],
+  "alfombra2": ["{d}_carpet"],
+  "luz_mesa": ["{c}_candle[candles=2,lit=true] ~2", "{d}_candle[candles=3,lit=true]", "lantern"],
+  "maceta": ["potted_cornflower", "potted_red_tulip", "potted_pink_tulip", "potted_dandelion", "potted_poppy", "potted_orange_tulip"],
+  "planta": ["potted_oak_sapling", "potted_poppy", "potted_cornflower"],
+  "comida": ["marco[facing=up]|item:baked_potato", "marco[facing=up]|item:bread", "marco[facing=up]|item:cooked_mutton", "marco[facing=up]|item:potato", "marco[facing=up]|item:milk_bucket"],
+  "colgado": ["marco|item:goat_horn", "marco|item:string", "marco|item:shears", "marco|item:spyglass", "marco|item:white_wool", "marco|item:clock"],
+  "recuerdo": ["{c}_wool", "andesite", "potted_cornflower"]
+ },
+ "puede": ["birch_*", "stripped_birch_*", "acacia_*", "stripped_acacia_*", "*andesite*", "granite", "polished_granite*", "lightning_rod", "*copper*"],
+ "jamas": ["*sandstone*", "sand", "potted_cactus", "*ice", "deepslate*", "*blackstone*", "*_mushroom*", "mushroom_stem", "shroomlight", "mud_*", "mangrove_*", "jungle_*", "*coral*", "honey*", "bee*", "dried_kelp_block"]
+}

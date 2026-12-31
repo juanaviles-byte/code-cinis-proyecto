@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:doblez",
+ "index": 816,
+ "type": "conjuro",
+ "pillar": "sombras",
+ "margin": "lejos",
+ "cost": 12,
+ "effect": "codecinis:doblez",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

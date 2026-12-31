@@ -1,0 +1,73 @@
+{
+  "clase": 5,
+  "dificultad": 1,
+  "pilares": [
+    "temple"
+  ],
+  "habitos": [
+    "ESTUDIO",
+    "FILO",
+    "ESCUDO"
+  ],
+  "eje": 1,
+  "oferta": "Antes de pegar, miras. Y buscas siempre a uno distinto. No es puntería: estás tomando apuntes.",
+  "frase": "Todo el que pelea repite algo; basta esperar a que lo repita.",
+  "objeto": "Filo Mellado",
+  "lugar": "Un fardo de heno con un soporte",
+  "vivencia": {
+    "hecho": "VENCE",
+    "veces": 3,
+    "distinto": "especie"
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "PON",
+        "que": "minecraft:hay_block",
+        "dice": "Fardo"
+      },
+      {
+        "gesto": "GOLPEA",
+        "veces": 3,
+        "ticks": 14,
+        "dice": "Tres guardias distintas"
+      },
+      {
+        "gesto": "MANTEN",
+        "ticks": 20,
+        "dice": "Espera el hueco"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "VENCE",
+    "veces": 1,
+    "cuando": [
+      "especie_conocida",
+      "sin_dano"
+    ]
+  },
+  "otra": {
+    "hecho": "VENCE",
+    "veces": 1,
+    "cuando": [
+      "lo_vencio_antes"
+    ]
+  },
+  "eco": {
+    "dice": "La segunda vez que enfrentas a una especie, tu primer golpe pega más.",
+    "hecho": "GOLPEA",
+    "cuando": [
+      "especie_conocida"
+    ],
+    "efecto": "golpe",
+    "cuanto": 15,
+    "descanso": 400
+  },
+  "despide": "Las notas quedan. Hasta las que decían «correr».",
+  "recibe": "¿Qué repites tú cuando peleas? Ya te lo voy a decir."
+}

@@ -1,0 +1,33 @@
+{
+ "name": "codecinis:aldea/islas_casa",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 3,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "codecinis:aldea/islas/chica_2",
+    "processors": "minecraft:empty",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 3,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "codecinis:aldea/islas/alta_2",
+    "processors": "minecraft:empty",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "codecinis:aldea/islas/cerrada_2",
+    "processors": "minecraft:empty",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

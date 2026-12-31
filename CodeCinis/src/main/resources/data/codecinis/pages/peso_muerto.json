@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:peso_muerto",
+ "index": 876,
+ "type": "conjuro",
+ "pillar": "oficio",
+ "margin": "lejos",
+ "cost": 10,
+ "effect": "codecinis:peso_muerto",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

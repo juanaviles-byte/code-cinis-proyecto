@@ -1,0 +1,338 @@
+{
+ "_": "La luz del mundo. Cada lugar dice su tono; cada foco, su color. El morado es solo de lo corrupto. Los colores que multiplican van en rojo, verde y azul.",
+ "lugares": {
+  "dia": {
+   "sombra": [0.93, 0.97, 1.06],
+   "saturacion": 0.94,
+   "luz": [1.03, 1.0, 0.95],
+   "contraste": 0.3,
+   "exposicion": 0.94,
+   "piso": 0.0,
+   "borde": 0.2,
+   "niebla": "#9eb2c2",
+   "mezcla": 0.35,
+   "espesor": 0.0016,
+   "umbral": 0.82,
+   "brillo": 0.55,
+   "color": 0.9,
+   "cielo": 0.25,
+   "baja": 0.004,
+   "grueso": 4.0
+  },
+  "ocaso": {
+   "sombra": [0.84, 0.9, 1.1],
+   "saturacion": 1.02,
+   "luz": [1.1, 0.98, 0.86],
+   "contraste": 0.28,
+   "exposicion": 0.95,
+   "piso": 0.0,
+   "borde": 0.22,
+   "niebla": "#d0906a",
+   "mezcla": 0.45,
+   "espesor": 0.0042,
+   "umbral": 0.76,
+   "brillo": 0.75,
+   "color": 0.9,
+   "cielo": 0.6,
+   "baja": 0.022,
+   "grueso": 5.0
+  },
+  "noche": {
+   "sombra": [0.8, 0.96, 1.14],
+   "saturacion": 0.82,
+   "luz": [1.02, 1.0, 0.96],
+   "contraste": 0.08,
+   "exposicion": 1.0,
+   "piso": 0.027,
+   "borde": 0.24,
+   "niebla": "#151f2c",
+   "mezcla": 0.65,
+   "espesor": 0.0035,
+   "umbral": 0.55,
+   "brillo": 0.95,
+   "color": 0.6,
+   "cielo": 0.5,
+   "baja": 0.018,
+   "grueso": 4.5
+  },
+  "lluvia": {
+   "sombra": [0.9, 0.97, 1.04],
+   "saturacion": 0.76,
+   "luz": [0.97, 1.0, 1.02],
+   "contraste": 0.16,
+   "exposicion": 0.93,
+   "piso": 0.0,
+   "borde": 0.24,
+   "niebla": "#66727c",
+   "mezcla": 0.55,
+   "espesor": 0.0065,
+   "umbral": 0.72,
+   "brillo": 0.75,
+   "color": 0.9,
+   "cielo": 0.0,
+   "baja": 0.012,
+   "grueso": 6.0
+  },
+  "hondo": {
+   "sombra": [0.91, 0.96, 1.07],
+   "saturacion": 0.9,
+   "luz": [1.07, 1.0, 0.9],
+   "contraste": 0.14,
+   "exposicion": 1.05,
+   "piso": 0.046,
+   "borde": 0.28,
+   "niebla": "#161c22",
+   "mezcla": 1.0,
+   "espesor": 0.006,
+   "umbral": 0.5,
+   "brillo": 1.0,
+   "color": 0.55,
+   "cielo": 0.0,
+   "baja": 0.0,
+   "grueso": 4.0
+  },
+  "nether": {
+   "sombra": [1.06, 0.88, 0.84],
+   "saturacion": 0.98,
+   "luz": [1.1, 0.96, 0.84],
+   "contraste": 0.28,
+   "exposicion": 1.08,
+   "piso": 0.034,
+   "borde": 0.26,
+   "niebla": "#74301a",
+   "mezcla": 0.55,
+   "espesor": 0.013,
+   "umbral": 0.62,
+   "brillo": 1.15,
+   "color": 0.8,
+   "cielo": 0.0,
+   "baja": 0.0,
+   "grueso": 4.0
+  },
+  "end": {
+   "sombra": [0.84, 1.0, 1.02],
+   "saturacion": 0.66,
+   "luz": [1.0, 1.0, 0.93],
+   "contraste": 0.24,
+   "exposicion": 1.0,
+   "piso": 0.028,
+   "borde": 0.3,
+   "niebla": "#1a2424",
+   "mezcla": 0.8,
+   "espesor": 0.005,
+   "umbral": 0.66,
+   "brillo": 0.7,
+   "color": 0.8,
+   "cielo": 0.0,
+   "baja": 0.0,
+   "grueso": 4.0
+  },
+  "crepuscular": {
+   "sombra": [0.8, 1.0, 1.02],
+   "saturacion": 0.92,
+   "luz": [1.1, 1.02, 0.84],
+   "contraste": 0.16,
+   "exposicion": 1.0,
+   "piso": 0.018,
+   "borde": 0.26,
+   "niebla": "#2e4a46",
+   "mezcla": 0.55,
+   "espesor": 0.007,
+   "umbral": 0.6,
+   "brillo": 0.95,
+   "color": 0.6,
+   "cielo": 0.4,
+   "baja": 0.02,
+   "grueso": 4.0
+  },
+  "alto": {
+   "sombra": [0.92, 0.98, 1.05],
+   "saturacion": 1.0,
+   "luz": [1.05, 1.01, 0.94],
+   "contraste": 0.14,
+   "exposicion": 0.99,
+   "piso": 0.0,
+   "borde": 0.12,
+   "niebla": "#b8c8d4",
+   "mezcla": 0.25,
+   "espesor": 0.0018,
+   "umbral": 0.82,
+   "brillo": 0.55,
+   "color": 0.9,
+   "cielo": 0.3,
+   "baja": 0.0,
+   "grueso": 4.0
+  }
+ },
+ "biomas": {
+  "minecraft:mushroom_fields": {
+   "sombra": [0.98, 1.05, 0.88],
+   "luz": [1.0, 1.03, 0.93]
+  }
+ },
+ "mundos": {
+  "minecraft:the_nether": {
+   "lugar": "nether"
+  },
+  "minecraft:the_end": {
+   "lugar": "end"
+  },
+  "twilightforest:twilight_forest": {
+   "lugar": "crepuscular",
+   "relieve": true
+  },
+  "aether:the_aether": {
+   "lugar": "alto",
+   "relieve": true,
+   "astro": true
+  }
+ },
+ "focos": [
+  {
+   "tipo": "arcano",
+   "color": "#ffc56c",
+   "fuerza": 1.6,
+   "radio": 8,
+   "peso": 1.0,
+   "bloques": ["codecinis:altar_de_arcanos", "codecinis:pedestal_de_resonancia", "minecraft:enchanting_table"]
+  },
+  {
+   "tipo": "arcano",
+   "color": "#b8ecff",
+   "fuerza": 0.9,
+   "radio": 6,
+   "peso": 0.35,
+   "bloques": ["minecraft:amethyst_cluster", "minecraft:large_amethyst_bud", "minecraft:budding_amethyst", "minecraft:beacon", "minecraft:conduit", "minecraft:end_rod", "minecraft:sea_lantern", "minecraft:lodestone"]
+  },
+  {
+   "tipo": "tecnico",
+   "color": "#ff9a3c",
+   "fuerza": 1.25,
+   "radio": 8,
+   "peso": 1.0,
+   "prendido": true,
+   "bloques": ["minecraft:furnace", "minecraft:blast_furnace", "minecraft:smoker", "minecraft:redstone_lamp"]
+  },
+  {
+   "tipo": "tecnico",
+   "color": "#ff5236",
+   "fuerza": 0.8,
+   "radio": 5,
+   "peso": 0.35,
+   "prendido": true,
+   "bloques": ["minecraft:redstone_torch", "minecraft:redstone_wall_torch", "minecraft:redstone_wire", "minecraft:redstone_block", "minecraft:redstone_ore", "minecraft:deepslate_redstone_ore", "minecraft:repeater", "minecraft:comparator", "minecraft:observer"]
+  },
+  {
+   "tipo": "tecnico",
+   "color": "#c8885c",
+   "fuerza": 0,
+   "radio": 4,
+   "peso": 0.25,
+   "bloques": ["#minecraft:anvil", "minecraft:smithing_table", "minecraft:grindstone", "minecraft:stonecutter", "minecraft:iron_block", "minecraft:copper_block", "minecraft:exposed_copper", "minecraft:weathered_copper", "minecraft:oxidized_copper", "minecraft:cut_copper", "minecraft:lightning_rod", "minecraft:cauldron", "minecraft:hopper", "minecraft:piston", "codecinis:pila"]
+  },
+  {
+   "tipo": "corrupto",
+   "color": "#9a4df0",
+   "fuerza": 1.0,
+   "radio": 7,
+   "peso": 0.6,
+   "bloques": ["minecraft:crying_obsidian", "minecraft:nether_portal", "minecraft:respawn_anchor", "minecraft:wither_skeleton_skull", "minecraft:wither_skeleton_wall_skull", "minecraft:wither_rose"]
+  },
+  {
+   "tipo": "corrupto",
+   "color": "#7a48b0",
+   "fuerza": 0.7,
+   "radio": 6,
+   "peso": 0.35,
+   "bloques": ["minecraft:sculk_catalyst", "minecraft:sculk_shrieker"]
+  },
+  {
+   "tipo": "corrupto",
+   "color": "#7a48b0",
+   "fuerza": 0,
+   "radio": 4,
+   "peso": 0.06,
+   "bloques": ["minecraft:sculk", "minecraft:sculk_vein", "minecraft:sculk_sensor"]
+  },
+  {
+   "tipo": "fuego",
+   "color": "#ff8a3a",
+   "fuerza": 1.1,
+   "radio": 8,
+   "peso": 0.5,
+   "prendido": true,
+   "bloques": ["#minecraft:campfires", "minecraft:lava", "minecraft:lava_cauldron", "minecraft:fire", "minecraft:magma_block", "codecinis:brasa_viva", "codecinis:rescoldo"]
+  },
+  {
+   "tipo": "vivo",
+   "color": "#8fe07a",
+   "fuerza": 0.45,
+   "radio": 5,
+   "peso": 0.2,
+   "bloques": ["minecraft:cave_vines_plant", "minecraft:cave_vines", "minecraft:glow_lichen", "minecraft:spore_blossom", "codecinis:savia_viva", "codecinis:espora_viva"]
+  },
+  {
+   "tipo": "vivo",
+   "color": "#ffb84e",
+   "fuerza": 0.5,
+   "radio": 5,
+   "peso": 0.05,
+   "noche": true,
+   "bloques": ["minecraft:brown_mushroom"]
+  },
+  {
+   "tipo": "vivo",
+   "color": "#ff7a54",
+   "fuerza": 0.5,
+   "radio": 5,
+   "peso": 0.05,
+   "noche": true,
+   "bloques": ["minecraft:red_mushroom"]
+  },
+  {
+   "tipo": "vivo",
+   "color": "#ffc870",
+   "fuerza": 0.55,
+   "radio": 7,
+   "peso": 0.05,
+   "noche": true,
+   "bloques": ["minecraft:brown_mushroom_block"]
+  },
+  {
+   "tipo": "vivo",
+   "color": "#ff9470",
+   "fuerza": 0.55,
+   "radio": 7,
+   "peso": 0.05,
+   "noche": true,
+   "bloques": ["minecraft:red_mushroom_block"]
+  },
+  {
+   "tipo": "vivo",
+   "color": "#ff5a26",
+   "fuerza": 0.4,
+   "radio": 5,
+   "peso": 0.05,
+   "noche": true,
+   "bloques": ["minecraft:crimson_fungus"]
+  },
+  {
+   "tipo": "vivo",
+   "color": "#2ee6c8",
+   "fuerza": 0.45,
+   "radio": 5,
+   "peso": 0.05,
+   "noche": true,
+   "bloques": ["minecraft:warped_fungus"]
+  },
+  {
+   "tipo": "vivo",
+   "color": "#b8e84e",
+   "fuerza": 0.5,
+   "radio": 5,
+   "peso": 0.05,
+   "noche": true,
+   "bloques": ["twilightforest:mushgloom", "twilightforest:huge_mushgloom"]
+  }
+ ]
+}

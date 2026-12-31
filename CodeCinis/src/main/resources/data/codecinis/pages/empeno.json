@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:empeno",
+  "index": 833,
+  "type": "conjuro",
+  "pillar": "temple",
+  "margin": "lejos",
+  "cost": 10,
+  "effect": "codecinis:empeno",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "misc", "pattern": [" P", "HI", "PH"], "key": {"P": {"item": "minecraft:stick"}, "H": {"item": "codecinis:hilo_rojo"}, "I": {"item": "minecraft:iron_nugget"}}, "result": {"item": "codecinis:huso", "count": 1}}

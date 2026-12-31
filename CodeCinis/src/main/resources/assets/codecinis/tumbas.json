@@ -1,0 +1,343 @@
+{
+ "tumbas": {
+  "sin_clase": {
+   "modelo": "codecinis:block/tumba/sin_clase",
+   "placa": {
+    "x": 8.0,
+    "y": 8.25,
+    "z": 5.4,
+    "ancho": 11
+   }
+  },
+  "heraldo_de_los_dioses": {
+   "modelo": "codecinis:block/tumba/heraldo_de_los_dioses",
+   "placa": {
+    "x": 8.0,
+    "y": 3.8,
+    "z": 8.4,
+    "ancho": 12.0
+   },
+   "pilares": [
+    "virtud"
+   ]
+  },
+  "monarca_del_abismo": {
+   "modelo": "codecinis:block/tumba/monarca_del_abismo",
+   "placa": {
+    "x": 8.0,
+    "y": 7.25,
+    "z": 7.4,
+    "ancho": 12.6
+   },
+   "pilares": [
+    "corrupcion"
+   ],
+   "necro": true
+  },
+  "gran_alquimista": {
+   "modelo": "codecinis:block/tumba/gran_alquimista",
+   "placa": {
+    "x": 7.7,
+    "y": 3.35,
+    "z": 10.6,
+    "ancho": 13.2
+   },
+   "pilares": [
+    "alquimia"
+   ]
+  },
+  "arquitecto_del_sello": {
+   "modelo": "codecinis:block/tumba/arquitecto_del_sello",
+   "placa": {
+    "x": 8.0,
+    "y": 4.25,
+    "z": 13.2,
+    "ancho": 10.0
+   },
+   "pilares": [
+    "vigilia"
+   ]
+  },
+  "senor_de_los_elementos": {
+   "modelo": "codecinis:block/tumba/senor_de_los_elementos",
+   "placa": {
+    "x": 8.0,
+    "y": 4.35,
+    "z": 9.2,
+    "ancho": 13
+   },
+   "pilares": [
+    "alquimia"
+   ]
+  },
+  "campeon_del_codice": {
+   "modelo": "codecinis:block/tumba/campeon_del_codice",
+   "placa": {
+    "x": 5.8,
+    "y": 4.15,
+    "z": 12,
+    "ancho": 9.8
+   },
+   "pilares": [
+    "temple"
+   ]
+  },
+  "vigia_del_horizonte": {
+   "modelo": "codecinis:block/tumba/vigia_del_horizonte",
+   "placa": {
+    "x": 8.0,
+    "y": 4.25,
+    "z": 9.4,
+    "ancho": 12.0
+   },
+   "pilares": [
+    "vigilia"
+   ]
+  },
+  "invocador_de_materia": {
+   "modelo": "codecinis:block/tumba/invocador_de_materia",
+   "placa": {
+    "x": 6.4,
+    "y": 4.25,
+    "z": 10.7,
+    "ancho": 9.4
+   },
+   "pilares": [
+    "oficio"
+   ]
+  },
+  "sombra_del_umbral": {
+   "modelo": "codecinis:block/tumba/sombra_del_umbral",
+   "placa": {
+    "x": 8.0,
+    "y": 3.25,
+    "z": 11,
+    "ancho": 12.0
+   },
+   "pilares": [
+    "sombras"
+   ]
+  },
+  "baluarte_del_temple": {
+   "modelo": "codecinis:block/tumba/baluarte_del_temple",
+   "placa": {
+    "x": 8.0,
+    "y": 4.4,
+    "z": 9.4,
+    "ancho": 12.0
+   },
+   "pilares": [
+    "temple"
+   ]
+  },
+  "juez_crepuscular": {
+   "modelo": "codecinis:block/tumba/juez_crepuscular",
+   "placa": {
+    "x": 8.0,
+    "y": 5.3,
+    "z": 7.9,
+    "ancho": 12.0
+   },
+   "pilares": [
+    "vigilia",
+    "sombras"
+   ]
+  },
+  "botanico_de_ceniza": {
+   "modelo": "codecinis:block/tumba/botanico_de_ceniza",
+   "placa": {
+    "x": 8.0,
+    "y": 6.4,
+    "z": 8.8,
+    "ancho": 12.0
+   },
+   "pilares": [
+    "oficio",
+    "alquimia"
+   ]
+  },
+  "inquisidor_del_umbral": {
+   "modelo": "codecinis:block/tumba/inquisidor_del_umbral",
+   "placa": {
+    "x": 8.0,
+    "y": 4.25,
+    "z": 8.6,
+    "ancho": 12.0
+   },
+   "pilares": [
+    "vigilia",
+    "sombras"
+   ]
+  },
+  "filo_tempestuoso": {
+   "modelo": "codecinis:block/tumba/filo_tempestuoso",
+   "placa": {
+    "x": 8.0,
+    "y": 4.25,
+    "z": 9,
+    "ancho": 12.0
+   },
+   "pilares": [
+    "temple",
+    "alquimia"
+   ]
+  },
+  "cazador_de_sombras": {
+   "modelo": "codecinis:block/tumba/cazador_de_sombras",
+   "placa": {
+    "x": 9.8,
+    "y": 4.25,
+    "z": 8,
+    "ancho": 9.8
+   },
+   "pilares": [
+    "oficio",
+    "sombras"
+   ]
+  },
+  "caballero_del_alba": {
+   "modelo": "codecinis:block/tumba/caballero_del_alba",
+   "placa": {
+    "x": 8.0,
+    "y": 4.35,
+    "z": 8,
+    "ancho": 12.0
+   },
+   "pilares": [
+    "temple",
+    "virtud"
+   ]
+  },
+  "caballero_de_la_deuda": {
+   "modelo": "codecinis:block/tumba/caballero_de_la_deuda",
+   "placa": {
+    "x": 8.0,
+    "y": 4.25,
+    "z": 7.8,
+    "ancho": 10.0
+   },
+   "pilares": [
+    "temple",
+    "corrupcion"
+   ]
+  },
+  "alquimista_errante": {
+   "modelo": "codecinis:block/tumba/alquimista_errante",
+   "placa": {
+    "x": 6.4,
+    "y": 3.25,
+    "z": 10,
+    "ancho": 10.2
+   },
+   "pilares": [
+    "alquimia",
+    "oficio"
+   ]
+  },
+  "guardia_del_sello_vivo": {
+   "modelo": "codecinis:block/tumba/guardia_del_sello_vivo",
+   "placa": {
+    "x": 8.0,
+    "y": 4.5,
+    "z": 7.2,
+    "ancho": 12.0
+   },
+   "pilares": [
+    "temple",
+    "vigilia"
+   ]
+  },
+  "maestro_del_crisol": {
+   "modelo": "codecinis:block/tumba/maestro_del_crisol",
+   "placa": {
+    "x": 8.0,
+    "y": 5.8,
+    "z": 10.8,
+    "ancho": 11.4
+   },
+   "pilares": [
+    "alquimia",
+    "oficio"
+   ]
+  },
+  "nigromante_de_escoria": {
+   "modelo": "codecinis:block/tumba/nigromante_de_escoria",
+   "placa": {
+    "x": 8.0,
+    "y": 3.25,
+    "z": 9.6,
+    "ancho": 12.0
+   },
+   "pilares": [
+    "corrupcion",
+    "oficio"
+   ],
+   "necro": true
+  },
+  "artillero_de_forja": {
+   "modelo": "codecinis:block/tumba/artillero_de_forja",
+   "placa": {
+    "x": 6.4,
+    "y": 9.6,
+    "z": 7.9,
+    "ancho": 10.0
+   },
+   "pilares": [
+    "oficio",
+    "alquimia"
+   ]
+  },
+  "boticario_del_alba": {
+   "modelo": "codecinis:block/tumba/boticario_del_alba",
+   "placa": {
+    "x": 6.1,
+    "y": 4.25,
+    "z": 8.6,
+    "ancho": 9.6
+   },
+   "pilares": [
+    "virtud",
+    "alquimia"
+   ]
+  },
+  "segador_del_pacto": {
+   "modelo": "codecinis:block/tumba/segador_del_pacto",
+   "placa": {
+    "x": 8.0,
+    "y": 4.25,
+    "z": 10,
+    "ancho": 12.0
+   },
+   "pilares": [
+    "sombras",
+    "corrupcion"
+   ]
+  },
+  "destilador_sombrio": {
+   "modelo": "codecinis:block/tumba/destilador_sombrio",
+   "placa": {
+    "x": 8.0,
+    "y": 4.25,
+    "z": 9,
+    "ancho": 12.0
+   },
+   "pilares": [
+    "sombras",
+    "alquimia"
+   ]
+  },
+  "ingeniero_de_lo_arcano": {
+   "modelo": "codecinis:block/tumba/ingeniero_de_lo_arcano",
+   "placa": {
+    "x": 6.8,
+    "y": 4.25,
+    "z": 8.6,
+    "ancho": 10.6
+   },
+   "pilares": [
+    "oficio",
+    "temple"
+   ]
+  }
+ }
+}

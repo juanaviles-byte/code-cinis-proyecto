@@ -1,0 +1,19 @@
+# La materia del Inquisidor del Umbral: una sombra que se derrite con la luz del farol, y el hilo celeste que une las pruebas.
+material velo solido color=14121ee6,1a1826e6,100e18e6,201c30e6
+material brea liquido color=2a2440,1c182c,3a3058 cresta=7a6aa8 densidad=9 reparte=3 lento=.35
+reaccion brea vacio -> vacio vacio .035
+material destello gas color=fff0c0,ffc860,e89830a0 vida=26 lento=.3
+material hebra solido color=9ce8ff,c8f4ff
+material brillo fuego color=f0fcff,b8f0ff,78d0f0,3a88b0 vida=22
+
+# Lo que queda cuando se acaba el aceite, y lo que ensucia.
+material hilacha polvo color=8a8894,767482,9c9aa6 densidad=5 resbala=.35 lento=.5
+reaccion hilacha vacio -> vacio vacio .009
+material hollin gas color=6a6874d0,4e4c58a0,3a384460 vida=80 lento=.45
+material tizne liquido color=3a0a1c,240612,560f28 cresta=9a2a48 densidad=11 reparte=2 lento=.72
+reaccion tizne vacio -> vacio vacio .0035
+
+# El barrido: luz de farol que deja polvo de sombra.
+material barrido_vivo fuego color=fff4d0,ffd070,f09830,6a4a30 vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=262a3c,3a4260,9ce8ff,1a1c2a densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

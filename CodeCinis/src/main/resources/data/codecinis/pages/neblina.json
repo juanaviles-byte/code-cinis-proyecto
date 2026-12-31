@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:neblina",
+ "index": 861,
+ "type": "conjuro",
+ "pillar": "alquimia",
+ "margin": "lejos",
+ "cost": 14,
+ "effect": "codecinis:neblina",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

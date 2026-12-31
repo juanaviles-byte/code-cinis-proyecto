@@ -1,0 +1,170 @@
+// Basado en el MDK oficial de Forge 1.20.1-47.4.28, igual que Arcane Controller.
+plugins {
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+    id 'org.parchmentmc.librarian.forgegradle' version '1.2.0'
+}
+
+version = mod_version
+group = mod_group_id
+base { archivesName = mod_id }
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+// «humo»: prueba automática dentro del juego. Vive aparte y nunca entra en el JAR.
+sourceSets {
+    humo {
+        compileClasspath += main.output + main.compileClasspath
+        runtimeClasspath += main.output + main.runtimeClasspath
+    }
+    // «medir»: ms por ciclo del servidor, con Code Cinis o, con -PsinCodeCinis, sin él. Tampoco entra en el JAR.
+    medir {
+        compileClasspath += main.compileClasspath
+        runtimeClasspath += main.compileClasspath + configurations.runtimeClasspath
+    }
+}
+
+minecraft {
+    mappings channel: mapping_channel, version: mapping_version
+    copyIdeResources = true
+
+    runs {
+        configureEach {
+            property 'forge.logging.console.level', 'info'
+            if (project.hasProperty('conCurios')) {
+                // Curios trae parches con los nombres de producción: aquí se traducen a los de desarrollo.
+                property 'mixin.env.remapRefMap', 'true'
+                property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
+            }
+            if (!project.hasProperty('sinCodeCinis')) {
+                mods {
+                    "${mod_id}" { source sourceSets.main }
+                }
+            }
+        }
+        client {
+            workingDirectory project.file('run')
+            jvmArg '-Xmx1800M'
+        }
+        clientHumo {
+            parent runs.client
+            workingDirectory project.file('run-humo')
+            args '--width', '1280', '--height', '720'
+            mods { codecinis_humo { source sourceSets.humo } }
+        }
+        gameTestServer {
+            workingDirectory project.file('run-servidor')
+            jvmArg '-Xmx1500M'
+            property 'forge.enabledGameTestNamespaces', 'codecinis_humo'
+            // Gólems y monstruos van apagados de fábrica; las pruebas los encienden sin tocar ningún archivo.
+            property 'codecinis.golems', 'si'
+            property 'codecinis.monstruos', 'si'
+            mods { codecinis_humo { source sourceSets.humo } }
+        }
+        medir {
+            parent runs.client
+            workingDirectory project.file('run-medir')
+            args '--width', '640', '--height', '360'
+            mods { codecinis_medir { source sourceSets.medir } }
+        }
+    }
+}
+
+// Los oficios de las dos clases de prueba (la de ejemplo y «otra»). El mod lee los oficios desde sus propios recursos, y las
+// pruebas son un módulo aparte que desde ahí no se ve: por eso se suman a los recursos del mod. Nunca van en el JAR.
+sourceSets.main.resources.srcDir 'src/humo/recursos'
+tasks.named('jar', Jar).configure { exclude 'data/codecinis/oficios/ejemplo.json', 'data/codecinis/oficios/otra.json' }
+
+// Con -PsoloPruebas=IngenieroHumo,Banco se compilan y corren solo esas pruebas del servidor (más HumoMod y ClientRun, que hacen
+// falta siempre). Sirve para repetir un grupo aparte y saber si una falla es suya o viene de las pruebas vecinas.
+if (project.hasProperty('soloPruebas')) {
+    sourceSets.humo.java.include((['HumoMod', 'ClientRun'] + project.property('soloPruebas').split(',').toList()).collect { "**/${it}.java".toString() })
+}
+
+// Gravestone Mod, solo al ejecutar las pruebas y solo con -PconTumbas. Se toma de la copia de prueba; no va en el JAR.
+if (project.hasProperty('conTumbas')) {
+    repositories { flatDir { dirs 'copia/CodeCinisPrueba/mods' } }
+    dependencies { runtimeOnly fg.deobf('local:gravestone-forge-1.20.1:1.0.35') }
+}
+
+// Curios es opcional para el mod: solo se necesita su JAR para compilar CuriosCompat. No se descarga ni va en Git: se
+// copia a mano desde la carpeta de mods. Con -PconCurios también se carga al ejecutar las pruebas.
+if (!file('libs/curios-forge-5.14.1.jar').exists()) {
+    throw new GradleException('Falta libs/curios-forge-5.14.1.jar: copia ahí el curios-forge-5.14.1+1.20.1.jar de la copia de prueba.')
+}
+repositories { flatDir { dirs 'libs' } }
+dependencies { compileOnly fg.deobf('local:curios-forge:5.14.1') }
+if (project.hasProperty('conCurios')) {
+    dependencies { runtimeOnly fg.deobf('local:curios-forge:5.14.1') }
+}
+
+// JEI y Jade, igual que Curios: solo para compilar las dos clases que les piden no mostrar secretos. Sus JAR se copian a
+// mano desde la carpeta de mods a libs/ y no van en Git. El mod funciona igual si no están instalados.
+['jei-1.20.1-forge-15.75.0.244.jar', 'jade-1.20.1-forge-11.13.3.jar'].each { name ->
+    if (!file("libs/${name}").exists()) {
+        throw new GradleException("Falta libs/${name}: copia ahí ese JAR desde la carpeta de mods de la copia de prueba.")
+    }
+}
+dependencies {
+    compileOnly fg.deobf('local:jei-1.20.1-forge:15.75.0.244')
+    compileOnly fg.deobf('local:jade-1.20.1-forge:11.13.3')
+}
+// Gravestone, igual: solo su JAR para compilar la unión de las tumbas (compat/gravestone). No va dentro del nuestro.
+if (!file('libs/gravestone-forge-1.20.1-1.0.35.jar').exists()) {
+    throw new GradleException('Falta libs/gravestone-forge-1.20.1-1.0.35.jar: cópialo desde la carpeta de mods de la copia de prueba.')
+}
+dependencies { compileOnly fg.deobf('local:gravestone-forge-1.20.1:1.0.35') }
+
+// Arcane Controller, solo al ejecutar las pruebas y solo con -PconArcane: comprueba el enlace entre los dos mods.
+if (project.hasProperty('conArcane')) {
+    repositories { flatDir { dirs 'libs/nuestros' } }
+    dependencies { runtimeOnly fg.deobf('local:arcanecontroller:0.3.1') }
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+
+    testImplementation platform('org.junit:junit-bom:5.14.5')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.named('test', Test).configure {
+    useJUnitPlatform()
+    // VivaTest revisa también los dibujos y oficios de las 25 clases: le decimos dónde están.
+    systemProperty 'recursos', 'src/main/resources'
+    testLogging { events 'failed'; exceptionFormat 'full' }
+}
+
+tasks.named('processResources', ProcessResources).configure {
+    var props = [
+            minecraft_version_range: minecraft_version_range, forge_version_range: forge_version_range,
+            loader_version_range: loader_version_range, mod_id: mod_id, mod_name: mod_name,
+            mod_license: mod_license, mod_version: mod_version, mod_authors: mod_authors,
+            mod_description: mod_description,
+    ]
+    inputs.properties props
+
+    // Minecraft no pasa de una variante del español a otra: se copia es_es a todas.
+    ['es_ar', 'es_cl', 'es_ec', 'es_mx', 'es_uy', 'es_ve'].each { code ->
+        from('src/main/resources/assets/codecinis/lang/es_es.json') {
+            into 'assets/codecinis/lang'
+            rename { "${code}.json" }
+        }
+    }
+    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) { expand props }
+}
+
+tasks.named('jar', Jar).configure {
+    manifest {
+        attributes(['Specification-Title': mod_id, 'Specification-Vendor': mod_authors, 'Specification-Version': '1',
+                    'Implementation-Title': mod_name, 'Implementation-Version': mod_version,
+                    'Implementation-Vendor': mod_authors])
+    }
+    // El muestrario es solo para pruebas. La versión final se arma sin él: gradlew build -PsinMuestrario
+    if (project.hasProperty('sinMuestrario')) {
+        exclude 'com/codecinis/client/Muestrario*.class'
+        // Los programas de la tarjeta (luz y mundo vivo) SI van: desde la 14 son parte del juego.
+    }
+    finalizedBy 'reobfJar'
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

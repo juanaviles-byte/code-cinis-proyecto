@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id baluarte_del_temple
+nombre Baluarte del Temple
+pilares temple
+frase Pies firmes. Que empujen. Las grietas las rellenamos después, con oro, para que se noten.
+artefacto Escudo de vetas
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 1e1a1c 322c30 7a2a12 d05a2c ffc4a0
+brasa apagada 48444a 5e5a60 3c383e 504c52 666268
+brasa mala 0c0a0c 181418 2a1a0a 5a3410 7a5020

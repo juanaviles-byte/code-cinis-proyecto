@@ -1,0 +1,44 @@
+# Ficha común: vale para la versión base (libro) y la cúbica (Bloques).
+id alquimista_errante-cinturon
+nombre Cinturón de frascos
+clase alquimista_errante
+pilares por confirmar: es una clase híbrida y sus dos pilares no están escritos en los documentos
+pedido cinturon | propuesta: el juego todavía no lo tiene | cuatro bytes: qué frasco va en cada lugar (0 verde, 1 azul, 2 amarillo, 3 rojo)
+
+[gesto] igual en las dos
+Tomar un frasco, llevarlo a otro lugar y cerrar la hebilla. Los demás se corren para dejarle espacio.
+No usa ninguno de los siete gestos comunes: su acción es ordenar.
+Se puede deshacer: abrir la hebilla hasta 1,4 segundos después de cerrarla. Repetirlo no da nada.
+
+[estados] iguales en las dos
+quieto            cuatro frascos colgados y la hebilla abierta
+tomado            el frasco baja, sigue al dedo y su líquido chapotea
+listo             hebilla cerrada; todavía se puede abrir
+aceptado          cada frasco suelta un aliento de su color, en el orden elegido
+faltan materiales el primer frasco queda con un poso seco
+aquí no se puede  los frascos se sacuden y la hebilla se abre
+mala senda        los cuatro líquidos se ponen turbios
+
+[materia viva] recursos/materia/alquimista_errante.txt
+suelta     cuatro líquidos y sus vapores
+reacciona  poso o líquido turbio si el juego dice que no
+deja       nada: los vapores se van solos
+barrido    polvo de camino con brotes de los cuatro colores
+
+[diseño base] base/nexo/motor/CinturonBase.java
+Correa cosida entre dos postes, con cuatro frascos de vidrio de borde azul, hebilla de cobre y una manta enrollada en el suelo.
+Cada frasco tiene otra forma, para reconocerlo sin el color.
+colores cuero 74482a 5a321a · cobre d08656 a86434 · vidrio 2b3c58 cfdfe8 · madera 7a5230 624226
+Por ahora muestra los estados; falta unirla al dedo.
+
+[diseño cúbico] src/nexo/bloques/CinturonBloques.java
+Correa y hebilla de cubos con cuatro frascos de cuadritos frente a la lona de una carpa. El panel repite el orden en cuatro casillas.
+colores lona b08a50 c8a468 · cuero 5a321a 74482a · cobre b8683e d08656
+
+[en el juego] propuesta, sin construir
+El cinturón se ve en la cintura con los frascos en ese orden, y se usan en ese orden.
+Qué hace cada frasco lo decide el juego.
+
+[peso de dibujo] medido en el PC
+cúbico  8 llamadas y unos 3.360 triángulos en toda la pantalla; 1.248 son de la correa y la hebilla
+base    unos 8.300 triángulos del artefacto, sumados a los del libro

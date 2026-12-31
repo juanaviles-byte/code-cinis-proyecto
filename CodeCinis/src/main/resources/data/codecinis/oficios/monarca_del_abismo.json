@@ -1,0 +1,28 @@
+{
+ "recetas": [
+  {
+   "nombre": "silueta",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "#codecinis:silueta",
+     "cuantos": 0,
+     "dice": "Pon lo que quieras recortar"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "PROPIO_B",
+     "veces": 4,
+     "dice": "Con luz detrás, toca la pared y sigue el borde"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Tira de ella de un golpe"
+    }
+   ],
+   "sale": "minecraft:black_wool",
+   "cuantos": 1
+  }
+ ]
+}

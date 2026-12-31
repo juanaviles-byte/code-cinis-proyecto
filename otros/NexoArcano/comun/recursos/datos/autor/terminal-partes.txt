@@ -1,0 +1,21 @@
+# id|nombre|vida del torso|daño de cabeza|daño de brazo|paso de patas|puntos. Cabeza, patas y espalda cuestan la mitad. Tope 14
+# sin brazos: escriba, rastro, creeper, arana, fantasma, devastador. sin patas: enjambre, fantasma, devastador. con espalda: enjambre, fantasma, rastro, escriba, arana. fantasma no da torso ni cabeza
+cobre|Cobre|8|1|1|8|2
+enjambre|Enjambre|4|1|1|0|1
+escriba|Escriba|2|0|0|12|1
+geoda|Geoda|16|1|2|0|3
+horno|Horno|12|2|2|2|3
+marea|Marea|10|1|1|4|2
+rastro|Rastro|8|2|0|12|3
+rodador|Rodador|18|1|2|-4|3
+torre|Torre|24|1|4|-8|4
+vaina|Vaina|10|1|1|4|2
+velo|Velo|4|1|1|8|2
+yunque|Yunque|18|1|4|-6|4
+creeper|Creeper|6|2|0|4|2
+golem|Gólem|22|1|4|-6|4
+arana|Araña|6|2|0|10|3
+enderman|Enderman|6|1|2|8|3
+fantasma|Fantasma|4|0|0|0|2
+devastador|Devastador|20|3|0|0|4
+zombi|Zombi|8|1|1|0|1

@@ -1,0 +1,8 @@
+# Materia de las pantallas que no son un gesto: lluvia en Hoy, lumbre en el mapa y en el árbol.
+material gota liquido color=6ea4e8,5c92dc,84b6f2,6ea4e8 densidad=10 reparte=6
+reaccion gota vacio -> vacio vacio .012
+material lumbre fuego color=fff6c8,ffd050,ff9a24,c2500c vida=16
+material pavesa polvo color=ffd050,ff9a24,c2500c,8a3a10 densidad=5 resbala=.4
+reaccion pavesa vacio -> vacio vacio .03
+material ascua_cae polvo color=fff0b0,ffc050,ff8a24,d2561a densidad=5 resbala=.3
+reaccion ascua_cae vacio -> vacio vacio .006

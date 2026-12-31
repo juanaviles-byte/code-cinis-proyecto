@@ -1,0 +1,12 @@
+{
+  "id": "codecinis:vaho",
+  "index": 5,
+  "type": "conjuro",
+  "pillar": "alquimia",
+  "margin": "ancho",
+  "cost": 20,
+  "effect": "codecinis:vaho",
+  "sources": [
+    { "from": "el_voto_de_no_arder", "mark": "escarcha" }
+  ]
+}

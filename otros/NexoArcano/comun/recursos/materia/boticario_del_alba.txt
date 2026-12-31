@@ -1,0 +1,21 @@
+# La materia del Boticario del Alba: hojas sueltas y un humo rosado que dibuja la cura.
+material hoja polvo color=7ca860,a8c878,5c8848 densidad=5 resbala=.5
+reaccion hoja vacio -> vacio vacio .01
+material humo_trazo gas color=ffd8e0,f8b0c4,ffeef0,f090b0 vida=34 lento=.985 muere=humo_rosa:.10
+material humo_rosa gas color=f8b8c8c0,f0a0b890,ffe0e6a0,e890ac50 vida=70 lento=.4
+material chispa_rosa fuego color=fff4d0,ffc080,f88060,c84860 vida=20
+material polen gas color=ffe8a0,fff4d0,f8c870,ffd0c080 vida=60 lento=.75
+
+# Hierba seca que no prende; moho y humo pesado que cae de la mala senda.
+material hoja_seca polvo color=b0a898,8e867a,c8c0b0,726a60 densidad=6 resbala=.4
+reaccion hoja_seca vacio -> vacio vacio .012
+material moho polvo color=2a1c34,1a1220,4a5a30,3a2848 densidad=5 resbala=.2
+reaccion moho vacio -> moho vacio .02
+reaccion moho vacio -> vacio vacio .006
+material humo_pesado polvo color=3a2a48,2a1c34,4c3a58,1c1424 densidad=3 resbala=.9
+reaccion humo_pesado vacio -> vacio vacio .012
+
+# El barrido: un borde de luz rosada que deja pétalos.
+material barrido_vivo fuego color=fffbe8,ffd8c0,f8a0b0,d86888 vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=f8b0c4,fff0e0,a8c878,f0c870 densidad=5 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

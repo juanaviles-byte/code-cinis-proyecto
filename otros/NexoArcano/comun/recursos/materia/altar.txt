@@ -1,0 +1,4 @@
+# Materia del Altar de brasa: grava que se suelta al levantarlo y brasa que cae al partir.
+material grava polvo color=85858b,63636a,9a9aa2,b8683e densidad=9 resbala=.35
+reaccion grava vacio -> vacio vacio .014
+material lumbre fuego color=fff6c8,ffd050,ff9a24,c2500c vida=16 muere=grava:.05

@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:vapor_manso",
+  "index": 844,
+  "type": "conjuro",
+  "pillar": "virtud",
+  "margin": "lejos",
+  "cost": 10,
+  "effect": "codecinis:vapor_manso",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

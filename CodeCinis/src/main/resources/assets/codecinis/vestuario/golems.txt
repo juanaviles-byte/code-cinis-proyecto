@@ -1,0 +1,850 @@
+# Los treinta gólems de aldea. Formato: VESTUARIO.md. El gólem mide 43 de alto; hombros en 33; la cara mira a Z negativo.
+ser golem minecraft:iron_golem tope=40 lejos=40 turno=0
+ parte C head 0 31 -2
+ parte T body 0 31 0
+ parte D right_arm 0 31 0
+ parte I left_arm 0 31 0
+ parte P right_leg -4 13 0
+ parte Q left_leg 5 13 0
+ caja C -4 33 -7.5 8 10 8
+ caja C -1 32 -9.5 2 4 2
+ caja T -9 21 -6 18 12 11
+ caja T -5 15.5 -3.5 10 6 7
+ caja D -13 3.5 -3 4 30 6
+ caja I 9 3.5 -3 4 30 6
+ caja P -7.5 0 -3 6 16 5
+ caja Q 1.5 0 -3 6 16 5
+
+# ==================== piezas comunes: toman los dos materiales de quien las lleva ====================
+pieza h_placas hombros
+ c T 8 33 -4.5 6.5 2 9 A e
+ c T 9.2 35 -3 4 1.2 6 B e d
+pieza h_tejas hombros
+ c T 7 33.4 -5 4.5 1.5 10 A e r=0,0,-8
+ c T 10.6 31.8 -5.5 5 1.5 11 A e r=0,0,-24 t=0.92
+pieza h_rollo hombros
+ c T -9 33 2.6 18 4.4 4.4 A
+ c T 4 32.6 -6.5 2 5.2 13.8 B e d
+pieza h_viga hombros
+ c T -15.5 33.2 .6 31 3 3 A
+ c T 7.8 32.6 .2 2 4.2 3.8 B e d
+pieza h_uno hombros
+ c T 7.5 33 -5 7.6 3.6 10 A
+ c T 9 36.6 -3.2 4.6 2 6.4 B
+ c T 13.9 28.6 -5 1.4 5 10 A t=0.9
+pieza h_sacos hombros
+ c T 7.8 33.2 -4 6 4 8 B e r=0,0,-7
+ c T 9.8 36.8 -1 2 1.6 2 A e d
+pieza h_correa hombros
+ c T 4.6 32.8 -6.6 2.4 1 12.2 B e
+pieza p_delantal pecho
+ c T -6 15 -7 12 16 1 A
+ c T -3.5 31 -6.9 7 1.6 .9 B
+ c T -4.5 18 -7.6 5 4 .8 B d
+pieza p_banda pecho
+ c T -1.9 18.4 -7 3.8 18 1.1 B r=0,0,40
+ c T -2.6 25.6 -7.6 4.6 4.6 .8 A d r=0,0,40
+pieza p_faja pecho
+ c T -5.7 16.4 -4.2 11.4 4 8.4 B
+ c T 2 10 -4.8 2.6 7.6 .9 B d
+pieza p_placa pecho
+ c T -6.5 22.6 -7 13 8.4 1.2 A
+ c T 4.4 28.8 -7.6 1.3 1.3 .8 B e d
+pieza p_chaleco pecho
+ c T 4 20.4 -6.9 5.4 12.4 1 A e
+ c T 1.6 22 -7.3 1.2 1.2 .8 B d
+ c T 1.6 27 -7.3 1.2 1.2 .8 B d
+pieza p_listones pecho
+ c T -8.2 29.4 -6.9 16.4 2.6 1 A r=0,0,1.5
+ c T -8.4 25.8 -6.9 16.8 2.6 1 B r=0,0,-2
+ c T -8 22 -6.9 16 2.6 1 A r=0,0,1 t=0.92
+pieza p_bolsa pecho
+ c T 1.6 14.6 -6.6 6.4 6 3.2 B
+ c T 1.3 18.4 -7 7 2.6 3.8 A
+ c T -.8 17 -6.9 1.8 18.4 .8 B r=0,0,-32
+pieza b_puno brazos
+ c D -13.8 8 -3.8 5.6 4 7.6 A e
+pieza b_vendas brazos
+ c D -13.5 22 -3.5 5 3 7 B e
+ c D -13.6 14.6 -3.6 5.2 3 7.2 A e
+pieza b_manopla brazos
+ c D -14 3 -4 6 6.4 8 A e
+ c D -13.7 9.4 -3.7 5.4 1.8 7.4 B e
+pieza b_tablilla brazos
+ c D -14.5 9 -2.4 1.5 13 4.8 A e
+ c D -14.8 12 -3.5 6 1.5 7 B e d
+pieza b_codo brazos
+ c D -14.4 17 -3.2 1.6 5.6 6.4 A e
+ c D -15.2 18.6 -1.6 1.2 2.4 3.2 B e d
+pieza b_uno brazos
+ c D -14.2 2.8 -4.2 6.4 9.6 8.4 A
+ c D -13.9 12.4 -3.9 5.8 2 7.8 B
+pieza l_botas piernas
+ c P -8 0 -4.2 7 5 7.2 A e
+ c P -7.8 0 -5.8 6.6 2.4 1.8 B e d
+pieza l_rodillera piernas
+ c P -7.3 8.4 -4 5.6 4.2 1.4 A e
+pieza l_canillera piernas
+ c P -7 1.6 -3.9 5 8.6 1.1 A e
+ c P -7.8 5 -3.4 6.6 1.6 5.8 B e d
+pieza l_faldon piernas
+ g fal T 0 17 -4 rx:16*anda rx:3*onda/90
+ g far T 0 17 4 rx:-16*anda rx:3*onda/80
+ c fal -5.8 7.6 -4.9 11.6 10 .9 A
+ c far -5.8 8.6 3.8 11.6 9 .9 A t=0.88
+ c T -5.8 16.2 -4.3 11.6 1.8 8.6 B
+pieza l_vendas piernas
+ c P -7.9 3.4 -3.4 6.8 2.6 5.8 B e
+ c P -7.8 8.6 -3.3 6.6 2 5.6 A e
+
+# ==================== lo que creció: una edad cada ocho días ====================
+pieza k_musgo crece
+ c T -9.5 32.7 -.4 7 1.1 5.8 musgo
+ c C .6 42.7 -3.4 3.6 .9 4 musgo edad=2
+ c D -13.4 26 -3.4 4.8 6 3.6 musgo edad=2 d
+ c T 1 23 4 6.4 8 1.4 musgo edad=3 d
+pieza k_liquen crece
+ c T 3 27.4 -6.5 4 3.4 .8 liquen
+ c I 8.7 18 -3.4 4.6 4 3 liquen edad=2 d
+ c P -7.8 6 -3.4 3 5 3 liquen edad=2 d
+ c C -4.3 39.8 -4 1 3.6 4.6 liquen edad=3
+pieza k_flores crece
+ c T -8 33 .6 3 .8 3 enredadera
+ c T -7.4 33.6 1.2 1.8 1.6 1.8 flor_blanca
+ c T 5.4 33 1.6 1.8 1.8 1.8 flor_amarilla edad=2
+ c T 3 33 3 1.6 1.4 1.6 flor_celeste edad=3
+pieza k_oxido crece
+ c D -13.3 20 -3.3 4.6 3.4 6.6 fierro_viejo d
+ c T -8 21.4 -6.4 5 2.8 .7 fierro_viejo edad=2
+ c Q 2 3 -3.4 3 4 .8 fierro_viejo edad=3
+pieza k_polvo crece
+ c P -8 0 -3.6 7 1.8 6.2 SUELO e
+ c D -13.4 3.2 -3.4 4.8 1.4 6.8 SUELO edad=2 e d
+pieza k_nieve crece
+ c T -8.6 32.8 -2 6.8 1.4 6.6 nieve
+ c C -3.6 42.8 -6 7 1.3 6.2 nieve edad=2
+ c I 8.6 33.2 -3.2 4.8 1.6 6.4 nieve edad=3
+pieza k_hollin crece
+ c T -7 21 -6.4 8 5 .7 carbon d
+ c I 8.7 5 -3.3 4.6 5 6.6 carbon edad=2 d
+ c C 1 41 -7.8 3.2 2.2 1 carbon edad=3
+pieza k_percebes crece
+ c P -7.9 2 -3.6 2.4 2.4 2.4 concha
+ c Q 5 5.6 -3.6 2 2 1.6 concha
+ c D -13.6 10 -3.6 2 2.4 2 concha edad=2
+ c T 5.6 21.4 -6.8 2.2 2.2 1.6 concha edad=3
+pieza k_hongos crece
+ c T 6.2 33 1 1.2 2 1.2 tallo
+ c T 5.2 34.8 0 3.2 1.4 3.2 sombrero_cafe
+ c D -14.4 24 -1.6 1.8 1 3 sombrero_rojo edad=2
+ c I 12.6 13 -1 1.8 1 2.6 sombrero_cafe edad=3
+pieza k_brotes crece
+ c T -6.4 33 2 .8 3.4 .8 pino
+ c T -7.6 35.4 1.4 3 1.6 2 hojas
+ c I 12.8 22 -1 .8 .8 2.6 hojas edad=2
+ c C 2 43 -2 .8 2.4 .8 hojas edad=3
+
+# ==================== lo que le colgaron los niños: hasta donde alcanzan, de la cintura para abajo ====================
+pieza q_corona cuelga
+ c D -13.9 12 -3.9 5.8 1.2 7.8 enredadera
+ c D -13.6 11.7 -4.5 1.7 1.7 1 flor_blanca
+ c D -10.8 11.7 -4.5 1.7 1.7 1 flor_amarilla
+pieza q_cinta cuelga
+ g cin D -11 11 -3.8 rx:12*paso rz:9*onda/70
+ c D -13.6 11 -3.6 5.2 1.4 7.2 flor_roja
+ c cin -11 5.4 -4.2 1.4 6 .5 flor_roja r=0,0,9
+ c cin -12.6 6.2 -4.2 1.4 5.2 .5 flor_roja r=0,0,-9 t=0.9
+pieza q_dibujo cuelga
+ c T -3.4 16 -4.6 6 5.4 .6 papel
+ c T -2.2 17 -4.9 1.4 3 .5 tinta
+ c T .2 17 -4.9 1.4 1.8 .5 flor_roja
+pieza q_molinete cuelga
+ g mol T 4.4 20.6 -6.4 rz:360*gira/26*viento rz:200*paso
+ c T 4 12 -5.2 .9 9 .9 roble
+ c mol 1.2 19.8 -6.8 6.4 1.6 .5 flor_celeste
+ c mol 3.6 17.4 -6.9 1.6 6.4 .5 flor_amarilla
+pieza q_munequita cuelga
+ g mun T -3 18 -5 rz:10*paso
+ c mun -4.6 12.6 -5.6 3.2 4 1.6 pano_rojo
+ c mun -4.3 16.4 -5.8 2.6 2.6 2 lana_cruda
+ c mun -4.3 18.4 -5.9 2.6 1 2.2 paja
+pieza q_banderines cuelga
+ g ban T 0 18.6 -4 rx:14*viento rx:10*anda
+ c T -5.8 18.2 -4.2 11.6 .8 8.4 hilo
+ c ban -5 15 -4.6 2.4 3.4 .5 tabla_roja
+ c ban -1.2 15 -4.6 2.4 3.4 .5 tabla_amarilla
+ c ban 2.6 15 -4.6 2.4 3.4 .5 tabla_celeste
+pieza q_cencerro cuelga
+ g cen D -11 7.6 -3.8 rx:22*paso
+ c D -13.6 7.4 -3.6 5.2 1 7.2 cuero
+ c cen -12.4 4.2 -5 2.8 3.4 1.8 bronce
+pieza q_conchas cuelga
+ c D -13.6 9 -3.6 5.2 .8 7.2 hilo
+ c D -13.4 7.4 -4.4 1.8 1.8 .9 concha
+ c D -11 7.4 -4.4 1.6 1.8 .9 coral
+pieza q_calcetin cuelga
+ g cal D -11 5 -3.4 rx:18*paso rx:-10*viento
+ c cal -12.2 -.2 -4.4 2.4 5 1.8 lana_roja
+ c cal -12.2 -.4 -6 2.4 1.8 2 lana_roja
+ c cal -12.4 4 -4.6 2.8 1.4 2.2 lana_cruda
+pieza q_gorrito cuelga
+ c D -13.8 2 -3.8 5.6 2.2 7.6 lana_cruda
+ c D -13.2 .4 -3 4.4 1.8 6 lana_roja
+ c D -11.8 -.8 -1 1.6 1.6 1.6 lana_cruda
+
+# ==================== las treinta firmas ====================
+# 1. Llanura: lo de todos se pinta de blanco. Si llueve, destiñe.
+pieza f_encalado firma
+ g g1 T -4.5 31 -7 ty:-5*pulso/90/90*lluvia ty:-1.5*pulso/260/160*!lluvia
+ g g2 T 3 31 -7 ty:-4.4*pulso/70/70/20*lluvia ty:-1.5*pulso/310/160*!lluvia
+ g bro T 6 26 6 rz:5*paso rz:2*onda/80
+ c C -5 41.6 -8.6 10 1.8 10.2 A f
+ c C -4 43.4 -7.6 8 1.8 8.2 A f
+ c C -2.6 45.2 -6.2 5.2 1.8 5.4 A f
+ c T 7.6 32.4 -5.4 8 2.6 11 A e f r=0,0,-13
+ c T -9.4 30 -6.8 18.8 3.2 1 A
+ c g1 -6 24 -7 2.4 9 .9 A
+ c g2 1.6 26 -7 2.4 7 .9 A
+ c bro 5 11 5.4 1.6 34 1.6 B r=0,0,-10
+ c bro 7.4 44 4 4.6 2 4.6 B r=0,0,-10
+ c bro 7.8 45.8 4.2 4.4 5 4.2 A r=0,0,-10
+# 2. Desierto: dos tinajas al hombro. Las tapas saltan al caminar.
+pieza f_tinajero firma
+ g tap T 11 43 0 ty:2.4*salto rz:12*paso
+ c T 7.6 33 -4 7.4 1.6 8 B e
+ c T 7 34.4 -4.6 8.6 5.6 9.2 A e f
+ c T 8.6 40 -3 5.4 1.6 6 A e t=0.9
+ c tap 8 41.6 -3.6 6.6 1.3 7.2 B e
+ c tap 10.4 42.8 -1 1.8 1.4 2 A e d
+ c C -5.2 41.4 -9.6 10.4 1.2 11 B f r=-6,0,0
+ c C -4.4 34 .4 8.8 8 1.2 B
+# 3. Sabana: una copa plana, como sus árboles. Se ladea con el sol.
+pieza f_sombrilla firma
+ g cop C 0 44 -3 rz:15*sol
+ c C -1 43 -4.4 2 5 2 B
+ c cop -13 47.6 -14 26 2 22 A f
+ c cop -9.4 49.4 -11 18.8 1.8 16 A f t=0.94
+ c cop -5 51 -8 10 1.6 10 A f
+ c cop -14 46 -14.6 28 1.8 1.4 B
+ c cop -14 46 7 28 1.8 1.4 B d
+ c cop 12.6 46 -13.4 1.4 1.8 20.4 B e d
+ c T -8.6 32.8 -6.6 17.2 2 13 B
+# 4. Nieve: le tejieron abrigo. Tirita de noche, y para si hay fuego.
+pieza f_abrigado firma
+ g pom C 0 47 -3 tx:.9*tirita/50/40*noche*!fuego rz:8*paso
+ g chal T 5 32 -7 tx:.6*tirita/50/40*noche*!fuego rx:16*anda rx:5*onda/70
+ c C -4.8 40.8 -8.3 9.6 3 9.4 B f
+ c C -4.2 43.6 -7.6 8.4 2.4 8.2 A f
+ c C -3 45.8 -6.4 6 1.8 5.8 A f
+ c pom -2 47.4 -5.4 4 4 4 B f
+ c T -7.4 31.4 -8.6 14.8 4 14.4 A f
+ c T 8 33 -4.6 6.2 2.6 9.2 A e
+ c chal 3 18.6 -8.4 4.6 14 1.6 A
+ c chal 2.8 16.4 -8.2 5 2.6 1.2 B
+# 5. Taiga: cada vecino clavó una tejuela. Con lluvia se erizan.
+pieza f_tejuela firma
+ g t1 T 8 35.4 0 rz:16*lluvia rz:3*salto
+ g t2 T 9 32.6 0 rz:22*lluvia rz:3*salto
+ g t3 T 9 29.4 0 rz:28*lluvia rz:3*salto
+ c t1 6.6 34 -5.6 6.6 1.5 11.2 A e f r=0,0,-16
+ c t2 8.6 31 -6 7.4 1.5 12 A e f r=0,0,-30 t=0.93
+ c t3 9.6 27.4 -6.4 7.6 1.5 12.8 A e f r=0,0,-42 t=0.86
+ c C -5.4 41.4 -8.8 5.8 1.6 10.4 A r=0,0,24 f
+ c C -.4 41.4 -8.8 5.8 1.6 10.4 A r=0,0,-24 f
+ c C -.8 43.6 -8.4 1.6 1.6 9.6 B
+ c T -6 29.6 -7.1 12 3 1.2 B
+# 6. Las copas: un farol que alumbra hacia abajo. Lo baja para quien llega.
+pieza f_cuelgafaroles firma
+ g far T 21 50 -5 ty:-14*cerca rz:9*paso rz:3*onda/90
+ g luz T 21 50 -5 ty:-14*cerca rz:9*paso rz:3*onda/90 solo=noche
+ c T 6 30 2.6 2.4 21 2.4 A f r=0,0,-6
+ c T 5.6 49.4 -2.4 17.6 2 2 A f r=0,12,4
+ c T 9 43.4 .4 1.6 8 1.6 A r=0,0,-44
+ c far 20.6 40 -5.4 .8 10.4 .8 cadena
+ c far 18.2 33.4 -7.8 5.6 6.6 5.6 cadena f
+ c far 18.8 34.4 -8.1 4.4 4.6 6.2 brasa t=0.8 f
+ c luz 18.7 34.3 -8.3 4.6 4.8 6.6 brasa l f
+ c T -9.6 32.8 -5 7 2.4 10 B
+ c T -13 34.4 -4 6.6 3 7.4 B r=0,0,8 t=0.92
+ c C -4.6 42.4 -7.4 9 1.8 8 B f
+ c C -2 44 -5 5.6 1.8 5.4 B t=0.92
+# 7. Islas: las aspas giran más mientras más viento.
+pieza f_contraviento firma
+ g asp T 0 38 7.4 rz:360*gira/300 rz:360*gira/90*viento
+ g buf T 0 33 5 rx:34*viento rx:20*anda ry:7*onda/18
+ c T -1.4 24 4.6 2.8 16 2.4 B
+ c asp -1 24 7.4 2 28 1 B f
+ c asp -14 37 7.6 28 2 1 B f
+ c asp 1 39.6 8 4 11.6 .6 A f
+ c asp -5 24.8 8 4 11.6 .6 A f
+ c asp 1.8 33 8.1 11.6 4 .6 A f
+ c asp -13.4 39 8.1 11.6 4 .6 A f
+ c T -6.6 32.4 -8 13.2 2.6 13.4 A
+ c buf 3.4 31.4 5 3.4 2 11 A r=-14,0,0
+ c C -4.6 42.4 -8 9.2 1.8 9 B f
+# 8. Herreros: se sacude la escoria.
+pieza f_escoriado firma
+ g sac T 0 33 0 rz:4*tirita/220/26
+ g mig T -11 38 -5 ty:-22*cae/220/40/6 tx:-3*cae/220/40/6 s:-.8*cae/220/40/6 solo=cae/220/40/6
+ g cab C 0 43 -3 rz:9*tirita/220/26
+ c sac 7 32.8 -6 8.4 5.6 12 A f
+ c sac 9 38.2 -4 5.6 3 8 A f
+ c sac 14.8 30 -4 1.4 4 8 A
+ c sac 6.8 33.8 -6.3 6 .9 12.6 brasa l
+ c sac -15.2 33 -5 7.6 3 10 A f
+ c sac -13.4 35.8 -3 4 2.6 6 A
+ c cab -4.8 41 -8.4 9.6 3.4 9.6 A f
+ c cab -2 44.2 -5.4 5.2 2.4 5.4 A
+ c mig -13 36 -6.6 2 2 2 A
+ c mig -10.4 37 -6 1.4 1.4 1.4 brasa l
+ c T -8 24 -6.6 6 6 1 A
+ c T -7 26 -6.9 4.4 .9 .9 brasa l d
+# 9. El hongal: un sombrero de techo. Lo abre si llueve.
+pieza f_sombrerudo firma
+ g som C 0 44 -3 s:.16*lluvia rz:3*onda/120
+ c som -10 42.6 -13 20 3.4 20 A f
+ c som -7.6 46 -10.6 15.2 2.6 15.2 A f
+ c som -4.4 48.4 -7.4 8.8 1.8 8.8 A f
+ c som -8.6 41.4 -11.6 17.2 1.4 17.2 tallo f
+ c som -7 45.2 -13.3 4 2 1 mota
+ c som 3 47.4 -11 3.4 2.2 1 mota
+ c som 8.4 44.4 -4 2 2.2 4 mota
+ c som -4 49.4 -6 3 1.4 3 mota d
+ c T -9.6 32.6 -6.6 19.2 1.8 12.4 B
+ c T 9 30 -5 5.2 4.8 8 B
+# 10. Palafitos y El Remojo: zancos, barro y tres ranas que se callan si llegas.
+pieza f_zancudo firma
+ g ra1 T 11 35 -1 s:.35*pulso/50/16*!cerca*noche s:.15*pulso/50/16*!cerca
+ g ra2 T -11 35 1 s:.35*pulso/50/16/14*!cerca*noche s:.15*pulso/50/16/14*!cerca
+ g ra3 C 0 43 -3 s:.35*pulso/50/16/28*!cerca*noche s:.15*pulso/50/16/28*!cerca
+ g jun T 0 33 5 rx:-5*viento rz:4*onda/70
+ c P -9.6 0 -6 9.6 1.6 11 A e f
+ c P -8.8 1 -4.4 1.8 14 1.8 A e f
+ c P -8.1 1.6 -3.5 7.2 5 6 barro e
+ c T -15 32.8 -5 30 1.8 10 A f
+ c ra1 9.4 34.6 -3 3.6 3 4 rana
+ c ra2 -12.6 34.6 -1 3.4 2.8 3.8 rana
+ c ra3 -1.8 43 -5 3.6 3 4 rana
+ c jun -7 30 5 1 18 1 B r=-4,0,6
+ c jun -4 30 5.2 1 21 1 B r=-6,0,2
+ c jun 4.6 30 5 1 19 1 B r=-4,0,-5
+# 11. Cerro: casas en niveles. Las ventanas se prenden de a una al anochecer.
+pieza f_pintado firma
+ g v1 T 0 0 0 solo=noche
+ c T 7.6 33 -5 7.6 6 10 tabla_celeste f
+ c T 7 38.8 -5.6 8.8 1.4 11.2 tabla_roja f
+ c T 8.6 40.2 -1 5.6 5 5.6 tabla_amarilla f
+ c T 8 45 -1.6 6.8 1.3 6.8 tabla_verde f
+ c T -15 33 -5 7.4 4.6 10 tabla_amarilla f
+ c T -15.6 37.4 -5.6 8.6 1.4 11.2 tabla_celeste f
+ c T -13 33.4 -5.5 2.6 3.2 .8 tabla_roja
+ c v1 10 34.8 -5.6 2.6 2.4 1 brasa l
+ c v1 10.4 41.4 -1.6 2 2 1 brasa l
+ c C -4.8 42 -8.2 9.6 1.8 9.4 tabla_roja f
+ c T -9.2 28 -6.9 18.4 2 1 tabla_verde
+# 12. La quebrada: una fachada de roca. Quieto, cierra las puertas.
+pieza f_tallado firma
+ g pud T -5.6 26 -7.4 ry:-72*!quieto
+ g pui T 5.6 26 -7.4 ry:72*!quieto
+ c T -14.6 33 -6.6 29.2 3 12 A f
+ c T -12.4 35.8 -5.4 5 4.6 9.6 B f
+ c T 7.4 35.8 -5.4 5 4.6 9.6 B f
+ c T -13.2 40.2 -6 6.6 1.6 10.8 A f
+ c T 6.6 40.2 -6 6.6 1.6 10.8 A f
+ c T -9 20.6 -8 3 12.4 2.2 A e f
+ c pud -5.8 21.4 -7.8 5.6 10 .9 B
+ c pui .2 21.4 -7.8 5.6 10 .9 B
+ c C -5 42.4 -8.4 10 2.2 9.8 A f
+ c C -3.4 44.4 -7 6.8 1.8 7 B
+# 13. La caleta: red al hombro. El pescado da un coletazo si se moja.
+pieza f_redero firma
+ g pes T 11.6 33 -7 rz:7*paso rz:30*tirita/70/24*agua rz:5*onda/100
+ g red T 0 32 6 rx:-14*anda rx:-6*viento
+ c T -15.4 32.6 -5.6 24 1.6 11.4 A f
+ c T -15 28.6 -6.8 7 5 1 A
+ c red -10 14 5.6 19 19.6 1 A f
+ c red -9 12.4 5.4 3 3 2.4 boya
+ c red -1.6 12 5.4 3 3 2.4 corcho
+ c red 5.6 12.4 5.4 3 3 2.4 boya
+ c T 7 34 -8.6 2 2 17 roble f r=0,-14,0
+ c pes 10 23.4 -8.8 2 9.6 3.6 pescado
+ c pes 10.2 21 -9.4 1.6 3 4.6 pescado t=0.85
+ c C -5.8 41.6 -9.4 11.6 1.2 12 B f
+ c C -4.2 42.8 -7.6 8.4 2.6 8.2 B f
+# 14. Las terrazas: canaletas de bambú. Se llenan, se vuelcan y vuelven.
+pieza f_acequiero firma
+ g vue T 12 37 0 rz:-24*pulso/120/30 rz:-20*pulso/40/16*lluvia
+ g cho T 15 34 0 ty:-10*cae/120/26/16 s:-.4*cae/120/26/16 solo=cae/120/26/16
+ g cor T 0 0 0 tx:3*gira/16
+ c T -15 38 -1.6 23 1.4 4.6 A f r=0,0,-7
+ c T -15 39.2 -2.4 23 1.4 1 A r=0,0,-7
+ c T -14.8 39.2 2.6 23 1.4 1 A r=0,0,-7 d
+ c cor -13 39 -1.4 18 1 4 agua r=0,0,-7
+ c T -13 33 -.4 1.8 6 2 A
+ c vue 6.4 34 -2.4 9 1.6 5.6 A f
+ c vue 7 35.2 -2 8.4 1 4.8 agua
+ c T 9.4 32.8 -.6 2 2 2 B
+ c cho 14.6 30 -1.6 1.6 5 3.2 agua
+ c C -5.6 42 -8.8 11.2 1.6 10.6 A f
+ c C -4 43.4 -7 8 3 7.6 B f
+ c C -6.4 44.6 -5.4 4 2.2 4.4 B
+# 15. Los faroles y la penumbra: tapa la luz cuando te acercas.
+pieza f_tapado firma
+ g tap T -11 27 -8 rx:-62*!cerca*noche ty:3*!cerca*noche
+ g cap T 0 33 6 rx:-12*anda rx:-5*viento
+ g fa D -11 5 -3 rx:8*paso
+ c C -5.2 42 -8.6 10.4 2.6 10.2 A f
+ c C 3.9 33 -7.6 1.5 9.4 9.2 A e f
+ c C -4.4 33 .4 8.8 11 1.8 A f
+ c T -14.6 32.4 -6.4 29.2 2.4 12.6 A f
+ c cap -10 8 5.4 20 25 1.1 A f
+ c T -13.2 25.6 -10.4 1.4 1.4 8 B
+ c T -14.8 18.6 -11.6 4.6 6.4 4.6 B
+ c T -14.2 19.4 -11.9 3.4 4.4 5.2 brasa l f
+ c tap -15.4 17.6 -12.4 5.8 8 6 A f
+# 16. El socavón: sostiene el techo aunque no haya. Si hay, empuja.
+pieza f_apuntalado firma
+ g vig T 0 46 0 ty:2.5*techo rz:1.4*tirita/160/30
+ g pol T 0 46 0 ty:-16*cae/160/40/8 solo=cae/160/40/8
+ c T -13.4 33 -2 3.4 14 3.8 A e f
+ c vig -17 46.6 -2.6 34 3.8 5 A f
+ c T 6.6 41.4 -1.4 2 6.6 2.4 A e r=0,0,40
+ c vig -13.6 46.3 -3 3.8 1 5.8 B e
+ c T -13.8 33 -4.6 4.2 1.4 9.4 B e d
+ c pol -6 44 -1 1 1 1 SUELO
+ c pol 4 45 1 1.2 1.2 1.2 SUELO
+ c C -4.8 41.8 -8.2 9.6 2.4 9.4 B f
+ c C -1.6 42.2 -9.6 3.2 3 1.8 brasa l
+# 17. La hundida: coral y algas que se mecen aunque esté seco.
+pieza f_coralino firma
+ g al1 C -2 33 -8 rx:9*onda/64 rz:9*onda/50
+ g al2 C 2 33 -8 rx:9*onda/70 rz:-9*onda/54
+ g co T 11 34 0 s:.18*agua s:.05*onda/90
+ c C -3.6 42.6 -4 1.8 6 1.8 A f r=0,0,14
+ c C 1.6 42.6 -5 1.8 8 1.8 A f r=0,0,-10
+ c C -5.8 46 -3.8 1.6 4 1.6 A f r=0,0,30
+ c C 3.6 46.6 -4.8 4 1.6 1.6 A f
+ c C -4.6 41.8 -8 9.2 1.6 8.8 B f
+ c co 7.4 32.8 -5 8 3 10 concha f
+ c co 8.6 35.6 -3.6 5.6 2.4 7.2 concha f t=0.93
+ c T -14.6 33 -4 6 2 8 B f
+ c T -13 34.6 -1.6 2 6.4 2 A f r=0,0,10
+ c T -11 34.6 .6 1.8 4.6 1.8 A r=0,0,-18
+ c al1 -3.8 22.6 -8.8 2.6 11 .8 alga
+ c al2 .8 20 -8.7 2.6 13.4 .8 alga
+# 18. Los jardines: maceteros en terraza. Las flores abren de día.
+pieza f_maceta firma
+ g flo T 11 41 -2 s:-.6*noche rz:4*viento
+ g en1 T 0 34 0 rx:5*paso rz:3*onda/80
+ c T 6.8 33 -5.6 8.8 4 11.2 A e f
+ c T 7.4 36.6 -5 7.6 1.4 10 B e f
+ c T 9 38 0 5 3.4 4.6 A e f
+ c en1 13.4 21 -6.2 2 13.4 2 B e
+ c en1 8 25 -6.4 2 9 .9 B e d
+ c flo 8.6 37.6 -4 2.4 2.4 2.4 flor_roja e
+ c flo 10.4 41 1 2.6 2.6 2.6 flor_amarilla e
+ c C -4.6 42.4 -8 9.2 2 9 B f
+# 19. La maquinaria: el engranaje anda cuando él anda. A veces se tranca.
+pieza f_engrasado firma
+ g eng T 0 38 7 rz:360*gira/160 rz:60*paso rz:10*tirita/140/20
+ g val T 11 41 0 ry:360*gira/80*anda
+ g pin T -11 38 0 ty:3*salto ty:1*onda/60
+ c eng -8.6 34.6 6.4 17.2 6.8 1.8 B f
+ c eng -3.4 29.4 6.5 6.8 17.2 1.6 B f
+ c eng -6.6 31.4 6.6 13.2 13.2 1.4 B f r=0,0,45
+ c eng -2 36 6 4 4 3 A
+ c T 7.2 33 -4.6 7.6 6.6 9.2 A f
+ c T 7 35.4 -5 8 1.2 10 B
+ c val 8.4 40.6 -2.6 5.2 1 5.2 tabla_roja
+ c T 10.4 39.4 -.8 1.4 1.6 1.4 B d
+ c T -14.6 33 -4 6.4 3 8 A f
+ c pin -12.8 35.6 -1.6 3 5.6 3 B
+ c C -4.7 41.6 -8.2 9.4 1.8 9.2 A f
+ c C -1 43.2 -4 2 3.6 2 B
+# 20. El círculo: un libro abierto de techo. Con lluvia lo cierra.
+pieza f_copista firma
+ g tpd C 0 47 -3 rz:42*lluvia
+ g tpi C 0 47 -3 rz:-42*lluvia
+ g hoj C 0 47 -3 rz:-104*pulso/150/40*!lluvia solo=!lluvia
+ g plu T 12 34 3 rz:9*salto rz:4*onda/60
+ c tpd -10 44.6 -9.6 10.4 1 13.4 A f r=0,0,22
+ c tpi -.4 44.6 -9.6 10.4 1 13.4 A f r=0,0,-22
+ c tpd -9.2 43.4 -9 9.4 1.4 12.2 B f r=0,0,22
+ c tpi -.2 43.4 -9 9.4 1.4 12.2 B f r=0,0,-22
+ c hoj -9 46 -8.6 9 .4 11.6 B r=0,0,18
+ c T 7.4 33 -4 3 3 10 B f
+ c T 10.4 33 -3 3 3 9 B f t=0.93
+ c T 8.8 35.8 -3.4 3 3 9.4 B f
+ c plu 12.6 34 3 1 13 2.6 ceramica r=0,0,-14
+ c T -14.4 33 -4.6 6 1.6 9.2 A
+ c T -13.8 34.4 -4 5 3 8 B
+# 21. El Hilván: cosido por mientras. Un gato se le sube cuando se queda quieto.
+pieza f_hilvanado firma
+ g gat T -11 36 0 s:-1*!quieto
+ g col T -11 38 4 rz:16*onda/46 rx:10*onda/70 s:-1*!quieto
+ g cue D -13 27 -3 rz:6*paso
+ c T -16 33 -3 32 4 5 B f r=0,0,-3
+ c T -8 29 -6.8 5 .9 .9 A r=0,0,32
+ c T -4 27 -6.8 5 .9 .9 A r=0,0,-32
+ c T 0 29 -6.8 5 .9 .9 A r=0,0,32
+ c T 4 27 -6.8 5 .9 .9 A r=0,0,-32
+ c C -4.4 41 -7.9 8.8 1 8.8 A
+ c C 0 38.6 -7.9 1 5 8.8 A d r=0,0,20
+ c T 9 26 -3.6 .8 11 1 A r=0,0,-24
+ c gat -13.4 36.4 -3.6 4.6 4 7 gato f
+ c gat -13 38.8 -6.4 3.8 3.6 3.6 gato f
+ c gat -13 42 -5.4 1 1.4 1.4 gato
+ c gat -10.4 42 -5.4 1 1.4 1.4 gato
+ c col -11.6 38 3 1.2 6.4 1.2 gato
+# 22. El Apretado: troncos hombro con hombro. Recoge las ramas para que pases.
+pieza f_ladeado firma
+ g ram T 10 46 0 rz:46*!cerca rz:3*onda/90
+ c T -13.6 32.8 -4 4.4 15 4.6 A f
+ c T 9.2 32.8 -3 4.4 19 4.6 A f
+ c T -9.6 32.8 2.6 4 21 4 A f
+ c T 5.6 32.8 2.8 3.8 13 4 A f
+ c T -2.4 24 5 4.6 26 3.6 A f
+ c ram 9.6 46 -1.4 2 9 2 A e
+ c ram 7.6 52 -3.4 6 4 6 B e f
+ c C -4.6 42.4 -7.8 9.2 2 8.6 B f
+ c T -8 49 1 7 3 7 B
+# 23. El Tizne: todo negro y un helecho al medio.
+pieza f_tiznado firma
+ g h1 C 0 43 -3 rz:-14*noche rx:4*viento
+ g h2 C 0 43 -3 rz:14*noche rx:4*viento
+ g h3 C 0 43 -3 rx:16*noche rx:3*onda/80
+ g hol T 10 33 -5 ty:-12*cae/130/50 tx:2*cae/130/50 solo=cae/130/50
+ c T 8 32.8 -3 5 13 5 A f r=0,0,-7
+ c T 10 44 -2 2.4 7 2.4 A f r=0,0,8
+ c T -13 32.8 -4 5 8 5.4 A f r=0,0,9
+ c T -8 32.6 1.6 4 16 3.6 A f r=-7,0,5
+ c T 2 32.6 2.6 3 11 3 A r=-9,0,-6
+ c h1 .4 42.8 -4 7 1 2 B f r=0,0,38
+ c h2 -7.4 42.8 -4 7 1 2 B f r=0,0,-38
+ c h3 -1 42.8 -10 2 1 7 B f r=34,0,0
+ c h3 -1 42.6 -3 2 7 1 B f edad=2
+ c hol 10 30 -5.6 1.2 1.2 1.2 A
+ c C -4.5 41 -7.8 9 2 8.6 A f
+# 24. Las Betarragas: guarda lo que devuelve el lago. Cada día asoma otra cosa.
+pieza f_abrochado firma
+ g bot T 5 24 -8 solo=cae/72000/24000
+ g gua T 5 24 -8 solo=cae/72000/24000/24000 rz:9*onda/60
+ g lla T 5 24 -8 solo=cae/72000/24000/48000
+ g fal T 0 21 0 rx:9*paso
+ c T -9.7 20.4 -6.8 19.4 12.8 12.6 A f
+ c fal -8 7 3.6 16 14 1.4 A f
+ c T -14.4 32.4 -5.4 28.8 2.4 11 A f
+ c T -.8 29 -7.6 1.6 1.6 1 B
+ c T -.8 25 -7.6 1.6 1.6 1 B
+ c T -.8 21.4 -7.6 1.6 1.6 1 B
+ c T 2.4 19.6 -8.6 5.6 5 2 A f t=0.85
+ c T -8 19.6 -8.6 5.6 5 2 A f t=0.85
+ c bot 3.4 23 -8.4 2.6 6 2.6 cuero
+ c bot 3.4 28 -8.4 2.6 1 2.6 lana_cruda
+ c gua 3.4 23.6 -8.2 3.6 4.4 1.4 lana_cruda
+ c lla 3 23.6 -8.2 4 2.6 1.4 bronce
+ c C -5 42 -8.6 10 1.4 10.2 B f
+ c C -4 43.4 -7.4 8 3.6 8 A f
+# 25. Brondvar: bisagras, una olla y medio arado. Cerca del fuego le hierve la olla.
+pieza f_remendado firma
+ g tap C 0 48 -3 ty:1.6*tirita/22/22*fuego ty:1*tirita/22/22*fuego rz:14*tirita/22/22*fuego rz:3*salto
+ c C -5.2 41.4 -8.8 10.4 5.4 10.6 A f
+ c C -5.8 45.8 -9.4 11.6 1.2 11.8 A f t=0.9
+ c C -7.4 43 -5 2.2 1.4 4 A e d
+ c tap -4.8 47 -8.4 9.6 1.4 9.8 cobre f
+ c tap -1 48.4 -4.6 2 1.8 2 B
+ c T 7.4 33 -6 8 1.6 9 A f r=0,0,-18
+ c T 12.4 28 -8.6 1.6 8 13 A f r=0,24,-10
+ c T -13 33 -4 5 2 8 B
+ c T -11 24 6 1.8 26 1.8 B f r=0,0,16
+ c T -18.4 47 5.8 6.4 8 1.4 A f r=0,0,16
+ c T -7.4 23 -6.9 5 3 1 cobre
+ c T -2 23 -6.9 5 3 1 A
+# 26. Fjorvild: leña para quien viene detrás. Si ve una fogata, deja un leño.
+pieza f_caminante firma
+ g len T 0 50 6 ty:-44*cae/240/50*fuego rx:70*cae/240/50*fuego
+ g ram T -13 34 0 rz:5*paso
+ c T -14 31 5.4 28 5 5 A f
+ c T -15 36 5.6 30 5 5 A f t=0.93
+ c T -13 41 5.4 26 5 5 A f
+ c T -14 33.6 10.4 28 5 5 A f t=0.9
+ c len -11 46 5.6 22 4.6 4.6 A f t=1.05
+ c T 5 21.4 -6.9 2 12.4 1 cuero e
+ c T 5 33 -6.9 2 .9 13 cuero e
+ c T -14 33 -4.6 6.4 2 9 B
+ c ram 9 33 -4 1.6 11 1.6 A r=0,0,-24
+ c ram 12.6 42.4 -4 7 1.4 1.4 A r=0,0,-6
+ c ram 17 42 -4.6 3.6 2.4 2.6 B
+ c C -4.8 42 -8.2 9.6 2.2 9.4 B f
+ c C 4.4 35 -6 1.2 8 5.4 B d e
+# 27. Haldrost: quedó chueco. Se endereza cuando lo miran.
+pieza f_torcido firma
+ g tor T 11 33 0 rz:13*!cerca
+ g alm C 0 42 -3 rz:-7*!cerca
+ g est T -11 50 3 rx:8*viento ry:12*onda/50*viento
+ c tor 6.6 33 -5.4 9 11 10.8 A f
+ c tor 6 43.6 -6 3 3.4 3.4 A f
+ c tor 13.2 43.6 -6 3 3.4 3.4 A f
+ c tor 6 43.6 2.6 3 3.4 3.4 A
+ c tor 13.2 43.6 2.6 3 3.4 3.4 A
+ c tor 10 36 -5.8 2 4.6 1 tinta
+ c alm -5.2 42 -8.6 10.4 2 10.2 A f
+ c alm -5.2 44 -8.6 2.6 2.2 2.6 A f
+ c alm 2.6 44 -8.6 2.6 2.2 2.6 A f
+ c alm -1.3 44 -8.6 2.6 2.2 2.6 A f
+ c T -12 28 3.2 1.4 25 1.4 roble f
+ c est -11 40 3.4 9 12.6 .8 B f
+ c T -14.6 33 -4.6 6.4 2 9.2 A
+# 28. Ovrimir: dos platillos. Quieto, se nivelan.
+pieza f_equilibrado firma
+ g yug T 0 38 0 rz:7*paso rz:-6*!quieto
+ g pla T 19 38 0 ty:2.3*paso ty:-2*!quieto rz:5*paso
+ g plb T -19 38 0 ty:-2.3*paso ty:2*!quieto rz:5*paso
+ c T -1.6 32.8 1.4 3.2 5 3.2 B f
+ c yug -20 37 1.6 40 2 2 B f
+ c pla 18.4 24 1.9 .9 14.8 .9 B
+ c pla 14.6 22.6 -2.2 8.6 1.6 9 B f
+ c pla 16.4 24 -1.8 5 2.6 5 A
+ c plb -19.3 24 1.9 .9 14.8 .9 B
+ c plb -23.2 22.6 -2.2 8.6 1.6 9 B f
+ c plb -21 24 -1.6 4 3 4 arcilla
+ c T -7.6 31.6 -7.4 15.2 3.4 13 A f
+ c C -4.6 41 -8 9.2 2 9 A f
+ c C 3.4 41.2 -8.4 1.6 3 1.6 A d
+# 29. Granjero: gavillas al hombro. Un cuervo se posa si no hay nadie cerca.
+pieza f_espigado firma
+ g cu T 11 45 0 ty:16*cerca tx:12*cerca s:-1*cerca rz:9*tirita/90/20
+ g esp T 0 33 0 rx:7*viento rz:3*onda/70
+ c T 7.4 33 -4 7 3 8 B f e
+ c esp 7.8 36 -3.4 6.2 7.4 6.8 A f e
+ c T 7.6 37 -3.8 6.6 1.4 7.6 cuero e
+ c esp 6.8 43 -4.4 8.2 3.4 8.8 A f e t=1.06
+ c C -8 42 -11 16 1.2 16 B f
+ c C -4.4 43.2 -7.6 8.8 3.6 8.6 B f
+ c C -4.6 43.2 -7.8 9.2 1.2 9 tabla_roja
+ c cu 9.4 46.4 -2.4 3 3.4 5 cuervo
+ c cu 9.8 48.8 -4.2 2.4 2.4 2.6 cuervo
+ c cu 10.5 49.2 -5.8 1 1 1.8 bronce
+# 30. Pastor: lana sin hilar. Se esponja si hay animales cerca.
+pieza f_lanudo firma
+ g lan T 0 33 0 s:.12*animal s:.015*onda/80
+ g rul C 0 43 -3 s:.2*animal s:.02*onda/80
+ g cay T -13 20 -6 rz:3*paso
+ c lan 6.6 31.4 -7 9.4 7 14 A f e
+ c lan -7 30.2 -8 14 4 15.4 A f
+ c lan 9 37.6 -4.4 5.4 3 8.8 A f e t=1.04
+ c rul -5.4 41 -7.4 10.8 4.6 9 A f
+ c rul -3.6 45.2 -6 7.2 2.4 6.6 A f
+ c rul 4.4 37 -5 2.4 5 5 A e
+ c cay -16.4 1 -6 1.6 42 1.6 B f
+ c cay -16.4 42 -6 6 1.6 1.6 B f
+ c cay -11.6 38.4 -6 1.6 4.4 1.6 B f
+
+# ==================== quiénes son ====================
+identidad encalado golem 1 A=cal B=roble
+ dice El Encalado | Es de todos: por eso está pintado de blanco.
+ lleva firma f_encalado
+ lleva pecho p_delantal,p_faja,p_bolsa,p_banda
+ lleva brazos b_puno,b_vendas,b_manopla,b_uno,b_codo
+ lleva piernas l_botas,l_rodillera,l_vendas,l_faldon
+ lleva crece k_flores,k_musgo,k_polvo,k_liquen
+identidad tinajero golem 2 A=arcilla B=lona
+ dice El Tinajero | Reparte el agua del pueblo. A las cabras, media ración.
+ lleva firma f_tinajero
+ lleva pecho p_banda,p_faja,p_chaleco,p_bolsa
+ lleva brazos b_vendas,b_puno,b_uno,b_codo
+ lleva piernas l_faldon,l_vendas,l_canillera,l_botas
+ lleva crece k_polvo,k_oxido,k_flores
+identidad sombrilla golem 3 A=paja B=acacia
+ dice El Sombrilla | Ladea el techo con el sol. Las gallinas lo siguen.
+ lleva firma f_sombrilla
+ lleva pecho p_listones,p_banda,p_placa,p_faja
+ lleva brazos b_tablilla,b_vendas,b_puno,b_codo
+ lleva piernas l_faldon,l_canillera,l_rodillera,l_vendas
+ lleva crece k_polvo,k_brotes,k_flores,k_oxido
+identidad abrigado golem 4 A=lana_roja B=lana_cruda
+ dice El Abrigado | Nadie le preguntó si tenía frío. Le tejieron igual.
+ lleva firma f_abrigado
+ lleva pecho p_chaleco,p_faja,p_banda,p_bolsa
+ lleva brazos b_manopla,b_vendas,b_uno,b_puno
+ lleva piernas l_botas,l_vendas,l_faldon,l_rodillera
+ lleva crece k_nieve,k_nieve,k_liquen
+identidad tejuela golem 5 A=tejuela B=pino
+ dice El Tejuela | Cada vecino clavó una. Sobró una y nadie dice de quién.
+ lleva firma f_tejuela
+ lleva pecho p_listones,p_placa,p_delantal,p_faja
+ lleva brazos b_tablilla,b_codo,b_puno,b_manopla
+ lleva piernas l_canillera,l_botas,l_rodillera,l_faldon
+ lleva crece k_musgo,k_liquen,k_nieve,k_brotes,k_hongos
+identidad cuelgafaroles golem 6 A=abedul B=hojas
+ dice El Cuelgafaroles | Alumbra hacia abajo, para quien todavía no sube.
+ lleva firma f_cuelgafaroles
+ lleva pecho p_listones,p_banda,p_bolsa,p_faja
+ lleva brazos b_tablilla,b_vendas,b_codo,b_puno
+ lleva piernas l_canillera,l_vendas,l_rodillera,l_faldon
+ lleva crece k_brotes,k_musgo,k_flores,k_liquen
+identidad contraviento golem 7 A=lana_cruda B=verdeagua
+ dice El Contraviento | Camina contra el viento aunque no haya.
+ lleva firma f_contraviento
+ lleva pecho p_placa,p_banda,p_chaleco,p_faja,p_listones
+ lleva brazos b_puno,b_manopla,b_vendas,b_codo
+ lleva piernas l_botas,l_faldon,l_canillera,l_vendas
+ lleva crece k_percebes,k_flores,k_liquen,k_oxido
+identidad escoriado golem 8 A=escoria B=ladrillo
+ dice El Escoriado | Se sacude la escoria donde acaban de barrer.
+ lleva firma f_escoriado
+ lleva pecho p_delantal,p_faja,p_banda,p_bolsa
+ lleva brazos b_manopla,b_uno,b_puno,b_codo
+ lleva piernas l_botas,l_canillera,l_rodillera
+ lleva crece k_hollin,k_oxido,k_polvo
+identidad sombrerudo golem 9 A=sombrero_rojo B=musgo
+ dice El Sombrerudo | No tiene chimenea. Tampoco la extraña.
+ lleva firma f_sombrerudo
+ lleva pecho p_faja,p_banda,p_bolsa,p_chaleco
+ lleva brazos b_vendas,b_puno,b_codo,b_uno
+ lleva piernas l_vendas,l_botas,l_rodillera,l_faldon
+ lleva crece k_musgo,k_hongos,k_liquen
+identidad zancudo golem 10 A=mangle B=junco
+ dice El Zancudo | Lleva tres ranas. Cuando se callan, viene alguien.
+ lleva firma f_zancudo
+ lleva pecho p_listones,p_faja,p_banda,p_bolsa
+ lleva brazos b_tablilla,b_vendas,b_puno,b_codo
+ lleva crece k_musgo,k_liquen,k_oxido
+identidad pintado golem 11 A=tabla_celeste B=tabla_amarilla
+ dice El Pintado | Cada casa le puso su color. Ninguna cedió.
+ lleva firma f_pintado
+ lleva pecho p_delantal,p_bolsa,p_faja,p_chaleco
+ lleva brazos b_puno,b_manopla,b_tablilla,b_uno
+ lleva piernas l_botas,l_canillera,l_vendas,l_faldon
+ lleva crece k_flores,k_liquen,k_oxido,k_nieve
+identidad tallado golem 12 A=rojizo B=arenisca
+ dice El Tallado | Lo tallaron de frente. Por detrás sigue siendo cerro.
+ lleva firma f_tallado
+ lleva brazos b_puno,b_manopla,b_codo,b_uno,b_vendas
+ lleva piernas l_canillera,l_botas,l_rodillera,l_faldon
+ lleva crece k_polvo,k_liquen,k_brotes,k_oxido
+identidad redero golem 13 A=red B=corcho
+ dice El Redero | Huele a pescado. El pescado dice que huele a fierro.
+ lleva firma f_redero
+ lleva pecho p_delantal,p_faja,p_bolsa,p_banda
+ lleva brazos b_vendas,b_puno,b_manopla,b_uno
+ lleva piernas l_botas,l_vendas,l_rodillera,l_faldon
+ lleva crece k_percebes,k_oxido,k_polvo
+identidad acequiero golem 14 A=bambu B=petalo
+ dice El Acequiero | Baja el agua de una terraza a otra. A veces llega.
+ lleva firma f_acequiero
+ lleva pecho p_listones,p_banda,p_faja,p_delantal
+ lleva brazos b_tablilla,b_vendas,b_puno,b_codo
+ lleva piernas l_canillera,l_vendas,l_faldon,l_rodillera
+ lleva crece k_flores,k_musgo,k_brotes,k_liquen
+identidad tapado golem 15 A=tela_noche B=cadena
+ dice El Tapado | Nadie lo vio llegar. Mide casi tres metros.
+ lleva firma f_tapado
+ lleva pecho p_banda,p_faja,p_bolsa
+ lleva brazos b_vendas,b_puno,b_codo
+ lleva piernas l_faldon,l_vendas,l_botas,l_rodillera
+ lleva crece k_musgo,k_oxido,k_hongos,k_polvo
+identidad apuntalado golem 16 A=viga B=fierro_viejo
+ dice El Apuntalado | Sostiene el techo hasta cuando no hay techo.
+ lleva firma f_apuntalado
+ lleva pecho p_listones,p_delantal,p_banda,p_placa
+ lleva brazos b_manopla,b_tablilla,b_puno,b_uno
+ lleva piernas l_botas,l_canillera,l_rodillera,l_vendas
+ lleva crece k_polvo,k_hongos,k_oxido,k_hollin
+identidad coralino golem 17 A=coral B=prismarina
+ dice El Coralino | Las algas se le mecen aunque esté seco.
+ lleva firma f_coralino
+ lleva pecho p_placa,p_faja,p_banda
+ lleva brazos b_codo,b_puno,b_uno,b_vendas
+ lleva piernas l_canillera,l_botas,l_rodillera
+ lleva crece k_percebes,k_percebes,k_oxido
+identidad maceta golem 18 A=arcilla B=enredadera
+ dice El Maceta | Lo riegan temprano. Si se atrasan, va él.
+ lleva firma f_maceta
+ lleva pecho p_banda,p_placa,p_faja,p_listones
+ lleva brazos b_vendas,b_codo,b_puno
+ lleva piernas l_vendas,l_faldon,l_botas,l_rodillera
+ lleva crece k_flores,k_brotes,k_musgo
+identidad engrasado golem 19 A=cobre B=verdin
+ dice El Engrasado | Sobraron dos piezas y anda igual.
+ lleva firma f_engrasado
+ lleva pecho p_placa,p_faja,p_banda,p_delantal,p_chaleco
+ lleva brazos b_puno,b_manopla,b_codo,b_uno
+ lleva piernas l_botas,l_rodillera,l_canillera,l_vendas
+ lleva crece k_oxido,k_hollin,k_polvo
+identidad copista golem 20 A=tapa_roja B=papel
+ dice El Copista | Lleva anotado quién debe libros. Todos deben.
+ lleva firma f_copista
+ lleva pecho p_bolsa,p_banda,p_chaleco,p_delantal
+ lleva brazos b_vendas,b_puno,b_codo,b_uno
+ lleva piernas l_faldon,l_botas,l_vendas,l_rodillera
+ lleva crece k_flores,k_polvo,k_musgo,k_liquen
+identidad hilvanado golem 21 A=hilo B=pelado
+ dice El Hilvanado | Lo cosieron por mientras. Nadie ha visto llegar la costura final.
+ lleva firma f_hilvanado
+ lleva pecho p_faja,-
+ lleva brazos b_vendas,b_tablilla,b_puno,b_codo
+ lleva piernas l_vendas,l_canillera,l_faldon,l_rodillera
+ lleva crece k_musgo,k_liquen,k_hongos,k_polvo
+identidad ladeado golem 22 A=roble_oscuro B=copa_oscura
+ dice El Ladeado | Le cortaron una rama. Al otro día tenía tres.
+ lleva firma f_ladeado
+ lleva pecho p_listones,p_banda,p_faja,p_placa
+ lleva brazos b_tablilla,b_codo,b_puno,b_manopla
+ lleva piernas l_canillera,l_rodillera,l_botas,l_vendas
+ lleva crece k_musgo,k_hongos,k_brotes,k_flores
+identidad tiznado golem 23 A=carbon B=helecho
+ dice El Tiznado | Todo negro y un helecho al medio, como si nada.
+ lleva firma f_tiznado
+ lleva pecho p_placa,p_listones,p_banda,-
+ lleva brazos b_codo,b_puno,b_tablilla,b_uno
+ lleva piernas l_canillera,l_rodillera,l_botas
+ lleva crece k_hollin,k_liquen,k_brotes
+identidad abrochado golem 24 A=pano_rojo B=boton
+ dice El Abrochado | Guarda lo que devuelve el lago. Pregunte por su bota.
+ lleva firma f_abrochado
+ lleva brazos b_manopla,b_puno,b_vendas,b_uno,b_codo
+ lleva piernas l_botas,l_vendas,l_rodillera,l_canillera
+ lleva crece k_musgo,k_polvo,k_oxido,k_liquen
+identidad remendado golem 25 A=fierro_viejo B=roble
+ dice El Remendado | Bisagras, una olla y medio arado. Todavía votan si se nota.
+ lleva firma f_remendado
+ lleva pecho p_delantal,p_faja,p_bolsa,-
+ lleva brazos b_manopla,b_tablilla,b_puno,b_uno
+ lleva piernas l_botas,l_canillera,l_rodillera,l_vendas
+ lleva crece k_oxido,k_hollin,k_polvo
+identidad caminante golem 26 A=lena B=pino
+ dice El Caminante | Lleva leña para quien viene detrás.
+ lleva firma f_caminante
+ lleva pecho p_faja,-
+ lleva brazos b_vendas,b_puno,b_codo,b_manopla
+ lleva piernas l_botas,l_vendas,l_faldon,l_canillera
+ lleva crece k_musgo,k_nieve,k_brotes,k_hongos,k_polvo
+identidad torcido golem 27 A=piedra B=estandarte
+ dice El Torcido | Quedó chueco. El que está malo es el nivel.
+ lleva firma f_torcido
+ lleva pecho p_placa,p_banda,p_delantal,p_faja
+ lleva brazos b_puno,b_manopla,b_codo,b_uno
+ lleva piernas l_canillera,l_botas,l_rodillera,l_faldon
+ lleva crece k_musgo,k_liquen,k_flores,k_polvo
+identidad equilibrado golem 28 A=venda B=bronce
+ dice El Equilibrado | Cuando se queda quieto, todos se ponen de acuerdo.
+ lleva firma f_equilibrado
+ lleva pecho p_delantal,p_banda,p_faja,p_bolsa
+ lleva brazos b_vendas,b_puno,b_codo
+ lleva piernas l_faldon,l_vendas,l_botas,l_rodillera
+ lleva crece k_flores,k_musgo,k_polvo,k_liquen
+identidad espigado golem 29 A=trigo B=paja
+ dice El Espigado | Espanta cuervos. Uno no se ha enterado.
+ lleva firma f_espigado
+ lleva pecho p_delantal,p_banda,p_faja,p_chaleco,p_bolsa
+ lleva brazos b_vendas,b_puno,b_tablilla,b_codo
+ lleva piernas l_faldon,l_vendas,l_botas,l_rodillera
+ lleva crece k_flores,k_polvo,k_brotes
+identidad lanudo golem 30 A=lana_cruda B=roble
+ dice El Lanudo | Las ovejas creen que es una más. La más terca.
+ lleva firma f_lanudo
+ lleva pecho p_faja,p_bolsa,p_banda
+ lleva brazos b_vendas,b_manopla,b_puno,b_codo
+ lleva piernas l_vendas,l_faldon,l_botas,l_rodillera
+ lleva crece k_flores,k_musgo,k_nieve,k_polvo

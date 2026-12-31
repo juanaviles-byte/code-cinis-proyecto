@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "lo_tiene": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:basalt"
+      ]
+     }
+    ]
+   }
+  },
+  "tiene_la_receta": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipe": "codecinis:sombra_del_umbral"
+   }
+  }
+ },
+ "requirements": [
+  [
+   "lo_tiene",
+   "tiene_la_receta"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "codecinis:sombra_del_umbral"
+  ]
+ },
+ "sends_telemetry_event": false
+}

@@ -1,0 +1,12 @@
+{
+  "id": "codecinis:raiz",
+  "index": 4,
+  "type": "conjuro",
+  "pillar": "oficio",
+  "margin": "doble",
+  "cost": 15,
+  "effect": "codecinis:raiz",
+  "sources": [
+    { "from": "la_maleza_que_respira", "mark": "savia" }
+  ]
+}

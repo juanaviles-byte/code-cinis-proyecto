@@ -1,0 +1,14 @@
+{
+ "id": "codecinis:reverso_fuego",
+ "index": 900,
+ "type": "conjuro",
+ "cost": 5,
+ "effect": "codecinis:reverso_fuego",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ],
+ "margin": "lejos"
+}

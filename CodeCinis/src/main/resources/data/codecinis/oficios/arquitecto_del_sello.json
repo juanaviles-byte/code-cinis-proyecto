@@ -1,0 +1,30 @@
+{
+ "recetas": [
+  {
+   "nombre": "sello_a_mano",
+   "lejos": 16,
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "HECHO",
+     "hecho": "PROPIO_B",
+     "veces": 3,
+     "dice": "Camina y marca otras tres esquinas en el suelo"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 30,
+     "margen": 9,
+     "dice": "La plomada: mantén y suelta cuando esté quieta"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Un golpe para dictar la ley"
+    }
+   ],
+   "sale": "codecinis:hoja_de_plano",
+   "cuantos": 1
+  }
+ ]
+}

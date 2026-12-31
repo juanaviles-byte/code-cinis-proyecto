@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:aguja_de_vapor",
+ "index": 860,
+ "type": "conjuro",
+ "pillar": "sombras",
+ "margin": "lejos",
+ "cost": 10,
+ "effect": "codecinis:aguja_de_vapor",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

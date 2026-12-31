@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:carrera_de_luz",
+  "index": 830,
+  "type": "conjuro",
+  "pillar": "temple",
+  "margin": "lejos",
+  "cost": 16,
+  "effect": "codecinis:carrera_de_luz",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

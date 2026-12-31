@@ -1,0 +1,4 @@
+id usurero_de_almas
+material experiencia polvo color=94803f,c9b26a,ebdca0,fff9dd
+gesto recorre
+numero ebdca0

@@ -1,0 +1,491 @@
+# Híbrida. Pieza grande: lámina 6, libro 1. Imagen: 07, libro 1. El dibujo es propio: amanece sobre un techo donde alguien duerme.
+gesto pendon
+signos ramas
+papel f0e4d8 f8f0e6
+tinta 2a1610 2a1610
+cuero a84c62
+metal e0a83c
+canto d8c8b8
+brasa viva roca=8c766c calor=1
+brasa apagada roca=646260 calor=0.05
+brasa mala roca=1c1618 calor=0.03
+chispas e0603c ffd868
+flota polvo 14 ffd890 f8b4b4
+pagina Pinta la tela con el dedo: la pintura escurre y se seca. | Elige un broche: para ti, para quien va a tu lado o para todos.
+arbol 8a5a34 ffc850 d8ccc0 fffbe0
+senda a84c62 ffd070 d8ccc0 8c766c
+marca 5.2 .16 7.35 3.9
+# tapa cerrada: panel de lino en marco de piedra lila, cantoneras de oro y el pendón colgado de su asta; en la tela amanece
+tapa cuero 8 0.02 0 15.6 0.12 20.6 a04860
+tapa cuero 8.6 0.1 0 12.6 0.14 17.4 f0e2cc
+tapa cuero 4 0.14 3.8 1.4 0.12 1.2 dfcbae
+tapa cuero 13.6 0.14 -1 1.2 0.12 1.4 dfcbae
+tapa cuero 11 0.14 5.6 1.6 0.12 1 dfcbae
+tapa cuero 13.4 0.14 3.4 1 0.12 1 dfcbae
+tapa cuero 9 0.14 7.6 1.2 0.12 1 dfcbae
+tapa metal 2.4 0.2 -9.35 2.75 0.34 1.7 cac6da
+tapa metal 5.25 0.2 -9.35 2.75 0.34 1.7 b2aec4
+tapa metal 8.1 0.2 -9.35 2.75 0.34 1.7 cac6da
+tapa metal 10.95 0.2 -9.35 2.75 0.34 1.7 b2aec4
+tapa metal 13.8 0.2 -9.35 2.75 0.34 1.7 cac6da
+tapa metal 2.4 0.2 9.35 2.75 0.34 1.7 cac6da
+tapa metal 5.25 0.2 9.35 2.75 0.34 1.7 b2aec4
+tapa metal 8.1 0.2 9.35 2.75 0.34 1.7 cac6da
+tapa metal 10.95 0.2 9.35 2.75 0.34 1.7 b2aec4
+tapa metal 13.8 0.2 9.35 2.75 0.34 1.7 cac6da
+tapa metal 15 0.2 -7.1 1.6 0.34 2.75 b2aec4
+tapa metal 15 0.2 -4.25 1.6 0.34 2.75 cac6da
+tapa metal 15 0.2 -1.4 1.6 0.34 2.75 b2aec4
+tapa metal 15 0.2 1.45 1.6 0.34 2.75 cac6da
+tapa metal 15 0.2 4.3 1.6 0.34 2.75 b2aec4
+tapa metal 15 0.2 7.15 1.6 0.34 2.75 cac6da
+tapa metal 14.5 0.32 -9.1 2.9 0.5 2.5 e0a83c
+tapa metal 12.5 0.3 -9.4 1.4 0.42 1.7 e0a83c
+tapa metal 14.9 0.3 -7.2 1.9 0.42 1.5 e0a83c
+tapa metal 14.5 0.62 -9.1 1.1 0.24 1.1 f8d478
+tapa metal 14.5 0.32 9.1 2.9 0.5 2.5 e0a83c
+tapa metal 12.5 0.3 9.4 1.4 0.42 1.7 e0a83c
+tapa metal 14.9 0.3 7.2 1.9 0.42 1.5 e0a83c
+tapa metal 14.5 0.62 9.1 1.1 0.24 1.1 f8d478
+tapa metal 1.4 0.32 9.1 2.3 0.5 2.5 e0a83c
+tapa cuero 8.9 0.4 7.4 1.3 0.5 1.3 933d53
+tapa cuero 8.9 0.8 7.4 0.75 0.5 0.75 e65f82
+tapa cuero 10.6 0.4 7.4 1.3 0.5 1.3 b38630
+tapa cuero 10.6 0.8 7.4 0.75 0.5 0.75 ffd24b
+tapa cuero 12.3 0.4 7.4 1.3 0.5 1.3 5975a0
+tapa cuero 12.3 0.8 7.4 0.75 0.5 0.75 8bb6fa
+tapa cuero 1.35 1 0.2 0.85 0.9 18.6 8a5a38
+tapa metal 1.35 1 -6.4 1.15 1.15 0.5 e0a83c
+tapa metal 1.35 1 -1.5 1.15 1.15 0.5 e0a83c
+tapa metal 1.35 1 3.4 1.15 1.15 0.5 e0a83c
+tapa metal 1.35 1.1 -9.1 1.8 1.7 1.7 e0a83c
+tapa metal 1.35 1.1 -10.1 0.9 0.9 0.7 f8d478
+tapa metal 1.35 1 9.5 1.2 1.2 1.1 e0a83c
+tapa cuero 7.6 1.1 -8.75 11.6 0.85 0.85 8a5a38
+tapa metal 13.6 1.1 -8.75 1.4 1.4 1.4 e0a83c
+tapa cuero 2.7 1.32 -7.59 0.9 0.5 1.22 ffe481 0.08
+tapa cuero 2.7 1.32 -5.76 0.9 0.5 2.44 c65270 0.08
+tapa cuero 2.7 1.32 -3.93 0.9 0.5 1.22 e87994 0.08
+tapa cuero 2.7 1.32 -2.71 0.9 0.5 1.22 f99d85 0.08
+tapa cuero 2.7 1.32 -1.49 0.9 0.5 1.22 ffc181 0.08
+tapa cuero 2.7 1.32 -0.27 0.9 0.5 1.22 779dd7 0.08
+tapa cuero 2.7 1.32 0.95 0.9 0.5 1.22 496ba7 0.08
+tapa cuero 2.7 1.32 2.96 0.9 0.5 2.81 c65270 0.08
+tapa cuero 2.7 1.32 4.54 0.9 0.55 0.37 f8d478 0.1
+tapa cuero 3.6 1.37 -7.59 0.9 0.5 1.22 ffe984 0.08
+tapa cuero 3.6 1.37 -5.76 0.9 0.5 2.44 ca5372 0.08
+tapa cuero 3.6 1.37 -3.93 0.9 0.5 1.22 ed7c97 0.08
+tapa cuero 3.6 1.37 -2.71 0.9 0.5 1.22 ffa088 0.08
+tapa cuero 3.6 1.37 -1.49 0.9 0.5 1.22 ffc584 0.08
+tapa cuero 3.6 1.37 -0.27 0.9 0.5 1.22 7aa0db 0.08
+tapa cuero 3.6 1.37 0.95 0.9 0.5 1.22 4b6eab 0.08
+tapa cuero 3.6 1.37 2.78 0.9 0.5 2.44 ca5372 0.08
+tapa cuero 3.6 1.37 4.17 0.9 0.55 0.37 f8d478 0.1
+tapa cuero 4.5 0.92 -7.59 0.9 0.5 1.22 e0bf6c 0.08
+tapa cuero 4.5 0.92 -5.76 0.9 0.5 2.44 a6455e 0.08
+tapa cuero 4.5 0.92 -3.93 0.9 0.5 1.22 c3667c 0.08
+tapa cuero 4.5 0.92 -2.71 0.9 0.5 1.22 d18470 0.08
+tapa cuero 4.5 0.92 -1.49 0.9 0.5 1.22 ffc83c 0.4
+tapa cuero 4.5 0.92 -0.27 0.9 0.5 1.22 6484b4 0.08
+tapa cuero 4.5 0.92 0.95 0.9 0.5 1.22 3d5a8d 0.08
+tapa cuero 4.5 0.92 2.48 0.9 0.5 1.83 a6455e 0.08
+tapa cuero 4.5 0.92 3.56 0.9 0.55 0.37 f8d478 0.1
+tapa cuero 5.4 0.98 -7.59 0.9 0.5 1.22 e6c56f 0.08
+tapa cuero 5.4 0.98 -5.76 0.9 0.5 2.44 ab4760 0.08
+tapa cuero 5.4 0.98 -3.93 0.9 0.5 1.22 c86980 0.08
+tapa cuero 5.4 0.98 -2.1 0.9 0.5 2.44 ffc83c 0.4
+tapa cuero 5.4 0.98 -0.27 0.9 0.5 1.22 6787ba 0.08
+tapa cuero 5.4 0.98 0.95 0.9 0.5 1.22 3f5d91 0.08
+tapa cuero 5.4 0.98 2.17 0.9 0.5 1.22 ab4760 0.08
+tapa cuero 5.4 0.98 2.95 0.9 0.55 0.37 f8d478 0.1
+tapa cuero 6.3 1.42 -7.59 0.9 0.5 1.22 ffed86 0.08
+tapa cuero 6.3 1.42 -5.76 0.9 0.5 2.44 cd5574 0.08
+tapa cuero 6.3 1.42 -3.32 0.9 0.5 2.44 ffc83c 0.4
+tapa cuero 6.3 1.42 -1.49 0.9 0.5 1.22 fff2c0 0.62
+tapa cuero 6.3 1.42 -0.27 0.9 0.5 1.22 7ca3df 0.08
+tapa cuero 6.3 1.42 0.95 0.9 0.5 1.22 4c70ae 0.08
+tapa cuero 6.3 1.42 1.87 0.9 0.5 0.61 cd5574 0.08
+tapa cuero 6.3 1.42 2.34 0.9 0.55 0.37 f8d478 0.1
+tapa cuero 7.2 1.25 -7.59 0.9 0.5 1.22 ffdd7d 0.08
+tapa cuero 7.2 1.25 -5.76 0.9 0.5 2.44 c04f6c 0.08
+tapa cuero 7.2 1.25 -3.93 0.9 0.5 1.22 ffc83c 0.4
+tapa cuero 7.2 1.25 -2.1 0.9 0.5 2.44 fff2c0 0.62
+tapa cuero 7.2 1.25 -0.27 0.9 0.5 1.22 7498d1 0.08
+tapa cuero 7.2 1.25 0.95 0.9 0.5 1.22 4768a3 0.08
+tapa cuero 7.2 1.25 1.73 0.9 0.55 0.37 f8d478 0.1
+tapa cuero 8.1 0.86 -7.59 0.9 0.5 1.22 d8b969 0.08
+tapa cuero 8.1 0.86 -5.76 0.9 0.5 2.44 a1425b 0.08
+tapa cuero 8.1 0.86 -3.32 0.9 0.5 2.44 ffc83c 0.4
+tapa cuero 8.1 0.86 -1.49 0.9 0.5 1.22 fff2c0 0.62
+tapa cuero 8.1 0.86 -0.27 0.9 0.5 1.22 617faf 0.08
+tapa cuero 8.1 0.86 0.95 0.9 0.5 1.22 3b5788 0.08
+tapa cuero 8.1 0.86 1.87 0.9 0.5 0.61 a1425b 0.08
+tapa cuero 8.1 0.86 2.34 0.9 0.55 0.37 f8d478 0.1
+tapa cuero 9 1.13 -7.59 0.9 0.5 1.22 f5d277 0.08
+tapa cuero 9 1.13 -5.76 0.9 0.5 2.44 b64b67 0.08
+tapa cuero 9 1.13 -3.93 0.9 0.5 1.22 d67089 0.08
+tapa cuero 9 1.13 -2.1 0.9 0.5 2.44 ffc83c 0.4
+tapa cuero 9 1.13 -0.27 0.9 0.5 1.22 6e90c6 0.08
+tapa cuero 9 1.13 0.95 0.9 0.5 1.22 43639a 0.08
+tapa cuero 9 1.13 2.17 0.9 0.5 1.22 b64b67 0.08
+tapa cuero 9 1.13 2.95 0.9 0.55 0.37 f8d478 0.1
+tapa cuero 9.9 1.45 -7.59 0.9 0.5 1.22 fff088 0.08
+tapa cuero 9.9 1.45 -5.76 0.9 0.5 2.44 d05676 0.08
+tapa cuero 9.9 1.45 -3.93 0.9 0.5 1.22 f4809c 0.08
+tapa cuero 9.9 1.45 -2.71 0.9 0.5 1.22 ffa58c 0.08
+tapa cuero 9.9 1.45 -1.49 0.9 0.5 1.22 ffc83c 0.4
+tapa cuero 9.9 1.45 -0.27 0.9 0.5 1.22 7da5e2 0.08
+tapa cuero 9.9 1.45 0.95 0.9 0.5 1.22 4d71b0 0.08
+tapa cuero 9.9 1.45 2.48 0.9 0.5 1.83 d05676 0.08
+tapa cuero 9.9 1.45 3.56 0.9 0.55 0.37 f8d478 0.1
+tapa cuero 10.8 1.1 -7.59 0.9 0.5 1.22 f2cf75 0.08
+tapa cuero 10.8 1.1 -5.76 0.9 0.5 2.44 b44a66 0.08
+tapa cuero 10.8 1.1 -3.93 0.9 0.5 1.22 d36e87 0.08
+tapa cuero 10.8 1.1 -2.71 0.9 0.5 1.22 e38f79 0.08
+tapa cuero 10.8 1.1 -1.49 0.9 0.5 1.22 edb075 0.08
+tapa cuero 10.8 1.1 -0.27 0.9 0.5 1.22 6c8fc3 0.08
+tapa cuero 10.8 1.1 0.95 0.9 0.5 1.22 426298 0.08
+tapa cuero 10.8 1.1 2.78 0.9 0.5 2.44 b44a66 0.08
+tapa cuero 10.8 1.1 4.17 0.9 0.55 0.37 f8d478 0.1
+tapa cuero 11.7 0.86 -7.59 0.9 0.5 1.22 d9ba69 0.08
+tapa cuero 11.7 0.86 -5.76 0.9 0.5 2.44 a1435b 0.08
+tapa cuero 11.7 0.86 -3.93 0.9 0.5 1.22 bd6379 0.08
+tapa cuero 11.7 0.86 -2.71 0.9 0.5 1.22 cb806d 0.08
+tapa cuero 11.7 0.86 -1.49 0.9 0.5 1.22 d49e69 0.08
+tapa cuero 11.7 0.86 -0.27 0.9 0.5 1.22 6180af 0.08
+tapa cuero 11.7 0.86 0.95 0.9 0.5 1.22 3c5889 0.08
+tapa cuero 11.7 0.86 2.96 0.9 0.5 2.81 a1435b 0.08
+tapa cuero 11.7 0.86 4.54 0.9 0.55 0.37 f8d478 0.1
+tapa cuero 3.4 1.15 -8.75 0.8 1.15 1.15 8a3850
+tapa cuero 5.93 1.15 -8.75 0.8 1.15 1.15 8a3850
+tapa cuero 8.46 1.15 -8.75 0.8 1.15 1.15 8a3850
+tapa cuero 10.99 1.15 -8.75 0.8 1.15 1.15 8a3850
+tapa cuero -0.35 -0.75 -6.6 2.2 2.2 1.9 8a3850
+tapa metal -0.35 -0.75 -6.6 2.4 2.4 0.6 e0a83c
+tapa cuero -0.35 -0.75 0 2.2 2.2 1.9 8a3850
+tapa metal -0.35 -0.75 0 2.4 2.4 0.6 e0a83c
+tapa cuero -0.35 -0.75 6.6 2.2 2.2 1.9 8a3850
+tapa metal -0.35 -0.75 6.6 2.4 2.4 0.6 e0a83c
+# abierto: el asta giró hasta el lomo; el pendón cuelga en la cabecera y dos cintas ondean a los lados
+grupo 1 0 1.3 2 .7
+grupo 2 -3.6 2.5 .95 2
+grupo 3 3.6 2.5 .95 -2
+pieza barra 1 0 0.3 -1.45 3.3 0.26 0.26 8a5a38
+pieza barra 1 -1.62 0.3 -1.45 0.4 0.42 0.42 e0a83c
+pieza barra 1 1.62 0.3 -1.45 0.4 0.42 0.42 e0a83c
+pieza barra 1 0 0.42 -1.55 0.5 0.5 0.6 e0a83c
+pieza barra 1 0 0.45 -1.95 0.26 0.3 0.3 f8d478
+pieza barra 1 -1.24 0.4 -1.16 0.31 0.2 0.29 ffe481 0.08
+pieza barra 1 -1.24 0.4 -0.72 0.31 0.2 0.58 c65270 0.08
+pieza barra 1 -1.24 0.4 -0.29 0.31 0.2 0.29 e87994 0.08
+pieza barra 1 -1.24 0.4 0 0.31 0.2 0.29 f99d85 0.08
+pieza barra 1 -1.24 0.4 0.29 0.31 0.2 0.29 ffc181 0.08
+pieza barra 1 -1.24 0.4 0.58 0.31 0.2 0.29 779dd7 0.08
+pieza barra 1 -1.24 0.4 0.87 0.31 0.2 0.29 496ba7 0.08
+pieza barra 1 -1.24 0.4 1.37 0.31 0.2 0.7 c65270 0.08
+pieza barra 1 -1.24 0.4 1.76 0.31 0.22 0.09 f8d478 0.1
+pieza barra 1 -0.93 0.41 -1.16 0.31 0.2 0.29 ffe984 0.08
+pieza barra 1 -0.93 0.41 -0.72 0.31 0.2 0.58 ca5372 0.08
+pieza barra 1 -0.93 0.41 -0.29 0.31 0.2 0.29 ed7c97 0.08
+pieza barra 1 -0.93 0.41 0 0.31 0.2 0.29 ffa088 0.08
+pieza barra 1 -0.93 0.41 0.29 0.31 0.2 0.29 ffc584 0.08
+pieza barra 1 -0.93 0.41 0.58 0.31 0.2 0.29 7aa0db 0.08
+pieza barra 1 -0.93 0.41 0.87 0.31 0.2 0.29 4b6eab 0.08
+pieza barra 1 -0.93 0.41 1.31 0.31 0.2 0.58 ca5372 0.08
+pieza barra 1 -0.93 0.41 1.64 0.31 0.22 0.09 f8d478 0.1
+pieza barra 1 -0.62 0.31 -1.16 0.31 0.2 0.29 e0bf6c 0.08
+pieza barra 1 -0.62 0.31 -0.72 0.31 0.2 0.58 a6455e 0.08
+pieza barra 1 -0.62 0.31 -0.29 0.31 0.2 0.29 c3667c 0.08
+pieza barra 1 -0.62 0.31 0.15 0.31 0.2 0.58 ffc83c 0.4
+pieza barra 1 -0.62 0.31 0.58 0.31 0.2 0.29 6484b4 0.08
+pieza barra 1 -0.62 0.31 0.87 0.31 0.2 0.29 3d5a8d 0.08
+pieza barra 1 -0.62 0.31 1.16 0.31 0.2 0.29 a6455e 0.08
+pieza barra 1 -0.62 0.31 1.35 0.31 0.22 0.09 f8d478 0.1
+pieza barra 1 -0.31 0.32 -1.16 0.31 0.2 0.29 e6c56f 0.08
+pieza barra 1 -0.31 0.32 -0.72 0.31 0.2 0.58 ab4760 0.08
+pieza barra 1 -0.31 0.32 -0.14 0.31 0.2 0.58 ffc83c 0.4
+pieza barra 1 -0.31 0.32 0.29 0.31 0.2 0.29 fff2c0 0.62
+pieza barra 1 -0.31 0.32 0.58 0.31 0.2 0.29 6787ba 0.08
+pieza barra 1 -0.31 0.32 0.87 0.31 0.2 0.29 3f5d91 0.08
+pieza barra 1 -0.31 0.32 1.09 0.31 0.2 0.14 ab4760 0.08
+pieza barra 1 -0.31 0.32 1.21 0.31 0.22 0.09 f8d478 0.1
+pieza barra 1 0 0.42 -1.16 0.31 0.2 0.29 ffed86 0.08
+pieza barra 1 0 0.42 -0.72 0.31 0.2 0.58 cd5574 0.08
+pieza barra 1 0 0.42 -0.29 0.31 0.2 0.29 ffc83c 0.4
+pieza barra 1 0 0.42 0.15 0.31 0.2 0.58 fff2c0 0.62
+pieza barra 1 0 0.42 0.58 0.31 0.2 0.29 7ca3df 0.08
+pieza barra 1 0 0.42 0.87 0.31 0.2 0.29 4c70ae 0.08
+pieza barra 1 0 0.42 1.06 0.31 0.22 0.09 f8d478 0.1
+pieza barra 1 0.31 0.38 -1.16 0.31 0.2 0.29 ffdd7d 0.08
+pieza barra 1 0.31 0.38 -0.72 0.31 0.2 0.58 c04f6c 0.08
+pieza barra 1 0.31 0.38 -0.14 0.31 0.2 0.58 ffc83c 0.4
+pieza barra 1 0.31 0.38 0.29 0.31 0.2 0.29 fff2c0 0.62
+pieza barra 1 0.31 0.38 0.58 0.31 0.2 0.29 7498d1 0.08
+pieza barra 1 0.31 0.38 0.87 0.31 0.2 0.29 4768a3 0.08
+pieza barra 1 0.31 0.38 1.09 0.31 0.2 0.14 c04f6c 0.08
+pieza barra 1 0.31 0.38 1.21 0.31 0.22 0.09 f8d478 0.1
+pieza barra 1 0.62 0.29 -1.16 0.31 0.2 0.29 d8b969 0.08
+pieza barra 1 0.62 0.29 -0.72 0.31 0.2 0.58 a1425b 0.08
+pieza barra 1 0.62 0.29 -0.29 0.31 0.2 0.29 bd6378 0.08
+pieza barra 1 0.62 0.29 0.15 0.31 0.2 0.58 ffc83c 0.4
+pieza barra 1 0.62 0.29 0.58 0.31 0.2 0.29 617faf 0.08
+pieza barra 1 0.62 0.29 0.87 0.31 0.2 0.29 3b5788 0.08
+pieza barra 1 0.62 0.29 1.16 0.31 0.2 0.29 a1425b 0.08
+pieza barra 1 0.62 0.29 1.35 0.31 0.22 0.09 f8d478 0.1
+pieza barra 1 0.93 0.35 -1.16 0.31 0.2 0.29 f5d277 0.08
+pieza barra 1 0.93 0.35 -0.72 0.31 0.2 0.58 b64b67 0.08
+pieza barra 1 0.93 0.35 -0.29 0.31 0.2 0.29 d67089 0.08
+pieza barra 1 0.93 0.35 0 0.31 0.2 0.29 e6907b 0.08
+pieza barra 1 0.93 0.35 0.29 0.31 0.2 0.29 f0b277 0.08
+pieza barra 1 0.93 0.35 0.58 0.31 0.2 0.29 6e90c6 0.08
+pieza barra 1 0.93 0.35 0.87 0.31 0.2 0.29 43639a 0.08
+pieza barra 1 0.93 0.35 1.31 0.31 0.2 0.58 b64b67 0.08
+pieza barra 1 0.93 0.35 1.64 0.31 0.22 0.09 f8d478 0.1
+pieza barra 1 1.24 0.43 -1.16 0.31 0.2 0.29 fff088 0.08
+pieza barra 1 1.24 0.43 -0.72 0.31 0.2 0.58 d05676 0.08
+pieza barra 1 1.24 0.43 -0.29 0.31 0.2 0.29 f4809c 0.08
+pieza barra 1 1.24 0.43 0 0.31 0.2 0.29 ffa58c 0.08
+pieza barra 1 1.24 0.43 0.29 0.31 0.2 0.29 ffcb88 0.08
+pieza barra 1 1.24 0.43 0.58 0.31 0.2 0.29 7da5e2 0.08
+pieza barra 1 1.24 0.43 0.87 0.31 0.2 0.29 4d71b0 0.08
+pieza barra 1 1.24 0.43 1.37 0.31 0.2 0.7 d05676 0.08
+pieza barra 1 1.24 0.43 1.76 0.31 0.22 0.09 f8d478 0.1
+pieza barra 2 1.22 0.34 -0.1 0.36 0.44 0.5 e0a83c
+pieza barra 2 0.95 0.39 0.01 0.42 0.18 0.72 bf4f6c 0.08
+pieza barra 2 0.95 0.45 -0.39 0.42 0.18 0.12 f8d478 0.1
+pieza barra 2 0.55 0.48 0.11 0.42 0.18 0.72 ee7c98 0.08
+pieza barra 2 0.55 0.54 -0.29 0.42 0.18 0.12 f8d478 0.1
+pieza barra 2 0.15 0.37 -0.01 0.42 0.18 0.72 bc4e6a 0.08
+pieza barra 2 0.15 0.43 -0.41 0.42 0.18 0.12 f8d478 0.1
+pieza barra 2 -0.25 0.22 -0.19 0.42 0.18 0.72 dccfbb 0.08
+pieza barra 2 -0.25 0.28 -0.59 0.42 0.18 0.12 f8d478 0.1
+pieza barra 2 -0.65 0.23 -0.17 0.42 0.18 0.72 6687b9 0.08
+pieza barra 2 -0.65 0.29 -0.57 0.42 0.18 0.12 f8d478 0.1
+pieza barra 2 -1.05 0.39 0.01 0.42 0.18 0.4 aac7ec 0.08
+pieza barra 3 -1.22 0.34 -0.1 0.36 0.44 0.5 e0a83c
+pieza barra 3 -0.95 0.39 0.01 0.42 0.18 0.72 bf4f6c 0.08
+pieza barra 3 -0.95 0.45 -0.39 0.42 0.18 0.12 f8d478 0.1
+pieza barra 3 -0.55 0.48 0.11 0.42 0.18 0.72 ee7c98 0.08
+pieza barra 3 -0.55 0.54 -0.29 0.42 0.18 0.12 f8d478 0.1
+pieza barra 3 -0.15 0.37 -0.01 0.42 0.18 0.72 bc4e6a 0.08
+pieza barra 3 -0.15 0.43 -0.41 0.42 0.18 0.12 f8d478 0.1
+pieza barra 3 0.25 0.22 -0.19 0.42 0.18 0.72 dccfbb 0.08
+pieza barra 3 0.25 0.28 -0.59 0.42 0.18 0.12 f8d478 0.1
+pieza barra 3 0.65 0.23 -0.17 0.42 0.18 0.72 6687b9 0.08
+pieza barra 3 0.65 0.29 -0.57 0.42 0.18 0.12 f8d478 0.1
+pieza barra 3 1.05 0.39 0.01 0.42 0.18 0.4 aac7ec 0.08
+pieza barra 0 -1.15 0.24 5.6 0.5 0.34 0.5 e0a83c
+pieza barra 0 -1.15 0.2 6.15 0.38 0.24 0.8 b84c68 0.08
+pieza barra 0 -1.15 0.22 6.6 0.38 0.26 0.14 f8d478 0.1
+pieza barra 0 1.15 0.24 9.4 0.5 0.34 0.5 e0a83c
+pieza barra 0 1.15 0.2 9.95 0.38 0.24 0.8 6f92c8 0.08
+pieza barra 0 1.15 0.22 10.4 0.38 0.26 0.14 f8d478 0.1
+pieza barra 0 -1.15 0.24 13.2 0.5 0.34 0.5 e0a83c
+pieza barra 0 -1.15 0.2 13.75 0.38 0.24 0.8 b84c68 0.08
+pieza barra 0 -1.15 0.22 14.2 0.38 0.26 0.14 f8d478 0.1
+pieza barra 0 1.15 0.24 17 0.5 0.34 0.5 e0a83c
+pieza barra 0 1.15 0.2 17.55 0.38 0.24 0.8 6f92c8 0.08
+pieza barra 0 1.15 0.22 18 0.38 0.26 0.14 f8d478 0.1
+# dibujo vivo: letra, color, luz, relieve y movimiento (1 se mece, 2 late). Amanece detrás de una casa donde alguien duerme: la manta sube y baja
+color s ffc83c .85 .2 2
+color a ffe690 1 .3 2
+color r ffb45c .7 .1 2
+color t c4566c .05 1.6 0
+color u 9c3c54 .03 1.2 0
+color v e08a94 .08 1.9 0
+color w f4e6d0 .1 1.3 0
+color x d0b898 .03 1 0
+color n 34497c .03 .3 0
+color o 4a66a0 .06 .3 0
+color b 8a5a38 .03 1.2 0
+color c b07848 .04 1.5 0
+color p fff6e6 .2 1.5 0
+color m e88c9c .18 1.7 2
+color q c8607a .1 1.4 2
+color l ffe08c .55 .6 2
+color h 7c98cc .06 .5 0
+color i a8bee0 .1 .4 0
+color f d86080 .12 1.2 1
+color g f0c050 .2 1.4 0
+dibujo
+................................
+................................
+................................
+................................
+.....................g..........
+.....................cffff......
+........rr...........cffffff....
+........rr....rr.....cgggg......
+..rr..........rr.....c..........
+..rr................vv..........
+......ssssss.......vvvv.........
+....ssssssssss....vvttvv........
+...ssssssssssss..vvttutvv.......
+...ssssaaaassssvvttuttttuvv.....
+..ssssaaaaaassvvtuttttutttvv....
+..sssaaaaaaaavvuttttuttttutvv...
+.ssssaaaaaaavvttttuttttuttttvv..
+.sssaaaaaavvttttuttttuttttutttvv
+.ssssaaaaaauuuuuuuuuuuuuuuuuuuu.
+..sssaaaaaaawnnnnnnnnnnnnnnnnw..
+..ssssaaaaaawnnnnnnnnnxgggxnnx..
+...ssssaaaasloonnnnnnnxxxxxnnw..
+...issssssssloboonnnnnnnnnnnnw..
+.iiiii......lnboooonmmmmnnnnnw..
+iiiiiii....ixnbpppommmmmmmnnnx..
+iiiiiiii..iiwnbpppmmmqmmmqmbnw..
+hhhhhhhhhhhhxnbpppmqmmmqmmmbnw..
+hhhhhhhhhhhhwnbccccccccccccbnx..
+hhhhhhhhhhhhwnbnnnnnnnnnnnnbnw..
+hhhhhhhhhhhhbbbbbbbbbbbbbbbbbb..
+hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh
+................................
+fin
+# ==== objetos y tapa abierta (los escribe herramientas/vestir.py) ====
+cubierta cuero a84c62 a84c62
+farol ffc860
+eje 0 3 0 2 .38
+# Guía: el sol que sale detrás de dos lomas, sobre un plato de oro
+ficha farol 5.4 0 0.2 0
+objeto farol metal torno e0a83c 0 0 0 0 0 16 3.4 0 4.7 0.5 4.9 1.1 0 1.1
+objeto farol tela caja 3c66b8 0.05 -2 1.9 1.3 5 1.8 1.6 0.2
+objeto farol tela caja 6a9ce8 0.08 1.9 2.1 1.1 5.2 2.2 1.6 0.2
+objeto farol llama caja ffb52e 0.75 0 2.6 -0.3 7.4 1.16 1.5 0.1
+objeto farol llama caja fff0b0 1 0 2.6 0.35 5 1.16 0.7 0.1
+objeto farol llama caja ffb52e 0.75 0 3.75 -0.3 7 1.16 1.5 0.1
+objeto farol llama caja fff0b0 1 0 3.75 0.35 4.4 1.16 0.7 0.1
+objeto farol llama caja ffb52e 0.75 0 4.9 -0.3 5.8 1.16 1.5 0.1
+objeto farol llama caja fff0b0 1 0 4.9 0.35 2.6 1.16 0.7 0.1
+objeto farol llama caja ffb52e 0.75 0 6.05 -0.3 3.6 1.16 1.5 0.1
+objeto farol llama caja ffd868 0.8 -4.91 4.93 -0.3 1.15 1.15 1 0.2
+objeto farol llama caja ffd868 0.8 -3.03 7.73 -0.3 1.15 1.15 1 0.2
+objeto farol llama caja ffd868 0.8 0 8.8 -0.3 1.15 1.15 1 0.2
+objeto farol llama caja ffd868 0.8 3.03 7.73 -0.3 1.15 1.15 1 0.2
+objeto farol llama caja ffd868 0.8 4.91 4.93 -0.3 1.15 1.15 1 0.2
+# Misión: un reloj de sol; la cuña de oro hace de aguja y arrastra su sombra azul
+ficha brujula 0.7 0 0.23 42
+objeto brujula metal torno c8c4d4 0 0 0 0 0 8 0 0 4.3 0 4.4 0.5 4.2 1.1 0 1.1
+objeto brujula papel torno f4e8d4 0 0 0 0 0 24 3.6 1.2 0 1.2
+objeto brujula metal aro e0a83c 0 0 1.2 0 3.7 3.7 0.26 1
+objeto brujula luz caja b84c68 0.15 -2.85 1.28 -0 0.5 0.16 0.95 0.04 1 90
+objeto brujula luz caja 6f92c8 0.15 -2.47 1.28 -1.43 0.5 0.16 0.95 0.04 1 60
+objeto brujula luz caja 6f92c8 0.15 -1.42 1.28 -2.47 0.5 0.16 0.95 0.04 1 30
+objeto brujula luz caja b84c68 0.15 0 1.28 -2.85 0.5 0.16 0.95 0.04 1 0
+objeto brujula luz caja 6f92c8 0.15 1.42 1.28 -2.47 0.5 0.16 0.95 0.04 1 -30
+objeto brujula luz caja 6f92c8 0.15 2.47 1.28 -1.43 0.5 0.16 0.95 0.04 1 -60
+objeto brujula luz caja b84c68 0.15 2.85 1.28 -0 0.5 0.16 0.95 0.04 1 -90
+objeto brujula gira caja e0a83c 0.08 0 1.55 -1.4 1.1 0.52 4.6 0.06
+objeto brujula gira caja f8d478 0.08 0 2.05 -0.85 0.95 0.52 3.5 0.06
+objeto brujula gira caja e0a83c 0.08 0 2.55 -0.25 0.8 0.52 2.3 0.06
+objeto brujula gira caja f8d478 0.08 0 3.05 0.35 0.65 0.52 1.1 0.06
+objeto brujula gira caja 44649c 0.05 0 1.4 1.9 0.8 0.16 1.9 0.04
+# Dibujar: pote de pintura rosa que escurre, con su pincel ancho
+ficha tintero 5.4 -0.3 0.2 0
+objeto tintero cuero torno f4e8d4 0 0 0 0 0 14 0 0 2.7 0 3.6 1 3.8 2.8 3.2 4.5 3.5 5 3.5 5.5 2.9 5.5
+objeto tintero luz torno b84c68 0.2 0 0 0 0 16 3.1 5.4 0 5.6
+objeto tintero luz caja b84c68 0.15 -2.1 4.6 2.63 1 1.6 0.7 0.25
+objeto tintero luz caja b84c68 0.15 -0.8 3.9 3.04 1 3 0.7 0.25
+objeto tintero luz caja b84c68 0.15 0.6 4.5 3.11 1 1.8 0.7 0.25
+objeto tintero luz caja b84c68 0.15 1.9 4.15 2.69 1 2.5 0.7 0.25
+objeto tintero metal aro e0a83c 0 0 0.5 0 3.1 3.1 0.3 1
+objeto tintero madera caja 9a6840 0 2 8 0 1 5.6 1 0.2 2 -20
+objeto tintero metal caja e0a83c 0 3.2 11.2 -0.1 1.7 1.5 1.3 0.16 2 -20
+objeto tintero tela caja e08aa0 0.12 2.94 12.98 -0.1 0.8 1.8 1.2 0.2 2 -20
+objeto tintero tela caja b84c68 0.12 3.6 12.98 -0.1 0.8 2.6 1.2 0.2 2 -20
+objeto tintero tela caja e08aa0 0.12 4.26 12.5 -0.1 0.8 1.8 1.2 0.2 2 -20
+# Accesos: la silla de montar ya lista sobre su manta, con el estribo de oro
+ficha mochila 4.8 0 0.2 0
+objeto mochila tela caja f4e8d4 0.04 0 3.4 0 9 4.4 3.8 0.3
+objeto mochila tela caja 6f92c8 0.06 0 1.3 0 9.3 1 4.1 0.2
+objeto mochila tela caja f8d478 0.06 0 0.65 0 9.3 0.4 4.1
+objeto mochila cuero caja 8a3850 0 0.1 3.5 2 4.8 4.6 0.9 0.4
+objeto mochila cuero caja b84c68 0 0 6 0 6.6 1.5 4.2 0.5
+objeto mochila cuero caja b84c68 0 -3.3 7.3 0 1.6 3.6 2.8 0.4 2 12
+objeto mochila metal caja f8d478 0 -3.8 9.5 0 2 1.2 2 0.4
+objeto mochila cuero caja e08aa0 0 3.5 7.5 0 1.6 4 4.2 0.4 2 -14
+objeto mochila metal caja e0a83c 0 4 9.6 0 1.9 0.7 4.4 0.2 2 -14
+objeto mochila cuero caja f4e8d4 0.05 0.1 4.1 2.65 0.9 3.4 0.4
+objeto mochila metal caja f8d478 0 -1.07 1.5 2.8 0.55 2.6 0.55
+objeto mochila metal caja f8d478 0 0.1 0.48 2.8 2.9 0.55 0.55
+objeto mochila metal caja f8d478 0 1.27 1.5 2.8 0.55 2.6 0.55
+objeto mochila metal caja f8d478 0 0.1 2.52 2.8 2.9 0.55 0.55
+# PC: una almena con su banderín; al moverla, el banderín saluda
+ficha palanca 4.7 -0.3 0.19 6
+objeto palanca roca caja a29eb2 0 0 1.2 0 7.6 2.4 5.4 0.15
+objeto palanca metal caja e0a83c 0 0 2.5 0 8 0.4 5.8 0.1
+objeto palanca roca caja c8c4d4 0 -3 3.5 -1.8 1.7 1.7 1.6 0.15
+objeto palanca roca caja c8c4d4 0 -3 3.5 1.8 1.7 1.7 1.6 0.15
+objeto palanca roca caja c8c4d4 0 3 3.5 -1.8 1.7 1.7 1.6 0.15
+objeto palanca roca caja c8c4d4 0 3 3.5 1.8 1.7 1.7 1.6 0.15
+objeto palanca giram caja 9a6840 0 0 4 0 1 9 1 0.16
+objeto palanca gira caja f8d478 0.1 0 8.9 0 1.7 1.5 1.7 0.4
+objeto palanca gira caja b84c68 0.12 1 6 0 1.05 3.7 0.55 0.08
+objeto palanca gira caja e08aa0 0.12 2.02 6.1 0.25 1.05 3.7 0.55 0.08
+objeto palanca gira caja f4e8d4 0.12 3.04 6 0.04 1.05 3.7 0.55 0.08
+objeto palanca gira caja 6f92c8 0.12 4.06 6.1 -0.24 1.05 3.5 0.55 0.08
+objeto palanca gira caja a4c0e4 0.12 5.08 6 -0.07 1.05 2.1 0.55 0.08
+# Apoyar: un broche con una rosa
+ficha broche 0.8 0 0.24 42
+objeto broche metal caja e0a83c 0 0 0.4 0 8.8 0.6 1.3 0.2 1 24
+objeto broche cuero torno cc6680 0 0 0 -2.05 0 10 1.75 0.4 1.9 1 1.3 1.5 0 1.3
+objeto broche cuero torno b84c68 0 1.95 0 -0.63 0 10 1.75 0.4 1.9 1 1.3 1.5 0 1.3
+objeto broche cuero torno cc6680 0 1.2 0 1.66 0 10 1.75 0.4 1.9 1 1.3 1.5 0 1.3
+objeto broche cuero torno b84c68 0 -1.2 0 1.66 0 10 1.75 0.4 1.9 1 1.3 1.5 0 1.3
+objeto broche cuero torno cc6680 0 -1.95 0 -0.63 0 10 1.75 0.4 1.9 1 1.3 1.5 0 1.3
+objeto broche cuero torno f0a4b4 0 0.42 0 -0.74 0 9 1.15 1.2 1.2 1.7 0.8 2.1 0 2
+objeto broche cuero torno f0a4b4 0 0.42 0 0.74 0 9 1.15 1.2 1.2 1.7 0.8 2.1 0 2
+objeto broche cuero torno f0a4b4 0 -0.85 0 0 0 9 1.15 1.2 1.2 1.7 0.8 2.1 0 2
+objeto broche metal caja f8d478 0.2 0 2.1 0 1 0.8 1 0.2 1 20
+# tapa abierta: ribete de tela con cordón de oro; un pendón largo a un lado y al otro tres fichas unidas por un hilo de luz
+marco borde/2.4 * tela caja b84c68 0.04 0 0.08 0.28 2.4 0.16 0.56
+marco borde/2.4 * metal caja e0a83c 0.05 -0.9 0.22 0.28 0.66 0.2 0.19 0.07 1 27
+marco borde/2.4 * metal caja f8d478 0.05 -0.3 0.22 0.28 0.66 0.2 0.19 0.07 1 27
+marco borde/2.4 * metal caja e0a83c 0.05 0.3 0.22 0.28 0.66 0.2 0.19 0.07 1 27
+marco borde/2.4 * metal caja f8d478 0.05 0.9 0.22 0.28 0.66 0.2 0.19 0.07 1 27
+marco columna i madera torno 9a6840 0 0 0.55 1.4 2 8 0.2 -1.15 0.2 1.15
+marco columna i metal caja e0a83c 0 -1.1 0.55 1.4 0.42 0.6 0.6 0.14
+marco columna i tela caja 8a3850 0 -0.5 0.55 1.4 0.3 0.56 0.5
+marco columna i metal caja e0a83c 0 1.1 0.55 1.4 0.42 0.6 0.6 0.14
+marco columna i tela caja 8a3850 0 0.5 0.55 1.4 0.3 0.56 0.5
+marco columna i tela caja f8d478 0.06 0 0.34 2.05 1.9 0.26 0.46 0.06
+marco columna i tela caja 44649c 0.06 0 0.51 2.8 1.9 0.26 1.16 0.06
+marco columna i tela caja 6f92c8 0.06 0 0.3 3.85 1.9 0.26 1.06 0.06
+marco columna i tela caja a4c0e4 0.06 0 0.18 4.8 1.9 0.26 0.96 0.06
+marco columna i tela caja f4e8d4 0.06 0 0.42 5.75 1.9 0.26 1.06 0.06
+marco columna i tela caja e08aa0 0.06 0 0.48 6.75 1.9 0.26 1.06 0.06
+marco columna i tela caja b84c68 0.06 0 0.22 7.8 1.9 0.26 1.16 0.06
+marco columna i llama caja ffc83c 0.75 0 0.62 5.55 1.5 0.16 0.34 0.04
+marco columna i llama caja ffd868 0.75 0 0.62 5.23 0.95 0.16 0.34 0.04
+marco columna i llama caja ffd868 0.75 0 0.62 4.91 0.5 0.16 0.34 0.04
+marco columna i tela caja b84c68 0.06 -0.76 0.3 8.98 0.39 0.26 1.35 0.05
+marco columna i metal caja f8d478 0.1 -0.76 0.32 9.73 0.4 0.3 0.18 0.05
+marco columna i tela caja b84c68 0.06 -0.38 0.3 8.78 0.39 0.26 0.95 0.05
+marco columna i metal caja f8d478 0.1 -0.38 0.32 9.33 0.4 0.3 0.18 0.05
+marco columna i tela caja b84c68 0.06 0 0.3 8.55 0.39 0.26 0.5 0.05
+marco columna i metal caja f8d478 0.1 0 0.32 8.88 0.4 0.3 0.18 0.05
+marco columna i tela caja b84c68 0.06 0.38 0.3 8.78 0.39 0.26 0.95 0.05
+marco columna i metal caja f8d478 0.1 0.38 0.32 9.33 0.4 0.3 0.18 0.05
+marco columna i tela caja b84c68 0.06 0.76 0.3 8.98 0.39 0.26 1.35 0.05
+marco columna i metal caja f8d478 0.1 0.76 0.32 9.73 0.4 0.3 0.18 0.05
+marco columna d madera caja 9a6840 0 0 0.1 5.75 2.3 0.2 9.4
+marco columna d papel caja f4e8d4 0.05 0 0.2 2.5 2 0.12 2.9 0.05
+marco columna d madera torno 86a8dc 0 0 0.72 2.5 1 10 0 -1.26 0.44 -1.26 0.53 -0.84 0.29 -0.58 0.27 0.11 0.53 0.53 0.86 0.63 0.86 1.1 0 1.1
+marco columna d papel caja f4e8d4 0.05 0 0.2 5.7 2 0.12 2.9 0.05
+marco columna d madera torno f0be54 0 0 0.72 5.7 1 10 0 -1.26 0.44 -1.26 0.53 -0.84 0.29 -0.58 0.27 0.11 0.53 0.53 0.86 0.63 0.86 1.1 0 1.1
+marco columna d papel caja f4e8d4 0.05 0 0.2 8.9 2 0.12 2.9 0.05
+marco columna d madera torno d4647e 0 0 0.72 8.9 1 10 0 -1.26 0.44 -1.26 0.53 -0.84 0.29 -0.58 0.27 0.11 0.53 0.53 0.86 0.63 0.86 1.1 0 1.1
+marco columna d luz tubo ffe08c 0.9 0.07 0.75 0.5 2 0.95 0.45 3.2 0.6 0.4 4.1 -0.6 0.4 4.3 -0.95 0.45 5.2 -0.6 0.45 7.2 0.3 0.4 7.4 0.9 0.45 8.3
+marco alta * metal caja e0a83c 0 1.15 0.15 0.52 2.3 0.3 0.95 0.1
+marco alta * metal caja e0a83c 0 0.52 0.15 1.2 0.95 0.3 1.3 0.1
+marco alta * llama caja ffc83c 0.22 0.67 0.36 0.67 1.15 0.2 1.15 0.06
+marco alta * llama caja fff0b0 0.45 0.45 0.46 0.45 0.7 0.2 0.7 0.06
+marco alta * tela caja 6f92c8 0.06 1.85 0.36 0.52 0.4 0.24 0.8 0.06
+marco alta * tela caja 6f92c8 0.06 0.52 0.36 1.6 0.8 0.24 0.35 0.06
+marco entre * madera caja 9a6840 0 0 0.16 -0.4 0.16 0.22 2.4 0.04
+marco entre * metal caja f8d478 0 0 0.2 -1.7 0.32 0.36 0.32 0.1
+marco entre * metal caja e0a83c 0 0 0.24 -1.3 0.78 0.24 0.18 0.05
+marco entre * tela caja b84c68 0.08 0 0.28 -0.98 0.66 0.16 0.47 0.04
+marco entre * tela caja f4e8d4 0.08 0 0.28 -0.52 0.66 0.16 0.47 0.04
+marco entre * tela caja 6f92c8 0.08 0 0.28 -0.06 0.66 0.16 0.47 0.04
+marco entre * tela caja 6f92c8 0.08 -0.22 0.28 0.32 0.22 0.16 0.34 0.04
+marco entre * tela caja 6f92c8 0.08 0.22 0.28 0.32 0.22 0.16 0.34 0.04

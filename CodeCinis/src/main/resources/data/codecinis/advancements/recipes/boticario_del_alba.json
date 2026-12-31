@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "lo_tiene": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:glass_bottle"
+      ]
+     }
+    ]
+   }
+  },
+  "tiene_la_receta": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipe": "codecinis:boticario_del_alba"
+   }
+  }
+ },
+ "requirements": [
+  [
+   "lo_tiene",
+   "tiene_la_receta"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "codecinis:boticario_del_alba"
+  ]
+ },
+ "sends_telemetry_event": false
+}

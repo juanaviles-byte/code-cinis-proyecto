@@ -1,0 +1,29 @@
+{
+ "recetas": [
+  {
+   "nombre": "escondrijo",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "#codecinis:escondible",
+     "cuantos": 0,
+     "dice": "Elige qué esconder"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 36,
+     "margen": 14,
+     "dice": "Vacía el bloque: mantén y suelta sin ruido"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:wool",
+     "cuantos": 1,
+     "dice": "Tápalo con lana"
+    }
+   ],
+   "sale": "minecraft:white_wool",
+   "cuantos": 1
+  }
+ ]
+}

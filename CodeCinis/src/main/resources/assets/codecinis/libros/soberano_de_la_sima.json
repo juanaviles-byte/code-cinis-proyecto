@@ -1,0 +1,541 @@
+{
+ "nombre": "Libro del Soberano de la Sima",
+ "orden": 43,
+ "clase": 42,
+ "tapa_frente": "hierro",
+ "tapa_atras": "hierro",
+ "lomo": "hierro_hondo",
+ "costilla": "hierro_claro",
+ "materiales": {
+  "hierro": {
+   "colores": [
+    "#2A2A34",
+    "#24242D",
+    "#32323E",
+    "#1E1E27"
+   ]
+  },
+  "hierro_hondo": {
+   "colores": [
+    "#1A1921",
+    "#15141B",
+    "#201F28"
+   ]
+  },
+  "hierro_claro": {
+   "colores": [
+    "#4C4C5C",
+    "#434352",
+    "#585869"
+   ]
+  },
+  "puerta": {
+   "colores": [
+    "#1C1430",
+    "#160F26"
+   ],
+   "encendido": [
+    "#7A50E0",
+    "#6A40D0",
+    "#8C64F0"
+   ],
+   "patron": "ruido"
+  },
+  "grieta": {
+   "colores": [
+    "#4A3490",
+    "#3C2A78"
+   ],
+   "encendido": [
+    "#C0A4FF",
+    "#A884FF"
+   ]
+  },
+  "hilo": {
+   "colores": [
+    "#8D8798"
+   ]
+  },
+  "pagina": {
+   "colores": [
+    "#CFC6CF",
+    "#C7BDC8",
+    "#D7CFD6"
+   ]
+  },
+  "mancha": {
+   "colores": [
+    "#A79BB0",
+    "#9C90A6"
+   ]
+  },
+  "tinta": {
+   "colores": [
+    "#2E2440",
+    "#241B34"
+   ],
+   "patron": "ruido",
+   "encendido": [
+    "#9A70FF",
+    "#C0A4FF"
+   ]
+  },
+  "adorno_a": {
+   "colores": [
+    "#5A5A6C",
+    "#4E4E60"
+   ]
+  },
+  "adorno_b": {
+   "colores": [
+    "#33303F"
+   ],
+   "patron": "liso"
+  },
+  "adorno_c": {
+   "colores": [
+    "#6A4CC0"
+   ],
+   "patron": "liso",
+   "encendido": [
+    "#B496FF"
+   ]
+  }
+ },
+ "leyenda": {
+  "k": "hierro",
+  "h": "hierro_claro",
+  "p": "puerta",
+  "g": "grieta"
+ },
+ "portada": [
+  "kkkkkkkkkkkkkkkk",
+  "khhhhhhhhhhhhhhk",
+  "khkkkkkkkkkkgkhk",
+  "khkkkkkkkkkgkkhk",
+  "khkkkkhhhhkgkkhk",
+  "khkkkhppppghkkhk",
+  "khkkhppppgphkkhk",
+  "khkkhpppgpphkkhk",
+  "khkkhppgppphkkhk",
+  "khkkhpppgpphkkhk",
+  "khkkhppppgphkkhk",
+  "khkkhppppgphkkhk",
+  "khkkhhhhghhhkkhk",
+  "khkkkkkgkkkkkkhk",
+  "khkkkkgkkkkkkkhk",
+  "khkkkkkgkkkkkkhk",
+  "khkkkkgkkkkkkkhk",
+  "khkkkgkkkkkkkkhk",
+  "khhhhhhhhhhhhhhk",
+  "kkkkkkkkkkkkkkkk"
+ ],
+ "piezas": [
+  {
+   "nombre": "corona",
+   "en": "sobre_frente",
+   "pivote": [
+    0,
+    0.8,
+    0.5
+   ],
+   "cajas": [
+    {
+     "de": [
+      1.5,
+      0.1,
+      -1.7600000000000002
+     ],
+     "a": [
+      3.7,
+      1.5,
+      1.2
+     ],
+     "mat": "hierro_claro"
+    },
+    {
+     "de": [
+      2.0,
+      0.25,
+      -3.2
+     ],
+     "a": [
+      3.2,
+      1.3,
+      -1.6
+     ],
+     "mat": "hierro"
+    },
+    {
+     "de": [
+      4.300000000000001,
+      0.1,
+      -2.8600000000000003
+     ],
+     "a": [
+      6.5,
+      1.5,
+      1.2
+     ],
+     "mat": "hierro_claro"
+    },
+    {
+     "de": [
+      4.800000000000001,
+      0.25,
+      -5.2
+     ],
+     "a": [
+      6.0,
+      1.3,
+      -2.6
+     ],
+     "mat": "hierro"
+    },
+    {
+     "de": [
+      7.300000000000001,
+      0.1,
+      -3.8500000000000005
+     ],
+     "a": [
+      9.5,
+      1.5,
+      1.2
+     ],
+     "mat": "hierro_claro"
+    },
+    {
+     "de": [
+      7.800000000000001,
+      0.25,
+      -7
+     ],
+     "a": [
+      9.0,
+      1.3,
+      -3.5
+     ],
+     "mat": "hierro"
+    },
+    {
+     "de": [
+      10.1,
+      0.1,
+      -2.3100000000000005
+     ],
+     "a": [
+      12.299999999999999,
+      1.5,
+      1.2
+     ],
+     "mat": "hierro_claro"
+    },
+    {
+     "de": [
+      10.6,
+      0.25,
+      -4.2
+     ],
+     "a": [
+      11.799999999999999,
+      1.3,
+      -2.1
+     ],
+     "mat": "hierro"
+    },
+    {
+     "de": [
+      12.700000000000001,
+      0.1,
+      -1.87
+     ],
+     "a": [
+      14.9,
+      1.5,
+      1.2
+     ],
+     "mat": "hierro_claro"
+    },
+    {
+     "de": [
+      13.200000000000001,
+      0.25,
+      -3.4
+     ],
+     "a": [
+      14.4,
+      1.3,
+      -1.7
+     ],
+     "mat": "hierro"
+    }
+   ],
+   "mov": [
+    {
+     "canal": "abrir",
+     "claves": [
+      {
+       "t": 0.06
+      },
+      {
+       "t": 0.62,
+       "rot": [
+        0,
+        0,
+        180
+       ]
+      },
+      {
+       "t": 0.8,
+       "rot": [
+        0,
+        0,
+        172
+       ],
+       "suave": "sale"
+      },
+      {
+       "t": 1,
+       "rot": [
+        0,
+        0,
+        180
+       ]
+      }
+     ]
+    },
+    {
+     "canal": "lanzar",
+     "claves": [
+      {
+       "t": 0
+      },
+      {
+       "t": 0.2,
+       "pos": [
+        0,
+        0,
+        -1.1
+       ],
+       "suave": "sale"
+      },
+      {
+       "t": 0.6,
+       "pos": [
+        0,
+        0,
+        0.2
+       ]
+      },
+      {
+       "t": 1,
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "broche",
+   "en": "sobre_frente",
+   "pivote": [
+    0,
+    1.2,
+    9.5
+   ],
+   "cajas": [
+    {
+     "de": [
+      12.4,
+      0,
+      7
+     ],
+     "a": [
+      17,
+      1.7,
+      12
+     ],
+     "mat": "hierro_claro"
+    },
+    {
+     "de": [
+      13.3,
+      1.7,
+      8
+     ],
+     "a": [
+      15.8,
+      2.3,
+      11
+     ],
+     "mat": "hierro"
+    },
+    {
+     "de": [
+      14.1,
+      2.3,
+      8.7
+     ],
+     "a": [
+      15,
+      2.7,
+      10.3
+     ],
+     "mat": "grieta"
+    }
+   ],
+   "mov": [
+    {
+     "canal": "abrir",
+     "claves": [
+      {
+       "t": 0.02
+      },
+      {
+       "t": 0.12,
+       "pos": [
+        1.2,
+        0.9,
+        0
+       ],
+       "suave": "sale"
+      },
+      {
+       "t": 0.64,
+       "rot": [
+        0,
+        0,
+        180
+       ]
+      },
+      {
+       "t": 0.82,
+       "rot": [
+        0,
+        0,
+        173
+       ],
+       "suave": "sale"
+      },
+      {
+       "t": 1,
+       "rot": [
+        0,
+        0,
+        180
+       ]
+      }
+     ]
+    },
+    {
+     "canal": "onda",
+     "periodo": 4.2,
+     "rot": [
+      0,
+      0,
+      1.6
+     ],
+     "cuando": "abierto"
+    }
+   ]
+  }
+ ],
+ "sonido": {
+  "abrir": [
+   [
+    "minecraft:block.chain.break",
+    0.6,
+    0.7
+   ],
+   [
+    "minecraft:block.iron_door.open",
+    0.25,
+    1.5,
+    3
+   ],
+   [
+    "minecraft:item.book.page_turn",
+    0.8,
+    0.7,
+    6
+   ]
+  ],
+  "cerrar": [
+   [
+    "minecraft:item.book.page_turn",
+    0.55,
+    0.6
+   ],
+   [
+    "minecraft:block.chain.place",
+    0.6,
+    0.7,
+    5
+   ]
+  ],
+  "lanzar": [
+   [
+    "minecraft:block.amethyst_block.chime",
+    0.8,
+    0.6
+   ],
+   [
+    "minecraft:block.soul_sand.step",
+    0.6,
+    0.6,
+    3
+   ]
+  ]
+ },
+ "brasa": [
+  "sombras",
+  "oficio"
+ ],
+ "dibujos": {
+  "pagina_izq": [
+   "111111111111111",
+   "1.............1",
+   "1.............1",
+   "1..11111......1",
+   "1.............1",
+   "1..1111111....1",
+   "1.............1",
+   "1..11111......1",
+   "1.............1",
+   "1..111111111..1",
+   "1.............1",
+   "1..11111......1",
+   "1.............1",
+   "1..1111111....1",
+   "1.............1",
+   "1.............1",
+   "1.............1",
+   "111111111111111"
+  ],
+  "pagina_der": [
+   "111111111111111",
+   "1.............1",
+   "1....22222....1",
+   "1...2.....2...1",
+   "1...2.333.2...1",
+   "1...2.333.2...1",
+   "1...2.333.2...1",
+   "1...2222222...1",
+   "1.............1",
+   "1.............1",
+   "1.............1",
+   "1.............1",
+   "1.............1",
+   "1.............1",
+   "1.............1",
+   "1.............1",
+   "1.............1",
+   "111111111111111"
+  ]
+ }
+}

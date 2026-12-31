@@ -1,0 +1,3104 @@
+{
+ "barra.cambia": {
+  "subtitle": "codecinis.subtitulo.barra.cambia",
+  "sounds": [
+   "codecinis:barra/cambia_1",
+   "codecinis:barra/cambia_2",
+   "codecinis:barra/cambia_3"
+  ]
+ },
+ "barra.nada": {
+  "subtitle": "codecinis.subtitulo.barra.nada",
+  "sounds": [
+   "codecinis:barra/nada_1",
+   "codecinis:barra/nada_2",
+   "codecinis:barra/nada_3"
+  ]
+ },
+ "barra.ordena": {
+  "subtitle": "codecinis.subtitulo.barra.ordena",
+  "sounds": [
+   "codecinis:barra/ordena_1",
+   "codecinis:barra/ordena_2",
+   "codecinis:barra/ordena_3"
+  ]
+ },
+ "barra.pide": {
+  "subtitle": "codecinis.subtitulo.barra.pide",
+  "sounds": [
+   "codecinis:barra/pide_1",
+   "codecinis:barra/pide_2",
+   "codecinis:barra/pide_3"
+  ]
+ },
+ "barra.rueda": {
+  "subtitle": "codecinis.subtitulo.barra.rueda",
+  "sounds": [
+   "codecinis:barra/rueda_1",
+   "codecinis:barra/rueda_2",
+   "codecinis:barra/rueda_3"
+  ]
+ },
+ "brasa.falta": {
+  "subtitle": "codecinis.subtitulo.brasa.falta",
+  "sounds": [
+   "codecinis:brasa/falta_1",
+   "codecinis:brasa/falta_2",
+   "codecinis:brasa/falta_3"
+  ]
+ },
+ "brasa.gasta": {
+  "subtitle": "codecinis.subtitulo.brasa.gasta",
+  "sounds": [
+   "codecinis:brasa/gasta_1",
+   "codecinis:brasa/gasta_2",
+   "codecinis:brasa/gasta_3"
+  ]
+ },
+ "brasa.llena": {
+  "subtitle": "codecinis.subtitulo.brasa.llena",
+  "sounds": [
+   "codecinis:brasa/llena_1",
+   "codecinis:brasa/llena_2",
+   "codecinis:brasa/llena_3"
+  ]
+ },
+ "brasa.vuelve": {
+  "subtitle": "codecinis.subtitulo.brasa.vuelve",
+  "sounds": [
+   "codecinis:brasa/vuelve_1",
+   "codecinis:brasa/vuelve_2",
+   "codecinis:brasa/vuelve_3"
+  ]
+ },
+ "clase.alquimista_errante.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.alquimista_errante.brasa",
+  "sounds": [
+   "codecinis:clase/alquimista_errante/brasa_1",
+   "codecinis:clase/alquimista_errante/brasa_2",
+   "codecinis:clase/alquimista_errante/brasa_3"
+  ]
+ },
+ "clase.alquimista_errante.especial": {
+  "subtitle": "codecinis.subtitulo.clase.alquimista_errante.especial",
+  "sounds": [
+   "codecinis:clase/alquimista_errante/especial_1",
+   "codecinis:clase/alquimista_errante/especial_2",
+   "codecinis:clase/alquimista_errante/especial_3"
+  ]
+ },
+ "clase.alquimista_errante.espera": {
+  "subtitle": "codecinis.subtitulo.clase.alquimista_errante.espera",
+  "sounds": [
+   "codecinis:clase/alquimista_errante/espera_1",
+   "codecinis:clase/alquimista_errante/espera_2",
+   "codecinis:clase/alquimista_errante/espera_3"
+  ]
+ },
+ "clase.alquimista_errante.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.alquimista_errante.golpe",
+  "sounds": [
+   "codecinis:clase/alquimista_errante/golpe_1",
+   "codecinis:clase/alquimista_errante/golpe_2",
+   "codecinis:clase/alquimista_errante/golpe_3"
+  ]
+ },
+ "clase.alquimista_errante.l2": {
+  "subtitle": "codecinis.subtitulo.clase.alquimista_errante.l2",
+  "sounds": [
+   "codecinis:clase/alquimista_errante/l2_1",
+   "codecinis:clase/alquimista_errante/l2_2",
+   "codecinis:clase/alquimista_errante/l2_3"
+  ]
+ },
+ "clase.alquimista_errante.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.alquimista_errante.objeto",
+  "sounds": [
+   "codecinis:clase/alquimista_errante/objeto_1",
+   "codecinis:clase/alquimista_errante/objeto_2",
+   "codecinis:clase/alquimista_errante/objeto_3"
+  ]
+ },
+ "clase.alquimista_errante.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.alquimista_errante.oficio",
+  "sounds": [
+   "codecinis:clase/alquimista_errante/oficio_1",
+   "codecinis:clase/alquimista_errante/oficio_2",
+   "codecinis:clase/alquimista_errante/oficio_3"
+  ]
+ },
+ "clase.alquimista_errante.termina": {
+  "subtitle": "codecinis.subtitulo.clase.alquimista_errante.termina",
+  "sounds": [
+   "codecinis:clase/alquimista_errante/termina_1",
+   "codecinis:clase/alquimista_errante/termina_2",
+   "codecinis:clase/alquimista_errante/termina_3"
+  ]
+ },
+ "clase.arquitecto_del_sello.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.arquitecto_del_sello.brasa",
+  "sounds": [
+   "codecinis:clase/arquitecto_del_sello/brasa_1",
+   "codecinis:clase/arquitecto_del_sello/brasa_2",
+   "codecinis:clase/arquitecto_del_sello/brasa_3"
+  ]
+ },
+ "clase.arquitecto_del_sello.especial": {
+  "subtitle": "codecinis.subtitulo.clase.arquitecto_del_sello.especial",
+  "sounds": [
+   "codecinis:clase/arquitecto_del_sello/especial_1",
+   "codecinis:clase/arquitecto_del_sello/especial_2",
+   "codecinis:clase/arquitecto_del_sello/especial_3"
+  ]
+ },
+ "clase.arquitecto_del_sello.espera": {
+  "subtitle": "codecinis.subtitulo.clase.arquitecto_del_sello.espera",
+  "sounds": [
+   "codecinis:clase/arquitecto_del_sello/espera_1",
+   "codecinis:clase/arquitecto_del_sello/espera_2",
+   "codecinis:clase/arquitecto_del_sello/espera_3"
+  ]
+ },
+ "clase.arquitecto_del_sello.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.arquitecto_del_sello.golpe",
+  "sounds": [
+   "codecinis:clase/arquitecto_del_sello/golpe_1",
+   "codecinis:clase/arquitecto_del_sello/golpe_2",
+   "codecinis:clase/arquitecto_del_sello/golpe_3"
+  ]
+ },
+ "clase.arquitecto_del_sello.l2": {
+  "subtitle": "codecinis.subtitulo.clase.arquitecto_del_sello.l2",
+  "sounds": [
+   "codecinis:clase/arquitecto_del_sello/l2_1",
+   "codecinis:clase/arquitecto_del_sello/l2_2",
+   "codecinis:clase/arquitecto_del_sello/l2_3"
+  ]
+ },
+ "clase.arquitecto_del_sello.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.arquitecto_del_sello.objeto",
+  "sounds": [
+   "codecinis:clase/arquitecto_del_sello/objeto_1",
+   "codecinis:clase/arquitecto_del_sello/objeto_2",
+   "codecinis:clase/arquitecto_del_sello/objeto_3"
+  ]
+ },
+ "clase.arquitecto_del_sello.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.arquitecto_del_sello.oficio",
+  "sounds": [
+   "codecinis:clase/arquitecto_del_sello/oficio_1",
+   "codecinis:clase/arquitecto_del_sello/oficio_2",
+   "codecinis:clase/arquitecto_del_sello/oficio_3"
+  ]
+ },
+ "clase.arquitecto_del_sello.termina": {
+  "subtitle": "codecinis.subtitulo.clase.arquitecto_del_sello.termina",
+  "sounds": [
+   "codecinis:clase/arquitecto_del_sello/termina_1",
+   "codecinis:clase/arquitecto_del_sello/termina_2",
+   "codecinis:clase/arquitecto_del_sello/termina_3"
+  ]
+ },
+ "clase.artillero_de_forja.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.artillero_de_forja.brasa",
+  "sounds": [
+   "codecinis:clase/artillero_de_forja/brasa_1",
+   "codecinis:clase/artillero_de_forja/brasa_2",
+   "codecinis:clase/artillero_de_forja/brasa_3"
+  ]
+ },
+ "clase.artillero_de_forja.especial": {
+  "subtitle": "codecinis.subtitulo.clase.artillero_de_forja.especial",
+  "sounds": [
+   "codecinis:clase/artillero_de_forja/especial_1",
+   "codecinis:clase/artillero_de_forja/especial_2",
+   "codecinis:clase/artillero_de_forja/especial_3"
+  ]
+ },
+ "clase.artillero_de_forja.espera": {
+  "subtitle": "codecinis.subtitulo.clase.artillero_de_forja.espera",
+  "sounds": [
+   "codecinis:clase/artillero_de_forja/espera_1",
+   "codecinis:clase/artillero_de_forja/espera_2",
+   "codecinis:clase/artillero_de_forja/espera_3"
+  ]
+ },
+ "clase.artillero_de_forja.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.artillero_de_forja.golpe",
+  "sounds": [
+   "codecinis:clase/artillero_de_forja/golpe_1",
+   "codecinis:clase/artillero_de_forja/golpe_2",
+   "codecinis:clase/artillero_de_forja/golpe_3"
+  ]
+ },
+ "clase.artillero_de_forja.l2": {
+  "subtitle": "codecinis.subtitulo.clase.artillero_de_forja.l2",
+  "sounds": [
+   "codecinis:clase/artillero_de_forja/l2_1",
+   "codecinis:clase/artillero_de_forja/l2_2",
+   "codecinis:clase/artillero_de_forja/l2_3"
+  ]
+ },
+ "clase.artillero_de_forja.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.artillero_de_forja.objeto",
+  "sounds": [
+   "codecinis:clase/artillero_de_forja/objeto_1",
+   "codecinis:clase/artillero_de_forja/objeto_2",
+   "codecinis:clase/artillero_de_forja/objeto_3"
+  ]
+ },
+ "clase.artillero_de_forja.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.artillero_de_forja.oficio",
+  "sounds": [
+   "codecinis:clase/artillero_de_forja/oficio_1",
+   "codecinis:clase/artillero_de_forja/oficio_2",
+   "codecinis:clase/artillero_de_forja/oficio_3"
+  ]
+ },
+ "clase.artillero_de_forja.termina": {
+  "subtitle": "codecinis.subtitulo.clase.artillero_de_forja.termina",
+  "sounds": [
+   "codecinis:clase/artillero_de_forja/termina_1",
+   "codecinis:clase/artillero_de_forja/termina_2",
+   "codecinis:clase/artillero_de_forja/termina_3"
+  ]
+ },
+ "clase.baluarte_del_temple.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.baluarte_del_temple.brasa",
+  "sounds": [
+   "codecinis:clase/baluarte_del_temple/brasa_1",
+   "codecinis:clase/baluarte_del_temple/brasa_2",
+   "codecinis:clase/baluarte_del_temple/brasa_3"
+  ]
+ },
+ "clase.baluarte_del_temple.especial": {
+  "subtitle": "codecinis.subtitulo.clase.baluarte_del_temple.especial",
+  "sounds": [
+   "codecinis:clase/baluarte_del_temple/especial_1",
+   "codecinis:clase/baluarte_del_temple/especial_2",
+   "codecinis:clase/baluarte_del_temple/especial_3"
+  ]
+ },
+ "clase.baluarte_del_temple.espera": {
+  "subtitle": "codecinis.subtitulo.clase.baluarte_del_temple.espera",
+  "sounds": [
+   "codecinis:clase/baluarte_del_temple/espera_1",
+   "codecinis:clase/baluarte_del_temple/espera_2",
+   "codecinis:clase/baluarte_del_temple/espera_3"
+  ]
+ },
+ "clase.baluarte_del_temple.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.baluarte_del_temple.golpe",
+  "sounds": [
+   "codecinis:clase/baluarte_del_temple/golpe_1",
+   "codecinis:clase/baluarte_del_temple/golpe_2",
+   "codecinis:clase/baluarte_del_temple/golpe_3"
+  ]
+ },
+ "clase.baluarte_del_temple.l2": {
+  "subtitle": "codecinis.subtitulo.clase.baluarte_del_temple.l2",
+  "sounds": [
+   "codecinis:clase/baluarte_del_temple/l2_1",
+   "codecinis:clase/baluarte_del_temple/l2_2",
+   "codecinis:clase/baluarte_del_temple/l2_3"
+  ]
+ },
+ "clase.baluarte_del_temple.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.baluarte_del_temple.objeto",
+  "sounds": [
+   "codecinis:clase/baluarte_del_temple/objeto_1",
+   "codecinis:clase/baluarte_del_temple/objeto_2",
+   "codecinis:clase/baluarte_del_temple/objeto_3"
+  ]
+ },
+ "clase.baluarte_del_temple.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.baluarte_del_temple.oficio",
+  "sounds": [
+   "codecinis:clase/baluarte_del_temple/oficio_1",
+   "codecinis:clase/baluarte_del_temple/oficio_2",
+   "codecinis:clase/baluarte_del_temple/oficio_3"
+  ]
+ },
+ "clase.baluarte_del_temple.termina": {
+  "subtitle": "codecinis.subtitulo.clase.baluarte_del_temple.termina",
+  "sounds": [
+   "codecinis:clase/baluarte_del_temple/termina_1",
+   "codecinis:clase/baluarte_del_temple/termina_2",
+   "codecinis:clase/baluarte_del_temple/termina_3"
+  ]
+ },
+ "clase.botanico_de_ceniza.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.botanico_de_ceniza.brasa",
+  "sounds": [
+   "codecinis:clase/botanico_de_ceniza/brasa_1",
+   "codecinis:clase/botanico_de_ceniza/brasa_2",
+   "codecinis:clase/botanico_de_ceniza/brasa_3"
+  ]
+ },
+ "clase.botanico_de_ceniza.especial": {
+  "subtitle": "codecinis.subtitulo.clase.botanico_de_ceniza.especial",
+  "sounds": [
+   "codecinis:clase/botanico_de_ceniza/especial_1",
+   "codecinis:clase/botanico_de_ceniza/especial_2",
+   "codecinis:clase/botanico_de_ceniza/especial_3"
+  ]
+ },
+ "clase.botanico_de_ceniza.espera": {
+  "subtitle": "codecinis.subtitulo.clase.botanico_de_ceniza.espera",
+  "sounds": [
+   "codecinis:clase/botanico_de_ceniza/espera_1",
+   "codecinis:clase/botanico_de_ceniza/espera_2",
+   "codecinis:clase/botanico_de_ceniza/espera_3"
+  ]
+ },
+ "clase.botanico_de_ceniza.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.botanico_de_ceniza.golpe",
+  "sounds": [
+   "codecinis:clase/botanico_de_ceniza/golpe_1",
+   "codecinis:clase/botanico_de_ceniza/golpe_2",
+   "codecinis:clase/botanico_de_ceniza/golpe_3"
+  ]
+ },
+ "clase.botanico_de_ceniza.l2": {
+  "subtitle": "codecinis.subtitulo.clase.botanico_de_ceniza.l2",
+  "sounds": [
+   "codecinis:clase/botanico_de_ceniza/l2_1",
+   "codecinis:clase/botanico_de_ceniza/l2_2",
+   "codecinis:clase/botanico_de_ceniza/l2_3"
+  ]
+ },
+ "clase.botanico_de_ceniza.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.botanico_de_ceniza.objeto",
+  "sounds": [
+   "codecinis:clase/botanico_de_ceniza/objeto_1",
+   "codecinis:clase/botanico_de_ceniza/objeto_2",
+   "codecinis:clase/botanico_de_ceniza/objeto_3"
+  ]
+ },
+ "clase.botanico_de_ceniza.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.botanico_de_ceniza.oficio",
+  "sounds": [
+   "codecinis:clase/botanico_de_ceniza/oficio_1",
+   "codecinis:clase/botanico_de_ceniza/oficio_2",
+   "codecinis:clase/botanico_de_ceniza/oficio_3"
+  ]
+ },
+ "clase.botanico_de_ceniza.termina": {
+  "subtitle": "codecinis.subtitulo.clase.botanico_de_ceniza.termina",
+  "sounds": [
+   "codecinis:clase/botanico_de_ceniza/termina_1",
+   "codecinis:clase/botanico_de_ceniza/termina_2",
+   "codecinis:clase/botanico_de_ceniza/termina_3"
+  ]
+ },
+ "clase.boticario_del_alba.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.boticario_del_alba.brasa",
+  "sounds": [
+   "codecinis:clase/boticario_del_alba/brasa_1",
+   "codecinis:clase/boticario_del_alba/brasa_2",
+   "codecinis:clase/boticario_del_alba/brasa_3"
+  ]
+ },
+ "clase.boticario_del_alba.especial": {
+  "subtitle": "codecinis.subtitulo.clase.boticario_del_alba.especial",
+  "sounds": [
+   "codecinis:clase/boticario_del_alba/especial_1",
+   "codecinis:clase/boticario_del_alba/especial_2",
+   "codecinis:clase/boticario_del_alba/especial_3"
+  ]
+ },
+ "clase.boticario_del_alba.espera": {
+  "subtitle": "codecinis.subtitulo.clase.boticario_del_alba.espera",
+  "sounds": [
+   "codecinis:clase/boticario_del_alba/espera_1",
+   "codecinis:clase/boticario_del_alba/espera_2",
+   "codecinis:clase/boticario_del_alba/espera_3"
+  ]
+ },
+ "clase.boticario_del_alba.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.boticario_del_alba.golpe",
+  "sounds": [
+   "codecinis:clase/boticario_del_alba/golpe_1",
+   "codecinis:clase/boticario_del_alba/golpe_2",
+   "codecinis:clase/boticario_del_alba/golpe_3"
+  ]
+ },
+ "clase.boticario_del_alba.l2": {
+  "subtitle": "codecinis.subtitulo.clase.boticario_del_alba.l2",
+  "sounds": [
+   "codecinis:clase/boticario_del_alba/l2_1",
+   "codecinis:clase/boticario_del_alba/l2_2",
+   "codecinis:clase/boticario_del_alba/l2_3"
+  ]
+ },
+ "clase.boticario_del_alba.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.boticario_del_alba.objeto",
+  "sounds": [
+   "codecinis:clase/boticario_del_alba/objeto_1",
+   "codecinis:clase/boticario_del_alba/objeto_2",
+   "codecinis:clase/boticario_del_alba/objeto_3"
+  ]
+ },
+ "clase.boticario_del_alba.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.boticario_del_alba.oficio",
+  "sounds": [
+   "codecinis:clase/boticario_del_alba/oficio_1",
+   "codecinis:clase/boticario_del_alba/oficio_2",
+   "codecinis:clase/boticario_del_alba/oficio_3"
+  ]
+ },
+ "clase.boticario_del_alba.termina": {
+  "subtitle": "codecinis.subtitulo.clase.boticario_del_alba.termina",
+  "sounds": [
+   "codecinis:clase/boticario_del_alba/termina_1",
+   "codecinis:clase/boticario_del_alba/termina_2",
+   "codecinis:clase/boticario_del_alba/termina_3"
+  ]
+ },
+ "clase.caballero_de_la_deuda.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.caballero_de_la_deuda.brasa",
+  "sounds": [
+   "codecinis:clase/caballero_de_la_deuda/brasa_1",
+   "codecinis:clase/caballero_de_la_deuda/brasa_2",
+   "codecinis:clase/caballero_de_la_deuda/brasa_3"
+  ]
+ },
+ "clase.caballero_de_la_deuda.especial": {
+  "subtitle": "codecinis.subtitulo.clase.caballero_de_la_deuda.especial",
+  "sounds": [
+   "codecinis:clase/caballero_de_la_deuda/especial_1",
+   "codecinis:clase/caballero_de_la_deuda/especial_2",
+   "codecinis:clase/caballero_de_la_deuda/especial_3"
+  ]
+ },
+ "clase.caballero_de_la_deuda.espera": {
+  "subtitle": "codecinis.subtitulo.clase.caballero_de_la_deuda.espera",
+  "sounds": [
+   "codecinis:clase/caballero_de_la_deuda/espera_1",
+   "codecinis:clase/caballero_de_la_deuda/espera_2",
+   "codecinis:clase/caballero_de_la_deuda/espera_3"
+  ]
+ },
+ "clase.caballero_de_la_deuda.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.caballero_de_la_deuda.golpe",
+  "sounds": [
+   "codecinis:clase/caballero_de_la_deuda/golpe_1",
+   "codecinis:clase/caballero_de_la_deuda/golpe_2",
+   "codecinis:clase/caballero_de_la_deuda/golpe_3"
+  ]
+ },
+ "clase.caballero_de_la_deuda.l2": {
+  "subtitle": "codecinis.subtitulo.clase.caballero_de_la_deuda.l2",
+  "sounds": [
+   "codecinis:clase/caballero_de_la_deuda/l2_1",
+   "codecinis:clase/caballero_de_la_deuda/l2_2",
+   "codecinis:clase/caballero_de_la_deuda/l2_3"
+  ]
+ },
+ "clase.caballero_de_la_deuda.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.caballero_de_la_deuda.objeto",
+  "sounds": [
+   "codecinis:clase/caballero_de_la_deuda/objeto_1",
+   "codecinis:clase/caballero_de_la_deuda/objeto_2",
+   "codecinis:clase/caballero_de_la_deuda/objeto_3"
+  ]
+ },
+ "clase.caballero_de_la_deuda.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.caballero_de_la_deuda.oficio",
+  "sounds": [
+   "codecinis:clase/caballero_de_la_deuda/oficio_1",
+   "codecinis:clase/caballero_de_la_deuda/oficio_2",
+   "codecinis:clase/caballero_de_la_deuda/oficio_3"
+  ]
+ },
+ "clase.caballero_de_la_deuda.termina": {
+  "subtitle": "codecinis.subtitulo.clase.caballero_de_la_deuda.termina",
+  "sounds": [
+   "codecinis:clase/caballero_de_la_deuda/termina_1",
+   "codecinis:clase/caballero_de_la_deuda/termina_2",
+   "codecinis:clase/caballero_de_la_deuda/termina_3"
+  ]
+ },
+ "clase.caballero_del_alba.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.caballero_del_alba.brasa",
+  "sounds": [
+   "codecinis:clase/caballero_del_alba/brasa_1",
+   "codecinis:clase/caballero_del_alba/brasa_2",
+   "codecinis:clase/caballero_del_alba/brasa_3"
+  ]
+ },
+ "clase.caballero_del_alba.especial": {
+  "subtitle": "codecinis.subtitulo.clase.caballero_del_alba.especial",
+  "sounds": [
+   "codecinis:clase/caballero_del_alba/especial_1",
+   "codecinis:clase/caballero_del_alba/especial_2",
+   "codecinis:clase/caballero_del_alba/especial_3"
+  ]
+ },
+ "clase.caballero_del_alba.espera": {
+  "subtitle": "codecinis.subtitulo.clase.caballero_del_alba.espera",
+  "sounds": [
+   "codecinis:clase/caballero_del_alba/espera_1",
+   "codecinis:clase/caballero_del_alba/espera_2",
+   "codecinis:clase/caballero_del_alba/espera_3"
+  ]
+ },
+ "clase.caballero_del_alba.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.caballero_del_alba.golpe",
+  "sounds": [
+   "codecinis:clase/caballero_del_alba/golpe_1",
+   "codecinis:clase/caballero_del_alba/golpe_2",
+   "codecinis:clase/caballero_del_alba/golpe_3"
+  ]
+ },
+ "clase.caballero_del_alba.l2": {
+  "subtitle": "codecinis.subtitulo.clase.caballero_del_alba.l2",
+  "sounds": [
+   "codecinis:clase/caballero_del_alba/l2_1",
+   "codecinis:clase/caballero_del_alba/l2_2",
+   "codecinis:clase/caballero_del_alba/l2_3"
+  ]
+ },
+ "clase.caballero_del_alba.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.caballero_del_alba.objeto",
+  "sounds": [
+   "codecinis:clase/caballero_del_alba/objeto_1",
+   "codecinis:clase/caballero_del_alba/objeto_2",
+   "codecinis:clase/caballero_del_alba/objeto_3"
+  ]
+ },
+ "clase.caballero_del_alba.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.caballero_del_alba.oficio",
+  "sounds": [
+   "codecinis:clase/caballero_del_alba/oficio_1",
+   "codecinis:clase/caballero_del_alba/oficio_2",
+   "codecinis:clase/caballero_del_alba/oficio_3"
+  ]
+ },
+ "clase.caballero_del_alba.termina": {
+  "subtitle": "codecinis.subtitulo.clase.caballero_del_alba.termina",
+  "sounds": [
+   "codecinis:clase/caballero_del_alba/termina_1",
+   "codecinis:clase/caballero_del_alba/termina_2",
+   "codecinis:clase/caballero_del_alba/termina_3"
+  ]
+ },
+ "clase.campeon_del_codice.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.campeon_del_codice.brasa",
+  "sounds": [
+   "codecinis:clase/campeon_del_codice/brasa_1",
+   "codecinis:clase/campeon_del_codice/brasa_2",
+   "codecinis:clase/campeon_del_codice/brasa_3"
+  ]
+ },
+ "clase.campeon_del_codice.especial": {
+  "subtitle": "codecinis.subtitulo.clase.campeon_del_codice.especial",
+  "sounds": [
+   "codecinis:clase/campeon_del_codice/especial_1",
+   "codecinis:clase/campeon_del_codice/especial_2",
+   "codecinis:clase/campeon_del_codice/especial_3"
+  ]
+ },
+ "clase.campeon_del_codice.espera": {
+  "subtitle": "codecinis.subtitulo.clase.campeon_del_codice.espera",
+  "sounds": [
+   "codecinis:clase/campeon_del_codice/espera_1",
+   "codecinis:clase/campeon_del_codice/espera_2",
+   "codecinis:clase/campeon_del_codice/espera_3"
+  ]
+ },
+ "clase.campeon_del_codice.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.campeon_del_codice.golpe",
+  "sounds": [
+   "codecinis:clase/campeon_del_codice/golpe_1",
+   "codecinis:clase/campeon_del_codice/golpe_2",
+   "codecinis:clase/campeon_del_codice/golpe_3"
+  ]
+ },
+ "clase.campeon_del_codice.l2": {
+  "subtitle": "codecinis.subtitulo.clase.campeon_del_codice.l2",
+  "sounds": [
+   "codecinis:clase/campeon_del_codice/l2_1",
+   "codecinis:clase/campeon_del_codice/l2_2",
+   "codecinis:clase/campeon_del_codice/l2_3"
+  ]
+ },
+ "clase.campeon_del_codice.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.campeon_del_codice.objeto",
+  "sounds": [
+   "codecinis:clase/campeon_del_codice/objeto_1",
+   "codecinis:clase/campeon_del_codice/objeto_2",
+   "codecinis:clase/campeon_del_codice/objeto_3"
+  ]
+ },
+ "clase.campeon_del_codice.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.campeon_del_codice.oficio",
+  "sounds": [
+   "codecinis:clase/campeon_del_codice/oficio_1",
+   "codecinis:clase/campeon_del_codice/oficio_2",
+   "codecinis:clase/campeon_del_codice/oficio_3"
+  ]
+ },
+ "clase.campeon_del_codice.termina": {
+  "subtitle": "codecinis.subtitulo.clase.campeon_del_codice.termina",
+  "sounds": [
+   "codecinis:clase/campeon_del_codice/termina_1",
+   "codecinis:clase/campeon_del_codice/termina_2",
+   "codecinis:clase/campeon_del_codice/termina_3"
+  ]
+ },
+ "clase.cazador_de_sombras.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.cazador_de_sombras.brasa",
+  "sounds": [
+   "codecinis:clase/cazador_de_sombras/brasa_1",
+   "codecinis:clase/cazador_de_sombras/brasa_2",
+   "codecinis:clase/cazador_de_sombras/brasa_3"
+  ]
+ },
+ "clase.cazador_de_sombras.especial": {
+  "subtitle": "codecinis.subtitulo.clase.cazador_de_sombras.especial",
+  "sounds": [
+   "codecinis:clase/cazador_de_sombras/especial_1",
+   "codecinis:clase/cazador_de_sombras/especial_2",
+   "codecinis:clase/cazador_de_sombras/especial_3"
+  ]
+ },
+ "clase.cazador_de_sombras.espera": {
+  "subtitle": "codecinis.subtitulo.clase.cazador_de_sombras.espera",
+  "sounds": [
+   "codecinis:clase/cazador_de_sombras/espera_1",
+   "codecinis:clase/cazador_de_sombras/espera_2",
+   "codecinis:clase/cazador_de_sombras/espera_3"
+  ]
+ },
+ "clase.cazador_de_sombras.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.cazador_de_sombras.golpe",
+  "sounds": [
+   "codecinis:clase/cazador_de_sombras/golpe_1",
+   "codecinis:clase/cazador_de_sombras/golpe_2",
+   "codecinis:clase/cazador_de_sombras/golpe_3"
+  ]
+ },
+ "clase.cazador_de_sombras.l2": {
+  "subtitle": "codecinis.subtitulo.clase.cazador_de_sombras.l2",
+  "sounds": [
+   "codecinis:clase/cazador_de_sombras/l2_1",
+   "codecinis:clase/cazador_de_sombras/l2_2",
+   "codecinis:clase/cazador_de_sombras/l2_3"
+  ]
+ },
+ "clase.cazador_de_sombras.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.cazador_de_sombras.objeto",
+  "sounds": [
+   "codecinis:clase/cazador_de_sombras/objeto_1",
+   "codecinis:clase/cazador_de_sombras/objeto_2",
+   "codecinis:clase/cazador_de_sombras/objeto_3"
+  ]
+ },
+ "clase.cazador_de_sombras.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.cazador_de_sombras.oficio",
+  "sounds": [
+   "codecinis:clase/cazador_de_sombras/oficio_1",
+   "codecinis:clase/cazador_de_sombras/oficio_2",
+   "codecinis:clase/cazador_de_sombras/oficio_3"
+  ]
+ },
+ "clase.cazador_de_sombras.termina": {
+  "subtitle": "codecinis.subtitulo.clase.cazador_de_sombras.termina",
+  "sounds": [
+   "codecinis:clase/cazador_de_sombras/termina_1",
+   "codecinis:clase/cazador_de_sombras/termina_2",
+   "codecinis:clase/cazador_de_sombras/termina_3"
+  ]
+ },
+ "clase.destilador_sombrio.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.destilador_sombrio.brasa",
+  "sounds": [
+   "codecinis:clase/destilador_sombrio/brasa_1",
+   "codecinis:clase/destilador_sombrio/brasa_2",
+   "codecinis:clase/destilador_sombrio/brasa_3"
+  ]
+ },
+ "clase.destilador_sombrio.especial": {
+  "subtitle": "codecinis.subtitulo.clase.destilador_sombrio.especial",
+  "sounds": [
+   "codecinis:clase/destilador_sombrio/especial_1",
+   "codecinis:clase/destilador_sombrio/especial_2",
+   "codecinis:clase/destilador_sombrio/especial_3"
+  ]
+ },
+ "clase.destilador_sombrio.espera": {
+  "subtitle": "codecinis.subtitulo.clase.destilador_sombrio.espera",
+  "sounds": [
+   "codecinis:clase/destilador_sombrio/espera_1",
+   "codecinis:clase/destilador_sombrio/espera_2",
+   "codecinis:clase/destilador_sombrio/espera_3"
+  ]
+ },
+ "clase.destilador_sombrio.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.destilador_sombrio.golpe",
+  "sounds": [
+   "codecinis:clase/destilador_sombrio/golpe_1",
+   "codecinis:clase/destilador_sombrio/golpe_2",
+   "codecinis:clase/destilador_sombrio/golpe_3"
+  ]
+ },
+ "clase.destilador_sombrio.l2": {
+  "subtitle": "codecinis.subtitulo.clase.destilador_sombrio.l2",
+  "sounds": [
+   "codecinis:clase/destilador_sombrio/l2_1",
+   "codecinis:clase/destilador_sombrio/l2_2",
+   "codecinis:clase/destilador_sombrio/l2_3"
+  ]
+ },
+ "clase.destilador_sombrio.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.destilador_sombrio.objeto",
+  "sounds": [
+   "codecinis:clase/destilador_sombrio/objeto_1",
+   "codecinis:clase/destilador_sombrio/objeto_2",
+   "codecinis:clase/destilador_sombrio/objeto_3"
+  ]
+ },
+ "clase.destilador_sombrio.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.destilador_sombrio.oficio",
+  "sounds": [
+   "codecinis:clase/destilador_sombrio/oficio_1",
+   "codecinis:clase/destilador_sombrio/oficio_2",
+   "codecinis:clase/destilador_sombrio/oficio_3"
+  ]
+ },
+ "clase.destilador_sombrio.termina": {
+  "subtitle": "codecinis.subtitulo.clase.destilador_sombrio.termina",
+  "sounds": [
+   "codecinis:clase/destilador_sombrio/termina_1",
+   "codecinis:clase/destilador_sombrio/termina_2",
+   "codecinis:clase/destilador_sombrio/termina_3"
+  ]
+ },
+ "clase.filo_tempestuoso.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.filo_tempestuoso.brasa",
+  "sounds": [
+   "codecinis:clase/filo_tempestuoso/brasa_1",
+   "codecinis:clase/filo_tempestuoso/brasa_2",
+   "codecinis:clase/filo_tempestuoso/brasa_3"
+  ]
+ },
+ "clase.filo_tempestuoso.especial": {
+  "subtitle": "codecinis.subtitulo.clase.filo_tempestuoso.especial",
+  "sounds": [
+   "codecinis:clase/filo_tempestuoso/especial_1",
+   "codecinis:clase/filo_tempestuoso/especial_2",
+   "codecinis:clase/filo_tempestuoso/especial_3"
+  ]
+ },
+ "clase.filo_tempestuoso.espera": {
+  "subtitle": "codecinis.subtitulo.clase.filo_tempestuoso.espera",
+  "sounds": [
+   "codecinis:clase/filo_tempestuoso/espera_1",
+   "codecinis:clase/filo_tempestuoso/espera_2",
+   "codecinis:clase/filo_tempestuoso/espera_3"
+  ]
+ },
+ "clase.filo_tempestuoso.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.filo_tempestuoso.golpe",
+  "sounds": [
+   "codecinis:clase/filo_tempestuoso/golpe_1",
+   "codecinis:clase/filo_tempestuoso/golpe_2",
+   "codecinis:clase/filo_tempestuoso/golpe_3"
+  ]
+ },
+ "clase.filo_tempestuoso.l2": {
+  "subtitle": "codecinis.subtitulo.clase.filo_tempestuoso.l2",
+  "sounds": [
+   "codecinis:clase/filo_tempestuoso/l2_1",
+   "codecinis:clase/filo_tempestuoso/l2_2",
+   "codecinis:clase/filo_tempestuoso/l2_3"
+  ]
+ },
+ "clase.filo_tempestuoso.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.filo_tempestuoso.objeto",
+  "sounds": [
+   "codecinis:clase/filo_tempestuoso/objeto_1",
+   "codecinis:clase/filo_tempestuoso/objeto_2",
+   "codecinis:clase/filo_tempestuoso/objeto_3"
+  ]
+ },
+ "clase.filo_tempestuoso.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.filo_tempestuoso.oficio",
+  "sounds": [
+   "codecinis:clase/filo_tempestuoso/oficio_1",
+   "codecinis:clase/filo_tempestuoso/oficio_2",
+   "codecinis:clase/filo_tempestuoso/oficio_3"
+  ]
+ },
+ "clase.filo_tempestuoso.termina": {
+  "subtitle": "codecinis.subtitulo.clase.filo_tempestuoso.termina",
+  "sounds": [
+   "codecinis:clase/filo_tempestuoso/termina_1",
+   "codecinis:clase/filo_tempestuoso/termina_2",
+   "codecinis:clase/filo_tempestuoso/termina_3"
+  ]
+ },
+ "clase.gran_alquimista.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.gran_alquimista.brasa",
+  "sounds": [
+   "codecinis:clase/gran_alquimista/brasa_1",
+   "codecinis:clase/gran_alquimista/brasa_2",
+   "codecinis:clase/gran_alquimista/brasa_3"
+  ]
+ },
+ "clase.gran_alquimista.especial": {
+  "subtitle": "codecinis.subtitulo.clase.gran_alquimista.especial",
+  "sounds": [
+   "codecinis:clase/gran_alquimista/especial_1",
+   "codecinis:clase/gran_alquimista/especial_2",
+   "codecinis:clase/gran_alquimista/especial_3"
+  ]
+ },
+ "clase.gran_alquimista.espera": {
+  "subtitle": "codecinis.subtitulo.clase.gran_alquimista.espera",
+  "sounds": [
+   "codecinis:clase/gran_alquimista/espera_1",
+   "codecinis:clase/gran_alquimista/espera_2",
+   "codecinis:clase/gran_alquimista/espera_3"
+  ]
+ },
+ "clase.gran_alquimista.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.gran_alquimista.golpe",
+  "sounds": [
+   "codecinis:clase/gran_alquimista/golpe_1",
+   "codecinis:clase/gran_alquimista/golpe_2",
+   "codecinis:clase/gran_alquimista/golpe_3"
+  ]
+ },
+ "clase.gran_alquimista.l2": {
+  "subtitle": "codecinis.subtitulo.clase.gran_alquimista.l2",
+  "sounds": [
+   "codecinis:clase/gran_alquimista/l2_1",
+   "codecinis:clase/gran_alquimista/l2_2",
+   "codecinis:clase/gran_alquimista/l2_3"
+  ]
+ },
+ "clase.gran_alquimista.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.gran_alquimista.objeto",
+  "sounds": [
+   "codecinis:clase/gran_alquimista/objeto_1",
+   "codecinis:clase/gran_alquimista/objeto_2",
+   "codecinis:clase/gran_alquimista/objeto_3"
+  ]
+ },
+ "clase.gran_alquimista.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.gran_alquimista.oficio",
+  "sounds": [
+   "codecinis:clase/gran_alquimista/oficio_1",
+   "codecinis:clase/gran_alquimista/oficio_2",
+   "codecinis:clase/gran_alquimista/oficio_3"
+  ]
+ },
+ "clase.gran_alquimista.termina": {
+  "subtitle": "codecinis.subtitulo.clase.gran_alquimista.termina",
+  "sounds": [
+   "codecinis:clase/gran_alquimista/termina_1",
+   "codecinis:clase/gran_alquimista/termina_2",
+   "codecinis:clase/gran_alquimista/termina_3"
+  ]
+ },
+ "clase.guardia_del_sello_vivo.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.guardia_del_sello_vivo.brasa",
+  "sounds": [
+   "codecinis:clase/guardia_del_sello_vivo/brasa_1",
+   "codecinis:clase/guardia_del_sello_vivo/brasa_2",
+   "codecinis:clase/guardia_del_sello_vivo/brasa_3"
+  ]
+ },
+ "clase.guardia_del_sello_vivo.especial": {
+  "subtitle": "codecinis.subtitulo.clase.guardia_del_sello_vivo.especial",
+  "sounds": [
+   "codecinis:clase/guardia_del_sello_vivo/especial_1",
+   "codecinis:clase/guardia_del_sello_vivo/especial_2",
+   "codecinis:clase/guardia_del_sello_vivo/especial_3"
+  ]
+ },
+ "clase.guardia_del_sello_vivo.espera": {
+  "subtitle": "codecinis.subtitulo.clase.guardia_del_sello_vivo.espera",
+  "sounds": [
+   "codecinis:clase/guardia_del_sello_vivo/espera_1",
+   "codecinis:clase/guardia_del_sello_vivo/espera_2",
+   "codecinis:clase/guardia_del_sello_vivo/espera_3"
+  ]
+ },
+ "clase.guardia_del_sello_vivo.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.guardia_del_sello_vivo.golpe",
+  "sounds": [
+   "codecinis:clase/guardia_del_sello_vivo/golpe_1",
+   "codecinis:clase/guardia_del_sello_vivo/golpe_2",
+   "codecinis:clase/guardia_del_sello_vivo/golpe_3"
+  ]
+ },
+ "clase.guardia_del_sello_vivo.l2": {
+  "subtitle": "codecinis.subtitulo.clase.guardia_del_sello_vivo.l2",
+  "sounds": [
+   "codecinis:clase/guardia_del_sello_vivo/l2_1",
+   "codecinis:clase/guardia_del_sello_vivo/l2_2",
+   "codecinis:clase/guardia_del_sello_vivo/l2_3"
+  ]
+ },
+ "clase.guardia_del_sello_vivo.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.guardia_del_sello_vivo.objeto",
+  "sounds": [
+   "codecinis:clase/guardia_del_sello_vivo/objeto_1",
+   "codecinis:clase/guardia_del_sello_vivo/objeto_2",
+   "codecinis:clase/guardia_del_sello_vivo/objeto_3"
+  ]
+ },
+ "clase.guardia_del_sello_vivo.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.guardia_del_sello_vivo.oficio",
+  "sounds": [
+   "codecinis:clase/guardia_del_sello_vivo/oficio_1",
+   "codecinis:clase/guardia_del_sello_vivo/oficio_2",
+   "codecinis:clase/guardia_del_sello_vivo/oficio_3"
+  ]
+ },
+ "clase.guardia_del_sello_vivo.termina": {
+  "subtitle": "codecinis.subtitulo.clase.guardia_del_sello_vivo.termina",
+  "sounds": [
+   "codecinis:clase/guardia_del_sello_vivo/termina_1",
+   "codecinis:clase/guardia_del_sello_vivo/termina_2",
+   "codecinis:clase/guardia_del_sello_vivo/termina_3"
+  ]
+ },
+ "clase.heraldo_de_los_dioses.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.heraldo_de_los_dioses.brasa",
+  "sounds": [
+   "codecinis:clase/heraldo_de_los_dioses/brasa_1",
+   "codecinis:clase/heraldo_de_los_dioses/brasa_2",
+   "codecinis:clase/heraldo_de_los_dioses/brasa_3"
+  ]
+ },
+ "clase.heraldo_de_los_dioses.especial": {
+  "subtitle": "codecinis.subtitulo.clase.heraldo_de_los_dioses.especial",
+  "sounds": [
+   "codecinis:clase/heraldo_de_los_dioses/especial_1",
+   "codecinis:clase/heraldo_de_los_dioses/especial_2",
+   "codecinis:clase/heraldo_de_los_dioses/especial_3"
+  ]
+ },
+ "clase.heraldo_de_los_dioses.espera": {
+  "subtitle": "codecinis.subtitulo.clase.heraldo_de_los_dioses.espera",
+  "sounds": [
+   "codecinis:clase/heraldo_de_los_dioses/espera_1",
+   "codecinis:clase/heraldo_de_los_dioses/espera_2",
+   "codecinis:clase/heraldo_de_los_dioses/espera_3"
+  ]
+ },
+ "clase.heraldo_de_los_dioses.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.heraldo_de_los_dioses.golpe",
+  "sounds": [
+   "codecinis:clase/heraldo_de_los_dioses/golpe_1",
+   "codecinis:clase/heraldo_de_los_dioses/golpe_2",
+   "codecinis:clase/heraldo_de_los_dioses/golpe_3"
+  ]
+ },
+ "clase.heraldo_de_los_dioses.l2": {
+  "subtitle": "codecinis.subtitulo.clase.heraldo_de_los_dioses.l2",
+  "sounds": [
+   "codecinis:clase/heraldo_de_los_dioses/l2_1",
+   "codecinis:clase/heraldo_de_los_dioses/l2_2",
+   "codecinis:clase/heraldo_de_los_dioses/l2_3"
+  ]
+ },
+ "clase.heraldo_de_los_dioses.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.heraldo_de_los_dioses.objeto",
+  "sounds": [
+   "codecinis:clase/heraldo_de_los_dioses/objeto_1",
+   "codecinis:clase/heraldo_de_los_dioses/objeto_2",
+   "codecinis:clase/heraldo_de_los_dioses/objeto_3"
+  ]
+ },
+ "clase.heraldo_de_los_dioses.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.heraldo_de_los_dioses.oficio",
+  "sounds": [
+   "codecinis:clase/heraldo_de_los_dioses/oficio_1",
+   "codecinis:clase/heraldo_de_los_dioses/oficio_2",
+   "codecinis:clase/heraldo_de_los_dioses/oficio_3"
+  ]
+ },
+ "clase.heraldo_de_los_dioses.termina": {
+  "subtitle": "codecinis.subtitulo.clase.heraldo_de_los_dioses.termina",
+  "sounds": [
+   "codecinis:clase/heraldo_de_los_dioses/termina_1",
+   "codecinis:clase/heraldo_de_los_dioses/termina_2",
+   "codecinis:clase/heraldo_de_los_dioses/termina_3"
+  ]
+ },
+ "clase.ingeniero_de_lo_arcano.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.ingeniero_de_lo_arcano.brasa",
+  "sounds": [
+   "codecinis:clase/ingeniero_de_lo_arcano/brasa_1",
+   "codecinis:clase/ingeniero_de_lo_arcano/brasa_2",
+   "codecinis:clase/ingeniero_de_lo_arcano/brasa_3"
+  ]
+ },
+ "clase.ingeniero_de_lo_arcano.enfria": {
+  "subtitle": "codecinis.subtitulo.clase.ingeniero_de_lo_arcano.enfria",
+  "sounds": [
+   "codecinis:clase/ingeniero_de_lo_arcano/enfria_1",
+   "codecinis:clase/ingeniero_de_lo_arcano/enfria_2",
+   "codecinis:clase/ingeniero_de_lo_arcano/enfria_3"
+  ]
+ },
+ "clase.ingeniero_de_lo_arcano.especial": {
+  "subtitle": "codecinis.subtitulo.clase.ingeniero_de_lo_arcano.especial",
+  "sounds": [
+   "codecinis:clase/ingeniero_de_lo_arcano/especial_1",
+   "codecinis:clase/ingeniero_de_lo_arcano/especial_2",
+   "codecinis:clase/ingeniero_de_lo_arcano/especial_3"
+  ]
+ },
+ "clase.ingeniero_de_lo_arcano.espera": {
+  "subtitle": "codecinis.subtitulo.clase.ingeniero_de_lo_arcano.espera",
+  "sounds": [
+   "codecinis:clase/ingeniero_de_lo_arcano/espera_1",
+   "codecinis:clase/ingeniero_de_lo_arcano/espera_2",
+   "codecinis:clase/ingeniero_de_lo_arcano/espera_3"
+  ]
+ },
+ "clase.ingeniero_de_lo_arcano.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.ingeniero_de_lo_arcano.golpe",
+  "sounds": [
+   "codecinis:clase/ingeniero_de_lo_arcano/golpe_1",
+   "codecinis:clase/ingeniero_de_lo_arcano/golpe_2",
+   "codecinis:clase/ingeniero_de_lo_arcano/golpe_3"
+  ]
+ },
+ "clase.ingeniero_de_lo_arcano.l2": {
+  "subtitle": "codecinis.subtitulo.clase.ingeniero_de_lo_arcano.l2",
+  "sounds": [
+   "codecinis:clase/ingeniero_de_lo_arcano/l2_1",
+   "codecinis:clase/ingeniero_de_lo_arcano/l2_2",
+   "codecinis:clase/ingeniero_de_lo_arcano/l2_3"
+  ]
+ },
+ "clase.ingeniero_de_lo_arcano.mazo": {
+  "subtitle": "codecinis.subtitulo.clase.ingeniero_de_lo_arcano.mazo",
+  "sounds": [
+   "codecinis:clase/ingeniero_de_lo_arcano/mazo_1",
+   "codecinis:clase/ingeniero_de_lo_arcano/mazo_2",
+   "codecinis:clase/ingeniero_de_lo_arcano/mazo_3"
+  ]
+ },
+ "clase.ingeniero_de_lo_arcano.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.ingeniero_de_lo_arcano.objeto",
+  "sounds": [
+   "codecinis:clase/ingeniero_de_lo_arcano/objeto_1",
+   "codecinis:clase/ingeniero_de_lo_arcano/objeto_2",
+   "codecinis:clase/ingeniero_de_lo_arcano/objeto_3"
+  ]
+ },
+ "clase.ingeniero_de_lo_arcano.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.ingeniero_de_lo_arcano.oficio",
+  "sounds": [
+   "codecinis:clase/ingeniero_de_lo_arcano/oficio_1",
+   "codecinis:clase/ingeniero_de_lo_arcano/oficio_2",
+   "codecinis:clase/ingeniero_de_lo_arcano/oficio_3"
+  ]
+ },
+ "clase.ingeniero_de_lo_arcano.taladro": {
+  "subtitle": "codecinis.subtitulo.clase.ingeniero_de_lo_arcano.taladro",
+  "sounds": [
+   "codecinis:clase/ingeniero_de_lo_arcano/taladro_1",
+   "codecinis:clase/ingeniero_de_lo_arcano/taladro_2",
+   "codecinis:clase/ingeniero_de_lo_arcano/taladro_3"
+  ]
+ },
+ "clase.ingeniero_de_lo_arcano.termina": {
+  "subtitle": "codecinis.subtitulo.clase.ingeniero_de_lo_arcano.termina",
+  "sounds": [
+   "codecinis:clase/ingeniero_de_lo_arcano/termina_1",
+   "codecinis:clase/ingeniero_de_lo_arcano/termina_2",
+   "codecinis:clase/ingeniero_de_lo_arcano/termina_3"
+  ]
+ },
+ "clase.ingeniero_de_lo_arcano.virote": {
+  "subtitle": "codecinis.subtitulo.clase.ingeniero_de_lo_arcano.virote",
+  "sounds": [
+   "codecinis:clase/ingeniero_de_lo_arcano/virote_1",
+   "codecinis:clase/ingeniero_de_lo_arcano/virote_2",
+   "codecinis:clase/ingeniero_de_lo_arcano/virote_3"
+  ]
+ },
+ "clase.inquisidor_del_umbral.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.inquisidor_del_umbral.brasa",
+  "sounds": [
+   "codecinis:clase/inquisidor_del_umbral/brasa_1",
+   "codecinis:clase/inquisidor_del_umbral/brasa_2",
+   "codecinis:clase/inquisidor_del_umbral/brasa_3"
+  ]
+ },
+ "clase.inquisidor_del_umbral.especial": {
+  "subtitle": "codecinis.subtitulo.clase.inquisidor_del_umbral.especial",
+  "sounds": [
+   "codecinis:clase/inquisidor_del_umbral/especial_1",
+   "codecinis:clase/inquisidor_del_umbral/especial_2",
+   "codecinis:clase/inquisidor_del_umbral/especial_3"
+  ]
+ },
+ "clase.inquisidor_del_umbral.espera": {
+  "subtitle": "codecinis.subtitulo.clase.inquisidor_del_umbral.espera",
+  "sounds": [
+   "codecinis:clase/inquisidor_del_umbral/espera_1",
+   "codecinis:clase/inquisidor_del_umbral/espera_2",
+   "codecinis:clase/inquisidor_del_umbral/espera_3"
+  ]
+ },
+ "clase.inquisidor_del_umbral.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.inquisidor_del_umbral.golpe",
+  "sounds": [
+   "codecinis:clase/inquisidor_del_umbral/golpe_1",
+   "codecinis:clase/inquisidor_del_umbral/golpe_2",
+   "codecinis:clase/inquisidor_del_umbral/golpe_3"
+  ]
+ },
+ "clase.inquisidor_del_umbral.l2": {
+  "subtitle": "codecinis.subtitulo.clase.inquisidor_del_umbral.l2",
+  "sounds": [
+   "codecinis:clase/inquisidor_del_umbral/l2_1",
+   "codecinis:clase/inquisidor_del_umbral/l2_2",
+   "codecinis:clase/inquisidor_del_umbral/l2_3"
+  ]
+ },
+ "clase.inquisidor_del_umbral.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.inquisidor_del_umbral.objeto",
+  "sounds": [
+   "codecinis:clase/inquisidor_del_umbral/objeto_1",
+   "codecinis:clase/inquisidor_del_umbral/objeto_2",
+   "codecinis:clase/inquisidor_del_umbral/objeto_3"
+  ]
+ },
+ "clase.inquisidor_del_umbral.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.inquisidor_del_umbral.oficio",
+  "sounds": [
+   "codecinis:clase/inquisidor_del_umbral/oficio_1",
+   "codecinis:clase/inquisidor_del_umbral/oficio_2",
+   "codecinis:clase/inquisidor_del_umbral/oficio_3"
+  ]
+ },
+ "clase.inquisidor_del_umbral.termina": {
+  "subtitle": "codecinis.subtitulo.clase.inquisidor_del_umbral.termina",
+  "sounds": [
+   "codecinis:clase/inquisidor_del_umbral/termina_1",
+   "codecinis:clase/inquisidor_del_umbral/termina_2",
+   "codecinis:clase/inquisidor_del_umbral/termina_3"
+  ]
+ },
+ "clase.invocador_de_materia.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.invocador_de_materia.brasa",
+  "sounds": [
+   "codecinis:clase/invocador_de_materia/brasa_1",
+   "codecinis:clase/invocador_de_materia/brasa_2",
+   "codecinis:clase/invocador_de_materia/brasa_3"
+  ]
+ },
+ "clase.invocador_de_materia.especial": {
+  "subtitle": "codecinis.subtitulo.clase.invocador_de_materia.especial",
+  "sounds": [
+   "codecinis:clase/invocador_de_materia/especial_1",
+   "codecinis:clase/invocador_de_materia/especial_2",
+   "codecinis:clase/invocador_de_materia/especial_3"
+  ]
+ },
+ "clase.invocador_de_materia.espera": {
+  "subtitle": "codecinis.subtitulo.clase.invocador_de_materia.espera",
+  "sounds": [
+   "codecinis:clase/invocador_de_materia/espera_1",
+   "codecinis:clase/invocador_de_materia/espera_2",
+   "codecinis:clase/invocador_de_materia/espera_3"
+  ]
+ },
+ "clase.invocador_de_materia.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.invocador_de_materia.golpe",
+  "sounds": [
+   "codecinis:clase/invocador_de_materia/golpe_1",
+   "codecinis:clase/invocador_de_materia/golpe_2",
+   "codecinis:clase/invocador_de_materia/golpe_3"
+  ]
+ },
+ "clase.invocador_de_materia.l2": {
+  "subtitle": "codecinis.subtitulo.clase.invocador_de_materia.l2",
+  "sounds": [
+   "codecinis:clase/invocador_de_materia/l2_1",
+   "codecinis:clase/invocador_de_materia/l2_2",
+   "codecinis:clase/invocador_de_materia/l2_3"
+  ]
+ },
+ "clase.invocador_de_materia.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.invocador_de_materia.objeto",
+  "sounds": [
+   "codecinis:clase/invocador_de_materia/objeto_1",
+   "codecinis:clase/invocador_de_materia/objeto_2",
+   "codecinis:clase/invocador_de_materia/objeto_3"
+  ]
+ },
+ "clase.invocador_de_materia.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.invocador_de_materia.oficio",
+  "sounds": [
+   "codecinis:clase/invocador_de_materia/oficio_1",
+   "codecinis:clase/invocador_de_materia/oficio_2",
+   "codecinis:clase/invocador_de_materia/oficio_3"
+  ]
+ },
+ "clase.invocador_de_materia.termina": {
+  "subtitle": "codecinis.subtitulo.clase.invocador_de_materia.termina",
+  "sounds": [
+   "codecinis:clase/invocador_de_materia/termina_1",
+   "codecinis:clase/invocador_de_materia/termina_2",
+   "codecinis:clase/invocador_de_materia/termina_3"
+  ]
+ },
+ "clase.juez_crepuscular.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.juez_crepuscular.brasa",
+  "sounds": [
+   "codecinis:clase/juez_crepuscular/brasa_1",
+   "codecinis:clase/juez_crepuscular/brasa_2",
+   "codecinis:clase/juez_crepuscular/brasa_3"
+  ]
+ },
+ "clase.juez_crepuscular.especial": {
+  "subtitle": "codecinis.subtitulo.clase.juez_crepuscular.especial",
+  "sounds": [
+   "codecinis:clase/juez_crepuscular/especial_1",
+   "codecinis:clase/juez_crepuscular/especial_2",
+   "codecinis:clase/juez_crepuscular/especial_3"
+  ]
+ },
+ "clase.juez_crepuscular.espera": {
+  "subtitle": "codecinis.subtitulo.clase.juez_crepuscular.espera",
+  "sounds": [
+   "codecinis:clase/juez_crepuscular/espera_1",
+   "codecinis:clase/juez_crepuscular/espera_2",
+   "codecinis:clase/juez_crepuscular/espera_3"
+  ]
+ },
+ "clase.juez_crepuscular.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.juez_crepuscular.golpe",
+  "sounds": [
+   "codecinis:clase/juez_crepuscular/golpe_1",
+   "codecinis:clase/juez_crepuscular/golpe_2",
+   "codecinis:clase/juez_crepuscular/golpe_3"
+  ]
+ },
+ "clase.juez_crepuscular.l2": {
+  "subtitle": "codecinis.subtitulo.clase.juez_crepuscular.l2",
+  "sounds": [
+   "codecinis:clase/juez_crepuscular/l2_1",
+   "codecinis:clase/juez_crepuscular/l2_2",
+   "codecinis:clase/juez_crepuscular/l2_3"
+  ]
+ },
+ "clase.juez_crepuscular.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.juez_crepuscular.objeto",
+  "sounds": [
+   "codecinis:clase/juez_crepuscular/objeto_1",
+   "codecinis:clase/juez_crepuscular/objeto_2",
+   "codecinis:clase/juez_crepuscular/objeto_3"
+  ]
+ },
+ "clase.juez_crepuscular.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.juez_crepuscular.oficio",
+  "sounds": [
+   "codecinis:clase/juez_crepuscular/oficio_1",
+   "codecinis:clase/juez_crepuscular/oficio_2",
+   "codecinis:clase/juez_crepuscular/oficio_3"
+  ]
+ },
+ "clase.juez_crepuscular.termina": {
+  "subtitle": "codecinis.subtitulo.clase.juez_crepuscular.termina",
+  "sounds": [
+   "codecinis:clase/juez_crepuscular/termina_1",
+   "codecinis:clase/juez_crepuscular/termina_2",
+   "codecinis:clase/juez_crepuscular/termina_3"
+  ]
+ },
+ "clase.maestro_del_crisol.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.maestro_del_crisol.brasa",
+  "sounds": [
+   "codecinis:clase/maestro_del_crisol/brasa_1",
+   "codecinis:clase/maestro_del_crisol/brasa_2",
+   "codecinis:clase/maestro_del_crisol/brasa_3"
+  ]
+ },
+ "clase.maestro_del_crisol.especial": {
+  "subtitle": "codecinis.subtitulo.clase.maestro_del_crisol.especial",
+  "sounds": [
+   "codecinis:clase/maestro_del_crisol/especial_1",
+   "codecinis:clase/maestro_del_crisol/especial_2",
+   "codecinis:clase/maestro_del_crisol/especial_3"
+  ]
+ },
+ "clase.maestro_del_crisol.espera": {
+  "subtitle": "codecinis.subtitulo.clase.maestro_del_crisol.espera",
+  "sounds": [
+   "codecinis:clase/maestro_del_crisol/espera_1",
+   "codecinis:clase/maestro_del_crisol/espera_2",
+   "codecinis:clase/maestro_del_crisol/espera_3"
+  ]
+ },
+ "clase.maestro_del_crisol.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.maestro_del_crisol.golpe",
+  "sounds": [
+   "codecinis:clase/maestro_del_crisol/golpe_1",
+   "codecinis:clase/maestro_del_crisol/golpe_2",
+   "codecinis:clase/maestro_del_crisol/golpe_3"
+  ]
+ },
+ "clase.maestro_del_crisol.l2": {
+  "subtitle": "codecinis.subtitulo.clase.maestro_del_crisol.l2",
+  "sounds": [
+   "codecinis:clase/maestro_del_crisol/l2_1",
+   "codecinis:clase/maestro_del_crisol/l2_2",
+   "codecinis:clase/maestro_del_crisol/l2_3"
+  ]
+ },
+ "clase.maestro_del_crisol.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.maestro_del_crisol.objeto",
+  "sounds": [
+   "codecinis:clase/maestro_del_crisol/objeto_1",
+   "codecinis:clase/maestro_del_crisol/objeto_2",
+   "codecinis:clase/maestro_del_crisol/objeto_3"
+  ]
+ },
+ "clase.maestro_del_crisol.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.maestro_del_crisol.oficio",
+  "sounds": [
+   "codecinis:clase/maestro_del_crisol/oficio_1",
+   "codecinis:clase/maestro_del_crisol/oficio_2",
+   "codecinis:clase/maestro_del_crisol/oficio_3"
+  ]
+ },
+ "clase.maestro_del_crisol.termina": {
+  "subtitle": "codecinis.subtitulo.clase.maestro_del_crisol.termina",
+  "sounds": [
+   "codecinis:clase/maestro_del_crisol/termina_1",
+   "codecinis:clase/maestro_del_crisol/termina_2",
+   "codecinis:clase/maestro_del_crisol/termina_3"
+  ]
+ },
+ "clase.maestro_fungico.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.maestro_fungico.brasa",
+  "sounds": [
+   "codecinis:clase/maestro_fungico/brasa_1",
+   "codecinis:clase/maestro_fungico/brasa_2",
+   "codecinis:clase/maestro_fungico/brasa_3"
+  ]
+ },
+ "clase.maestro_fungico.especial": {
+  "subtitle": "codecinis.subtitulo.clase.maestro_fungico.especial",
+  "sounds": [
+   "codecinis:clase/maestro_fungico/especial_1",
+   "codecinis:clase/maestro_fungico/especial_2",
+   "codecinis:clase/maestro_fungico/especial_3"
+  ]
+ },
+ "clase.maestro_fungico.espera": {
+  "subtitle": "codecinis.subtitulo.clase.maestro_fungico.espera",
+  "sounds": [
+   "codecinis:clase/maestro_fungico/espera_1",
+   "codecinis:clase/maestro_fungico/espera_2",
+   "codecinis:clase/maestro_fungico/espera_3"
+  ]
+ },
+ "clase.maestro_fungico.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.maestro_fungico.golpe",
+  "sounds": [
+   "codecinis:clase/maestro_fungico/golpe_1",
+   "codecinis:clase/maestro_fungico/golpe_2",
+   "codecinis:clase/maestro_fungico/golpe_3"
+  ]
+ },
+ "clase.maestro_fungico.l2": {
+  "subtitle": "codecinis.subtitulo.clase.maestro_fungico.l2",
+  "sounds": [
+   "codecinis:clase/maestro_fungico/l2_1",
+   "codecinis:clase/maestro_fungico/l2_2",
+   "codecinis:clase/maestro_fungico/l2_3"
+  ]
+ },
+ "clase.maestro_fungico.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.maestro_fungico.objeto",
+  "sounds": [
+   "codecinis:clase/maestro_fungico/objeto_1",
+   "codecinis:clase/maestro_fungico/objeto_2",
+   "codecinis:clase/maestro_fungico/objeto_3"
+  ]
+ },
+ "clase.maestro_fungico.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.maestro_fungico.oficio",
+  "sounds": [
+   "codecinis:clase/maestro_fungico/oficio_1",
+   "codecinis:clase/maestro_fungico/oficio_2",
+   "codecinis:clase/maestro_fungico/oficio_3"
+  ]
+ },
+ "clase.maestro_fungico.planta": {
+  "subtitle": "codecinis.subtitulo.clase.maestro_fungico.planta",
+  "sounds": [
+   "codecinis:clase/maestro_fungico/planta_1",
+   "codecinis:clase/maestro_fungico/planta_2",
+   "codecinis:clase/maestro_fungico/planta_3"
+  ]
+ },
+ "clase.maestro_fungico.revienta": {
+  "subtitle": "codecinis.subtitulo.clase.maestro_fungico.revienta",
+  "sounds": [
+   "codecinis:clase/maestro_fungico/revienta_1",
+   "codecinis:clase/maestro_fungico/revienta_2",
+   "codecinis:clase/maestro_fungico/revienta_3"
+  ]
+ },
+ "clase.maestro_fungico.termina": {
+  "subtitle": "codecinis.subtitulo.clase.maestro_fungico.termina",
+  "sounds": [
+   "codecinis:clase/maestro_fungico/termina_1",
+   "codecinis:clase/maestro_fungico/termina_2",
+   "codecinis:clase/maestro_fungico/termina_3"
+  ]
+ },
+ "clase.monarca_del_abismo.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.monarca_del_abismo.brasa",
+  "sounds": [
+   "codecinis:clase/monarca_del_abismo/brasa_1",
+   "codecinis:clase/monarca_del_abismo/brasa_2",
+   "codecinis:clase/monarca_del_abismo/brasa_3"
+  ]
+ },
+ "clase.monarca_del_abismo.especial": {
+  "subtitle": "codecinis.subtitulo.clase.monarca_del_abismo.especial",
+  "sounds": [
+   "codecinis:clase/monarca_del_abismo/especial_1",
+   "codecinis:clase/monarca_del_abismo/especial_2",
+   "codecinis:clase/monarca_del_abismo/especial_3"
+  ]
+ },
+ "clase.monarca_del_abismo.espera": {
+  "subtitle": "codecinis.subtitulo.clase.monarca_del_abismo.espera",
+  "sounds": [
+   "codecinis:clase/monarca_del_abismo/espera_1",
+   "codecinis:clase/monarca_del_abismo/espera_2",
+   "codecinis:clase/monarca_del_abismo/espera_3"
+  ]
+ },
+ "clase.monarca_del_abismo.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.monarca_del_abismo.golpe",
+  "sounds": [
+   "codecinis:clase/monarca_del_abismo/golpe_1",
+   "codecinis:clase/monarca_del_abismo/golpe_2",
+   "codecinis:clase/monarca_del_abismo/golpe_3"
+  ]
+ },
+ "clase.monarca_del_abismo.l2": {
+  "subtitle": "codecinis.subtitulo.clase.monarca_del_abismo.l2",
+  "sounds": [
+   "codecinis:clase/monarca_del_abismo/l2_1",
+   "codecinis:clase/monarca_del_abismo/l2_2",
+   "codecinis:clase/monarca_del_abismo/l2_3"
+  ]
+ },
+ "clase.monarca_del_abismo.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.monarca_del_abismo.objeto",
+  "sounds": [
+   "codecinis:clase/monarca_del_abismo/objeto_1",
+   "codecinis:clase/monarca_del_abismo/objeto_2",
+   "codecinis:clase/monarca_del_abismo/objeto_3"
+  ]
+ },
+ "clase.monarca_del_abismo.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.monarca_del_abismo.oficio",
+  "sounds": [
+   "codecinis:clase/monarca_del_abismo/oficio_1",
+   "codecinis:clase/monarca_del_abismo/oficio_2",
+   "codecinis:clase/monarca_del_abismo/oficio_3"
+  ]
+ },
+ "clase.monarca_del_abismo.termina": {
+  "subtitle": "codecinis.subtitulo.clase.monarca_del_abismo.termina",
+  "sounds": [
+   "codecinis:clase/monarca_del_abismo/termina_1",
+   "codecinis:clase/monarca_del_abismo/termina_2",
+   "codecinis:clase/monarca_del_abismo/termina_3"
+  ]
+ },
+ "clase.nigromante_de_escoria.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.nigromante_de_escoria.brasa",
+  "sounds": [
+   "codecinis:clase/nigromante_de_escoria/brasa_1",
+   "codecinis:clase/nigromante_de_escoria/brasa_2",
+   "codecinis:clase/nigromante_de_escoria/brasa_3"
+  ]
+ },
+ "clase.nigromante_de_escoria.especial": {
+  "subtitle": "codecinis.subtitulo.clase.nigromante_de_escoria.especial",
+  "sounds": [
+   "codecinis:clase/nigromante_de_escoria/especial_1",
+   "codecinis:clase/nigromante_de_escoria/especial_2",
+   "codecinis:clase/nigromante_de_escoria/especial_3"
+  ]
+ },
+ "clase.nigromante_de_escoria.espera": {
+  "subtitle": "codecinis.subtitulo.clase.nigromante_de_escoria.espera",
+  "sounds": [
+   "codecinis:clase/nigromante_de_escoria/espera_1",
+   "codecinis:clase/nigromante_de_escoria/espera_2",
+   "codecinis:clase/nigromante_de_escoria/espera_3"
+  ]
+ },
+ "clase.nigromante_de_escoria.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.nigromante_de_escoria.golpe",
+  "sounds": [
+   "codecinis:clase/nigromante_de_escoria/golpe_1",
+   "codecinis:clase/nigromante_de_escoria/golpe_2",
+   "codecinis:clase/nigromante_de_escoria/golpe_3"
+  ]
+ },
+ "clase.nigromante_de_escoria.l2": {
+  "subtitle": "codecinis.subtitulo.clase.nigromante_de_escoria.l2",
+  "sounds": [
+   "codecinis:clase/nigromante_de_escoria/l2_1",
+   "codecinis:clase/nigromante_de_escoria/l2_2",
+   "codecinis:clase/nigromante_de_escoria/l2_3"
+  ]
+ },
+ "clase.nigromante_de_escoria.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.nigromante_de_escoria.objeto",
+  "sounds": [
+   "codecinis:clase/nigromante_de_escoria/objeto_1",
+   "codecinis:clase/nigromante_de_escoria/objeto_2",
+   "codecinis:clase/nigromante_de_escoria/objeto_3"
+  ]
+ },
+ "clase.nigromante_de_escoria.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.nigromante_de_escoria.oficio",
+  "sounds": [
+   "codecinis:clase/nigromante_de_escoria/oficio_1",
+   "codecinis:clase/nigromante_de_escoria/oficio_2",
+   "codecinis:clase/nigromante_de_escoria/oficio_3"
+  ]
+ },
+ "clase.nigromante_de_escoria.termina": {
+  "subtitle": "codecinis.subtitulo.clase.nigromante_de_escoria.termina",
+  "sounds": [
+   "codecinis:clase/nigromante_de_escoria/termina_1",
+   "codecinis:clase/nigromante_de_escoria/termina_2",
+   "codecinis:clase/nigromante_de_escoria/termina_3"
+  ]
+ },
+ "clase.segador_del_pacto.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.segador_del_pacto.brasa",
+  "sounds": [
+   "codecinis:clase/segador_del_pacto/brasa_1",
+   "codecinis:clase/segador_del_pacto/brasa_2",
+   "codecinis:clase/segador_del_pacto/brasa_3"
+  ]
+ },
+ "clase.segador_del_pacto.especial": {
+  "subtitle": "codecinis.subtitulo.clase.segador_del_pacto.especial",
+  "sounds": [
+   "codecinis:clase/segador_del_pacto/especial_1",
+   "codecinis:clase/segador_del_pacto/especial_2",
+   "codecinis:clase/segador_del_pacto/especial_3"
+  ]
+ },
+ "clase.segador_del_pacto.espera": {
+  "subtitle": "codecinis.subtitulo.clase.segador_del_pacto.espera",
+  "sounds": [
+   "codecinis:clase/segador_del_pacto/espera_1",
+   "codecinis:clase/segador_del_pacto/espera_2",
+   "codecinis:clase/segador_del_pacto/espera_3"
+  ]
+ },
+ "clase.segador_del_pacto.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.segador_del_pacto.golpe",
+  "sounds": [
+   "codecinis:clase/segador_del_pacto/golpe_1",
+   "codecinis:clase/segador_del_pacto/golpe_2",
+   "codecinis:clase/segador_del_pacto/golpe_3"
+  ]
+ },
+ "clase.segador_del_pacto.l2": {
+  "subtitle": "codecinis.subtitulo.clase.segador_del_pacto.l2",
+  "sounds": [
+   "codecinis:clase/segador_del_pacto/l2_1",
+   "codecinis:clase/segador_del_pacto/l2_2",
+   "codecinis:clase/segador_del_pacto/l2_3"
+  ]
+ },
+ "clase.segador_del_pacto.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.segador_del_pacto.objeto",
+  "sounds": [
+   "codecinis:clase/segador_del_pacto/objeto_1",
+   "codecinis:clase/segador_del_pacto/objeto_2",
+   "codecinis:clase/segador_del_pacto/objeto_3"
+  ]
+ },
+ "clase.segador_del_pacto.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.segador_del_pacto.oficio",
+  "sounds": [
+   "codecinis:clase/segador_del_pacto/oficio_1",
+   "codecinis:clase/segador_del_pacto/oficio_2",
+   "codecinis:clase/segador_del_pacto/oficio_3"
+  ]
+ },
+ "clase.segador_del_pacto.termina": {
+  "subtitle": "codecinis.subtitulo.clase.segador_del_pacto.termina",
+  "sounds": [
+   "codecinis:clase/segador_del_pacto/termina_1",
+   "codecinis:clase/segador_del_pacto/termina_2",
+   "codecinis:clase/segador_del_pacto/termina_3"
+  ]
+ },
+ "clase.senor_de_los_elementos.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.senor_de_los_elementos.brasa",
+  "sounds": [
+   "codecinis:clase/senor_de_los_elementos/brasa_1",
+   "codecinis:clase/senor_de_los_elementos/brasa_2",
+   "codecinis:clase/senor_de_los_elementos/brasa_3"
+  ]
+ },
+ "clase.senor_de_los_elementos.especial": {
+  "subtitle": "codecinis.subtitulo.clase.senor_de_los_elementos.especial",
+  "sounds": [
+   "codecinis:clase/senor_de_los_elementos/especial_1",
+   "codecinis:clase/senor_de_los_elementos/especial_2",
+   "codecinis:clase/senor_de_los_elementos/especial_3"
+  ]
+ },
+ "clase.senor_de_los_elementos.espera": {
+  "subtitle": "codecinis.subtitulo.clase.senor_de_los_elementos.espera",
+  "sounds": [
+   "codecinis:clase/senor_de_los_elementos/espera_1",
+   "codecinis:clase/senor_de_los_elementos/espera_2",
+   "codecinis:clase/senor_de_los_elementos/espera_3"
+  ]
+ },
+ "clase.senor_de_los_elementos.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.senor_de_los_elementos.golpe",
+  "sounds": [
+   "codecinis:clase/senor_de_los_elementos/golpe_1",
+   "codecinis:clase/senor_de_los_elementos/golpe_2",
+   "codecinis:clase/senor_de_los_elementos/golpe_3"
+  ]
+ },
+ "clase.senor_de_los_elementos.l2": {
+  "subtitle": "codecinis.subtitulo.clase.senor_de_los_elementos.l2",
+  "sounds": [
+   "codecinis:clase/senor_de_los_elementos/l2_1",
+   "codecinis:clase/senor_de_los_elementos/l2_2",
+   "codecinis:clase/senor_de_los_elementos/l2_3"
+  ]
+ },
+ "clase.senor_de_los_elementos.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.senor_de_los_elementos.objeto",
+  "sounds": [
+   "codecinis:clase/senor_de_los_elementos/objeto_1",
+   "codecinis:clase/senor_de_los_elementos/objeto_2",
+   "codecinis:clase/senor_de_los_elementos/objeto_3"
+  ]
+ },
+ "clase.senor_de_los_elementos.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.senor_de_los_elementos.oficio",
+  "sounds": [
+   "codecinis:clase/senor_de_los_elementos/oficio_1",
+   "codecinis:clase/senor_de_los_elementos/oficio_2",
+   "codecinis:clase/senor_de_los_elementos/oficio_3"
+  ]
+ },
+ "clase.senor_de_los_elementos.termina": {
+  "subtitle": "codecinis.subtitulo.clase.senor_de_los_elementos.termina",
+  "sounds": [
+   "codecinis:clase/senor_de_los_elementos/termina_1",
+   "codecinis:clase/senor_de_los_elementos/termina_2",
+   "codecinis:clase/senor_de_los_elementos/termina_3"
+  ]
+ },
+ "clase.soberano_de_la_sima.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.soberano_de_la_sima.brasa",
+  "sounds": [
+   "codecinis:clase/soberano_de_la_sima/brasa_1",
+   "codecinis:clase/soberano_de_la_sima/brasa_2",
+   "codecinis:clase/soberano_de_la_sima/brasa_3"
+  ]
+ },
+ "clase.soberano_de_la_sima.dardo": {
+  "subtitle": "codecinis.subtitulo.clase.soberano_de_la_sima.dardo",
+  "sounds": [
+   "codecinis:clase/soberano_de_la_sima/dardo_1",
+   "codecinis:clase/soberano_de_la_sima/dardo_2",
+   "codecinis:clase/soberano_de_la_sima/dardo_3"
+  ]
+ },
+ "clase.soberano_de_la_sima.especial": {
+  "subtitle": "codecinis.subtitulo.clase.soberano_de_la_sima.especial",
+  "sounds": [
+   "codecinis:clase/soberano_de_la_sima/especial_1",
+   "codecinis:clase/soberano_de_la_sima/especial_2",
+   "codecinis:clase/soberano_de_la_sima/especial_3"
+  ]
+ },
+ "clase.soberano_de_la_sima.espera": {
+  "subtitle": "codecinis.subtitulo.clase.soberano_de_la_sima.espera",
+  "sounds": [
+   "codecinis:clase/soberano_de_la_sima/espera_1",
+   "codecinis:clase/soberano_de_la_sima/espera_2",
+   "codecinis:clase/soberano_de_la_sima/espera_3"
+  ]
+ },
+ "clase.soberano_de_la_sima.garra": {
+  "subtitle": "codecinis.subtitulo.clase.soberano_de_la_sima.garra",
+  "sounds": [
+   "codecinis:clase/soberano_de_la_sima/garra_1",
+   "codecinis:clase/soberano_de_la_sima/garra_2",
+   "codecinis:clase/soberano_de_la_sima/garra_3"
+  ]
+ },
+ "clase.soberano_de_la_sima.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.soberano_de_la_sima.golpe",
+  "sounds": [
+   "codecinis:clase/soberano_de_la_sima/golpe_1",
+   "codecinis:clase/soberano_de_la_sima/golpe_2",
+   "codecinis:clase/soberano_de_la_sima/golpe_3"
+  ]
+ },
+ "clase.soberano_de_la_sima.l2": {
+  "subtitle": "codecinis.subtitulo.clase.soberano_de_la_sima.l2",
+  "sounds": [
+   "codecinis:clase/soberano_de_la_sima/l2_1",
+   "codecinis:clase/soberano_de_la_sima/l2_2",
+   "codecinis:clase/soberano_de_la_sima/l2_3"
+  ]
+ },
+ "clase.soberano_de_la_sima.lanza": {
+  "subtitle": "codecinis.subtitulo.clase.soberano_de_la_sima.lanza",
+  "sounds": [
+   "codecinis:clase/soberano_de_la_sima/lanza_1",
+   "codecinis:clase/soberano_de_la_sima/lanza_2",
+   "codecinis:clase/soberano_de_la_sima/lanza_3"
+  ]
+ },
+ "clase.soberano_de_la_sima.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.soberano_de_la_sima.objeto",
+  "sounds": [
+   "codecinis:clase/soberano_de_la_sima/objeto_1",
+   "codecinis:clase/soberano_de_la_sima/objeto_2",
+   "codecinis:clase/soberano_de_la_sima/objeto_3"
+  ]
+ },
+ "clase.soberano_de_la_sima.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.soberano_de_la_sima.oficio",
+  "sounds": [
+   "codecinis:clase/soberano_de_la_sima/oficio_1",
+   "codecinis:clase/soberano_de_la_sima/oficio_2",
+   "codecinis:clase/soberano_de_la_sima/oficio_3"
+  ]
+ },
+ "clase.soberano_de_la_sima.recoge": {
+  "subtitle": "codecinis.subtitulo.clase.soberano_de_la_sima.recoge",
+  "sounds": [
+   "codecinis:clase/soberano_de_la_sima/recoge_1",
+   "codecinis:clase/soberano_de_la_sima/recoge_2",
+   "codecinis:clase/soberano_de_la_sima/recoge_3"
+  ]
+ },
+ "clase.soberano_de_la_sima.termina": {
+  "subtitle": "codecinis.subtitulo.clase.soberano_de_la_sima.termina",
+  "sounds": [
+   "codecinis:clase/soberano_de_la_sima/termina_1",
+   "codecinis:clase/soberano_de_la_sima/termina_2",
+   "codecinis:clase/soberano_de_la_sima/termina_3"
+  ]
+ },
+ "clase.sombra_del_umbral.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.sombra_del_umbral.brasa",
+  "sounds": [
+   "codecinis:clase/sombra_del_umbral/brasa_1",
+   "codecinis:clase/sombra_del_umbral/brasa_2",
+   "codecinis:clase/sombra_del_umbral/brasa_3"
+  ]
+ },
+ "clase.sombra_del_umbral.especial": {
+  "subtitle": "codecinis.subtitulo.clase.sombra_del_umbral.especial",
+  "sounds": [
+   "codecinis:clase/sombra_del_umbral/especial_1",
+   "codecinis:clase/sombra_del_umbral/especial_2",
+   "codecinis:clase/sombra_del_umbral/especial_3"
+  ]
+ },
+ "clase.sombra_del_umbral.espera": {
+  "subtitle": "codecinis.subtitulo.clase.sombra_del_umbral.espera",
+  "sounds": [
+   "codecinis:clase/sombra_del_umbral/espera_1",
+   "codecinis:clase/sombra_del_umbral/espera_2",
+   "codecinis:clase/sombra_del_umbral/espera_3"
+  ]
+ },
+ "clase.sombra_del_umbral.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.sombra_del_umbral.golpe",
+  "sounds": [
+   "codecinis:clase/sombra_del_umbral/golpe_1",
+   "codecinis:clase/sombra_del_umbral/golpe_2",
+   "codecinis:clase/sombra_del_umbral/golpe_3"
+  ]
+ },
+ "clase.sombra_del_umbral.l2": {
+  "subtitle": "codecinis.subtitulo.clase.sombra_del_umbral.l2",
+  "sounds": [
+   "codecinis:clase/sombra_del_umbral/l2_1",
+   "codecinis:clase/sombra_del_umbral/l2_2",
+   "codecinis:clase/sombra_del_umbral/l2_3"
+  ]
+ },
+ "clase.sombra_del_umbral.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.sombra_del_umbral.objeto",
+  "sounds": [
+   "codecinis:clase/sombra_del_umbral/objeto_1",
+   "codecinis:clase/sombra_del_umbral/objeto_2",
+   "codecinis:clase/sombra_del_umbral/objeto_3"
+  ]
+ },
+ "clase.sombra_del_umbral.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.sombra_del_umbral.oficio",
+  "sounds": [
+   "codecinis:clase/sombra_del_umbral/oficio_1",
+   "codecinis:clase/sombra_del_umbral/oficio_2",
+   "codecinis:clase/sombra_del_umbral/oficio_3"
+  ]
+ },
+ "clase.sombra_del_umbral.termina": {
+  "subtitle": "codecinis.subtitulo.clase.sombra_del_umbral.termina",
+  "sounds": [
+   "codecinis:clase/sombra_del_umbral/termina_1",
+   "codecinis:clase/sombra_del_umbral/termina_2",
+   "codecinis:clase/sombra_del_umbral/termina_3"
+  ]
+ },
+ "clase.vigia_del_horizonte.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.vigia_del_horizonte.brasa",
+  "sounds": [
+   "codecinis:clase/vigia_del_horizonte/brasa_1",
+   "codecinis:clase/vigia_del_horizonte/brasa_2",
+   "codecinis:clase/vigia_del_horizonte/brasa_3"
+  ]
+ },
+ "clase.vigia_del_horizonte.especial": {
+  "subtitle": "codecinis.subtitulo.clase.vigia_del_horizonte.especial",
+  "sounds": [
+   "codecinis:clase/vigia_del_horizonte/especial_1",
+   "codecinis:clase/vigia_del_horizonte/especial_2",
+   "codecinis:clase/vigia_del_horizonte/especial_3"
+  ]
+ },
+ "clase.vigia_del_horizonte.espera": {
+  "subtitle": "codecinis.subtitulo.clase.vigia_del_horizonte.espera",
+  "sounds": [
+   "codecinis:clase/vigia_del_horizonte/espera_1",
+   "codecinis:clase/vigia_del_horizonte/espera_2",
+   "codecinis:clase/vigia_del_horizonte/espera_3"
+  ]
+ },
+ "clase.vigia_del_horizonte.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.vigia_del_horizonte.golpe",
+  "sounds": [
+   "codecinis:clase/vigia_del_horizonte/golpe_1",
+   "codecinis:clase/vigia_del_horizonte/golpe_2",
+   "codecinis:clase/vigia_del_horizonte/golpe_3"
+  ]
+ },
+ "clase.vigia_del_horizonte.l2": {
+  "subtitle": "codecinis.subtitulo.clase.vigia_del_horizonte.l2",
+  "sounds": [
+   "codecinis:clase/vigia_del_horizonte/l2_1",
+   "codecinis:clase/vigia_del_horizonte/l2_2",
+   "codecinis:clase/vigia_del_horizonte/l2_3"
+  ]
+ },
+ "clase.vigia_del_horizonte.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.vigia_del_horizonte.objeto",
+  "sounds": [
+   "codecinis:clase/vigia_del_horizonte/objeto_1",
+   "codecinis:clase/vigia_del_horizonte/objeto_2",
+   "codecinis:clase/vigia_del_horizonte/objeto_3"
+  ]
+ },
+ "clase.vigia_del_horizonte.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.vigia_del_horizonte.oficio",
+  "sounds": [
+   "codecinis:clase/vigia_del_horizonte/oficio_1",
+   "codecinis:clase/vigia_del_horizonte/oficio_2",
+   "codecinis:clase/vigia_del_horizonte/oficio_3"
+  ]
+ },
+ "clase.vigia_del_horizonte.termina": {
+  "subtitle": "codecinis.subtitulo.clase.vigia_del_horizonte.termina",
+  "sounds": [
+   "codecinis:clase/vigia_del_horizonte/termina_1",
+   "codecinis:clase/vigia_del_horizonte/termina_2",
+   "codecinis:clase/vigia_del_horizonte/termina_3"
+  ]
+ },
+ "conjuro.adelanto": {
+  "subtitle": "codecinis.subtitulo.conjuro.adelanto",
+  "sounds": [
+   "codecinis:conjuro/adelanto_1",
+   "codecinis:conjuro/adelanto_2",
+   "codecinis:conjuro/adelanto_3"
+  ]
+ },
+ "conjuro.aliento_de_brasa": {
+  "subtitle": "codecinis.subtitulo.conjuro.aliento_de_brasa",
+  "sounds": [
+   "codecinis:conjuro/aliento_de_brasa_1",
+   "codecinis:conjuro/aliento_de_brasa_2",
+   "codecinis:conjuro/aliento_de_brasa_3"
+  ]
+ },
+ "conjuro.apagon": {
+  "subtitle": "codecinis.subtitulo.conjuro.apagon",
+  "sounds": [
+   "codecinis:conjuro/apagon_1",
+   "codecinis:conjuro/apagon_2",
+   "codecinis:conjuro/apagon_3"
+  ]
+ },
+ "conjuro.arco": {
+  "subtitle": "codecinis.subtitulo.conjuro.arco",
+  "sounds": [
+   "codecinis:conjuro/arco_1",
+   "codecinis:conjuro/arco_2",
+   "codecinis:conjuro/arco_3"
+  ]
+ },
+ "conjuro.astillas": {
+  "subtitle": "codecinis.subtitulo.conjuro.astillas",
+  "sounds": [
+   "codecinis:conjuro/astillas_1",
+   "codecinis:conjuro/astillas_2",
+   "codecinis:conjuro/astillas_3"
+  ]
+ },
+ "conjuro.balanza": {
+  "subtitle": "codecinis.subtitulo.conjuro.balanza",
+  "sounds": [
+   "codecinis:conjuro/balanza_1",
+   "codecinis:conjuro/balanza_2",
+   "codecinis:conjuro/balanza_3"
+  ]
+ },
+ "conjuro.boquete": {
+  "subtitle": "codecinis.subtitulo.conjuro.boquete",
+  "sounds": [
+   "codecinis:conjuro/boquete_1",
+   "codecinis:conjuro/boquete_2",
+   "codecinis:conjuro/boquete_3"
+  ]
+ },
+ "conjuro.brasa_dormida": {
+  "subtitle": "codecinis.subtitulo.conjuro.brasa_dormida",
+  "sounds": [
+   "codecinis:conjuro/brasa_dormida_1",
+   "codecinis:conjuro/brasa_dormida_2",
+   "codecinis:conjuro/brasa_dormida_3"
+  ]
+ },
+ "conjuro.brote": {
+  "subtitle": "codecinis.subtitulo.conjuro.brote",
+  "sounds": [
+   "codecinis:conjuro/brote_1",
+   "codecinis:conjuro/brote_2",
+   "codecinis:conjuro/brote_3"
+  ]
+ },
+ "conjuro.cambio_de_suelo": {
+  "subtitle": "codecinis.subtitulo.conjuro.cambio_de_suelo",
+  "sounds": [
+   "codecinis:conjuro/cambio_de_suelo_1",
+   "codecinis:conjuro/cambio_de_suelo_2",
+   "codecinis:conjuro/cambio_de_suelo_3"
+  ]
+ },
+ "conjuro.campana_muda": {
+  "subtitle": "codecinis.subtitulo.conjuro.campana_muda",
+  "sounds": [
+   "codecinis:conjuro/campana_muda_1",
+   "codecinis:conjuro/campana_muda_2",
+   "codecinis:conjuro/campana_muda_3"
+  ]
+ },
+ "conjuro.candado": {
+  "subtitle": "codecinis.subtitulo.conjuro.candado",
+  "sounds": [
+   "codecinis:conjuro/candado_1",
+   "codecinis:conjuro/candado_2",
+   "codecinis:conjuro/candado_3"
+  ]
+ },
+ "conjuro.candil": {
+  "subtitle": "codecinis.subtitulo.conjuro.candil",
+  "sounds": [
+   "codecinis:conjuro/candil_1",
+   "codecinis:conjuro/candil_2",
+   "codecinis:conjuro/candil_3"
+  ]
+ },
+ "conjuro.candil_apaga": {
+  "subtitle": "codecinis.subtitulo.conjuro.candil_apaga",
+  "sounds": [
+   "codecinis:conjuro/candil_apaga_1",
+   "codecinis:conjuro/candil_apaga_2",
+   "codecinis:conjuro/candil_apaga_3"
+  ]
+ },
+ "conjuro.carrera_de_luz": {
+  "subtitle": "codecinis.subtitulo.conjuro.carrera_de_luz",
+  "sounds": [
+   "codecinis:conjuro/carrera_de_luz_1",
+   "codecinis:conjuro/carrera_de_luz_2",
+   "codecinis:conjuro/carrera_de_luz_3"
+  ]
+ },
+ "conjuro.chispa": {
+  "subtitle": "codecinis.subtitulo.conjuro.chispa",
+  "sounds": [
+   "codecinis:conjuro/chispa_1",
+   "codecinis:conjuro/chispa_2",
+   "codecinis:conjuro/chispa_3"
+  ]
+ },
+ "conjuro.chispa_pega": {
+  "subtitle": "codecinis.subtitulo.conjuro.chispa_pega",
+  "sounds": [
+   "codecinis:conjuro/chispa_pega_1",
+   "codecinis:conjuro/chispa_pega_2",
+   "codecinis:conjuro/chispa_pega_3"
+  ]
+ },
+ "conjuro.clavo_de_luz": {
+  "subtitle": "codecinis.subtitulo.conjuro.clavo_de_luz",
+  "sounds": [
+   "codecinis:conjuro/clavo_de_luz_1",
+   "codecinis:conjuro/clavo_de_luz_2",
+   "codecinis:conjuro/clavo_de_luz_3"
+  ]
+ },
+ "conjuro.contagio": {
+  "subtitle": "codecinis.subtitulo.conjuro.contagio",
+  "sounds": [
+   "codecinis:conjuro/contagio_1",
+   "codecinis:conjuro/contagio_2",
+   "codecinis:conjuro/contagio_3"
+  ]
+ },
+ "conjuro.corte_largo": {
+  "subtitle": "codecinis.subtitulo.conjuro.corte_largo",
+  "sounds": [
+   "codecinis:conjuro/corte_largo_1",
+   "codecinis:conjuro/corte_largo_2",
+   "codecinis:conjuro/corte_largo_3"
+  ]
+ },
+ "conjuro.costra": {
+  "subtitle": "codecinis.subtitulo.conjuro.costra",
+  "sounds": [
+   "codecinis:conjuro/costra_1",
+   "codecinis:conjuro/costra_2",
+   "codecinis:conjuro/costra_3"
+  ]
+ },
+ "conjuro.cuatro_esquinas": {
+  "subtitle": "codecinis.subtitulo.conjuro.cuatro_esquinas",
+  "sounds": [
+   "codecinis:conjuro/cuatro_esquinas_1",
+   "codecinis:conjuro/cuatro_esquinas_2",
+   "codecinis:conjuro/cuatro_esquinas_3"
+  ]
+ },
+ "conjuro.decantar": {
+  "subtitle": "codecinis.subtitulo.conjuro.decantar",
+  "sounds": [
+   "codecinis:conjuro/decantar_1",
+   "codecinis:conjuro/decantar_2",
+   "codecinis:conjuro/decantar_3"
+  ]
+ },
+ "conjuro.descansa": {
+  "subtitle": "codecinis.subtitulo.conjuro.descansa",
+  "sounds": [
+   "codecinis:conjuro/descansa_1",
+   "codecinis:conjuro/descansa_2",
+   "codecinis:conjuro/descansa_3"
+  ]
+ },
+ "conjuro.despertar": {
+  "subtitle": "codecinis.subtitulo.conjuro.despertar",
+  "sounds": [
+   "codecinis:conjuro/despertar_1",
+   "codecinis:conjuro/despertar_2",
+   "codecinis:conjuro/despertar_3"
+  ]
+ },
+ "conjuro.devolver": {
+  "subtitle": "codecinis.subtitulo.conjuro.devolver",
+  "sounds": [
+   "codecinis:conjuro/devolver_1",
+   "codecinis:conjuro/devolver_2",
+   "codecinis:conjuro/devolver_3"
+  ]
+ },
+ "conjuro.doblez": {
+  "subtitle": "codecinis.subtitulo.conjuro.doblez",
+  "sounds": [
+   "codecinis:conjuro/doblez_1",
+   "codecinis:conjuro/doblez_2",
+   "codecinis:conjuro/doblez_3"
+  ]
+ },
+ "conjuro.dos_metales": {
+  "subtitle": "codecinis.subtitulo.conjuro.dos_metales",
+  "sounds": [
+   "codecinis:conjuro/dos_metales_1",
+   "codecinis:conjuro/dos_metales_2",
+   "codecinis:conjuro/dos_metales_3"
+  ]
+ },
+ "conjuro.elige": {
+  "subtitle": "codecinis.subtitulo.conjuro.elige",
+  "sounds": [
+   "codecinis:conjuro/elige_1",
+   "codecinis:conjuro/elige_2",
+   "codecinis:conjuro/elige_3"
+  ]
+ },
+ "conjuro.embate": {
+  "subtitle": "codecinis.subtitulo.conjuro.embate",
+  "sounds": [
+   "codecinis:conjuro/embate_1",
+   "codecinis:conjuro/embate_2",
+   "codecinis:conjuro/embate_3"
+  ]
+ },
+ "conjuro.empeno": {
+  "subtitle": "codecinis.subtitulo.conjuro.empeno",
+  "sounds": [
+   "codecinis:conjuro/empeno_1",
+   "codecinis:conjuro/empeno_2",
+   "codecinis:conjuro/empeno_3"
+  ]
+ },
+ "conjuro.enmienda": {
+  "subtitle": "codecinis.subtitulo.conjuro.enmienda",
+  "sounds": [
+   "codecinis:conjuro/enmienda_1",
+   "codecinis:conjuro/enmienda_2",
+   "codecinis:conjuro/enmienda_3"
+  ]
+ },
+ "conjuro.espina_prestada": {
+  "subtitle": "codecinis.subtitulo.conjuro.espina_prestada",
+  "sounds": [
+   "codecinis:conjuro/espina_prestada_1",
+   "codecinis:conjuro/espina_prestada_2",
+   "codecinis:conjuro/espina_prestada_3"
+  ]
+ },
+ "conjuro.esporada": {
+  "subtitle": "codecinis.subtitulo.conjuro.esporada",
+  "sounds": [
+   "codecinis:conjuro/esporada_1",
+   "codecinis:conjuro/esporada_2",
+   "codecinis:conjuro/esporada_3"
+  ]
+ },
+ "conjuro.filo_del_ocaso": {
+  "subtitle": "codecinis.subtitulo.conjuro.filo_del_ocaso",
+  "sounds": [
+   "codecinis:conjuro/filo_del_ocaso_1",
+   "codecinis:conjuro/filo_del_ocaso_2",
+   "codecinis:conjuro/filo_del_ocaso_3"
+  ]
+ },
+ "conjuro.firma": {
+  "subtitle": "codecinis.subtitulo.conjuro.firma",
+  "sounds": [
+   "codecinis:conjuro/firma_1",
+   "codecinis:conjuro/firma_2",
+   "codecinis:conjuro/firma_3"
+  ]
+ },
+ "conjuro.frontera": {
+  "subtitle": "codecinis.subtitulo.conjuro.frontera",
+  "sounds": [
+   "codecinis:conjuro/frontera_1",
+   "codecinis:conjuro/frontera_2",
+   "codecinis:conjuro/frontera_3"
+  ]
+ },
+ "conjuro.gota_corrosiva": {
+  "subtitle": "codecinis.subtitulo.conjuro.gota_corrosiva",
+  "sounds": [
+   "codecinis:conjuro/gota_corrosiva_1",
+   "codecinis:conjuro/gota_corrosiva_2",
+   "codecinis:conjuro/gota_corrosiva_3"
+  ]
+ },
+ "conjuro.guardarrayos": {
+  "subtitle": "codecinis.subtitulo.conjuro.guardarrayos",
+  "sounds": [
+   "codecinis:conjuro/guardarrayos_1",
+   "codecinis:conjuro/guardarrayos_2",
+   "codecinis:conjuro/guardarrayos_3"
+  ]
+ },
+ "conjuro.hilo_de_vista": {
+  "subtitle": "codecinis.subtitulo.conjuro.hilo_de_vista",
+  "sounds": [
+   "codecinis:conjuro/hilo_de_vista_1",
+   "codecinis:conjuro/hilo_de_vista_2",
+   "codecinis:conjuro/hilo_de_vista_3"
+  ]
+ },
+ "conjuro.hondo": {
+  "subtitle": "codecinis.subtitulo.conjuro.hondo",
+  "sounds": [
+   "codecinis:conjuro/hondo_1",
+   "codecinis:conjuro/hondo_2",
+   "codecinis:conjuro/hondo_3"
+  ]
+ },
+ "conjuro.lazo": {
+  "subtitle": "codecinis.subtitulo.conjuro.lazo",
+  "sounds": [
+   "codecinis:conjuro/lazo_1",
+   "codecinis:conjuro/lazo_2",
+   "codecinis:conjuro/lazo_3"
+  ]
+ },
+ "conjuro.leccion": {
+  "subtitle": "codecinis.subtitulo.conjuro.leccion",
+  "sounds": [
+   "codecinis:conjuro/leccion_1",
+   "codecinis:conjuro/leccion_2",
+   "codecinis:conjuro/leccion_3"
+  ]
+ },
+ "conjuro.linea_recta": {
+  "subtitle": "codecinis.subtitulo.conjuro.linea_recta",
+  "sounds": [
+   "codecinis:conjuro/linea_recta_1",
+   "codecinis:conjuro/linea_recta_2",
+   "codecinis:conjuro/linea_recta_3"
+  ]
+ },
+ "conjuro.listo": {
+  "subtitle": "codecinis.subtitulo.conjuro.listo",
+  "sounds": [
+   "codecinis:conjuro/listo_1",
+   "codecinis:conjuro/listo_2",
+   "codecinis:conjuro/listo_3"
+  ]
+ },
+ "conjuro.llamado": {
+  "subtitle": "codecinis.subtitulo.conjuro.llamado",
+  "sounds": [
+   "codecinis:conjuro/llamado_1",
+   "codecinis:conjuro/llamado_2",
+   "codecinis:conjuro/llamado_3"
+  ]
+ },
+ "conjuro.lo_que_queda": {
+  "subtitle": "codecinis.subtitulo.conjuro.lo_que_queda",
+  "sounds": [
+   "codecinis:conjuro/lo_que_queda_1",
+   "codecinis:conjuro/lo_que_queda_2",
+   "codecinis:conjuro/lo_que_queda_3"
+  ]
+ },
+ "conjuro.mano_de_abajo": {
+  "subtitle": "codecinis.subtitulo.conjuro.mano_de_abajo",
+  "sounds": [
+   "codecinis:conjuro/mano_de_abajo_1",
+   "codecinis:conjuro/mano_de_abajo_2",
+   "codecinis:conjuro/mano_de_abajo_3"
+  ]
+ },
+ "conjuro.mano_fria": {
+  "subtitle": "codecinis.subtitulo.conjuro.mano_fria",
+  "sounds": [
+   "codecinis:conjuro/mano_fria_1",
+   "codecinis:conjuro/mano_fria_2",
+   "codecinis:conjuro/mano_fria_3"
+  ]
+ },
+ "conjuro.manto_ajeno": {
+  "subtitle": "codecinis.subtitulo.conjuro.manto_ajeno",
+  "sounds": [
+   "codecinis:conjuro/manto_ajeno_1",
+   "codecinis:conjuro/manto_ajeno_2",
+   "codecinis:conjuro/manto_ajeno_3"
+  ]
+ },
+ "conjuro.niebla_con_hambre": {
+  "subtitle": "codecinis.subtitulo.conjuro.niebla_con_hambre",
+  "sounds": [
+   "codecinis:conjuro/niebla_con_hambre_1",
+   "codecinis:conjuro/niebla_con_hambre_2",
+   "codecinis:conjuro/niebla_con_hambre_3"
+  ]
+ },
+ "conjuro.olor_de_lugar": {
+  "subtitle": "codecinis.subtitulo.conjuro.olor_de_lugar",
+  "sounds": [
+   "codecinis:conjuro/olor_de_lugar_1",
+   "codecinis:conjuro/olor_de_lugar_2",
+   "codecinis:conjuro/olor_de_lugar_3"
+  ]
+ },
+ "conjuro.pagare": {
+  "subtitle": "codecinis.subtitulo.conjuro.pagare",
+  "sounds": [
+   "codecinis:conjuro/pagare_1",
+   "codecinis:conjuro/pagare_2",
+   "codecinis:conjuro/pagare_3"
+  ]
+ },
+ "conjuro.paso_corto": {
+  "subtitle": "codecinis.subtitulo.conjuro.paso_corto",
+  "sounds": [
+   "codecinis:conjuro/paso_corto_1",
+   "codecinis:conjuro/paso_corto_2",
+   "codecinis:conjuro/paso_corto_3"
+  ]
+ },
+ "conjuro.pisadas": {
+  "subtitle": "codecinis.subtitulo.conjuro.pisadas",
+  "sounds": [
+   "codecinis:conjuro/pisadas_1",
+   "codecinis:conjuro/pisadas_2",
+   "codecinis:conjuro/pisadas_3"
+  ]
+ },
+ "conjuro.plazo": {
+  "subtitle": "codecinis.subtitulo.conjuro.plazo",
+  "sounds": [
+   "codecinis:conjuro/plazo_1",
+   "codecinis:conjuro/plazo_2",
+   "codecinis:conjuro/plazo_3"
+  ]
+ },
+ "conjuro.plomada": {
+  "subtitle": "codecinis.subtitulo.conjuro.plomada",
+  "sounds": [
+   "codecinis:conjuro/plomada_1",
+   "codecinis:conjuro/plomada_2",
+   "codecinis:conjuro/plomada_3"
+  ]
+ },
+ "conjuro.podredumbre": {
+  "subtitle": "codecinis.subtitulo.conjuro.podredumbre",
+  "sounds": [
+   "codecinis:conjuro/podredumbre_1",
+   "codecinis:conjuro/podredumbre_2",
+   "codecinis:conjuro/podredumbre_3"
+  ]
+ },
+ "conjuro.precipitar": {
+  "subtitle": "codecinis.subtitulo.conjuro.precipitar",
+  "sounds": [
+   "codecinis:conjuro/precipitar_1",
+   "codecinis:conjuro/precipitar_2",
+   "codecinis:conjuro/precipitar_3"
+  ]
+ },
+ "conjuro.pregunta": {
+  "subtitle": "codecinis.subtitulo.conjuro.pregunta",
+  "sounds": [
+   "codecinis:conjuro/pregunta_1",
+   "codecinis:conjuro/pregunta_2",
+   "codecinis:conjuro/pregunta_3"
+  ]
+ },
+ "conjuro.puente_de_hueso": {
+  "subtitle": "codecinis.subtitulo.conjuro.puente_de_hueso",
+  "sounds": [
+   "codecinis:conjuro/puente_de_hueso_1",
+   "codecinis:conjuro/puente_de_hueso_2",
+   "codecinis:conjuro/puente_de_hueso_3"
+  ]
+ },
+ "conjuro.puerta": {
+  "subtitle": "codecinis.subtitulo.conjuro.puerta",
+  "sounds": [
+   "codecinis:conjuro/puerta_1",
+   "codecinis:conjuro/puerta_2",
+   "codecinis:conjuro/puerta_3"
+  ]
+ },
+ "conjuro.puno_prestado": {
+  "subtitle": "codecinis.subtitulo.conjuro.puno_prestado",
+  "sounds": [
+   "codecinis:conjuro/puno_prestado_1",
+   "codecinis:conjuro/puno_prestado_2",
+   "codecinis:conjuro/puno_prestado_3"
+  ]
+ },
+ "conjuro.puntal": {
+  "subtitle": "codecinis.subtitulo.conjuro.puntal",
+  "sounds": [
+   "codecinis:conjuro/puntal_1",
+   "codecinis:conjuro/puntal_2",
+   "codecinis:conjuro/puntal_3"
+  ]
+ },
+ "conjuro.punto_justo": {
+  "subtitle": "codecinis.subtitulo.conjuro.punto_justo",
+  "sounds": [
+   "codecinis:conjuro/punto_justo_1",
+   "codecinis:conjuro/punto_justo_2",
+   "codecinis:conjuro/punto_justo_3"
+  ]
+ },
+ "conjuro.raicilla": {
+  "subtitle": "codecinis.subtitulo.conjuro.raicilla",
+  "sounds": [
+   "codecinis:conjuro/raicilla_1",
+   "codecinis:conjuro/raicilla_2",
+   "codecinis:conjuro/raicilla_3"
+  ]
+ },
+ "conjuro.raiz": {
+  "subtitle": "codecinis.subtitulo.conjuro.raiz",
+  "sounds": [
+   "codecinis:conjuro/raiz_1",
+   "codecinis:conjuro/raiz_2",
+   "codecinis:conjuro/raiz_3"
+  ]
+ },
+ "conjuro.rebote": {
+  "subtitle": "codecinis.subtitulo.conjuro.rebote",
+  "sounds": [
+   "codecinis:conjuro/rebote_1",
+   "codecinis:conjuro/rebote_2",
+   "codecinis:conjuro/rebote_3"
+  ]
+ },
+ "conjuro.regreso": {
+  "subtitle": "codecinis.subtitulo.conjuro.regreso",
+  "sounds": [
+   "codecinis:conjuro/regreso_1",
+   "codecinis:conjuro/regreso_2",
+   "codecinis:conjuro/regreso_3"
+  ]
+ },
+ "conjuro.relevo": {
+  "subtitle": "codecinis.subtitulo.conjuro.relevo",
+  "sounds": [
+   "codecinis:conjuro/relevo_1",
+   "codecinis:conjuro/relevo_2",
+   "codecinis:conjuro/relevo_3"
+  ]
+ },
+ "conjuro.renuevo": {
+  "subtitle": "codecinis.subtitulo.conjuro.renuevo",
+  "sounds": [
+   "codecinis:conjuro/renuevo_1",
+   "codecinis:conjuro/renuevo_2",
+   "codecinis:conjuro/renuevo_3"
+  ]
+ },
+ "conjuro.resonar": {
+  "subtitle": "codecinis.subtitulo.conjuro.resonar",
+  "sounds": [
+   "codecinis:conjuro/resonar_1",
+   "codecinis:conjuro/resonar_2",
+   "codecinis:conjuro/resonar_3"
+  ]
+ },
+ "conjuro.rocio": {
+  "subtitle": "codecinis.subtitulo.conjuro.rocio",
+  "sounds": [
+   "codecinis:conjuro/rocio_1",
+   "codecinis:conjuro/rocio_2",
+   "codecinis:conjuro/rocio_3"
+  ]
+ },
+ "conjuro.sahumerio": {
+  "subtitle": "codecinis.subtitulo.conjuro.sahumerio",
+  "sounds": [
+   "codecinis:conjuro/sahumerio_1",
+   "codecinis:conjuro/sahumerio_2",
+   "codecinis:conjuro/sahumerio_3"
+  ]
+ },
+ "conjuro.silbo": {
+  "subtitle": "codecinis.subtitulo.conjuro.silbo",
+  "sounds": [
+   "codecinis:conjuro/silbo_1",
+   "codecinis:conjuro/silbo_2",
+   "codecinis:conjuro/silbo_3"
+  ]
+ },
+ "conjuro.sin_blanco": {
+  "subtitle": "codecinis.subtitulo.conjuro.sin_blanco",
+  "sounds": [
+   "codecinis:conjuro/sin_blanco_1",
+   "codecinis:conjuro/sin_blanco_2",
+   "codecinis:conjuro/sin_blanco_3"
+  ]
+ },
+ "conjuro.sombra_larga": {
+  "subtitle": "codecinis.subtitulo.conjuro.sombra_larga",
+  "sounds": [
+   "codecinis:conjuro/sombra_larga_1",
+   "codecinis:conjuro/sombra_larga_2",
+   "codecinis:conjuro/sombra_larga_3"
+  ]
+ },
+ "conjuro.sorbo": {
+  "subtitle": "codecinis.subtitulo.conjuro.sorbo",
+  "sounds": [
+   "codecinis:conjuro/sorbo_1",
+   "codecinis:conjuro/sorbo_2",
+   "codecinis:conjuro/sorbo_3"
+  ]
+ },
+ "conjuro.suelo_firme": {
+  "subtitle": "codecinis.subtitulo.conjuro.suelo_firme",
+  "sounds": [
+   "codecinis:conjuro/suelo_firme_1",
+   "codecinis:conjuro/suelo_firme_2",
+   "codecinis:conjuro/suelo_firme_3"
+  ]
+ },
+ "conjuro.tapon": {
+  "subtitle": "codecinis.subtitulo.conjuro.tapon",
+  "sounds": [
+   "codecinis:conjuro/tapon_1",
+   "codecinis:conjuro/tapon_2",
+   "codecinis:conjuro/tapon_3"
+  ]
+ },
+ "conjuro.testigo": {
+  "subtitle": "codecinis.subtitulo.conjuro.testigo",
+  "sounds": [
+   "codecinis:conjuro/testigo_1",
+   "codecinis:conjuro/testigo_2",
+   "codecinis:conjuro/testigo_3"
+  ]
+ },
+ "conjuro.umbral_claro": {
+  "subtitle": "codecinis.subtitulo.conjuro.umbral_claro",
+  "sounds": [
+   "codecinis:conjuro/umbral_claro_1",
+   "codecinis:conjuro/umbral_claro_2",
+   "codecinis:conjuro/umbral_claro_3"
+  ]
+ },
+ "conjuro.vaho": {
+  "subtitle": "codecinis.subtitulo.conjuro.vaho",
+  "sounds": [
+   "codecinis:conjuro/vaho_1",
+   "codecinis:conjuro/vaho_2",
+   "codecinis:conjuro/vaho_3"
+  ]
+ },
+ "conjuro.vapor_manso": {
+  "subtitle": "codecinis.subtitulo.conjuro.vapor_manso",
+  "sounds": [
+   "codecinis:conjuro/vapor_manso_1",
+   "codecinis:conjuro/vapor_manso_2",
+   "codecinis:conjuro/vapor_manso_3"
+  ]
+ },
+ "conjuro.velo": {
+  "subtitle": "codecinis.subtitulo.conjuro.velo",
+  "sounds": [
+   "codecinis:conjuro/velo_1",
+   "codecinis:conjuro/velo_2",
+   "codecinis:conjuro/velo_3"
+  ]
+ },
+ "conjuro.vuelta": {
+  "subtitle": "codecinis.subtitulo.conjuro.vuelta",
+  "sounds": [
+   "codecinis:conjuro/vuelta_1",
+   "codecinis:conjuro/vuelta_2",
+   "codecinis:conjuro/vuelta_3"
+  ]
+ },
+ "estado.completa": {
+  "subtitle": "codecinis.subtitulo.estado.completa",
+  "sounds": [
+   "codecinis:estado/completa_1",
+   "codecinis:estado/completa_2",
+   "codecinis:estado/completa_3"
+  ]
+ },
+ "estado.distraido": {
+  "subtitle": "codecinis.subtitulo.estado.distraido",
+  "sounds": [
+   "codecinis:estado/distraido_1",
+   "codecinis:estado/distraido_2",
+   "codecinis:estado/distraido_3"
+  ]
+ },
+ "estado.impregnado": {
+  "subtitle": "codecinis.subtitulo.estado.impregnado",
+  "sounds": [
+   "codecinis:estado/impregnado_1",
+   "codecinis:estado/impregnado_2",
+   "codecinis:estado/impregnado_3"
+  ]
+ },
+ "estado.quebrado": {
+  "subtitle": "codecinis.subtitulo.estado.quebrado",
+  "sounds": [
+   "codecinis:estado/quebrado_1",
+   "codecinis:estado/quebrado_2",
+   "codecinis:estado/quebrado_3"
+  ]
+ },
+ "estado.respaldado": {
+  "subtitle": "codecinis.subtitulo.estado.respaldado",
+  "sounds": [
+   "codecinis:estado/respaldado_1",
+   "codecinis:estado/respaldado_2",
+   "codecinis:estado/respaldado_3"
+  ]
+ },
+ "estado.senalado": {
+  "subtitle": "codecinis.subtitulo.estado.senalado",
+  "sounds": [
+   "codecinis:estado/senalado_1",
+   "codecinis:estado/senalado_2",
+   "codecinis:estado/senalado_3"
+  ]
+ },
+ "estado.sujeto": {
+  "subtitle": "codecinis.subtitulo.estado.sujeto",
+  "sounds": [
+   "codecinis:estado/sujeto_1",
+   "codecinis:estado/sujeto_2",
+   "codecinis:estado/sujeto_3"
+  ]
+ },
+ "fogon.templa": {
+  "subtitle": "codecinis.subtitulo.fogon.templa",
+  "sounds": [
+   "codecinis:fogon/templa_1",
+   "codecinis:fogon/templa_2",
+   "codecinis:fogon/templa_3"
+  ]
+ },
+ "fuego.apaga": {
+  "subtitle": "codecinis.subtitulo.fuego.apaga",
+  "sounds": [
+   "codecinis:fuego/apaga_1",
+   "codecinis:fuego/apaga_2",
+   "codecinis:fuego/apaga_3"
+  ]
+ },
+ "libro.abrir": {
+  "subtitle": "codecinis.subtitulo.libro.abrir",
+  "sounds": [
+   "codecinis:libro/abrir_1",
+   "codecinis:libro/abrir_2",
+   "codecinis:libro/abrir_3"
+  ]
+ },
+ "libro.apagarse": {
+  "subtitle": "codecinis.subtitulo.libro.apagarse",
+  "sounds": [
+   "codecinis:libro/apagarse_1",
+   "codecinis:libro/apagarse_2",
+   "codecinis:libro/apagarse_3"
+  ]
+ },
+ "libro.arrancar": {
+  "subtitle": "codecinis.subtitulo.libro.arrancar",
+  "sounds": [
+   "codecinis:libro/arrancar_1",
+   "codecinis:libro/arrancar_2",
+   "codecinis:libro/arrancar_3"
+  ]
+ },
+ "libro.cerrar": {
+  "subtitle": "codecinis.subtitulo.libro.cerrar",
+  "sounds": [
+   "codecinis:libro/cerrar_1",
+   "codecinis:libro/cerrar_2",
+   "codecinis:libro/cerrar_3"
+  ]
+ },
+ "libro.coser": {
+  "subtitle": "codecinis.subtitulo.libro.coser",
+  "sounds": [
+   "codecinis:libro/coser_1",
+   "codecinis:libro/coser_2",
+   "codecinis:libro/coser_3"
+  ]
+ },
+ "libro.escribir": {
+  "subtitle": "codecinis.subtitulo.libro.escribir",
+  "sounds": [
+   "codecinis:libro/escribir_1",
+   "codecinis:libro/escribir_2",
+   "codecinis:libro/escribir_3"
+  ]
+ },
+ "libro.hoja": {
+  "subtitle": "codecinis.subtitulo.libro.hoja",
+  "sounds": [
+   "codecinis:libro/hoja_1",
+   "codecinis:libro/hoja_2",
+   "codecinis:libro/hoja_3"
+  ]
+ },
+ "libro.hojas": {
+  "subtitle": "codecinis.subtitulo.libro.hojas",
+  "sounds": [
+   "codecinis:libro/hojas_1",
+   "codecinis:libro/hojas_2",
+   "codecinis:libro/hojas_3"
+  ]
+ },
+ "libro.lanzar": {
+  "subtitle": "codecinis.subtitulo.libro.lanzar",
+  "sounds": [
+   "codecinis:libro/lanzar_1",
+   "codecinis:libro/lanzar_2",
+   "codecinis:libro/lanzar_3"
+  ]
+ },
+ "libro.marcar": {
+  "subtitle": "codecinis.subtitulo.libro.marcar",
+  "sounds": [
+   "codecinis:libro/marcar_1",
+   "codecinis:libro/marcar_2",
+   "codecinis:libro/marcar_3"
+  ]
+ },
+ "libro.negarse": {
+  "subtitle": "codecinis.subtitulo.libro.negarse",
+  "sounds": [
+   "codecinis:libro/negarse_1",
+   "codecinis:libro/negarse_2",
+   "codecinis:libro/negarse_3"
+  ]
+ },
+ "libro.nueva": {
+  "subtitle": "codecinis.subtitulo.libro.nueva",
+  "sounds": [
+   "codecinis:libro/nueva_1",
+   "codecinis:libro/nueva_2",
+   "codecinis:libro/nueva_3"
+  ]
+ },
+ "libro.sacudir": {
+  "subtitle": "codecinis.subtitulo.libro.sacudir",
+  "sounds": [
+   "codecinis:libro/sacudir_1",
+   "codecinis:libro/sacudir_2",
+   "codecinis:libro/sacudir_3"
+  ]
+ },
+ "oficio.empieza": {
+  "subtitle": "codecinis.subtitulo.oficio.empieza",
+  "sounds": [
+   "codecinis:oficio/empieza_1",
+   "codecinis:oficio/empieza_2",
+   "codecinis:oficio/empieza_3"
+  ]
+ },
+ "oficio.se_pasa": {
+  "subtitle": "codecinis.subtitulo.oficio.se_pasa",
+  "sounds": [
+   "codecinis:oficio/se_pasa_1",
+   "codecinis:oficio/se_pasa_2",
+   "codecinis:oficio/se_pasa_3"
+  ]
+ },
+ "pedestal.pone": {
+  "subtitle": "codecinis.subtitulo.pedestal.pone",
+  "sounds": [
+   "codecinis:pedestal/pone_1",
+   "codecinis:pedestal/pone_2",
+   "codecinis:pedestal/pone_3"
+  ]
+ },
+ "pedestal.quita": {
+  "subtitle": "codecinis.subtitulo.pedestal.quita",
+  "sounds": [
+   "codecinis:pedestal/quita_1",
+   "codecinis:pedestal/quita_2",
+   "codecinis:pedestal/quita_3"
+  ]
+ },
+ "rango.ascua": {
+  "subtitle": "codecinis.subtitulo.rango.ascua",
+  "sounds": [
+   "codecinis:rango/ascua_1",
+   "codecinis:rango/ascua_2",
+   "codecinis:rango/ascua_3"
+  ]
+ },
+ "rango.ceniza_eterna": {
+  "subtitle": "codecinis.subtitulo.rango.ceniza_eterna",
+  "sounds": [
+   "codecinis:rango/ceniza_eterna_1",
+   "codecinis:rango/ceniza_eterna_2",
+   "codecinis:rango/ceniza_eterna_3"
+  ]
+ },
+ "rango.corona": {
+  "subtitle": "codecinis.subtitulo.rango.corona",
+  "sounds": [
+   "codecinis:rango/corona_1",
+   "codecinis:rango/corona_2",
+   "codecinis:rango/corona_3"
+  ]
+ },
+ "rango.fragua": {
+  "subtitle": "codecinis.subtitulo.rango.fragua",
+  "sounds": [
+   "codecinis:rango/fragua_1",
+   "codecinis:rango/fragua_2",
+   "codecinis:rango/fragua_3"
+  ]
+ },
+ "rango.llama": {
+  "subtitle": "codecinis.subtitulo.rango.llama",
+  "sounds": [
+   "codecinis:rango/llama_1",
+   "codecinis:rango/llama_2",
+   "codecinis:rango/llama_3"
+  ]
+ },
+ "rito.empieza": {
+  "subtitle": "codecinis.subtitulo.rito.empieza",
+  "sounds": [
+   "codecinis:rito/empieza_1",
+   "codecinis:rito/empieza_2",
+   "codecinis:rito/empieza_3"
+  ]
+ },
+ "rito.falla": {
+  "subtitle": "codecinis.subtitulo.rito.falla",
+  "sounds": [
+   "codecinis:rito/falla_1",
+   "codecinis:rito/falla_2",
+   "codecinis:rito/falla_3"
+  ]
+ },
+ "rito.sale": {
+  "subtitle": "codecinis.subtitulo.rito.sale",
+  "sounds": [
+   "codecinis:rito/sale_1",
+   "codecinis:rito/sale_2",
+   "codecinis:rito/sale_3"
+  ]
+ },
+ "clase.artifice_del_azogue.cubre": {
+  "sounds": [
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/especial_1",
+    "pitch": 1.45
+   },
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/especial_2",
+    "pitch": 1.45
+   },
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/especial_3",
+    "pitch": 1.45
+   }
+  ]
+ },
+ "clase.artifice_del_azogue.guarda": {
+  "sounds": [
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/termina_1",
+    "pitch": 1.5
+   },
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/termina_2",
+    "pitch": 1.5
+   },
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/termina_3",
+    "pitch": 1.5
+   }
+  ]
+ },
+ "clase.artifice_del_azogue.golpe": {
+  "sounds": [
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/golpe_1",
+    "pitch": 1.35
+   },
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/golpe_2",
+    "pitch": 1.35
+   },
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/golpe_3",
+    "pitch": 1.35
+   }
+  ]
+ },
+ "clase.artifice_del_azogue.pesado": {
+  "sounds": [
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/mazo_1",
+    "pitch": 0.9
+   },
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/mazo_2",
+    "pitch": 0.9
+   },
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/mazo_3",
+    "pitch": 0.9
+   }
+  ]
+ },
+ "clase.artifice_del_azogue.fuerte": {
+  "sounds": [
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/virote_1",
+    "pitch": 0.8
+   },
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/virote_2",
+    "pitch": 0.8
+   },
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/virote_3",
+    "pitch": 0.8
+   }
+  ]
+ },
+ "clase.artifice_del_azogue.cambia": {
+  "sounds": [
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/oficio_1",
+    "pitch": 1.6
+   },
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/oficio_2",
+    "pitch": 1.6
+   },
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/oficio_3",
+    "pitch": 1.6
+   }
+  ]
+ },
+ "clase.artifice_del_azogue.come": {
+  "sounds": [
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/enfria_1",
+    "pitch": 1.4
+   },
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/enfria_2",
+    "pitch": 1.4
+   },
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/enfria_3",
+    "pitch": 1.4
+   }
+  ]
+ },
+ "clase.artifice_del_azogue.sale": {
+  "sounds": [
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/l2_1",
+    "pitch": 1.2
+   },
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/l2_2",
+    "pitch": 1.2
+   },
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/l2_3",
+    "pitch": 1.2
+   }
+  ]
+ },
+ "clase.artifice_del_azogue.construye": {
+  "sounds": [
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/mazo_1",
+    "pitch": 1.5
+   },
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/mazo_2",
+    "pitch": 1.5
+   },
+   {
+    "name": "codecinis:clase/ingeniero_de_lo_arcano/mazo_3",
+    "pitch": 1.5
+   }
+  ]
+ },
+ "logro.corrupcion": {
+  "subtitle": "codecinis.subtitulo.logro",
+  "sounds": [
+   "codecinis:logro/corrupcion"
+  ]
+ },
+ "logro.ninguno": {
+  "subtitle": "codecinis.subtitulo.logro",
+  "sounds": [
+   "codecinis:logro/ninguno"
+  ]
+ },
+ "logro.vigilia": {
+  "subtitle": "codecinis.subtitulo.logro",
+  "sounds": [
+   "codecinis:logro/vigilia"
+  ]
+ },
+ "logro.temple": {
+  "subtitle": "codecinis.subtitulo.logro",
+  "sounds": [
+   "codecinis:logro/temple"
+  ]
+ },
+ "logro.virtud": {
+  "subtitle": "codecinis.subtitulo.logro",
+  "sounds": [
+   "codecinis:logro/virtud"
+  ]
+ },
+ "logro.alquimia": {
+  "subtitle": "codecinis.subtitulo.logro",
+  "sounds": [
+   "codecinis:logro/alquimia"
+  ]
+ },
+ "logro.oficio": {
+  "subtitle": "codecinis.subtitulo.logro",
+  "sounds": [
+   "codecinis:logro/oficio"
+  ]
+ },
+ "logro.sombras": {
+  "subtitle": "codecinis.subtitulo.logro",
+  "sounds": [
+   "codecinis:logro/sombras"
+  ]
+ },
+ "logro.naturaleza": {
+  "subtitle": "codecinis.subtitulo.logro",
+  "sounds": [
+   "codecinis:logro/naturaleza"
+  ]
+ }
+}

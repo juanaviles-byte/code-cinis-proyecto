@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "lit=false": {
+   "model": "codecinis:block/vela_negra"
+  },
+  "lit=true": {
+   "model": "codecinis:block/vela_negra"
+  }
+ }
+}

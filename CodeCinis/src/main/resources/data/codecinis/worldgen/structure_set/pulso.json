@@ -1,0 +1,26 @@
+{
+ "placement": {
+  "type": "minecraft:random_spread",
+  "salt": 71946203,
+  "separation": 10,
+  "spacing": 28
+ },
+ "structures": [
+  {
+   "structure": "codecinis:hravgard",
+   "weight": 4
+  },
+  {
+   "structure": "codecinis:skuldrim",
+   "weight": 2
+  },
+  {
+   "structure": "codecinis:ysgrald",
+   "weight": 2
+  },
+  {
+   "structure": "codecinis:krohmdal",
+   "weight": 2
+  }
+ ]
+}

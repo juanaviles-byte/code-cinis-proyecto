@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["WSW", "PPP", "P P"], "key": {"W": {"tag": "minecraft:wool"}, "S": {"item": "minecraft:shears"}, "P": {"tag": "minecraft:planks"}}, "result": {"item": "codecinis:mesa_de_costura", "count": 1}}

@@ -1,0 +1,4 @@
+id martir_del_voto
+material experiencia polvo color=6e1027,a31c3c,d8445f,f9a3ac
+gesto onda
+numero d8445f

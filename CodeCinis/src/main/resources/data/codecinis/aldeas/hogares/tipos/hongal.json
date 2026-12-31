@@ -1,0 +1,28 @@
+{
+ "maderas": ["spruce", "dark_oak", "spruce", "oak"],
+ "colores": ["red white", "brown orange", "orange yellow", "green lime", "white brown", "brown red", "lime white"],
+ "cosas": {
+  "mesa": ["brown_mushroom_block ~2", "red_mushroom_block ~2", "mushroom_stem", "{m}_slab[type=top]", "{m}_trapdoor[half=top,open=false]"],
+  "velador": ["mushroom_stem ~2", "brown_mushroom_block", "moss_block", "{m}_planks"],
+  "taburete": ["{m}_slab[type=bottom]", "brown_mushroom_block", "red_mushroom_block"],
+  "silla": ["{m}_stairs[half=bottom]"],
+  "barrica": ["barrel[facing=up]", "composter ~2", "decorated_pot ~2", "farmersdelight:wooden_basket", "mushroom_stem"],
+  "alacena": ["barrel", "composter", "farmersdelight:{m}_cabinet"],
+  "saco": ["brown_mushroom_block", "moss_block", "hay_block", "composter"],
+  "poste": ["{m}_fence ~2"],
+  "viga": ["mushroom_stem", "stripped_{m}_log"],
+  "ladrillo": ["mossy_cobblestone", "mossy_stone_bricks", "mud_bricks"],
+  "luz_mesa": ["orange_candle[candles=3,lit=true]", "{c}_candle[candles=2,lit=true]", "candle[candles=3,lit=true]"],
+  "luz_piso": ["shroomlight ~2", "lantern"],
+  "luz_techo": ["shroomlight", "lantern[hanging=true] ~2"],
+  "alfombra": ["{c}_carpet ~2", "moss_carpet"],
+  "maceta": ["potted_red_mushroom", "potted_brown_mushroom", "potted_fern", "potted_azalea_bush"],
+  "planta": ["potted_azalea_bush", "potted_red_mushroom", "potted_brown_mushroom"],
+  "seco": ["potted_dead_bush", "potted_brown_mushroom"],
+  "comida": ["marco[facing=up]|item:mushroom_stew", "marco[facing=up]|item:red_mushroom", "marco[facing=up]|item:brown_mushroom", "marco[facing=up]|item:suspicious_stew", "marco[facing=up]|item:bowl"],
+  "colgado": ["marco|item:brown_mushroom", "marco|item:red_mushroom", "marco|item:glass_bottle", "marco|item:brown_mushroom"],
+  "recuerdo": ["potted_red_mushroom", "potted_brown_mushroom", "mushroom_stem"]
+ },
+ "puede": ["dark_oak_*", "stripped_dark_oak_*", "*_mushroom_block", "mushroom_stem", "red_mushroom", "brown_mushroom", "shroomlight", "moss_block", "moss_carpet", "mossy_*", "mud_brick*", "azalea", "glow_lichen", "hanging_roots", "mycelium", "podzol"],
+ "jamas": ["*sandstone*", "sand", "potted_cactus", "*ice", "snow*", "*copper*", "deepslate*", "*blackstone*", "anvil", "iron_*", "*_terracotta", "terracotta", "polished_*", "*coral*", "melon", "lightning_rod", "glass", "*_stained_glass"]
+}

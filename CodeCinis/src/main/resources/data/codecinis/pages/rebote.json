@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:rebote",
+  "index": 842,
+  "type": "conjuro",
+  "pillar": "oficio",
+  "margin": "lejos",
+  "cost": 10,
+  "effect": "codecinis:rebote",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "lo_tiene": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:charcoal"
+      ]
+     }
+    ]
+   }
+  },
+  "tiene_la_receta": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipe": "codecinis:botanico_de_ceniza"
+   }
+  }
+ },
+ "requirements": [
+  [
+   "lo_tiene",
+   "tiene_la_receta"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "codecinis:botanico_de_ceniza"
+  ]
+ },
+ "sends_telemetry_event": false
+}

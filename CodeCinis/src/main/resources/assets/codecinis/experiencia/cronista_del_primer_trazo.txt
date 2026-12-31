@@ -1,0 +1,4 @@
+id cronista_del_primer_trazo
+material experiencia polvo color=141218,d8c698
+gesto recorre
+numero ebdca0

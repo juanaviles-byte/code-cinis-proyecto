@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:quietud",
+ "index": 867,
+ "type": "conjuro",
+ "pillar": "temple",
+ "margin": "lejos",
+ "cost": 14,
+ "effect": "codecinis:quietud",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

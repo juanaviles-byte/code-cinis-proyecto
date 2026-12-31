@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["PLP", " H "], "key": {"P": {"item": "minecraft:paper"}, "L": {"tag": "minecraft:wool"}, "H": {"item": "codecinis:hilo_rojo"}}, "result": {"item": "codecinis:venda_escrita", "count": 2}}

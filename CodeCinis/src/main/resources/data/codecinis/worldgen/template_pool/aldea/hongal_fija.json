@@ -1,0 +1,15 @@
+{
+ "name": "codecinis:aldea/hongal_fija",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "codecinis:aldea/hongal/copias_2",
+    "processors": "minecraft:empty",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "maderas": ["acacia", "acacia", "acacia", "dark_oak"],
+ "colores": ["orange red", "yellow brown", "red white", "brown orange", "lime yellow", "white orange", "orange yellow"],
+ "cosas": {
+  "mesa": ["{m}_slab[type=top] ~2", "{m}_trapdoor[half=top,open=false] ~2", "terracotta", "brown_terracotta"],
+  "velador": ["terracotta", "orange_terracotta", "{m}_planks"],
+  "taburete": ["{m}_slab[type=bottom]", "brown_carpet"],
+  "barrica": ["decorated_pot ~3", "barrel[facing=up]", "barrel ~2", "farmersdelight:{m}_cabinet"],
+  "vasija": ["decorated_pot"],
+  "ladrillo": ["terracotta ~2", "red_terracotta", "bricks", "yellow_terracotta"],
+  "alfombra": ["brown_carpet", "{c}_carpet ~2"],
+  "maceta": ["potted_acacia_sapling", "potted_dead_bush", "potted_orange_tulip", "potted_dandelion", "potted_cactus"],
+  "saco": ["hay_block ~3", "melon ~2", "farmersdelight:tomato_crate"],
+  "planta": ["potted_acacia_sapling", "melon"],
+  "comida": ["marco[facing=up]|item:melon_slice", "marco[facing=up]|item:cooked_beef", "marco[facing=up]|item:bread", "marco[facing=up]|item:cooked_mutton", "marco[facing=up]|item:bowl"],
+  "colgado": ["marco|item:leather", "marco|item:leather", "marco|item:leather", "marco|item:string", "marco|item:cooked_beef"],
+  "recuerdo": ["melon", "orange_terracotta", "potted_acacia_sapling"]
+ },
+ "puede": ["acacia_*", "stripped_acacia_*", "dark_oak_*", "stripped_dark_oak_*", "terracotta", "*_terracotta", "melon", "mud_brick*", "packed_mud"],
+ "jamas": ["*sandstone*", "*ice", "snow*", "*moss*", "*_mushroom*", "mushroom_stem", "shroomlight", "*copper*", "deepslate*", "prismarine*", "mangrove_*", "*coral*"]
+}

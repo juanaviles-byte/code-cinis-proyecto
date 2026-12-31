@@ -1,0 +1,12 @@
+{
+  "id": "codecinis:plomada",
+  "index": 883,
+  "type": "conjuro",
+  "pillar": "oficio",
+  "margin": "ancho",
+  "cost": 12,
+  "effect": "codecinis:plomada",
+  "sources": [
+    { "from": "la_clase", "mark": "ceniza" }
+  ]
+}

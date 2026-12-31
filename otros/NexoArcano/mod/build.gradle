@@ -1,0 +1,36 @@
+// El mod chico: lee la clase de solo lectura de Code Cinis y la manda a la tablet. Misma base que Code Cinis (Forge 1.20.1-47.4.28).
+plugins {
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+    id 'org.parchmentmc.librarian.forgegradle' version '1.2.0'
+}
+version = '0.3.4'
+group = 'nexo.enlace'
+base { archivesName = 'nexoarcano-enlace' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+// El vínculo es el mismo de la app y del simulador: no hay copia.
+sourceSets { main { java { srcDirs = ['src', 'src-juego', '../comun/src']; include 'nexo/enlace/**', 'nexo/red/**' }; resources { srcDirs = ['src/recursos'] } } }
+
+minecraft { mappings channel: 'parchment', version: '2023.09.03-1.20.1' }
+dependencies { minecraft 'net.minecraftforge:forge:1.20.1-47.4.28' }
+jar { finalizedBy 'reobfJar' }
+
+// La prueba dentro del juego: «gradlew -Pjuego=<carpeta> runClient». La carpeta es una copia aparte, con el JAR de Code Cinis adentro. Nada de esto va en el mod.
+if (project.hasProperty('juego')) {
+    def aparte = file(project.property('juego'))
+    buildDir = new File(aparte, 'armado')
+    sourceSets.main.java.srcDir 'pruebas-juego'
+    repositories { flatDir { dirs aparte } }
+    dependencies { runtimeOnly fg.deobf('local:codecinis:0.1.0') }
+    minecraft { runs { client {
+        workingDirectory new File(aparte, 'partida').path
+        if (project.hasProperty('telefono')) args '--width', '1280', '--height', '720'
+        jvmArgs project.hasProperty('telefono') ? '-Xmx900m' : '-Xmx1100m', "-Duser.home=${new File(aparte, project.hasProperty('telefono') ? 'casa-telefono' : project.hasProperty('verdad') ? 'casa-verdad' : 'casa').path}"
+        property 'nexo.udp', project.hasProperty('verdad') ? '47812' : '47932'
+        if (project.hasProperty('verdad')) property 'nexo.verdad', 'true'
+        property 'nexo.prueba', aparte.path
+        property 'forge.logging.console.level', 'warn'
+        mods { nexoarcano_enlace { source sourceSets.main } }
+    } } }
+}

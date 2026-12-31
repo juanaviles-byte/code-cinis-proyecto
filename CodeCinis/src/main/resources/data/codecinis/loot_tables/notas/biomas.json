@@ -1,0 +1,140 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "biome": "nyctophobia:haunted_forest"
+          }
+        },
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{title:\"Aviso para Quien Entre Hablando\",author:\"Nolvesh Arda\",pages:[\"{\\\"text\\\": \\\"Vine a esconder una caja. No diré qué tenía. Conté cuarenta pasos desde el tronco pelado y la dejé entre unos helechos.\\\"}\",\"{\\\"text\\\": \\\"Volví a los tres días. Había catorce troncos pelados. Conté cuarenta pasos desde cada uno. Encontré cinco cajas. Ninguna era la mía.\\\"}\",\"{\\\"text\\\": \\\"No abrí ninguna. Les puse musgo encima, para que se notaran menos. A la vuelta, alguien había hecho lo mismo con mis huellas.\\\"}\",\"{\\\"text\\\": \\\"Si entras, entra callando. Y si encuentras una caja con un nudo mal hecho, no es de nadie. Es mía. Digo, de nadie.\\\"}\"]}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "biome": "nyctophobia:deep_dark_forest"
+          }
+        },
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{title:\"Cuenta de Árboles, Sin Terminar\",author:\"Edgorn Pilt\",pages:[\"{\\\"text\\\": \\\"Me pagan por árbol contado. El primer día llegué a doscientos doce y até un hilo en el último, para seguir desde ahí.\\\"}\",\"{\\\"text\\\": \\\"Segundo día: el hilo estaba en un árbol del medio. Detrás había otros. Más delgados, pero árboles. Los sumé.\\\"}\",\"{\\\"text\\\": \\\"Quinto día: ya no ato hilos. Me siento y espero a que terminen. No terminan. Cobré hasta el trescientos y devolví el lápiz.\\\"}\",\"{\\\"text\\\": \\\"A quien siga con la cuenta: parta desde afuera y camine rápido. Y no deje la chaqueta colgada. La mía tiene hojas en las mangas.\\\"}\"]}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "biome": "nyctophobia:burnt_forest"
+          }
+        },
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{title:\"Yo Solo Fui a Dejar el Pan\",author:\"Kelthaur Riss\",pages:[\"{\\\"text\\\": \\\"Dicen que el fuego partió en mi fogata. Yo no hice ninguna fogata. Fui a dejar el pan, como todos los martes, y el pan ya iba hecho.\\\"}\",\"{\\\"text\\\": \\\"La fogata la hicieron seis vecinos. Discutían dónde poner la mesa. Cada uno la quería donde la había puesto su padre. Llevaban así desde la mañana.\\\"}\",\"{\\\"text\\\": \\\"Entonces el viento dobló. No sopló: dobló, como quien encuentra la calle. Después de eso nadie siguió discutiendo por la mesa.\\\"}\",\"{\\\"text\\\": \\\"Salimos los siete, tiznados y enteros. Armamos el pueblo en otra parte y quedó mejor. Eso no se dice. Lo dejo escrito aquí, donde no viene nadie.\\\"}\"]}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "biome": "nyctophobia:haunted_lakes"
+          }
+        },
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{title:\"Reclamo por una Bota Devuelta\",author:\"Mirvanne Toss\",pages:[\"{\\\"text\\\": \\\"Lavo ropa ajena en la orilla. El agua se ve terrible y lava precioso. Un lunes se me hundió una bota.\\\"}\",\"{\\\"text\\\": \\\"El martes estaba sobre una piedra, seca, con el cordón amarrado. El nudo era el de mi hermano. Mi hermano falta hace nueve inviernos.\\\"}\",\"{\\\"text\\\": \\\"El miércoles tiré la otra bota, a propósito. El jueves volvió. El mismo nudo. Me quedé con las dos puestas hasta la noche.\\\"}\",\"{\\\"text\\\": \\\"Esto es un reclamo: el nudo queda muy apretado y me demoro mucho en soltarlo. Que siga así.\\\"}\"]}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "biome": "nyctophobia:marshlands"
+          }
+        },
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{title:\"Acta de una Llegada Tarde\",author:\"Hraska Dolm\",pages:[\"{\\\"text\\\": \\\"Salimos doce al relevo. El plan decía media jornada. El plan lo hizo alguien que no ha visto El Remojo.\\\"}\",\"{\\\"text\\\": \\\"A la tercera hora se hundió la carreta. A la cuarta, el ánimo. Nos amarramos con la cuerda de la carreta, porque del ánimo no había de dónde tirar.\\\"}\",\"{\\\"text\\\": \\\"Cuando alguien se quedaba, la cuerda se ponía dura y parábamos. Nadie gritó. Se comía algo y se seguía.\\\"}\",\"{\\\"text\\\": \\\"Llegamos al amanecer, los doce. Preguntaron por qué tan tarde. Mostré la cuerda. Tenía trece nudos. No los volví a contar.\\\"}\"]}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

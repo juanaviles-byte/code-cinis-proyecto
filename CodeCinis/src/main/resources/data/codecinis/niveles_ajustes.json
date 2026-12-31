@@ -1,0 +1,8 @@
+{
+ "encendido": true,
+ "propias": {
+  "monarca_del_abismo": ["eco", "sombra", "deshace", "marcha"],
+  "invocador_de_materia": ["constructo", "derrumbe"],
+  "cazador_de_sombras": ["bestia", "mana"]
+ }
+}

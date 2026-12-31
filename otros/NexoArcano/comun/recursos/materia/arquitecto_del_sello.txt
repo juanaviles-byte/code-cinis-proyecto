@@ -1,0 +1,17 @@
+# La materia del Arquitecto del Sello: tiza que cae al trazar, luz que corre como agua por la línea, tinta que se seca y tinta que se corre.
+material tiza polvo color=f4fbff,d8f0fa,b8dcee densidad=6 resbala=.7
+reaccion tiza vacio -> vacio vacio .035
+material luz_agua liquido color=e4faff,c0ecff,98dcf8,d4f4ff cresta=ffffff densidad=9 reparte=40
+material destello fuego color=ffffff,dff6ff,98dcf8,4a9cc4 vida=20
+material mota gas color=f4fdff,b8ecff,84d0f0c0 vida=60 lento=.5
+material tinta_seca solido color=9a8a70,8a7a62,a89a80,7a6c56
+reaccion tinta_seca vacio -> polvo_seco vacio .0012
+material polvo_seco polvo color=8a7a62,7a6c56,a89a80 densidad=8 resbala=.4
+reaccion polvo_seco vacio -> vacio vacio .012
+material tinta_corrida liquido color=0c0812,1a1024,2a1a3c,3e2658 cresta=6a4a90 densidad=9 reparte=2 lento=.82
+reaccion tinta_corrida vacio -> vacio vacio .0022
+
+# El barrido: luz clara que deja polvo de piedra.
+material barrido_vivo fuego color=ffffff,dff6ff,98dcf8,5a9cc0 vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=d8d0cc,a8a0a0,f4eeea,beb6b4 densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

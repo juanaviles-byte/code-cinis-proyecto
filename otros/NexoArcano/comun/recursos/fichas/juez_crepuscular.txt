@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id juez_crepuscular
+nombre Juez Crepuscular
+pilares vigilia sombras
+frase Entre la luz y la sombra hay una línea. Alguien tiene que ponerla. El mazo no discute. Espera.
+artefacto La línea
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 20182e 2a1c3e 7a48e0 a8dcff f4fcff
+brasa apagada 45423f 5d5a57 3a3735 4c4845 605b57
+brasa mala 4a5056 8d949c 6b737c a3acb5 bcc5cd

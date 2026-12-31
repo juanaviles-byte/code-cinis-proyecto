@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:cadena_abierta",
+ "index": 851,
+ "type": "conjuro",
+ "pillar": "corrupcion",
+ "margin": "lejos",
+ "cost": 14,
+ "effect": "codecinis:cadena_abierta",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:puno_prestado",
+ "index": 814,
+ "type": "conjuro",
+ "pillar": "oficio",
+ "margin": "lejos",
+ "cost": 12,
+ "effect": "codecinis:puno_prestado",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

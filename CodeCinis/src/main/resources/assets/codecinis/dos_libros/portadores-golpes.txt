@@ -1,0 +1,22 @@
+# Los conjuros de cada magia cuando los lanza un portador. magia|clave|forma:alcance:ancho:aviso:golpe:descansa:efectos|nombre|que hacer
+alquimia|frasco|CIRCULO:12:2.5:30:13:70:lento=30+impregna|Frasco|Sal del círculo.
+alquimia|vapor|ABANICO:6.5:40:28:10:110:debil=50|Vapor|Ponte a su lado.
+alquimia|sorbo|SI:0:0:34:0:260:cura=9|Sorbo|Golpéalo y se le corta.
+vigilia|rayo|LINEA:16:.8:30:13:80:senala|Rayo de vigilia|Da un paso al lado.
+vigilia|punto|CIRCULO:13:1.9:24:10:70:|Punto marcado|Muévete de ahí.
+vigilia|calma|SI:0:0:24:0:240:guarda=50|Calma|Espera: tiene la guardia puesta.
+sombras|paso|PASO:12:1.9:26:12:90:distrae|Paso de sombra|Cambia de lugar.
+sombras|lengua|LINEA:10:1:28:11:80:lento=40|Lengua de sombra|Da un paso al lado.
+sombras|manto|SI:0:0:22:0:260:oculto=50|Manto|Se borra. No te quedes quieto.
+corrupcion|bebe|LINEA:11:1:32:10:90:bebe=.5|Sed|Da un paso al lado: lo que te quita, lo gana.
+corrupcion|charco|CIRCULO:12:3:36:8:110:quema=6|Charco|Sal del círculo.
+corrupcion|peso|ABANICO:5.5:45:28:11:100:debil=60|Peso|Retrocede o ponte a su lado.
+virtud|columna|CIRCULO:12:2.3:28:12:70:|Columna|Sal del círculo.
+virtud|onda|CORONA:9:3:32:11:110:empuja=1|Onda|Acércate.
+virtud|amparo|SI:0:0:36:0:260:cura=10|Amparo|Golpéalo y se le corta.
+oficio|raices|LINEA:12:1.2:32:9:90:sujeta=30|Raíces|Da un paso al lado.
+oficio|astillas|ABANICO:7.5:34:28:11:80:|Astillas|Ponte a su lado.
+oficio|corteza|SI:0:0:30:0:260:escudo=10|Corteza|Golpéalo y se le corta.
+temple|embiste|PASO:9:2:28:14:100:empuja=.9|Embestida|Hazte a un lado.
+temple|pisada|PISADA:4.4:0:26:12:80:quiebra|Pisada|Aléjate cuatro bloques.
+temple|guardia|SI:0:0:18:0:220:guarda=50|Guardia|Espera: tiene la guardia puesta.

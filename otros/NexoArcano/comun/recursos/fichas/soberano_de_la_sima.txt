@@ -1,0 +1,11 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id soberano_de_la_sima
+nombre Soberano de la Sima
+pilares oficio sombras
+# La frase de portada la escribe el chat de historias. Mientras tanto se repite el nombre, porque el lector no acepta una vacía.
+frase Soberano de la Sima
+artefacto La máscara
+# brasa: dos tonos hondos, el calor de abajo (el color del segundo pilar), el que manda y el más vivo
+brasa viva 14121c 221c34 5a34b0 8c64f0 d8c4ff
+brasa apagada 3a3942 4c4b56 302f38 44434e 5c5b68
+brasa mala 09080c 141218 1e1430 3a2a5a 6a5a8a

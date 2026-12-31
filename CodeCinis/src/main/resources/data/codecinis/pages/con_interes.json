@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:con_interes",
+ "index": 856,
+ "type": "conjuro",
+ "pillar": "corrupcion",
+ "margin": "lejos",
+ "cost": 10,
+ "effect": "codecinis:con_interes",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

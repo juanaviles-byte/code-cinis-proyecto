@@ -1,0 +1,4 @@
+# solo la edicion del autor
+41|Atrápala con una carta en blanco.
+42|Hiérela, dóblala con la máscara y guárdala: L2 dos veces.
+44|Tráela con hilos: con tres distintas te queda su carta.

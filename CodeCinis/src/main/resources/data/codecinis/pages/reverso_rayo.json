@@ -1,0 +1,14 @@
+{
+ "id": "codecinis:reverso_rayo",
+ "index": 906,
+ "type": "conjuro",
+ "cost": 5,
+ "effect": "codecinis:reverso_rayo",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ],
+ "margin": "lejos"
+}

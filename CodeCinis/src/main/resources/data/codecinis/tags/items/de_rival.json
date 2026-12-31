@@ -1,0 +1,27 @@
+{
+ "replace": false,
+ "values": [
+  "minecraft:rotten_flesh",
+  "minecraft:ender_pearl",
+  "minecraft:bone",
+  "minecraft:arrow",
+  "minecraft:crossbow",
+  "minecraft:spider_eye",
+  "minecraft:string",
+  "minecraft:slime_ball",
+  "minecraft:magma_cream",
+  "minecraft:gunpowder",
+  "minecraft:leather",
+  "minecraft:saddle",
+  "minecraft:iron_axe",
+  "minecraft:golden_axe",
+  "minecraft:phantom_membrane",
+  "minecraft:blaze_rod",
+  "minecraft:ghast_tear",
+  "minecraft:glass_bottle",
+  "minecraft:prismarine_shard",
+  "minecraft:emerald",
+  "minecraft:cobblestone",
+  "minecraft:chorus_fruit"
+ ]
+}

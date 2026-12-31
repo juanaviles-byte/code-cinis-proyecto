@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "lo_tiene": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "minecraft:rotten_flesh"
+      ]
+     }
+    ]
+   }
+  },
+  "tiene_la_receta": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipe": "codecinis:nigromante_de_escoria"
+   }
+  }
+ },
+ "requirements": [
+  [
+   "lo_tiene",
+   "tiene_la_receta"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "codecinis:nigromante_de_escoria"
+  ]
+ },
+ "sends_telemetry_event": false
+}

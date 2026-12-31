@@ -1,0 +1,398 @@
+{
+ "nombre": "Libro del Juez Crepuscular",
+ "orden": 3,
+ "tapa_frente": "piedra_negra",
+ "tapa_atras": "piedra_negra",
+ "lomo": "cuero_oscuro",
+ "costilla": "costilla",
+ "esquinas": "purpura_claro",
+ "esquinas_lomo": false,
+ "materiales": {
+  "cuarzo": {
+   "colores": [
+    "#E6DEDA",
+    "#DCD3CF",
+    "#EEE8E4",
+    "#D2C9C5"
+   ]
+  },
+  "cuarzo_gris": {
+   "colores": [
+    "#C9BFBB"
+   ],
+   "patron": "liso"
+  },
+  "piedra_negra": {
+   "colores": [
+    "#3A3638",
+    "#322F31",
+    "#434043",
+    "#2C292B"
+   ]
+  },
+  "purpura": {
+   "colores": [
+    "#6A3F7A",
+    "#5E366E",
+    "#77498A"
+   ]
+  },
+  "purpura_claro": {
+   "colores": [
+    "#A070C0",
+    "#9464B4",
+    "#AC7ECC"
+   ]
+  },
+  "pagina": {
+   "colores": [
+    "#E9DFC8",
+    "#E3D8BF",
+    "#EEE6D2"
+   ]
+  },
+  "mancha": {
+   "colores": [
+    "#C9BDA6"
+   ]
+  },
+  "tinta": {
+   "colores": [
+    "#2E2A40",
+    "#262238"
+   ],
+   "patron": "ruido",
+   "encendido": [
+    "#C090FF",
+    "#F0E0FF"
+   ]
+  },
+  "adorno_a": {
+   "colores": [
+    "#B9B4B8",
+    "#A9A4A8"
+   ]
+  },
+  "adorno_b": {
+   "colores": [
+    "#7A4FA8"
+   ],
+   "patron": "liso",
+   "encendido": [
+    "#C8A0FF"
+   ]
+  },
+  "adorno_c": {
+   "colores": [
+    "#B5A8B4",
+    "#AC9FAC",
+    "#BDB1BC"
+   ]
+  }
+ },
+ "leyenda": {
+  "w": "cuarzo",
+  "c": "cuarzo_gris",
+  "k": "piedra_negra",
+  "u": "purpura",
+  "v": "purpura_claro"
+ },
+ "portada": [
+  "wwwwwwkkkkkkkkkk",
+  "wwwwwwkkkkkkkkkk",
+  "wwcwwwkkkkkkkkkk",
+  "wwwwwwkkkkkkkkkk",
+  "wwwwwwwkkkkkkkkk",
+  "wwwcwwwkkkkkkkkk",
+  "wwwwwwwkkkkkkkkk",
+  "wwwwwwwkkkkkkkkk",
+  "wwcwwwwkkkkkkkkk",
+  "wwwwwwwkkkkkkkkk",
+  "wwwwwwwwkkkkkkkk",
+  "wwwwcwwwkkkkkkkk",
+  "wwwwwwwwkkkkkkkk",
+  "wwwwwwwwkkkkkkkk",
+  "wwcwwwwwkkkkkkkk",
+  "wwwwwwwwkkkkkkkk",
+  "wwwwwwwwwkkkkkkk",
+  "wwvvwwwwwkkkkkkk",
+  "wwvvwwwwwkkkkkkk",
+  "wwwwwwwwwkkkkkkk"
+ ],
+ "piezas": [
+  {
+   "nombre": "mazo",
+   "en": "sobre_frente",
+   "pivote": [
+    8.2,
+    0.8,
+    3
+   ],
+   "cajas": [
+    {
+     "de": [
+      7.2,
+      0,
+      3
+     ],
+     "a": [
+      9.2,
+      1.6,
+      19
+     ],
+     "mat": "purpura"
+    },
+    {
+     "de": [
+      6.6,
+      0,
+      2.6
+     ],
+     "a": [
+      9.8,
+      2.2,
+      4.6
+     ],
+     "mat": "purpura"
+    },
+    {
+     "de": [
+      5,
+      0.3,
+      -1.6
+     ],
+     "a": [
+      11.4,
+      4.3,
+      2.8
+     ],
+     "mat": "purpura"
+    },
+    {
+     "de": [
+      2.2,
+      0.3,
+      -1.6
+     ],
+     "a": [
+      5,
+      4.3,
+      2.8
+     ],
+     "mat": "cuarzo"
+    },
+    {
+     "de": [
+      11.4,
+      0.3,
+      -1.6
+     ],
+     "a": [
+      14.2,
+      4.3,
+      2.8
+     ],
+     "mat": "cuarzo"
+    }
+   ],
+   "mov": [
+    {
+     "canal": "abrir",
+     "claves": [
+      {
+       "t": 0.06
+      },
+      {
+       "t": 0.3,
+       "pos": [
+        0,
+        4.5,
+        0
+       ],
+       "suave": "sale"
+      },
+      {
+       "t": 0.7,
+       "pos": [
+        -10.6,
+        -0.8,
+        -11.0
+       ],
+       "rot": [
+        0,
+        0,
+        90
+       ]
+      },
+      {
+       "t": 0.9,
+       "pos": [
+        -10.6,
+        -0.8,
+        -10.0
+       ],
+       "rot": [
+        0,
+        0,
+        90
+       ],
+       "suave": "rebote"
+      }
+     ]
+    },
+    {
+     "canal": "onda",
+     "periodo": 3.4,
+     "rot": [
+      0,
+      2.2,
+      0
+     ],
+     "cuando": "abierto"
+    },
+    {
+     "canal": "lanzar",
+     "cuando": "abierto",
+     "claves": [
+      {
+       "t": 0
+      },
+      {
+       "t": 0.22,
+       "rot": [
+        -30,
+        0,
+        0
+       ],
+       "suave": "entra"
+      },
+      {
+       "t": 0.42,
+       "rot": [
+        7,
+        0,
+        0
+       ],
+       "suave": "sale"
+      },
+      {
+       "t": 1,
+       "rot": [
+        0,
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sonido": {
+  "abrir": [
+   [
+    "minecraft:item.armor.equip_leather",
+    0.4,
+    1.1
+   ],
+   [
+    "minecraft:block.wood.hit",
+    0.7,
+    0.7,
+    3
+   ],
+   [
+    "minecraft:item.book.page_turn",
+    0.8,
+    0.85,
+    6
+   ],
+   [
+    "minecraft:block.deepslate_tiles.place",
+    0.6,
+    0.9,
+    14
+   ]
+  ],
+  "cerrar": [
+   [
+    "minecraft:item.book.page_turn",
+    0.55,
+    0.7
+   ],
+   [
+    "minecraft:block.deepslate_tiles.place",
+    0.7,
+    0.75,
+    5
+   ],
+   [
+    "minecraft:block.wood.place",
+    0.6,
+    0.7,
+    7
+   ]
+  ],
+  "lanzar": [
+   [
+    "minecraft:block.wood.place",
+    0.9,
+    0.6,
+    3
+   ],
+   [
+    "minecraft:block.deepslate_tiles.hit",
+    0.5,
+    0.8,
+    4
+   ]
+  ]
+ },
+ "brasa": [
+  "virtud",
+  "sombras"
+ ],
+ "dibujos": {
+  "pagina_izq": [
+   "...............",
+   "............11.",
+   ".............1.",
+   "...............",
+   "...............",
+   "...............",
+   "32.............",
+   "33.............",
+   "3332...........",
+   "3333...........",
+   "333332.........",
+   "333333.........",
+   "33333332.......",
+   "33333333.......",
+   "3333333332.....",
+   "3333333333...1.",
+   "33333333332.11.",
+   "333333333333..."
+  ],
+  "pagina_der": [
+   "...............",
+   ".111.......111.",
+   ".12.........21.",
+   ".1...........1.",
+   "...............",
+   "...............",
+   "...............",
+   "...............",
+   "...............",
+   "...............",
+   "...............",
+   "...............",
+   "...............",
+   "...............",
+   ".1...........1.",
+   ".12.........21.",
+   ".111.......111.",
+   "..............."
+  ]
+ },
+ "clase": 10
+}

@@ -1,0 +1,45 @@
+# Ficha común: vale para la versión base (libro) y la cúbica (Bloques).
+id baluarte_del_temple-escudo
+nombre Escudo de vetas
+clase baluarte_del_temple
+pilares temple
+pedido escudo | propuesta: el juego todavía no lo tiene | un byte: 0 Onda, 1 Guarda
+
+[gesto] igual en las dos
+Presionar sobre las grietas hasta llenarlas de oro y elegir cómo soltará su fuerza: Onda o Guarda.
+Usa el gesto común «marcar el pulso» (`Pulso`): con el latido entra más oro. Acertarle no da ventaja.
+Se puede deshacer: «Vaciar» devuelve todo, hasta 1,4 segundos después de quedar listo. Repetirlo no da nada.
+
+[estados] iguales en las dos
+quieto            escudo con las grietas vacías y hondas
+tomado            el oro llena las grietas de abajo hacia arriba
+listo             el oro se endurece; todavía se puede vaciar
+aceptado          una ola de luz recorre las vetas: en círculos si es Onda, de abajo hacia arriba si es Guarda
+faltan materiales el oro se vuelve plomo gris y se cae como polvo
+aquí no se puede  el escudo tiembla y el oro se escurre por la punta
+mala senda        el oro se pone negro y espeso, y se va
+
+[materia viva] recursos/materia/baluarte_del_temple.txt
+suelta     oro líquido
+reacciona  se endurece al quedar listo; plomo o negro si el juego dice que no
+deja       nada: lo que se escurre desaparece
+barrido    vetas de oro que dejan polvo de piedra
+
+[diseño base] base/nexo/motor/EscudoBase.java
+Escudo de piedra oscura con canto de oro, de pie en su soporte de madera. Dos placas de piedra muestran Onda y Guarda.
+El canto también cambia: gris si faltan materiales, oscuro en mala senda.
+En la versión base la ola de luz es siempre en círculos: solo muestra Onda.
+colores piedra 3a363c 565058 · oro f0ac24 d08a14 · madera 643c22 7e5030
+Por ahora muestra los estados; falta unirla al dedo.
+
+[diseño cúbico] src/nexo/bloques/EscudoBloques.java
+Escudo de cubos con borde de bloques de oro, frente a un muro de ladrillo oscuro. Onda y Guarda van en casillas, con una barra de llenado.
+colores piedra 3a363c 545058 · oro d08a14 f0ac24 ffd860 · muro 38343a 4a454c
+
+[en el juego] propuesta, sin construir
+El escudo de la mano muestra sus vetas encendidas. La siguiente vez que se usa suelta una onda o una cúpula, según lo elegido.
+La fuerza, el alcance y el costo los decide el juego.
+
+[peso de dibujo] medido en el PC
+cúbico  6 llamadas y unos 3.770 triángulos en toda la pantalla; 1.584 son del escudo
+base    unos 9.600; es el más pesado del grupo triángulos del artefacto, sumados a los del libro

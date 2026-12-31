@@ -1,0 +1,23 @@
+# numero|id|nombre|ventaja|costo. Derecho: ventaja completa y costo a la mitad. Al reves: ventaja a la mitad y costo completo
+0|caminante|El Caminante|Caminas más rápido|Un corazón menos
+1|mano|La Mano|Pegas más fuerte|Te da más hambre
+2|guardiana|La Guardiana|Recibes menos daño|Caminas más lento
+3|huerta|La Huerta|Te curas de a poco|Pegas menos
+4|baluarte|El Baluarte|Más armadura|Caminas más lento
+5|maestro|El Maestro|Ganas más experiencia|Menos armadura
+6|compadres|Los Compadres|Tus criaturas resisten más|Pegas menos
+7|carreta|La Carreta|Caminas mucho más rápido|Las caídas duelen más
+8|bestia|La Bestia|Pegas mucho más fuerte|Recibes más daño
+9|farol|El Farol|Ves en la oscuridad|Un corazón menos
+10|molino|El Molino|Más suerte al buscar|Te da más hambre
+11|balanza|La Balanza|Recibes menos daño|Haces menos daño
+12|volteado|El Volteado|Las caídas no duelen|Recibes más daño
+13|cosecha|La Cosecha|Te curas al vencer|Un corazón menos
+14|aguas|Las Aguas|Respiras bajo el agua|El fuego duele más
+15|trato|El Trato|Pegas mucho más fuerte|Dos corazones menos
+16|torre|La Torre|Tres corazones más|Caminas más lento
+17|estrella|La Estrella|La Brasa vuelve el doble de rápido|Un corazón menos
+18|luna|La Luna|De noche pegas más fuerte|De día haces menos daño
+19|sol|El Sol|De día te curas de a poco|De noche haces menos daño
+20|campana|La Campana|Una vez, un golpe mortal te deja en pie|Haces menos daño
+21|arbol|El Árbol|Dos corazones más y más fuerza|Te da el doble de hambre

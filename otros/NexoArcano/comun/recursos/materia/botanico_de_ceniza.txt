@@ -1,0 +1,4 @@
+# El barrido del Botánico: brasa que deja ceniza y esporas.
+material barrido_vivo fuego color=ffe27a,ff9a1e,b8500c,35521f vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=8f8a86,6a6562,9bf04a,5f9434 densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

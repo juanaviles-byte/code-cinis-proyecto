@@ -1,0 +1,14 @@
+{
+ "id": "codecinis:reverso_agua",
+ "index": 904,
+ "type": "conjuro",
+ "cost": 5,
+ "effect": "codecinis:reverso_agua",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ],
+ "margin": "lejos"
+}

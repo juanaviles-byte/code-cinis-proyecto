@@ -1,0 +1,12 @@
+{
+  "id": "codecinis:mano_de_abajo",
+  "index": 880,
+  "type": "conjuro",
+  "pillar": "sombras",
+  "margin": "lejos",
+  "cost": 10,
+  "effect": "codecinis:mano_de_abajo",
+  "sources": [
+    { "from": "la_clase", "mark": "ceniza" }
+  ]
+}

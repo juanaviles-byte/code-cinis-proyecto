@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:un_solo_cuerpo",
+ "index": 855,
+ "type": "conjuro",
+ "pillar": "virtud",
+ "margin": "lejos",
+ "cost": 14,
+ "effect": "codecinis:un_solo_cuerpo",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

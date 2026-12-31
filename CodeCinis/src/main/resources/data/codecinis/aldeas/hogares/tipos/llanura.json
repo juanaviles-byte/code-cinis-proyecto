@@ -1,0 +1,16 @@
+{
+ "maderas": ["oak", "oak", "spruce", "birch"],
+ "colores": ["yellow white", "red white", "green yellow", "light_blue white", "orange yellow", "brown white", "white red", "lime white"],
+ "cosas": {
+  "saco": ["hay_block ~4", "farmersdelight:potato_crate", "farmersdelight:carrot_crate"],
+  "maceta": ["potted_poppy", "potted_dandelion", "potted_cornflower", "potted_oxeye_daisy", "potted_azure_bluet", "potted_red_tulip"],
+  "seco": ["potted_dead_bush"],
+  "comida": ["marco[facing=up]|item:bread", "marco[facing=up]|item:apple", "marco[facing=up]|item:baked_potato", "marco[facing=up]|item:carrot", "marco[facing=up]|item:cooked_beef", "marco[facing=up]|item:egg"],
+  "colgado": ["marco|item:wheat", "marco|item:bread", "marco|item:carrot", "marco|item:iron_hoe", "marco|item:bowl"],
+  "planta": ["potted_oak_sapling", "potted_poppy", "potted_cornflower", "composter"],
+  "recuerdo": ["hay_block", "potted_dandelion", "potted_poppy"],
+  "ladrillo": ["cobblestone ~2", "bricks", "mossy_cobblestone"]
+ },
+ "puede": ["birch_*", "stripped_birch_*", "mossy_cobblestone*", "melon", "pumpkin"],
+ "jamas": ["*sandstone*", "*ice", "prismarine*", "*coral*", "mud_*", "packed_mud", "deepslate*", "*copper*", "mushroom_stem", "*_mushroom_block", "shroomlight", "bamboo_*"]
+}

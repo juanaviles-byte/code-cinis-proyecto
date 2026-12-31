@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:del_reves",
+ "index": 852,
+ "type": "conjuro",
+ "pillar": "virtud",
+ "margin": "lejos",
+ "cost": 10,
+ "effect": "codecinis:del_reves",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

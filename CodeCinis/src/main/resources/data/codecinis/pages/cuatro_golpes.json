@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:cuatro_golpes",
+ "index": 862,
+ "type": "conjuro",
+ "pillar": "temple",
+ "margin": "lejos",
+ "cost": 10,
+ "effect": "codecinis:cuatro_golpes",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

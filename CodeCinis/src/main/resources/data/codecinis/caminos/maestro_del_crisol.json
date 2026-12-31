@@ -1,0 +1,77 @@
+{
+  "clase": 19,
+  "dificultad": 3,
+  "pilares": [
+    "alquimia",
+    "oficio"
+  ],
+  "habitos": [
+    "METAL",
+    "PIEDRA",
+    "FUEGO"
+  ],
+  "eje": 3,
+  "oferta": "Miraste el metal ponerse rojo sin tocarlo. Mucho rato. O es amor, o es oficio.",
+  "frase": "Nada tiene forma: solo todavía no se ha calentado lo suficiente.",
+  "objeto": "Lingote Dudoso",
+  "lugar": "Un horno alto entre dos metales",
+  "vivencia": {
+    "hecho": "FUNDE",
+    "veces": 4,
+    "distinto": "metal"
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "PON",
+        "que": "#codecinis:metal",
+        "dice": "Un metal"
+      },
+      {
+        "gesto": "PON",
+        "que": "#codecinis:metal",
+        "dice": "Otro que no quiera"
+      },
+      {
+        "gesto": "ESPERA",
+        "ticks": 70,
+        "margen": 20,
+        "dice": "Que tomen el mismo color"
+      },
+      {
+        "gesto": "GOLPEA",
+        "veces": 2,
+        "ticks": 0,
+        "dice": "Ahora"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "HACE",
+    "veces": 1,
+    "cuando": [
+      "dos_metales"
+    ]
+  },
+  "otra": {
+    "hecho": "HACE",
+    "veces": 1,
+    "cuando": [
+      "salio_raro"
+    ]
+  },
+  "eco": {
+    "dice": "Un arma recién sacada del fuego pega más un rato.",
+    "hecho": "FUNDE",
+    "cuando": [],
+    "efecto": "golpe",
+    "cuanto": 10,
+    "descanso": 600
+  },
+  "despide": "Me dejaste un canto fundido. Le da carácter.",
+  "recibe": "Olvida las formas. Hasta tu espada es un charco que se quedó quieto."
+}

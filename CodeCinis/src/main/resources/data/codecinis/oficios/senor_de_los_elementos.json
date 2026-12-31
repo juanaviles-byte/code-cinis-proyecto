@@ -1,0 +1,30 @@
+{
+ "recetas": [
+  {
+   "nombre": "encuentro",
+   "lejos": 16,
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "HECHO",
+     "hecho": "PROPIO_B",
+     "veces": 1,
+     "dice": "Toca una fuente cercana y vuelve al Pedestal"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "PROPIO_B",
+     "veces": 1,
+     "dice": "Ahora trae otro elemento distinto"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Golpea. Agachado, entra primero el segundo"
+    }
+   ],
+   "sale": "codecinis:piedra_de_encuentro",
+   "cuantos": 1
+  }
+ ]
+}

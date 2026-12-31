@@ -1,0 +1,14 @@
+{
+ "codecinis.back.ui_barra": "Barra de objetos",
+ "codecinis.back.ui_barra.si": "De tu clase",
+ "codecinis.back.ui_barra.no": "De Minecraft",
+ "codecinis.back.ui_inventario": "Inventario",
+ "codecinis.back.ui_inventario.si": "De tu clase",
+ "codecinis.back.ui_inventario.no": "De Minecraft",
+ "codecinis.back.ui_menu": "Menú principal",
+ "codecinis.back.ui_menu.si": "Con los libros",
+ "codecinis.back.ui_menu.no": "De Minecraft",
+ "codecinis.back.ui_particulas": "Partículas de la barra",
+ "codecinis.back.ui_particulas.si": "Sí",
+ "codecinis.back.ui_particulas.no": "No"
+}

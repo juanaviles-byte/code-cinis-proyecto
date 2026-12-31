@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "IK ",
+  "CK ",
+  "I  "
+ ],
+ "key": {
+  "I": {
+   "item": "minecraft:iron_ingot"
+  },
+  "K": {
+   "item": "minecraft:chain"
+  },
+  "C": {
+   "item": "minecraft:leather"
+  }
+ },
+ "result": {
+  "item": "codecinis:caballero_de_la_deuda"
+ }
+}

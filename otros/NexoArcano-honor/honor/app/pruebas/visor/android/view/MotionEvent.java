@@ -1,0 +1,1 @@
+package android.view; public class MotionEvent { public static final int ACTION_DOWN = 0, ACTION_UP = 1, ACTION_MOVE = 2, ACTION_CANCEL = 3; final int q; final float x, y; public MotionEvent(int q, float x, float y) { this.q = q; this.x = x; this.y = y; } public float getX() { return x; } public float getY() { return y; } public int getActionMasked() { return q; } }

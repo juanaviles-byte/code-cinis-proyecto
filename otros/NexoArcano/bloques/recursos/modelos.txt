@@ -1,0 +1,1051 @@
+# Formas de los bloques, medidas en píxeles de 0 a 16. Las letras son texturas que da cada bloque.
+modelo vacio
+modelo cubo
+caja 0 0 0 16 16 16 a arriba=b abajo=c
+# Una ventana con vidrio y, detrás, el cielo de afuera.
+modelo ventanal
+caja 0 0 0 16 16 1 b
+caja 0 0 6 16 16 8 a sin=norte
+modelo losa
+caja 0 0 0 16 8 16 a arriba=b
+modelo alfombra
+caja 0 0 0 16 1 16 a
+modelo columna
+caja 1 0 1 15 16 15 a arriba=b abajo=b
+caja 0 0 0 16 3 16 b
+caja 0 13 0 16 16 16 b
+modelo tubo_x
+caja 0 5 5 16 11 11 a
+caja 6 4 4 10 12 12 b
+modelo tubo_y
+caja 5 0 5 11 16 11 a
+caja 4 6 4 12 10 12 b
+modelo tubo_z
+caja 5 5 0 11 11 16 a
+caja 4 4 6 12 12 10 b
+modelo codo
+caja 5 0 5 11 11 11 a
+caja 11 5 5 16 11 11 a
+caja 4 4 4 12 12 12 b
+modelo caldero
+caja 0 3 0 2 16 16 a arriba=b
+caja 14 3 0 16 16 16 a arriba=b
+caja 2 3 0 14 16 2 a arriba=b
+caja 2 3 14 14 16 16 a arriba=b
+caja 2 3 2 14 4 14 a
+caja 0 0 0 4 3 4 a
+caja 12 0 0 16 3 4 a
+caja 0 0 12 4 3 16 a
+caja 12 0 12 16 3 16 a
+caja 2 4 2 14 15 14 c sin=abajo,norte,sur,este,oeste brilla
+modelo mesa
+caja 0 13 0 16 16 16 a arriba=b
+caja 1 0 1 4 13 4 a
+caja 12 0 1 15 13 4 a
+caja 1 0 12 4 13 15 a
+caja 12 0 12 15 13 15 a
+modelo frasco
+caja 4 0 4 12 1 12 b
+caja 5 1 5 11 5 11 c brilla
+caja 4 1 4 12 7 12 a
+caja 6 7 6 10 11 10 a
+caja 6.5 10 6.5 9.5 12 9.5 d
+modelo matraz
+caja 1 0 1 15 2 15 b
+caja 2 2 2 14 9 14 c brilla
+caja 1 2 1 15 13 15 a
+caja 4 13 4 12 16 12 b
+modelo farol
+caja 5 0 5 11 1 11 a
+caja 5 6 5 11 8 11 a
+caja 6 1 6 10 6 10 b brilla
+caja 5 1 5 6 6 6 a
+caja 10 1 5 11 6 6 a
+caja 5 1 10 6 6 11 a
+caja 10 1 10 11 6 11 a
+caja 7 8 7 9 10 9 a
+caja 7.5 10 7.5 8.5 16 8.5 a
+modelo velas
+caja 3 0 6 5 6 8 a
+caja 8 0 4 10 8 6 a
+caja 10 0 9 12 5 11 a
+caja 3.5 6 6.5 4.5 9 7.5 b brilla
+caja 8.5 8 4.5 9.5 11 5.5 b brilla
+caja 10.5 5 9.5 11.5 8 10.5 b brilla
+modelo cadena
+caja 6 0 7.5 7 6 8.5 a
+caja 9 0 7.5 10 6 8.5 b
+caja 7 0 7.5 9 1 8.5 b
+caja 7 5 7.5 9 6 8.5 a
+caja 7.5 4 6 8.5 12 7 a
+caja 7.5 4 9 8.5 12 10 b
+caja 7.5 4 7 8.5 5 9 b
+caja 7.5 11 7 8.5 12 9 a
+caja 6 10 7.5 7 16 8.5 a
+caja 9 10 7.5 10 16 8.5 b
+caja 7 10 7.5 9 11 8.5 b
+caja 7 15 7.5 9 16 8.5 a
+modelo cadena_x
+caja 0 6 7.5 6 7 8.5 a
+caja 0 9 7.5 6 10 8.5 a
+caja 5 7 7.5 6 9 8.5 a
+caja 0 7 7.5 1 9 8.5 a
+caja 4 7.5 6 12 8.5 7 b
+caja 4 7.5 9 12 8.5 10 b
+caja 4 7.5 7 5 8.5 9 b
+caja 11 7.5 7 12 8.5 9 b
+caja 10 6 7.5 16 7 8.5 a
+caja 10 9 7.5 16 10 8.5 a
+caja 10 7 7.5 11 9 8.5 a
+caja 15 7 7.5 16 9 8.5 a
+modelo yunque
+caja 2 0 2 14 4 14 a
+caja 4 4 3 12 5 13 a
+caja 6 5 4 10 10 12 a
+caja 3 10 0 13 16 16 a arriba=b
+modelo rejilla
+caja 0 13 0 16 15 16 a lados=b
+modelo reja
+caja 0 0 7 16 16 9 a
+modelo cuenta
+caja 0 0 0 16 16 0.1 a sin=norte,este,oeste,arriba,abajo brilla
+modelo estante
+caja 0 0 0 16 16 8 a lados=b sur=a arriba=b
+modelo liquido
+caja 0 0 0 16 14 16 a brilla
+modelo jaula
+caja 0 0 0 3 16 3 a
+caja 13 0 0 16 16 3 a
+caja 0 0 13 3 16 16 a
+caja 13 0 13 16 16 16 a
+caja 3 0 0 13 2 3 b
+caja 3 0 13 13 2 16 b
+caja 0 0 3 3 2 13 b
+caja 13 0 3 16 2 13 b
+caja 3 14 0 13 16 3 b
+caja 3 14 13 13 16 16 b
+caja 0 14 3 3 16 13 b
+caja 13 14 3 16 16 13 b
+modelo cofre
+caja 1 0 1 15 10 15 a
+caja 1 10 1 15 14 15 b
+caja 7 7 15 9 11 16 c
+modelo atril
+caja 0 0 0 16 2 16 a
+caja 4 2 4 12 13 12 a
+caja 1 13 1 15 16 15 b
+# Una planta: dos planos cruzados.
+modelo cruz
+caja 0 0 7.9 16 16 8 a sin=este,oeste,arriba,abajo
+caja 7.9 0 0 8 16 16 a sin=norte,sur,arriba,abajo
+# El mazo del Juez, apoyado sobre su taco.
+modelo mazo
+caja 2 0 3 14 3 13 b
+caja 4 3 4 12 11 12 a
+caja 3 3 3 5 12 13 b
+caja 11 3 3 13 12 13 b
+caja 7 6 12 9 8 16 a
+# ---- piezas grandes: se ponen con «pieza» y pueden pasar de un bloque ----
+modelo candelabro
+caja 9 0 3 23 2 13 a
+caja 12 2 5 20 4 11 a
+caja 15 4 7 17 24 9 a
+caja 13.5 11 5.5 18.5 14 10.5 a
+caja 2 18 7 30 20 9 a
+caja 2 20 7 4 24 9 a
+caja 8.5 20 7 10.5 22 9 a
+caja 21.5 20 7 23.5 22 9 a
+caja 28 20 7 30 24 9 a
+caja 1 24 6 5 25 10 a
+caja 7.5 22 6 11.5 23 10 a
+caja 14 24 6 18 25 10 a
+caja 20.5 22 6 24.5 23 10 a
+caja 27 24 6 31 25 10 a
+caja 1.5 25 6.5 4.5 32 9.5 b
+caja 8 23 6.5 11 32 9.5 b
+caja 14.5 25 6.5 17.5 37 9.5 b
+caja 21 23 6.5 24 32 9.5 b
+caja 27.5 25 6.5 30.5 32 9.5 b
+caja 2.5 32 7.5 3.5 35 8.5 c brilla
+caja 9 32 7.5 10 35 8.5 c brilla
+caja 15.5 37 7.5 16.5 41 8.5 c brilla
+caja 22 32 7.5 23 35 8.5 c brilla
+caja 28.5 32 7.5 29.5 35 8.5 c brilla
+modelo ventana
+caja 0 0 0 3 64 3 a
+caja 45 0 0 48 64 3 a
+caja 0 0 0 48 3 4 a
+caja 3 52 0 8 64 3 a
+caja 40 52 0 45 64 3 a
+caja 8 57 0 14 64 3 a
+caja 34 57 0 40 64 3 a
+caja 14 61 0 34 64 3 a
+caja 15 3 0 16 61 2 a
+caja 32 3 0 33 61 2 a
+caja 3 22 0 45 23 2 a
+caja 3 42 0 45 43 2 a
+modelo pendon
+caja 1 60 1 15 62 3 b
+caja 2 16 1.5 14 60 2.5 a
+caja 2 12 1.5 5 16 2.5 a
+caja 6.5 9 1.5 9.5 16 2.5 a
+caja 11 12 1.5 14 16 2.5 a
+caja 7 34 2.5 9 48 3 b
+caja 4.5 40 2.5 11.5 42 3 b
+modelo escudo_muro
+caja 0 22 0 48 58 2 b
+caja 3 16 0 45 22 2 b
+caja 8 10 0 40 16 2 b
+caja 14 5 0 34 10 2 b
+caja 20 1 0 28 5 2 b
+caja 3 24 2 45 55 4 a
+caja 6 18 2 42 24 4 a
+caja 11 12 2 37 18 4 a
+caja 17 7 2 31 12 4 a
+caja 21 4 2 27 7 4 a
+caja 16 48 4 19 55 4.6 c brilla
+caja 18 42 4 23 48 4.6 c brilla
+caja 22 36 4 25 42 4.6 c brilla
+caja 25 39 4 33 41 4.6 c brilla
+caja 33 41 4 36 46 4.6 c brilla
+caja 36 46 4 42 48 4.6 c brilla
+caja 19 30 4 23 36 4.6 c brilla
+caja 11 31 4 19 33 4.6 c brilla
+caja 7 27 4 11 31 4.6 c brilla
+caja 23 22 4 26 30 4.6 c brilla
+caja 26 24 4 33 26 4.6 c brilla
+caja 21 14 4 24 22 4.6 c brilla
+caja 23 7 4 25 14 4.6 c brilla
+modelo armadura
+caja 3 0 3 13 2 13 b
+caja 7 2 7 9 10 9 b
+caja 3.5 9 5 12.5 21 11 a
+caja 7 11 11 9 20 11.6 c
+caja .5 17 4.5 4 22.5 11.5 a
+caja 12 17 4.5 15.5 22.5 11.5 a
+caja 1 9 6 3 17 10 a
+caja 13 9 6 15 17 10 a
+caja 4.5 22 5 11.5 30 11.5 a
+caja 5 25 11.5 11 26.5 12 b
+caja 7 29.5 4 9 33 12 c
+modelo trozos
+caja 94 67 10 98 71 14 c
+caja 4 22 9 9 27 14 b brilla
+caja 4 60 9 8 64 13 b brilla
+caja 4 14 5 8 18 9 c
+caja 84 66 11 88 70 15 c
+caja 79 10 12 82 13 15 c
+caja 0 42 7 4 46 11 c
+caja -4 61 3 1 66 8 c
+caja -4 37 5 -1 40 8 c
+caja 82 19 11 86 23 15 c
+caja 0 49 7 3 52 10 a
+caja 8 41 13 11 44 16 a
+caja 95 32 12 99 36 16 b brilla
+caja -1 63 12 5 69 18 c
+caja 2 44 15 7 49 20 b brilla
+caja -4 60 15 -1 63 18 a
+caja 76 43 2 81 48 7 b brilla
+caja 2 21 5 6 25 9 a
+caja 81 26 11 87 32 17 b brilla
+caja -2 29 6 2 33 10 a
+caja -1 30 13 3 34 17 a
+caja 2 63 2 5 66 5 c
+caja 4 60 6 10 66 12 b brilla
+caja 85 76 4 88 79 7 a
+caja 3 45 5 7 49 9 b brilla
+caja 78 67 5 81 70 8 c
+caja 0 21 7 4 25 11 b brilla
+caja 1 14 16 4 17 19 a
+caja 92 14 2 95 17 5 c
+caja 79 27 3 82 30 6 c
+modelo gradas
+caja 0 0 0 80 5 30 a
+caja 6 5 0 74 10 20 a
+modelo loma
+caja 0 0 0 80 80 1 d brilla
+caja 12 58 1 30 62 2 e brilla
+caja 17 62 1 25 64 2 e brilla
+caja 48 46 1 72 50 2 e brilla
+caja 54 50 1 66 53 2 e brilla
+caja 0 0 4 80 9 8 a
+caja 6 9 4 34 14 8 a
+caja 14 14 4 27 18 8 a
+caja 52 9 4 80 16 8 a
+caja 60 16 4 74 21 8 a
+caja 39 9 8 41 20 10 c
+caja 34 18 6 46 27 12 b
+caja 36 27 7 44 32 11 b
+caja 11 9 8 13 17 10 c
+caja 7 15 6 17 23 12 b
+caja 9 23 7 15 27 11 b
+modelo rueda_carreta
+caja 10 0 2 22 4 5 a
+caja 10 28 2 22 32 5 a
+caja 0 10 2 4 22 5 a
+caja 28 10 2 32 22 5 a
+caja 5 3 2 10 7 5 a
+caja 22 3 2 27 7 5 a
+caja 5 25 2 10 29 5 a
+caja 22 25 2 27 29 5 a
+caja 2 6 2 6 10 5 a
+caja 26 6 2 30 10 5 a
+caja 2 22 2 6 26 5 a
+caja 26 22 2 30 26 5 a
+caja 15 4 2.5 17 28 4.5 b
+caja 4 15 2.5 28 17 4.5 b
+caja 7 7 2.5 10 10 4.5 b
+caja 10 10 2.5 13 13 4.5 b
+caja 19 19 2.5 22 22 4.5 b
+caja 22 22 2.5 25 25 4.5 b
+caja 22 7 2.5 25 10 4.5 b
+caja 19 10 2.5 22 13 4.5 b
+caja 10 19 2.5 13 22 4.5 b
+caja 7 22 2.5 10 25 4.5 b
+caja 13 13 1.5 19 19 6 c
+modelo manojo
+caja 7.5 11 7.5 8.5 16 8.5 b
+caja 6 9 6 10 11 10 b
+caja 5 3 5 11 9 11 a
+caja 3.5 0 6 6.5 5 9 a
+caja 9.5 -1 6 12.5 5 9 a
+caja 6.5 -3 7 9.5 3 11 a
+modelo campana
+caja 0 18 0 48 23 32 b
+caja 4 23 2 44 30 30 a
+caja 9 30 4 39 38 27 a
+caja 14 38 6 34 46 24 a
+caja 13 46 5 35 49 25 b
+caja 15 49 7 33 80 23 a
+modelo fuelle
+caja 3 0 3 6 8 13 b
+caja 20 0 3 23 8 13 b
+caja 0 8 2 28 10 14 b
+caja 1 10 3 26 13 13 a
+caja 1.5 13 3.5 19 16 12.5 c
+caja 1 16 3 10 19 13 a
+caja 19 13 2 28 15 14 b
+caja 10 16 2 20 18 14 b
+caja 0 19 2 11 21 14 b
+caja -7 19.5 6.5 0 21.5 9.5 b
+caja 28 9 6 40 12 10 d
+modelo chorro
+caja 3 0 0 13 16 2 b
+caja 5 0 2 11 16 4 a brilla
+# La espada enorme del Campeón, con la punta hacia abajo, y sus estandartes.
+modelo espada_muro
+caja 19 20 2.5 29 54 6 a
+caja 15 22 3 19 54 5 c
+caja 29 22 3 33 54 5 c
+caja 22.5 26 6 25.5 54 6.4 d
+caja 17 16 3 31 22 5 c
+caja 20 11 3 28 16 5 c
+caja 22.5 7 3 25.5 11 5 c
+caja 5 54 1.5 43 59 8 b
+caja 3 51 1 10 62 8.5 b
+caja 38 51 1 45 62 8.5 b
+caja 21 53.5 8 27 59.5 9.4 e brilla
+caja 21 59 2 27 69 7 f
+caja 20.5 61 1.8 27.5 62.5 7.4 b
+caja 20.5 65 1.8 27.5 66.5 7.4 b
+caja 19 69 1 29 77 8.4 b
+caja 22 71 8.4 26 75 9.4 e brilla
+modelo estandarte
+caja 1 76 1 31 78 3 b
+caja 3 26 1 29 76 2.2 a
+caja 3 18 1 12 26 2.2 a
+caja 20 18 1 29 26 2.2 a
+caja 3 13 1 8 18 2.2 a
+caja 24 13 1 29 18 2.2 a
+caja 3 26 2.2 5 76 2.6 c
+caja 27 26 2.2 29 76 2.6 c
+caja 13.5 44 2.2 18.5 67 3 d
+caja 14.5 67 2.2 17.5 70 3 d
+caja 15.5 46 3 16.5 66 3.3 b
+caja 9 40 2.2 23 44 3.4 b
+caja 9 44 2.2 11 46 3.4 b
+caja 21 44 2.2 23 46 3.4 b
+caja 14.5 33 2.2 17.5 40 3 c
+caja 13.5 29.5 2.2 18.5 33.5 3.4 b
+modelo armero
+caja 0 0 0 3 34 3 a
+caja 0 0 29 3 34 32 a
+caja 0 30 0 3 34 32 a
+caja 0 6 0 5 9 32 a
+caja 3 9 6 5 38 9 b
+caja 3 38 3 5 40 12 a
+caja 3 40 6.5 5 46 8.5 c
+caja 3 9 15 5 38 18 b
+caja 3 38 12 5 40 21 a
+caja 3 40 15.5 5 46 17.5 c
+caja 3 9 24 5 38 27 b
+caja 3 38 21 5 40 30 a
+caja 3 40 24.5 5 46 26.5 c
+# El catalejo enorme del Vigía, en escalones, y el mástil con su banderín.
+modelo catalejo_grande
+caja -1.43 17 6 3.26 27 16 b
+caja 2 17.4 8.148 8.74 26.6 13.852 a abajo=e
+caja 2.17 19.148 6.4 8.57 24.852 15.6 a abajo=e
+caja 8 19.6 7.652 14.74 30.4 14.348 a abajo=e
+caja 8.17 21.652 5.6 14.57 28.348 16.4 a abajo=e
+caja 14 22.6 7.652 20.74 33.4 14.348 a abajo=e
+caja 14.17 24.652 5.6 20.57 31.348 16.4 a abajo=e
+caja 20 24.2 6.784 26.74 37.8 15.216 b abajo=e
+caja 20.17 26.784 4.2 26.57 35.216 17.8 b abajo=e
+caja 26 27 6.66 32.74 41 15.34 a abajo=e
+caja 26.17 29.66 4 32.57 38.34 18 a abajo=e
+caja 32 30 6.66 38.74 44 15.34 a abajo=e
+caja 32.17 32.66 4 38.57 41.34 18 a abajo=e
+caja 38 33 6.66 44.74 47 15.34 a abajo=e
+caja 38.17 35.66 4 44.57 44.34 18 a abajo=e
+caja 44 34.6 5.792 50.74 51.4 16.208 b abajo=e
+caja 44.17 37.792 2.6 50.57 48.208 19.4 b abajo=e
+caja 50 37.4 5.668 56.74 54.6 16.332 a abajo=e
+caja 50.17 40.668 2.4 56.57 51.332 19.6 a abajo=e
+caja 56 40.4 5.668 62.74 57.6 16.332 a abajo=e
+caja 56.17 43.668 2.4 62.57 54.332 19.6 a abajo=e
+caja 62 43.4 5.668 68.74 60.6 16.332 a abajo=e
+caja 62.17 46.668 2.4 68.57 57.332 19.6 a abajo=e
+caja 68 45 1 74 65 21 b
+caja 74 47 3 75 63 19 c brilla
+caja 31 20 7 41 31 15 b
+caja 32.86 13 8 38.4 22 14 b
+caja 29.5 11 9 34.5 17 13 d
+caja 25.5 7 9 30.5 13 13 d
+caja 21.5 3 9 26.5 9 13 d
+caja 17.5 -1 9 22.5 5 13 d
+caja 37.5 11 9 42.5 17 13 d
+caja 41.5 7 9 46.5 13 13 d
+caja 45.5 3 9 50.5 9 13 d
+caja 49.5 -1 9 54.5 5 13 d
+caja 34 11 12 38 17 16 d
+caja 34 7 15 38 13 19 d
+caja 34 3 18 38 9 22 d
+caja 34 -1 21 38 5 25 d
+modelo mastil
+caja 7 0 7 9.5 66 9.5 a
+caja 6 66 6 10.5 70 10.5 b
+caja 5 0 5 11.5 4 11.5 b
+caja 9.5 44 7.6 13.5 63 8.8 c
+caja 13.5 45.7 7.6 17.5 61.3 8.8 c
+caja 17.5 47.4 7.6 21.5 59.6 8.8 c
+caja 21.5 49.1 7.6 25.5 57.9 8.8 c
+caja 25.5 50.8 7.6 29.5 56.2 8.8 c
+caja 29.5 52.5 7.6 33.5 54.5 8.8 c
+# El cuerpo a medio armar del Invocador, con un brazo más largo y su andamio, y el bloque morado que flota.
+modelo constructo
+caja 12 0 8 52 14 30 c
+caja 18 14 10 46 20 27 c
+caja 24 20 13 40 22 24 f brilla
+caja 16 22 9 48 48 28 a
+caja 20 27 28 35 42 31 a
+caja 36 41 8 51 51 30 a
+caja 24 31 31 31 38 31.6 f brilla
+caja 11 39 14 16 46 23 f brilla
+caja 51 39 14 55 46 23 f brilla
+caja -2 28 11 11 50 26 c
+caja -4 26 9 13 34 28 c
+caja 55 14 12 66 50 25 b
+caja 51 3 8 70 18 29 b
+caja 53 42 10 68 49 27 b
+caja 33 48 14 42 52 23 f brilla
+caja 29 52 9 47 69 27 b
+caja 27 61 20 49 66 29 b
+caja 31 69 12 37 73 20 b
+caja 38 54 27 44 60 27.6 f brilla
+caja -10 0 3 -6 76 7 g
+caja 72 0 3 76 76 7 g
+caja -14 68 3 80 72 7 g
+caja -10 20 3 76 23 6 g
+modelo cubo_morado
+caja 1 1 1 23 23 23 a brilla
+caja 0 0 0 7 7 7 b
+caja 17 0 0 24 7 7 b
+caja 0 17 0 7 24 7 b
+caja 17 17 0 24 24 7 b
+caja 0 0 17 7 7 24 b
+caja 17 0 17 24 7 24 b
+caja 0 17 17 7 24 24 b
+caja 17 17 17 24 24 24 b
+caja 10 0 23 14 24 23.6 b
+caja 0 10 23 24 14 23.6 b
+modelo trono
+caja 2 0 0 46 40 5 a
+caja 8 4 5 40 36 6 b
+caja 0 0 0 6 46 9 c
+caja 42 0 0 48 46 9 c
+caja 6 40 0 42 46 7 c
+caja 10 46 1 38 50 6 c
+caja -1 46 -0 7 49 10 d
+caja 41 46 0 49 49 10 d
+caja 0 0 9 7 13 26 c
+caja 41 0 9 48 13 26 c
+caja -1 13 8 8 16 28 d
+caja 40 13 8 49 16 28 d
+caja 2 16 23 6 22 27 e brilla
+caja 42 16 23 46 22 27 e brilla
+caja 2 49 2 5 58 5 e brilla
+caja 1 49 1 6 52 6 d
+caja 12 50 2 15 60 5 e brilla
+caja 11 50 1 16 53 6 d
+caja 22 50 2 26 70 6 e brilla
+caja 21 50 1 27 53 7 d
+caja 33 50 2 36 60 5 e brilla
+caja 32 50 1 37 53 6 d
+caja 43 49 2 46 58 5 e brilla
+caja 42 49 1 47 52 6 d
+modelo compas
+caja 7.4 6 3 12.6 10 7 b
+caja 67.4 6 3 72.6 10 7 b
+caja 9.6 10 3 15.0 14 7 b
+caja 65.0 10 3 70.4 14 7 b
+caja 11.8 14 3 17.4 18 7 b
+caja 62.6 14 3 68.2 18 7 b
+caja 14.0 18 3 19.8 22 7 a
+caja 60.2 18 3 66.0 22 7 a
+caja 16.2 22 3 22.3 26 7 a
+caja 57.7 22 3 63.8 26 7 a
+caja 18.4 26 3 24.7 30 7 a
+caja 55.3 26 3 61.6 30 7 a
+caja 20.6 30 3 27.1 34 7 a
+caja 52.9 30 3 59.4 34 7 a
+caja 22.8 34 3 29.5 38 7 a
+caja 50.5 34 3 57.2 38 7 a
+caja 25.0 38 3 31.9 42 7 a
+caja 48.1 38 3 55.0 42 7 a
+caja 27.2 42 3 34.3 46 7 a
+caja 45.7 42 3 52.8 46 7 a
+caja 29.4 46 3 36.8 50 7 a
+caja 43.2 46 3 50.6 50 7 a
+caja 31.6 50 3 39.2 54 7 a
+caja 40.8 50 3 48.4 54 7 a
+caja 33.8 54 3 41.6 58 7 a
+caja 38.4 54 3 46.2 58 7 a
+caja 9 0 4 11 6 6 c
+caja 69 0 4 71 6 6 c
+caja 34 56 1 46 68 9 b
+caja 37 59 9 43 65 10 c
+caja 38 68 3 42 74 7 a
+caja 36.5 74 2 43.5 77 8 b
+caja 24 26 4 28 29 6 b
+caja 28 28 4 32 31 6 b
+caja 32 29 4 36 32 6 b
+caja 36 30 4 40 33 6 b
+caja 40 30 4 44 33 6 b
+caja 44 29 4 48 32 6 b
+caja 48 28 4 52 31 6 b
+caja 52 26 4 56 29 6 b
+modelo rueda
+caja 17.9 17 3 29.5 20 8 a
+caja 11.2 20 3 36.2 22.9 8 a
+caja 7.5 22.9 3 14.9 25.9 8 a
+caja 32.5 22.9 3 39.8 25.9 8 a
+caja 5 25.9 3 10.8 28.8 8 a
+caja 36.5 25.9 3 42.4 28.8 8 a
+caja 3.2 28.8 3 8.4 31.8 8 a
+caja 39 28.8 3 44.1 31.8 8 a
+caja 2 31.8 3 6.7 34.8 8 a
+caja 40.6 31.8 3 45.4 34.8 8 a
+caja 1.2 34.8 3 5.7 37.7 8 a
+caja 41.6 34.8 3 46.2 37.7 8 a
+caja 0.8 37.7 3 5.2 40.7 8 a
+caja 42.1 37.7 3 46.6 40.7 8 a
+caja 0.8 40.7 3 5.2 43.6 8 a
+caja 42.1 40.7 3 46.6 43.6 8 a
+caja 1.2 43.6 3 5.7 46.6 8 a
+caja 41.6 43.6 3 46.2 46.6 8 a
+caja 2 46.6 3 6.7 49.6 8 a
+caja 40.6 46.6 3 45.4 49.6 8 a
+caja 3.2 49.6 3 8.4 52.5 8 a
+caja 39 49.6 3 44.1 52.5 8 a
+caja 5 52.5 3 10.8 55.5 8 a
+caja 36.5 52.5 3 42.4 55.5 8 a
+caja 7.5 55.5 3 14.9 58.4 8 a
+caja 32.5 55.5 3 39.8 58.4 8 a
+caja 11.2 58.4 3 36.2 61.4 8 a
+caja 17.9 61.4 3 29.5 64.4 8 a
+caja 15.5 32.5 4 18.5 35.5 7 a
+caja 15.5 45.9 4 18.5 48.8 7 a
+caja 28.9 32.5 4 31.8 35.5 7 a
+caja 28.9 45.9 4 31.8 48.8 7 a
+caja 13.8 30.8 4 16.7 33.7 7 a
+caja 13.8 47.6 4 16.7 50.6 7 a
+caja 30.6 30.8 4 33.6 33.7 7 a
+caja 30.6 47.6 4 33.6 50.6 7 a
+caja 12 29 4 14.9 31.9 7 a
+caja 12 49.4 4 14.9 52.4 7 a
+caja 32.4 29 4 35.4 31.9 7 a
+caja 32.4 49.4 4 35.4 52.4 7 a
+caja 5.9 45.1 0 19.2 58.4 13 b
+caja 5.2 44.4 1 20 46.6 14 a
+caja 28.1 45.1 0 41.4 58.4 13 c
+caja 27.4 44.4 1 42.2 46.6 14 a
+caja 5.9 22.9 0 19.2 36.2 13 d
+caja 5.2 22.2 1 20 24.4 14 a
+caja 28.1 22.9 0 41.4 36.2 13 e
+caja 27.4 22.2 1 42.2 24.4 14 a
+caja 17.8 34.8 0 29.6 46.6 15 f
+modelo farol_jaula
+caja 6 0 6 42 4 42 a
+caja 9 4 9 39 6 39 b
+caja 7 6 7 10 42 10 a
+caja 38 6 7 41 42 10 a
+caja 7 6 38 10 42 41 a
+caja 38 6 38 41 42 41 a
+caja 15 6 39 17 42 41 b
+caja 23 6 39 25 42 41 b
+caja 31 6 39 33 42 41 b
+caja 7 6 15 9 42 17 b
+caja 7 6 23 9 42 25 b
+caja 7 6 31 9 42 33 b
+caja 39 6 15 41 42 17 b
+caja 39 6 23 41 42 25 b
+caja 39 6 31 41 42 33 b
+caja 7 22 39 41 25 42 a
+caja 6 22 7 9 25 41 a
+caja 39 22 7 42 25 41 a
+caja 15 6 15 33 12 33 b
+caja 18 12 18 30 30 30 c brilla
+caja 21 30 21 27 36 27 c brilla
+caja 5 42 5 43 46 43 a
+caja 9 46 9 39 50 39 b
+caja 15 50 15 33 55 33 a
+caja 20 55 22.5 23 63 25.5 b
+caja 25 55 22.5 28 63 25.5 b
+caja 20 61 22.5 28 64 25.5 b
+# Tres pruebas clavadas en la pared, unidas con hilo.
+modelo tablero_pruebas
+caja 0 0 0 50 46 2 b
+caja 2 2 2 48 44 3 a
+caja 4 22 3 18 38 4 c
+caja 8 29 4 13 36 4.6 d
+caja 8.5 24 4 12.5 27 4.6 d
+caja 30 26 3 45 41 4 c
+caja 32 34 4 38 39 5 e
+caja 37 35.5 4 43 37.5 5 e
+caja 41 32 4 43 36 5 e
+caja 17 4 3 33 18 4 c
+caja 19 14 4 25 16 5 f
+caja 19 6 4 25 8 5 f
+caja 20 8 4 24 14 5 g
+caja 24 11 4 30 12 5 g
+caja 11 37 4.6 16 38 5.4 h brilla
+caja 16 38 4.6 26 39 5.4 h brilla
+caja 26 39 4.6 37 40 5.4 h brilla
+caja 11 32 4.6 12 37 5.4 h brilla
+caja 13 26 4.6 14 32 5.4 h brilla
+caja 15 21 4.6 16 26 5.4 h brilla
+caja 17 17 4.6 25 18 5.4 h brilla
+# Una hoja ancha de tres puntas clavada en una roca.
+modelo hoja_clavada
+caja 2 0 2 46 4 30 e
+caja 8 4 5 40 8 27 e
+caja 13 8 9 35 10 23 e
+caja 13 6 14 35 34 19 a
+caja 11 16 14.5 13 34 18.5 b
+caja 35 16 14.5 37 34 18.5 b
+caja 6 30 14 42 42 19 a
+caja 4 32 14.5 6 42 18.5 b
+caja 42 32 14.5 44 42 18.5 b
+caja 2 42 14 13 56 19 a
+caja 35 42 14 46 56 19 a
+caja 0 44 14.5 2 60 18.5 b
+caja 46 44 14.5 48 60 18.5 b
+caja 0 56 14.5 9 62 18.5 b
+caja 39 56 14.5 48 62 18.5 b
+caja 0 62 14.5 4 68 18.5 b
+caja 44 62 14.5 48 68 18.5 b
+caja 17 42 14 31 68 19 a
+caja 15 44 14.5 17 64 18.5 b
+caja 31 44 14.5 33 64 18.5 b
+caja 19 68 14.5 29 74 18.5 b
+caja 22 74 14.5 26 80 18.5 b
+caja 23 4 18.8 25 22 19.6 c brilla
+caja 25 21 18.8 27 32 19.6 c brilla
+caja 23 31 18.8 25 48 19.6 c brilla
+caja 25 47 18.8 27 64 19.6 c brilla
+caja 15 27 18.8 25 29 19.6 c brilla
+caja 13 29 18.8 15 36 19.6 c brilla
+caja 9 36 18.8 13 38 19.6 c brilla
+caja 7 38 18.8 9 54 19.6 c brilla
+caja 27 30 18.8 35 32 19.6 c brilla
+caja 35 32 18.8 37 40 19.6 c brilla
+caja 37 40 18.8 40 42 19.6 c brilla
+caja 40 42 18.8 42 56 19.6 c brilla
+# Tres pesos de piedra colgados de un marco de madera.
+modelo boleadora_marco
+caja 0 0 6 6 64 12 a
+caja 42 0 6 48 64 12 a
+caja -3 62 5 51 69 13 a
+caja -2 0 4 8 4 14 a
+caja 40 0 4 50 4 14 a
+caja 20 54 6 28 70 14 b
+caja 23 46 8.5 25 56 10.5 b
+caja 12 44 8 36 46.5 11 b
+caja 12 28 8.7 14 45 10.7 b
+caja 34 22 8.7 36 45 10.7 b
+caja 23 16 9.7 25 45 11.7 b
+caja 7 17 3 19 29 15 c
+caja 6.5 21 2.5 19.5 24 15.5 d
+caja 29 11 3 41 23 15 c
+caja 28.5 15 2.5 41.5 18 15.5 d
+caja 17 4 5 31 18 19 c
+caja 16.5 9 4.5 31.5 12.5 19.5 d
+# Medio sol en escalones con siete rayos.
+modelo sol_naciente
+caja -16 0 1 96 5 5 c
+caja 12 5 0 68 14 5 a brilla
+caja 15 14 0 65 23 5 a brilla
+caja 20 23 0 60 30 5 a brilla
+caja 27 30 0 53 35 5 a brilla
+caja 33 35 0 47 38 5 a brilla
+caja 37 44 0 43 62 3 b brilla
+caja 20 40 0 25 46 3 b brilla
+caja 16 46 0 21 52 3 b brilla
+caja 12 52 0 17 58 3 b brilla
+caja 55 40 0 60 46 3 b brilla
+caja 59 46 0 64 52 3 b brilla
+caja 63 52 0 68 58 3 b brilla
+caja 3 24 0 9 28 3 b brilla
+caja -6 28 0 3 32 3 b brilla
+caja -14 32 0 -6 36 3 b brilla
+caja 71 24 0 77 28 3 b brilla
+caja 77 28 0 86 32 3 b brilla
+caja 86 32 0 94 36 3 b brilla
+caja -14 9 0 6 13 3 b brilla
+caja 74 9 0 94 13 3 b brilla
+# Lanza de pie con su pendón corto.
+modelo lanza_pendon
+caja 6 0 6 10 78 10 a
+caja 4 0 4 12 4 12 d
+caja 4.5 76 4.5 11.5 80 11.5 d
+caja 5 80 6.5 11 88 9.5 b
+caja 6.5 88 7 9.5 95 9 b
+caja 10 48 7 28 72 9 c
+caja 10 54 6.6 28 58 9.4 d
+caja 10 64 6.6 28 68 9.4 e
+caja 10 42 7 16 48 9 c
+caja 22 42 7 28 48 9 c
+# Marco de ocho lados, de pie, con un canal de luz y una figura con casco adentro.
+modelo marco_octogono
+caja 20 0 2 60 6 14 a
+caja 24 6 4 56 12 12 a
+caja 62 26 4 72 54 12 a
+caja 8 26 4 18 54 12 a
+caja 26 62 4 54 72 12 a
+caja 54 12 4 64 22 12 a
+caja 58 18 4 68 28 12 a
+caja 16 12 4 26 22 12 a
+caja 12 18 4 22 28 12 a
+caja 54 58 4 64 68 12 a
+caja 58 52 4 68 62 12 a
+caja 16 58 4 26 68 12 a
+caja 12 52 4 22 62 12 a
+caja 28 8 12 52 10 12.8 c brilla
+caja 28 66 12 52 68 12.8 c brilla
+caja 66 30 12 68 50 12.8 c brilla
+caja 12 30 12 14 50 12.8 c brilla
+caja 34 4 2 46 14 14 b
+caja 34 60 2 46 74 14 b
+caja 60 34 2 74 46 14 b
+caja 6 34 2 20 46 14 b
+caja 54 14 2 66 26 14 b
+caja 14 14 2 26 26 14 b
+caja 54 54 2 66 66 14 b
+caja 14 54 2 26 66 14 b
+caja 37 7 14 43 11 14.8 c brilla
+caja 37 64 14 43 70 14.8 c brilla
+caja 64 37 14 70 43 14.8 c brilla
+caja 10 37 14 16 43 14.8 c brilla
+caja 57 17 14 63 23 14.8 c brilla
+caja 17 17 14 23 23 14.8 c brilla
+caja 57 57 14 63 63 14.8 c brilla
+caja 17 57 14 23 63 14.8 c brilla
+caja 34 14 5 39 26 10 e
+caja 41 14 5 46 26 10 e
+caja 33 26 4 47 40 11 d
+caja 34 40 3 46 52 13 b
+caja 36 45 13 44 47 13.6 c brilla
+caja 39 52 5 41 56 11 c brilla
+caja 44 24 11 54 38 13 a
+caja 48 26 13 50 36 13.6 c brilla
+modelo urna_grande
+caja 10 0 4 38 5 30 b
+caja 15 5 8 33 9 26 a
+caja 8 9 4 40 14 30 a
+caja 4 14 2 44 40 28 a
+caja 10 18 28 38 36 28.5 c brilla
+caja 8 16 28 40 18 31 b
+caja 8 36 28 40 38 31 b
+caja 8 18 28 10 36 31 b
+caja 38 18 28 40 36 31 b
+caja 18 18 28 20 36 30 b
+caja 28 18 28 30 36 30 b
+caja 8 40 4 40 46 26 a
+caja 13 46 7 35 54 23 a
+caja 9 54 4 39 59 26 b
+caja 13 59 8 35 60 22 c brilla
+caja 2 48 12 13 52 18 b
+caja -2 34 12 3 52 18 b
+caja 35 48 12 46 52 18 b
+caja 45 34 12 50 52 18 b
+modelo colada
+caja 4 0 6 12 16 13 a brilla
+caja 3 6 8 5 13 12 a brilla
+modelo canon_grande
+caja 0 0 8 62 7 13 e
+caja 0 0 25 62 7 30 e
+caja 4 7 8 12 20 13 e
+caja 4 7 25 12 20 30 e
+caja 46 7 8 54 32 13 e
+caja 46 7 25 54 32 30 e
+caja 2 18 7 22 44 31 a
+caja -3 25 13 2 37 25 d
+caja 22 24 8 42 49 30 a
+caja 42 31 9 62 53 29 a
+caja 20 17 6 25 48 32 d
+caja 40 24 7 45 53 31 d
+caja 60 29 7 69 59 31 d
+caja 69 32 10 71 56 28 e
+caja 7 33 31 17 41 31.5 c brilla
+caja 28 38 30 38 45 30.5 c brilla
+caja 48 41 29 57 48 29.5 c brilla
+caja 23 0 32 35 4 35 b
+caja 23 28 32 35 32 35 b
+caja 13 10 32 17 22 35 b
+caja 41 10 32 45 22 35 b
+caja 18 3 32 23 7 35 b
+caja 35 3 32 40 7 35 b
+caja 18 25 32 23 29 35 b
+caja 35 25 32 40 29 35 b
+caja 15 6 32 19 10 35 b
+caja 39 6 32 43 10 35 b
+caja 15 22 32 19 26 35 b
+caja 39 22 32 43 26 35 b
+caja 28 4 32.5 30 28 34.5 b
+caja 17 15 32.5 41 17 34.5 b
+caja 20 7 32.5 23 10 34.5 b
+caja 23 10 32.5 26 13 34.5 b
+caja 32 19 32.5 35 22 34.5 b
+caja 35 22 32.5 38 25 34.5 b
+caja 35 7 32.5 38 10 34.5 b
+caja 32 10 32.5 35 13 34.5 b
+caja 23 19 32.5 26 22 34.5 b
+caja 20 22 32.5 23 25 34.5 b
+caja 26 13 31.5 32 19 36 d
+modelo cajonera
+caja 0 0 0 16 16 10 a
+caja 1 1 10 15 7.5 12 b
+caja 1 8.5 10 15 15 12 b
+caja 5.5 3.5 12 10.5 5 13.5 c
+caja 5.5 11 12 10.5 12.5 13.5 c
+modelo incensario_grande
+caja 7.76 1 6.22 19.28 3.16 11.06 b
+caja 9.2 1 4.32 17.84 3.16 12.96 b
+caja 11.1 1 2.88 15.94 3.16 14.4 b
+caja 10.64 3.16 7.43 16.4 5.32 9.85 a
+caja 11.36 3.16 6.48 15.68 5.32 10.8 a
+caja 12.31 3.16 5.76 14.73 5.32 11.52 a
+caja 4.16 5.32 4.71 22.88 8.2 12.57 a
+caja 6.5 5.32 1.62 20.54 8.2 15.66 a
+caja 9.59 5.32 -0.72 17.45 8.2 18 a
+caja -0.16 8.2 2.89 27.2 11.8 14.39 a
+caja 3.26 8.2 -1.62 23.78 11.8 18.9 a
+caja 7.77 8.2 -5.04 19.27 11.8 22.32 a
+caja -2.32 11.8 1.99 29.36 16.12 15.29 a
+caja 1.64 11.8 -3.24 25.4 16.12 20.52 a
+caja 6.87 11.8 -7.2 20.17 16.12 24.48 a
+caja -3.76 16.12 1.38 30.8 19 15.9 b
+caja 0.56 16.12 -4.32 26.48 19 21.6 b
+caja 6.26 16.12 -8.64 20.78 19 25.92 b
+caja -0.16 19 2.89 27.2 20.44 14.39 c brilla
+caja 3.26 19 -1.62 23.78 20.44 18.9 c brilla
+caja 7.77 19 -5.04 19.27 20.44 22.32 c brilla
+caja -3.04 24.76 1.68 30.08 26.92 15.6 b
+caja 1.1 24.76 -3.78 25.94 26.92 21.06 b
+caja 6.56 24.76 -7.92 20.48 26.92 25.2 b
+caja -0.88 26.92 2.59 27.92 29.8 14.69 a
+caja 2.72 26.92 -2.16 24.32 29.8 19.44 a
+caja 7.47 26.92 -5.76 19.57 29.8 23.04 a
+caja 3.44 29.8 4.41 23.6 32.68 12.87 a
+caja 5.96 29.8 1.08 21.08 32.68 16.2 a
+caja 9.29 29.8 -1.44 17.75 32.68 18.72 a
+caja 7.76 32.68 6.22 19.28 34.84 11.06 a
+caja 9.2 32.68 4.32 17.84 34.84 12.96 a
+caja 11.1 32.68 2.88 15.94 34.84 14.4 a
+caja 11.36 34.84 7.73 15.68 39.16 9.55 b
+caja 11.9 34.84 7.02 15.14 39.16 10.26 b
+caja 12.61 34.84 6.48 14.43 39.16 10.8 b
+caja 2 10.36 19.44 6.32 14.68 21.96 c brilla
+caja 11.36 10.36 23.04 15.68 14.68 25.06 c brilla
+caja 20.72 10.36 19.44 25.04 14.68 21.96 c brilla
+caja -2.32 18.28 7.92 -0.88 38.44 9.36 b
+caja 28.64 18.28 7.92 30.08 38.44 9.36 b
+caja 11.36 38.44 7.92 15.68 44.2 9.36 b
+caja 12.8 43.48 6.48 14.24 49.24 10.8 b
+caja 11.36 48.52 7.92 15.68 54.28 9.36 b
+caja 12.8 53.56 6.48 14.24 59.32 10.8 b
+caja 11.36 58.6 7.92 15.68 64.36 9.36 b
+caja 12.8 63.64 6.48 14.24 69.4 10.8 b
+caja 11.36 68.68 7.92 15.68 74.44 9.36 b
+caja 12.8 73.72 6.48 14.24 79.48 10.8 b
+caja 11.36 78.76 7.92 15.68 84.52 9.36 b
+caja 12.8 83.8 6.48 14.24 89.56 10.8 b
+caja 11.36 88.84 7.92 15.68 94.6 9.36 b
+caja -2.32 37.72 7.92 30.08 39.16 9.36 b
+modelo campana_grande
+caja -9 0 1.5 41 5 22.5 c
+caja -2.75 0 -6.75 34.75 5 30.75 c
+caja 5.5 0 -13 26.5 5 37 c
+caja -6 5 2.76 38 8 21.24 b
+caja -0.5 5 -4.5 32.5 8 28.5 b
+caja 6.76 5 -10 25.24 8 34 b
+caja -6.5 8 11 -4.5 42 13 b
+caja 36.5 8 11 38.5 42 13 b
+caja -0.2 8 26.2 1.8 42 28.2 b
+caja 30.2 8 26.2 32.2 42 28.2 b
+caja -6 41 2.76 38 43 21.24 b
+caja -0.5 41 -4.5 32.5 43 28.5 b
+caja 6.76 41 -10 25.24 43 34 b
+caja -1 43 4.86 33 48 19.14 a
+caja 3.25 43 -0.75 28.75 48 24.75 a
+caja 8.86 43 -5 23.14 48 29 a
+caja 6 48 7.8 26 51 16.2 b
+caja 8.5 48 4.5 23.5 51 19.5 b
+caja 11.8 48 2 20.2 51 22 b
+caja 13 51 10.74 19 57 13.26 b
+caja 13.75 51 9.75 18.25 57 14.25 b
+caja 14.74 51 9 17.26 57 15 b
+caja 11 57 9.9 21 61 14.1 b
+caja 12.25 57 8.25 19.75 61 15.75 b
+caja 13.9 57 7 18.1 61 17 b
+caja 2 10 6.12 30 18 17.88 d brilla
+caja 5.5 10 1.5 26.5 18 22.5 d brilla
+caja 10.12 10 -2 21.88 18 26 d brilla
+caja -2 18 4.44 34 30 19.56 d brilla
+caja 2.5 18 -1.5 29.5 30 25.5 d brilla
+caja 8.44 18 -6 23.56 30 30 d brilla
+caja 3 30 6.54 29 36 17.46 d brilla
+caja 6.25 30 2.25 25.75 36 21.75 d brilla
+caja 10.54 30 -1 21.46 36 25 d brilla
+caja 9 36 9.06 23 40 14.94 d brilla
+caja 10.75 36 6.75 21.25 40 17.25 d brilla
+caja 13.06 36 5 18.94 40 19 d brilla
+caja -4.5 8 28.5 36.5 41 29 a
+caja 42 8 6 58 11 9 b
+caja 42 8 17 58 11 20 b
+caja 42 8 9 45 11 17 b
+caja 55 8 9 58 11 17 b
+caja 42 15 6 58 18 9 b
+caja 42 15 17 58 18 20 b
+caja 42 18 9 45 21 17 b
+caja 55 15 9 58 18 17 b
+caja 42 22 6 58 25 9 b
+caja 42 22 17 58 25 20 b
+caja 42 22 9 45 25 17 b
+caja 55 22 9 58 25 17 b
+caja 42 29 6 58 32 9 b
+caja 42 29 17 58 32 20 b
+caja 42 32 9 45 35 17 b
+caja 55 29 9 58 32 17 b
+caja 42 36 6 58 39 9 b
+caja 42 36 17 58 39 20 b
+caja 42 36 9 45 39 17 b
+caja 55 36 9 58 39 17 b
+caja 48 0 11 52 46 15 c
+caja 30 45 10 52 49 14 b
+caja 48 46 10 53 54 16 b
+caja 47 54 9 54 57 17 b
+caja 49 57 11 52 58 15 d brilla
+caja 40 0 4 60 5 22 c
+# ---- Ingeniero de lo Arcano ----
+modelo mano_colgada
+caja 34 64 12 46 80 24 a
+caja 30 54 9 50 66 27 a
+caja 32 60 26 48 63 28 c brilla
+caja 28 50 8 52 55 28 b
+caja 26 42 14 31 51 21 a
+caja 25.5 40 13.5 31.5 43 21.5 b
+caja 26.5 34 16 30.5 41 22 a
+caja 27 31 18 30 34 22 b
+caja 34 39 11 39 51 18 a
+caja 33.5 37 10.5 39.5 40 18.5 b
+caja 34.5 28 13 38.5 38 19 a
+caja 35 25 15 38 28 19 b
+caja 42 39 11 47 51 18 a
+caja 41.5 37 10.5 47.5 40 18.5 b
+caja 42.5 28 13 46.5 38 19 a
+caja 43 25 15 46 28 19 b
+caja 50 42 14 55 51 21 a
+caja 49.5 40 13.5 55.5 43 21.5 b
+caja 50.5 34 16 54.5 41 22 a
+caja 51 31 18 54 34 22 b
+caja 20 44 16 27 50 22 a
+caja 19 36 18 24 45 23 b
+modelo mesa_de_arena
+caja 0 0 0 5 11 5 a
+caja 59 0 0 64 11 5 a
+caja 0 0 27 5 11 32 a
+caja 59 0 27 64 11 32 a
+caja 2 9 2 62 12 30 a
+caja 0 11 0 64 16 3 b
+caja 0 11 29 64 16 32 b
+caja 0 11 3 3 16 29 b
+caja 61 11 3 64 16 29 b
+caja 3 12 3 61 14 29 c
+caja 29 14 14 35 18 18 c
+caja 30 18 15 34 40 17 d
+caja 27 24 15 37 28 17 d
+caja 31 40 15.5 33 45 16.5 e brilla
+caja 8 14 8 13 16 13 c
+caja 14 14 20 18 15.5 24 d
+caja 20 14 10 23 15 13 e brilla
+caja 44 14 8 49 16 13 c
+caja 50 14 19 54 15.5 23 d
+caja 40 14 22 43 15 25 e brilla
+caja 10 14 15 12 16.5 17 c
+caja 54 14 12 56 15 14 d
+caja 24 14 21 26 15 23 e brilla
+# ---- Solo del autor: desde aqui hasta el final, apk.sh lo saca si no lleva AUTOR=1 ----
+modelo mascara_muro
+caja 8 34 2 56 58 8 a
+caja 10 20 2 54 34 8 a
+caja 16 10 2 48 20 8 a
+caja 22 4 2 42 10 8 a
+caja 6 56 1 58 62 10 b
+caja 8 62 3 15 68 9 b
+caja 9.5 68 4 13.5 72 8 a
+caja 17 62 3 24 71.6 9 b
+caja 18.5 71.6 4 22.5 78 8 a
+caja 28 62 3 35 75.2 9 b
+caja 29.5 75.2 4 33.5 84 8 a
+caja 40 62 3 47 69.8 9 b
+caja 41.5 69.8 4 45.5 75 8 a
+caja 50 62 3 57 67.4 9 b
+caja 51.5 67.4 4 55.5 71 8 a
+caja 24 42 7.5 40 56 9.5 b
+caja 27 42 9 37 54 9.8 c
+caja 30 42 9.5 34 53 10 d brilla
+caja 12 36 8 26 40 9 c
+caja 38 36 8 52 40 9 c
+caja 14 37 8.6 24 39 9.4 d brilla
+caja 40 37 8.6 50 39 9.4 d brilla
+caja 11 40 7 27 43 10.5 b
+caja 37 40 7 53 43 10.5 b
+caja 29 20 7 35 42 11 b
+caja 17 18 7.5 24 20 9.4 b
+caja 40 18 7.5 47 20 9.4 b
+caja 15 23 7.5 24 25 9.4 b
+caja 40 23 7.5 49 25 9.4 b
+caja 13 28 7.5 24 30 9.4 b
+caja 40 28 7.5 51 30 9.4 b
+caja 22 12 8 42 16 9 c
+caja 28 10.5 8.5 36 18 10.5 b
+caja 30.5 12.5 10 33.5 16 11 c
+caja 43 56 8.4 45 62 10.4 d brilla
+caja 42 50 8.4 44 56 9.7 d brilla
+caja 44 44 8.4 46 50 9.7 d brilla
+caja 43 34 8.4 45 38 9.7 d brilla
+caja 45 28 8.4 47 34 9.7 d brilla
+caja 43 24 8.4 45 28 9.7 d brilla
+caja 47 31 8.4 52 32.5 9.7 d brilla

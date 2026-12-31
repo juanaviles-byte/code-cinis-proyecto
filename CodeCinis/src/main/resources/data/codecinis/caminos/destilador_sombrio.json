@@ -1,0 +1,78 @@
+{
+  "clase": 24,
+  "dificultad": 2,
+  "pilares": [
+    "sombras",
+    "alquimia"
+  ],
+  "habitos": [
+    "OSCURIDAD",
+    "MEZCLA",
+    "AGUA"
+  ],
+  "eje": 4,
+  "oferta": "Peleas donde no se ve nada, y te gusta. Yo me cierro. Tú entras como quien entra a la cocina.",
+  "frase": "El aire también se come las cosas, solo que nadie lo mira masticar.",
+  "objeto": "Aire Guardado",
+  "lugar": "Un hoyo que se llene de niebla",
+  "vivencia": {
+    "hecho": "VENCE",
+    "veces": 3,
+    "dias": 2,
+    "cuando": [
+      "oscuro",
+      "sin_aire"
+    ]
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "TOCA",
+        "que": "minecraft:cobweb",
+        "veces": 2,
+        "dice": "Tiende la red"
+      },
+      {
+        "gesto": "ESPERA",
+        "ticks": 80,
+        "margen": 24,
+        "dice": "Que se junte"
+      },
+      {
+        "gesto": "MANTEN",
+        "ticks": 24,
+        "dice": "Ciérrala con la niebla adentro"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "VENCE",
+    "veces": 1,
+    "cuando": [
+      "dentro_del_humo"
+    ]
+  },
+  "otra": {
+    "hecho": "CORRE",
+    "veces": 1,
+    "cuando": [
+      "deja_ir_la_niebla"
+    ]
+  },
+  "eco": {
+    "dice": "Aguantas la respiración el doble y bajo el agua pegas igual.",
+    "hecho": "RECIBE",
+    "cuando": [
+      "sin_aire"
+    ],
+    "efecto": "aire",
+    "cuanto": 10,
+    "descanso": 600
+  },
+  "despide": "Todavía se me empañan las letras. Ya se va a pasar.",
+  "recibe": "Respira ahora. Después te voy a pedir que no."
+}

@@ -1,0 +1,42 @@
+# Ficha común: vale para la versión base (libro) y la cúbica (Bloques).
+id maestro_del_crisol-forja
+nombre Forja
+clase maestro_del_crisol
+pilares alquimia oficio
+pedido aleacion | propuesta: el juego todavía no lo tiene | dos bytes: los dos metales, el menor primero (0 cobre, 1 acero, 2 oro, 3 metal oscuro)
+
+[gesto] igual en las dos
+Elegir dos lingotes, esperar a que se unan y corran hasta el molde, y marcar la barra con cuatro golpes.
+Usa el gesto común «marcar el pulso» (`Pulso`): al ritmo saltan más chispas. Acertarle no da ventaja.
+Se puede deshacer: «Volver a fundir» devuelve los lingotes, hasta 1,4 segundos después del último golpe. Repetirlo no da nada.
+
+[estados] iguales en las dos
+quieto            horno encendido, crisol y molde vacíos
+tomado            los lingotes caen, se funden, se unen, corren por la canaleta y reciben los golpes
+listo             barra marcada y al rojo; todavía se puede volver a fundir
+aceptado          la barra se enfría con vapor y queda con el color de sus dos metales
+faltan materiales la barra se deshace en escoria
+aquí no se puede  el fuego se apaga y el metal queda gris y frío
+mala senda        el metal se vuelve negro y espeso
+
+[materia viva] comun/recursos/materia/maestro_del_crisol.txt
+suelta     dos metales fundidos, chispas, fuego y vapor
+reacciona  al tocarse, los dos metales se vuelven aleación; las chispas se enfrían en escoria
+deja       escoria sobre el yunque, que se deshace sola
+barrido    metal fundido que deja escoria
+
+[diseño base] motor/src/nexo/motor/ForjaBase.java
+Horno de ladrillo con carbones, crisol abierto por delante, canaleta, yunque con molde y mazo de mango largo. Los cuatro lingotes esperan adelante.
+colores ladrillo 64463e 503630 · hierro 545060 868894 · cobre d07a4a · oro f0b428
+
+[diseño cúbico] bloques/src/nexo/bloques/ForjaBloques.java
+La misma línea de trabajo en cuadritos: horno, crisol, canaleta y molde sobre el yunque, con el mazo de cubos. Los lingotes van en casillas.
+colores ladrillo 3e2822 64463e · hierro 38343e 868894 · cobre b85e34 d07a4a
+
+[en el juego] propuesta, sin construir
+La aleación queda guardada en el arma para un solo golpe, y el filo muestra la veta de los dos metales.
+Qué hace cada mezcla lo decide el juego.
+
+[peso de dibujo] medido en el PC
+cúbico  7 llamadas y unos 2.170 triángulos en toda la pantalla; 300 son del yunque y el mazo
+base    unos 4.200 triángulos del artefacto, sumados a los del libro

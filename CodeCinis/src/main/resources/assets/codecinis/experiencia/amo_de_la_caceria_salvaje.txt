@@ -1,0 +1,4 @@
+id amo_de_la_caceria_salvaje
+material experiencia liquido color=ffc14a,d8862a
+gesto onda
+numero fdba4d

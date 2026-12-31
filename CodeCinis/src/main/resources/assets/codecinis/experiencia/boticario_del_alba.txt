@@ -1,0 +1,5 @@
+# Boticario del Alba: miel con hierbas molidas
+id boticario_del_alba
+material experiencia liquido color=f2c04a,4c8a2c,e59ab0
+gesto sube
+numero fbd766

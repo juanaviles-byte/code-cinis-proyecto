@@ -1,0 +1,20 @@
+# La materia del Invocador: el polvo de cada bloque que calza, la luz verde de las juntas y las chispas del bloque morado.
+material polvo_hierro polvo color=dce2e6,c4ccd2,a4aeb8,f0f4f6 densidad=12 resbala=.5
+reaccion polvo_hierro vacio -> vacio vacio .012
+material polvo_cobre polvo color=e8a070,c87848,a85c34,f4bc90 densidad=12 resbala=.5
+reaccion polvo_cobre vacio -> vacio vacio .012
+material polvo_piedra polvo color=9a9fa6,7c8188,62676e,b0b5bc densidad=11 resbala=.5
+reaccion polvo_piedra vacio -> vacio vacio .012
+material luz_verde fuego color=ffffff,d4ffc8,a4f090,5cb858 vida=40
+material chispa_morada fuego color=ffffff,e8c8ff,b070f0,6a30a0 vida=24
+
+# El bloque que se vuelve arena, y lo que sueltan las juntas torcidas.
+material arena polvo color=ecd49a,dcbe7c,c8a662,f6e4b4 densidad=9 resbala=.75
+reaccion arena vacio -> vacio vacio .009
+material brote polvo color=3a1a40,24102a,5a2a60,180a1c densidad=8 resbala=.4
+reaccion brote vacio -> vacio vacio .012
+
+# El barrido: un borde verde que deja polvo de los tres bloques.
+material barrido_vivo fuego color=ffffff,d4ffc8,a070e8,5a2a90 vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=c4ccd2,c87848,7c8188,7a5a38 densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

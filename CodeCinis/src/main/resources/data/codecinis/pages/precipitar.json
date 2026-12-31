@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:precipitar",
+ "index": 805,
+ "type": "conjuro",
+ "pillar": "alquimia",
+ "margin": "ancho",
+ "cost": 10,
+ "effect": "codecinis:precipitar",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

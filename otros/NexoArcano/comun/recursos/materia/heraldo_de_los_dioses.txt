@@ -1,0 +1,19 @@
+# La materia del Heraldo de los Dioses: llama dorada, cera que corre y se endurece, y humo claro.
+material chispa_oro fuego color=fffbe0,ffe08a,ffc040 vida=16
+material mota gas color=fff2b0,ffd860,ffe8a0c0 vida=70 lento=.55
+material llama_oro fuego color=fffbe0,ffe88a,ffc83a,f0901c vida=20 muere=humo_claro:.05
+material llama_chica fuego color=fff6c8,ffd050,ff9a24,e0701c vida=12 muere=humo_claro:.05
+material llama_negra fuego color=0e0a12,2e2234,1a1420,4a3a54 vida=18
+material humo_claro gas color=d8d0c0a0,b8ae9c80,9a907e60 vida=70 lento=.35
+material cera_tibia liquido color=fbf4e0,f4ead0 cresta=ffffff densidad=9 reparte=2 lento=.35
+material cera_fria solido color=f0e6cc,e6dabc,faf2de
+reaccion cera_tibia vacio -> cera_fria vacio .012
+material cera_gris polvo color=8a8478,767066,9c968a densidad=9 resbala=.3
+reaccion cera_gris vacio -> vacio vacio .012
+material cera_negra liquido color=1c1620,2a2230,100c14 densidad=9 reparte=2 lento=.3
+reaccion cera_negra vacio -> vacio vacio .006
+
+# El barrido: oro encendido que cae como cera.
+material barrido_vivo fuego color=fffbe0,ffe08a,ffb830,b07a10 vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=f0e6cc,e8b23c,fbf4e0,d6cab0 densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

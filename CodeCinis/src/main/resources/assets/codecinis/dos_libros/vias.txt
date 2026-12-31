@@ -1,0 +1,27 @@
+# numero de clase|como consigue una carta. Las que no estan usan la carta en blanco
+0|Atrápala con una carta en blanco.
+1|A veces, al vencer, te queda su alma.
+2|Vence a una criatura con un brebaje encima.
+3|Atrápala con una carta en blanco.
+4|Véncela en su propio lugar.
+5|Atrápala con una carta en blanco.
+6|Atrápala con una carta en blanco.
+7|Atrápala con una carta en blanco.
+8|Véncela por la espalda.
+9|Atrápala con una carta en blanco.
+10|Atrápala con una carta en blanco.
+11|Atrápala con una carta en blanco.
+12|Atrápala con una carta en blanco.
+13|Atrápala con una carta en blanco.
+14|Vence a tres de la misma.
+15|Atrápala con una carta en blanco.
+16|Atrápala con una carta en blanco.
+17|Atrápala con una carta en blanco.
+18|Atrápala con una carta en blanco.
+19|Atrápala con una carta en blanco.
+20|A veces, al vencer, te queda.
+21|Atrápala con una carta en blanco.
+22|Atrápala con una carta en blanco.
+23|Atrápala con una carta en blanco.
+24|Atrápala con una carta en blanco.
+43|Cubierto, vence a tres de la misma: tu piel las lee.

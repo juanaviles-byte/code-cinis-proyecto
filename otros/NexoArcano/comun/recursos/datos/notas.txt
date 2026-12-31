@@ -1,0 +1,9 @@
+# id|nombre|al beberla|lo que cobra
+ardor|ardor|Pegas más fuerte|te quema un momento
+frio|frío|El fuego no te quema|te frena un momento
+vida|vida|Te curas de a poco|te da hambre
+ponzona|ponzoña|Tus golpes envenenan|te envenena un poco
+peso|peso|Aguantas más|te debilita un momento
+aire|aire|Corres y caes suave|te levanta del suelo
+luz|luz|Ves en la oscuridad|todos te ven
+sombra|sombra|No te ven|te nubla la vista

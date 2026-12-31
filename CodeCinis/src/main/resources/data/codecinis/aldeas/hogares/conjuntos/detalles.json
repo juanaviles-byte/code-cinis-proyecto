@@ -1,0 +1,45 @@
+{
+"cuenta": [
+ {"id":"cta_cada_gota","solo":["pasado:sobrevivio_sequia"],"plano":[["U1O"," . "],["_2_"],["3"]],"es":{"U":"water_cauldron[level=3]","1":"$mesa","2":"marco[facing=up]|item:glass_bottle","3":"marco[facing=@frente]|item:bucket"}},
+ {"id":"cta_vasijas_llenas","solo":["pasado:sobrevivio_sequia"],"donde":"rincon","plano":[["12","2."],["_2"]],"es":{"1":"water_cauldron[level=3]","2":"decorated_pot[facing=@frente]"},"peso":7},
+ {"id":"cta_todo_amarrado","solo":["pasado:sobrevivio_tormenta"],"plano":[["pbp"],["_1_"],["2 2"]],"es":{"1":"marco[facing=up]|item:lead","2":"tripwire_hook[facing=@frente]"}},
+ {"id":"cta_postigo_y_farol","solo":["pasado:sobrevivio_tormenta"],"donde":"ventana","plano":[["Km"],["1V"]],"es":{"1":"{m}_trapdoor[open=true,facing=@frente]","V":"lantern"},"peso":8}
+],
+"guarda": [
+ {"id":"gda_piedras","solo":["pasado:guarda:piedras"],"plano":[["MMM"],["123"]],"es":{"1":"marco[facing=up]|item:flint","2":"cobblestone_slab[type=bottom]","3":"marco[facing=up]|item:clay_ball"}},
+ {"id":"gda_cartas","solo":["pasado:guarda:cartas"],"plano":[["lM"],["_1"],["2"]],"es":{"1":"marco[facing=up]|item:paper","2":"marco[facing=@frente]|item:paper"}},
+ {"id":"gda_semillas","solo":["pasado:guarda:semillas"],"plano":[["MMO"],["12"]],"es":{"1":"marco[facing=up]|item:pumpkin_seeds","2":"marco[facing=up]|item:beetroot_seeds"}},
+ {"id":"gda_flores","solo":["pasado:guarda:flores"],"plano":[["MMM"],["1z1"]],"es":{"1":"$maceta*"}},
+ {"id":"gda_botones","solo":["pasado:guarda:botones"],"plano":[["MM"],["12"]],"es":{"1":"{m}_button[face=floor]","2":"stone_button[face=floor]"}},
+ {"id":"gda_plumas","solo":["pasado:guarda:plumas"],"donde":"pared","plano":[["  "],["  "],["11"]],"es":{"1":"marco[facing=@frente]|item:feather"}},
+ {"id":"gda_conchas","solo":["pasado:guarda:conchas"],"plano":[["MMM"],["1O1"]],"es":{"1":"marco[facing=up]|item:nautilus_shell"}},
+ {"id":"gda_llaves","solo":["pasado:guarda:llaves"],"donde":"pared","plano":[["   "],["   "],["111"]],"es":{"1":"tripwire_hook[facing=@frente]"}}
+],
+"quiere": [
+ {"id":"qui_viajar","solo":["pasado:quiere:viajar"],"donde":"pared","plano":[[" "],[" "],["1"]],"es":{"1":"marco[facing=@frente]|item:map"}},
+ {"id":"qui_perro","solo":["pasado:quiere:un_perro"],"donde":"rincon","plano":[["1","2"]],"es":{"1":"$piso_blando","2":"marco[facing=up]|item:bone"}},
+ {"id":"qui_ventana","solo":["pasado:quiere:una_ventana"],"donde":"pared","plano":[[" "],["2"],["1"]],"es":{"1":"light_blue_wall_banner[facing=@frente]","2":"$repisa"},"peso":0},
+ {"id":"qui_ventana_pintada","solo":["pasado:quiere:una_ventana"],"donde":"muro","plano":[["m"],["o"],["1"]],"es":{"1":"light_blue_wall_banner[facing=@frente]"}},
+ {"id":"qui_leer","solo":["pasado:quiere:aprender_a_leer"],"donde":"rincon","plano":[["M"],["1"]],"es":{"1":"marco[facing=up]|item:book"}},
+ {"id":"qui_mar","solo":["pasado:quiere:ver_el_mar"],"donde":"rincon","plano":[["M"],["1"]],"es":{"1":"marco[facing=up]|item:nautilus_shell"}},
+ {"id":"qui_nieve","solo":["pasado:quiere:tener_nieve"],"donde":"rincon","plano":[["M"],["1"]],"es":{"1":"marco[facing=up]|item:snowball"}},
+ {"id":"qui_huerto","solo":["pasado:quiere:un_huerto"],"donde":"muro","plano":[["1M"],["__"],["_2"]],"es":{"1":"composter[level=2]","2":"marco[facing=@frente]|item:wheat_seeds"}},
+ {"id":"qui_musica","solo":["pasado:quiere:tocar_musica"],"donde":"rincon","plano":[["1"]],"es":{"1":"note_block"}},
+ {"id":"qui_arbol","solo":["pasado:quiere:un_arbol"],"donde":"rincon","plano":[["m"],["1"]],"es":{"1":"$brote"}},
+ {"id":"qui_casa_grande","solo":["pasado:quiere:una_casa_grande"],"donde":"rincon","plano":[["1"],["2"]],"es":{"1":"crafting_table","2":"marco[facing=up]|item:brick"}},
+ {"id":"qui_dormir","solo":["pasado:quiere:dormir_bien"],"donde":"rincon","plano":[["tm"],["_1"]],"es":{"1":"marco[facing=up]|item:glass_bottle"}},
+ {"id":"qui_amigo","solo":["pasado:quiere:un_amigo"],"donde":"muro","plano":[["ama"," . "],["_1_"]],"es":{"1":"marco[facing=up]|item:cookie"}}
+],
+"sabe": [
+ {"id":"sab_pescar","solo":["pasado:sabe:pescar"],"donde":"pared","plano":[[" "],[" "],["1"]],"es":{"1":"marco[facing=@frente]|item:fishing_rod"}},
+ {"id":"sab_tejer","solo":["pasado:sabe:tejer"],"donde":"rincon","plano":[["1t"]],"es":{"1":"loom[facing=@frente]"}},
+ {"id":"sab_tallar","solo":["pasado:sabe:tallar"],"donde":"muro","plano":[["M"],["1"]],"es":{"1":"marco[facing=up]|item:bowl"}},
+ {"id":"sab_cantar","solo":["pasado:sabe:cantar"],"donde":"rincon","plano":[["1T"]],"es":{"1":"note_block"}},
+ {"id":"sab_leer","solo":["pasado:sabe:leer"],"donde":"rincon","plano":[["Lm"],["_1"]],"es":{"1":"marco[facing=up]|item:book"}},
+ {"id":"sab_remedios","solo":["pasado:sabe:remedios"],"donde":"muro","plano":[["MM"],["o1"]],"es":{"1":"marco[facing=up]|item:glass_bottle"}},
+ {"id":"sab_injertar","solo":["pasado:sabe:injertar"],"donde":"muro","plano":[["MM"],["11"]],"es":{"1":"$maceta*"}},
+ {"id":"sab_nadar","solo":["pasado:sabe:nadar"],"donde":"pared","plano":[[" "],[" "],["1"]],"es":{"1":"marco[facing=@frente]|item:nautilus_shell"}},
+ {"id":"sab_cocinar","solo":["pasado:sabe:cocinar"],"donde":"muro","plano":[["Mb"],["c1"]],"es":{"1":"$olla_encima"}},
+ {"id":"sab_contar","solo":["pasado:sabe:contar"],"donde":"rincon","plano":[["M"],["1"]],"es":{"1":"marco[facing=up]|item:writable_book"}}
+]
+}

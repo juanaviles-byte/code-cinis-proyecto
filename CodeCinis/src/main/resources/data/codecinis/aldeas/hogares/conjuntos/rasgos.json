@@ -1,0 +1,75 @@
+{
+"rasgo_ordenada": [
+ {"id":"ord_tres","donde":"muro","plano":[["MMM"],["111"]],"es":{"1":"$maceta"}},
+ {"id":"ord_barricas","donde":"muro","plano":[["111"],["2_2"]],"es":{"1":"barrel[facing=up]","2":"$luz_mesa"},"peso":6},
+ {"id":"ord_mantas","donde":"muro","plano":[["ttt"],["GGG"]]},
+ {"id":"ord_repisas","donde":"pared","plano":[["   "],["SSS"],["1_1"]],"es":{"1":"$vasija"}}
+],
+"rasgo_coleccionista": [
+ {"id":"col_piedras","donde":"muro","plano":[["MMM"],["123"]],"es":{"1":"marco[facing=up]|item:flint","2":"marco[facing=up]|item:prismarine_shard","3":"marco[facing=up]|item:quartz"}},
+ {"id":"col_vasijas","donde":"muro","plano":[["OOO"],["_O_"]],"es":{"O":"decorated_pot[facing=@frente]"},"no":["tipo:desierto"]},
+ {"id":"col_macetas","donde":"muro","plano":[["MMM"],["oyo"]]},
+ {"id":"col_frascos","donde":"pared","plano":[["   "],["SSS"],["123"]],"es":{"1":"$vasija","2":"marco[facing=up]|item:nautilus_shell","3":"$seco"},"peso":7},
+ {"id":"col_minerales","donde":"muro","plano":[["111"],["234"]],"es":{"1":"$velador","2":"deepslate_iron_ore","3":"marco[facing=up]|item:raw_copper","4":"raw_copper_block"},"solo":["tipo:herreros","tipo:socavon"]},
+ {"id":"col_maderas","donde":"muro","plano":[["123"],["__4"]],"es":{"1":"oak_log","2":"birch_log","3":"spruce_log","4":"$maceta"},"solo":["tipo:taiga","tipo:copas","tipo:llanura","tipo:cerro"]}
+],
+"rasgo_austera": [
+ {"id":"aus_banco","donde":"rincon","plano":[["T"]]},
+ {"id":"aus_manta","donde":"rincon","plano":[["1"],["G"]],"es":{"1":"$mesa"}},
+ {"id":"aus_vela","donde":"rincon","plano":[["m"],["1"]],"es":{"1":"candle[candles=1,lit=true]"}}
+],
+"rasgo_sonadora": [
+ {"id":"son_faroles","donde":"techo","plano":[["k W"],["W  "]]},
+ {"id":"son_ventana","donde":"ventana","plano":[["1a","."],["2_"]],"es":{"1":"$velador","2":"marco[facing=up]|item:spyglass"}},
+ {"id":"son_barco","donde":"rincon","plano":[["M"],["1"]],"es":{"1":"marco[facing=up]|item:oak_boat"}},
+ {"id":"son_cojines","donde":"rincon","plano":[["tL","1."],["_v"]],"es":{"1":"{d}_wool"}}
+],
+"rasgo_golosa": [
+ {"id":"gol_torta","donde":"muro","plano":[["MMM"],["c1c"]],"es":{"1":"cake[bites=2]"}},
+ {"id":"gol_tarro","donde":"muro","plano":[["bB"],["12"]],"es":{"1":"marco[facing=up]|item:cookie","2":"marco[facing=up]|item:honey_bottle","b":"barrel[facing=up]","B":"barrel[facing=up]"}},
+ {"id":"gol_junto_a_la_cama","donde":"rincon","plano":[["m"],["1"]],"es":{"1":"cake[bites=4]"}},
+ {"id":"gol_postres","donde":"muro","plano":[["MM"],["12"]],"es":{"1":"marco[facing=up]|item:pumpkin_pie","2":"marco[facing=up]|item:sweet_berries"}}
+],
+"rasgo_miedosa": [
+ {"id":"mie_velas","donde":"rincon","plano":[["mm"],["1v"]],"es":{"1":"candle[candles=4,lit=true]"}},
+ {"id":"mie_tranca","donde":"ventana","plano":[["K"],["1"]],"es":{"1":"{m}_trapdoor[open=true,facing=@frente]"}},
+ {"id":"mie_campana","donde":"rincon","plano":[["m"],["1"]],"es":{"1":"lantern"}},
+ {"id":"mie_farolitos","donde":"rincon","plano":[["VmV"],["_1"]],"es":{"V":"lantern","1":"lantern"}}
+],
+"rasgo_orgullosa": [
+ {"id":"org_trofeo","donde":"muro","plano":[["1"],["_"],["2"]],"es":{"1":"$cofre[facing=@frente]","2":"marco[facing=@frente]|item:goat_horn"}},
+ {"id":"org_tapices","donde":"pared","plano":[["   "],["   "],["rRr"]]},
+ {"id":"org_pedestal","donde":"muro","plano":[["pDp"],["v1v"]],"es":{"1":"$vasija","v":"{c}_candle[candles=1,lit=true]"},"peso":7},
+ {"id":"org_sillon","donde":"muro","plano":[["pap"," . "],["1_1"],[" r "]],"es":{"1":"{c}_carpet"}}
+],
+"rasgo_bromista": [
+ {"id":"bro_silla_techo","donde":"techo","plano":[["1"]],"es":{"1":"{m}_stairs[half=top,facing=@atras]"}},
+ {"id":"bro_calabaza","donde":"rincon","plano":[["t"],["1"]],"es":{"1":"marco[facing=@frente]|item:carved_pumpkin"}},
+ {"id":"bro_mesa_techo","donde":"techo","plano":[["1M1"],[" W "]],"es":{"1":"{m}_stairs[half=top,facing=@izq]","M":"{m}_planks"}},
+ {"id":"bro_pez","donde":"pared","plano":[[" "],[" "],["1"]],"es":{"1":"marco[facing=@frente]|item:pufferfish"}},
+ {"id":"bro_bota","donde":"rincon","plano":[["m"],["1"]],"es":{"1":"marco[facing=up]|item:leather_boots"}}
+],
+"rasgo_callada": [
+ {"id":"cal_silla_sola","donde":"ventana","plano":[["_","f","."]]},
+ {"id":"cal_rincon","donde":"rincon","plano":[["Ta","1."]],"es":{"1":"$piso_blando","T":"$velador"}},
+ {"id":"cal_libro","donde":"rincon","plano":[["Lm"],["_1"]],"es":{"1":"candle[candles=1,lit=true]"}}
+],
+"rasgo_curiosa": [
+ {"id":"cur_mesa","donde":"muro","plano":[["MMl"," . "],["123"]],"es":{"1":"marco[facing=up]|item:clock","2":"marco[facing=up]|item:compass","3":"$seco"}},
+ {"id":"cur_mapa","donde":"pared","plano":[[" "],[" "],["1"]],"es":{"1":"marco[facing=@frente]|item:map"}},
+ {"id":"cur_atril","donde":"rincon","plano":[["1L"," ."],["_2"]],"es":{"1":"lectern[facing=@frente]","2":"marco[facing=up]|item:bone"}},
+ {"id":"cur_lente","donde":"ventana","plano":[["M"],["1"]],"es":{"1":"marco[facing=up]|item:spyglass"}}
+],
+"rasgo_terca": [
+ {"id":"ter_gotera","donde":"centro","plano":[["1"]],"es":{"1":"water_cauldron[level=1]"},"peso":7},
+ {"id":"ter_mesa_parchada","donde":"muro","plano":[["123"],["_4_"]],"es":{"1":"crafting_table","2":"{m}_slab[type=top]","3":"cobblestone","4":"marco[facing=up]|item:iron_axe"}},
+ {"id":"ter_puntal","donde":"muro","plano":[["q"],["q"],["1"]],"es":{"1":"{m}_stairs[half=top,facing=@atras]"}},
+ {"id":"ter_a_medias","donde":"rincon","plano":[["12"],["3"]],"es":{"1":"crafting_table","2":"{m}_stairs[half=bottom,facing=@izq]","3":"marco[facing=up]|item:stick"}}
+],
+"rasgo_tierna": [
+ {"id":"tie_canasto","donde":"rincon","plano":[["12","3"],["G"]],"es":{"1":"$mesa","2":"marco[facing=up]|item:bowl","3":"$piso_blando"},"peso":7},
+ {"id":"tie_flores","donde":"muro","plano":[["MM"],["oo"]]},
+ {"id":"tie_plantas","donde":"rincon","plano":[["ym","o"],["_o"]]},
+ {"id":"tie_gato","donde":"rincon","plano":[["1","2"],["3"]],"es":{"1":"hay_block","2":"marco[facing=up]|item:cod","3":"{c}_carpet"}}
+]
+}

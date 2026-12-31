@@ -1,0 +1,5 @@
+# Heraldo de los Dioses: cera de los votos cumplidos
+id heraldo_de_los_dioses
+material experiencia liquido color=b77a12,e8ae2e,fbd766,fff6cf
+gesto quema
+numero fbd766

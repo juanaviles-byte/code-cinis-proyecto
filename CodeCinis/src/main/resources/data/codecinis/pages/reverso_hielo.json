@@ -1,0 +1,14 @@
+{
+ "id": "codecinis:reverso_hielo",
+ "index": 901,
+ "type": "conjuro",
+ "cost": 10,
+ "effect": "codecinis:reverso_hielo",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ],
+ "margin": "lejos"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "codecinis:humo_repetida_a",
+  "index": 1023,
+  "type": "lugar",
+  "sources": [{ "from": "prueba", "mark": "barro" }]
+}

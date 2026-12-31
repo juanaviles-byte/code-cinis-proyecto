@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "IRI",
+  "ICI",
+  " P "
+ ],
+ "key": {
+  "I": {
+   "item": "minecraft:iron_ingot"
+  },
+  "R": {
+   "item": "minecraft:redstone_block"
+  },
+  "C": {
+   "item": "minecraft:cauldron"
+  },
+  "P": {
+   "item": "minecraft:polished_deepslate"
+  }
+ },
+ "result": {
+  "item": "codecinis:pila"
+ }
+}

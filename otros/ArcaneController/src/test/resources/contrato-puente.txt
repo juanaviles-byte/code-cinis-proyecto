@@ -1,0 +1,8 @@
+# Acuerdo entre Arcane Controller y Code Cinis. El mismo archivo está en los dos proyectos: si cambia uno, cambia el otro.
+protocolo 1
+imc puente
+saludo nombre protocolo minimo puerto
+de-arcane enlace rechazo pulsar soltar reinicio
+a-arcane contexto consulta
+contextos libro mundo
+papeles abrir aceptar volver arriba abajo izquierda derecha anterior siguiente cinta_anterior cinta_siguiente principal secundaria

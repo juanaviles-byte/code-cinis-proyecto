@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:umbral_claro",
+ "index": 801,
+ "type": "conjuro",
+ "pillar": "virtud",
+ "margin": "ancho",
+ "cost": 10,
+ "effect": "codecinis:umbral_claro",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

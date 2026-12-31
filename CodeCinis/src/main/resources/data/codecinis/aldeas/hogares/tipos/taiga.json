@@ -1,0 +1,19 @@
+{
+ "maderas": ["spruce", "spruce", "dark_oak", "oak"],
+ "colores": ["green brown", "red brown", "orange brown", "green white", "brown yellow", "red white", "white green"],
+ "cosas": {
+  "viga": ["{m}_log", "stripped_{m}_log"],
+  "mesa": ["{m}_slab[type=top] ~2", "{m}_planks", "stripped_{m}_wood", "{m}_trapdoor[half=top,open=false]"],
+  "velador": ["stripped_{m}_wood", "{m}_planks", "barrel[facing=up]"],
+  "taburete": ["{m}_slab[type=bottom]", "stripped_{m}_log[axis=y]"],
+  "saco": ["pumpkin ~3", "hay_block", "{m}_log[axis=@x] ~2", "farmersdelight:beetroot_crate"],
+  "ladrillo": ["cobblestone ~2", "mossy_cobblestone ~2", "stone_bricks"],
+  "maceta": ["potted_spruce_sapling", "potted_fern", "potted_brown_mushroom", "potted_red_mushroom", "potted_lily_of_the_valley"],
+  "planta": ["potted_spruce_sapling", "potted_fern", "pumpkin"],
+  "comida": ["marco[facing=up]|item:sweet_berries", "marco[facing=up]|item:pumpkin_pie", "marco[facing=up]|item:mushroom_stew", "marco[facing=up]|item:cooked_rabbit", "marco[facing=up]|item:bread"],
+  "colgado": ["marco|item:iron_axe", "marco|item:sweet_berries", "marco|item:rabbit_hide", "marco|item:brown_mushroom", "marco|item:arrow"],
+  "recuerdo": ["{m}_log", "pumpkin", "potted_spruce_sapling"]
+ },
+ "puede": ["birch_log", "dark_oak_*", "stripped_dark_oak_*", "mossy_cobblestone*", "pumpkin", "jack_o_lantern", "campfire"],
+ "jamas": ["*sandstone*", "sand", "potted_cactus", "melon", "terracotta", "*_terracotta", "bamboo*", "jungle_*", "*mangrove*", "*_mushroom_block", "mushroom_stem", "shroomlight", "mud_*", "*copper*", "*coral*", "*ice"]
+}

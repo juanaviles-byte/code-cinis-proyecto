@@ -1,0 +1,96 @@
+{
+  "clase": 1,
+  "dificultad": 6,
+  "pilares": [
+    "corrupcion"
+  ],
+  "habitos": [
+    "NOCHE",
+    "FILO",
+    "FIRME"
+  ],
+  "eje": 4,
+  "oferta": "Sales de noche y vuelves. Lo que venciste dejó la sombra parada ahí. ¿La viste?",
+  "frase": "Todo lo que se para frente a una luz deja una forma en el suelo, y alguien puede recogerla.",
+  "objeto": "Eslabón de Vasallo",
+  "lugar": "Una pared con una luz al frente",
+  "vivencia": {
+    "hecho": "VENCE",
+    "veces": 6,
+    "dias": 3,
+    "distinto": "especie",
+    "cuando": [
+      "noche",
+      "contra_fuerte"
+    ]
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "PON",
+        "que": "#minecraft:candles",
+        "dice": "Una luz"
+      },
+      {
+        "gesto": "SIGUE",
+        "puntos": [
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            13,
+            11
+          ]
+        ],
+        "margen": 3,
+        "dice": "Recorta el borde"
+      },
+      {
+        "gesto": "MANTEN",
+        "ticks": 30,
+        "dice": "No la sueltes"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "VENCE",
+    "veces": 3,
+    "cuando": [
+      "noche",
+      "vida_baja"
+    ]
+  },
+  "otra": {
+    "hecho": "PERDONA",
+    "veces": 1,
+    "cuando": [
+      "noche",
+      "contra_fuerte"
+    ]
+  },
+  "eco": {
+    "dice": "Tu golpe se repite, más débil, una vez por pelea de noche.",
+    "hecho": "GOLPEA",
+    "cuando": [
+      "noche"
+    ],
+    "efecto": "golpe",
+    "cuanto": 20,
+    "descanso": 300
+  },
+  "despide": "Se fueron en fila. La última cerró la puerta.",
+  "recibe": "Traes otra costumbre en las manos. Las sombras la van a copiar igual."
+}

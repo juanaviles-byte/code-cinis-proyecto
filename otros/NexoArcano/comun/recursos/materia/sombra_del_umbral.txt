@@ -1,0 +1,17 @@
+# La materia de la Sombra del Umbral: jirones que suben, motas de luz que se apagan y huellas que solo ve su dueño.
+material jiron gas color=1a1028,2a1a40,0e0818,4a2470 vida=60 lento=.5
+material luz_suelta fuego color=fff6d8,ffe0a0,ffc060 vida=26
+material polvo_sombra polvo color=2a1a40,1a1028,4a2470,3a225c densidad=6 resbala=.5
+reaccion polvo_sombra vacio -> vacio vacio .025
+material huella solido color=b070f0,c890ff,9a58e8
+material huella_viva solido color=f4e8ff,e0c0ff,ffffff
+material huella_corre liquido color=5a2a9a,4a2470,7a3ab0 densidad=9 reparte=2 lento=.3
+reaccion huella_corre vacio -> vacio vacio .01
+material mota_violeta gas color=c890ff,8a40d0,ecdcff vida=50 lento=.5
+material trizas polvo color=8a8490,726c78,a09aa6 densidad=6 resbala=.4
+reaccion trizas vacio -> vacio vacio .02
+
+# El barrido: violeta que se deshace en cubos negros.
+material barrido_vivo fuego color=f4e8ff,b070ff,6a34a0,2e1a4a vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=241c34,15111c,4a2470,0c0912 densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

@@ -1,0 +1,76 @@
+{
+  "clase": 21,
+  "dificultad": 3,
+  "pilares": [
+    "oficio",
+    "alquimia"
+  ],
+  "habitos": [
+    "DISTANCIA",
+    "METAL",
+    "FUEGO"
+  ],
+  "eje": 1,
+  "oferta": "Le achuntaste desde el otro cerro y dijiste «casi». Hay que hacer algo con esa ambición.",
+  "frase": "Todo es cuestión de cuánto aprietas, cuánto esperas y para qué lado te vas tú.",
+  "objeto": "Casquillo del Mejor Tiro",
+  "lugar": "Una bancada frente a un blanco lejano",
+  "vivencia": {
+    "hecho": "GOLPEA",
+    "veces": 5,
+    "cuando": [
+      "lejos"
+    ],
+    "dias": 2
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "PON",
+        "que": "minecraft:gunpowder",
+        "dice": "Pólvora"
+      },
+      {
+        "gesto": "PON",
+        "que": "minecraft:copper_ingot",
+        "dice": "Cobre"
+      },
+      {
+        "gesto": "MANTEN",
+        "ticks": 30,
+        "dice": "Aprieta y aguanta"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "GOLPEA",
+    "veces": 1,
+    "cuando": [
+      "muy_lejos"
+    ]
+  },
+  "otra": {
+    "hecho": "GOLPEA",
+    "veces": 1,
+    "cuando": [
+      "muy_cerca",
+      "lo_bota_a_el"
+    ]
+  },
+  "eco": {
+    "dice": "Un tiro de lejos que acierta empuja más.",
+    "hecho": "GOLPEA",
+    "cuando": [
+      "lejos"
+    ],
+    "efecto": "empuja",
+    "cuanto": 2,
+    "descanso": 120
+  },
+  "despide": "Quedó un olor a pólvora en el capítulo tres. Me gusta.",
+  "recibe": "¿Ves aquello? No. Más allá. Por ahí empezamos."
+}

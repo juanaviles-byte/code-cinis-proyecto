@@ -1,0 +1,5 @@
+# Vigía del Horizonte: arena de estrellas
+id vigia_del_horizonte
+material experiencia polvo color=2e5484,ffffff,9fd8ee
+gesto recorre
+numero d6f3fc

@@ -1,0 +1,11 @@
+{
+  "id": "codecinis:lobo",
+  "animals": ["minecraft:wolf"],
+  "replies": [
+    { "question": "escucha", "text": "El lobo respira tranquilo." },
+    { "question": "sientes", "bond": 20, "when": { "has": ["amenaza.zarza_errante"] }, "text": "La maleza miente; esa raíz no duerme." },
+    { "question": "sientes", "bond": 20, "text": "Nada. Solo viento y tierra mojada." },
+    { "question": "necesitas", "bond": 10, "when": { "range": { "vida_animal": { "max": 50 } } }, "text": "Tengo ceniza en las garras. Carne, si queda." },
+    { "question": "recuerdas", "bond": 40, "when": { "has": ["cambio_de_clase"] }, "text": "Ya no caminas solo con fuego. El monte también te huele distinto." }
+  ]
+}

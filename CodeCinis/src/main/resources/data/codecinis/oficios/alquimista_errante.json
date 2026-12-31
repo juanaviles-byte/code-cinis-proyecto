@@ -1,0 +1,36 @@
+{
+  "recetas": [
+    {
+      "nombre": "frasco",
+      "lejos": 16,
+      "dura": 90,
+      "pasos": [
+        {
+          "gesto": "PON",
+          "que": "#codecinis:errante_suelo",
+          "cuantos": 1,
+          "dice": "Junta suelo de aquí en la punta"
+        },
+        {
+          "gesto": "ESPERA",
+          "ticks": 60,
+          "margen": 40,
+          "dice": "Espera tres segundos a que cuelgue, y sácalo"
+        },
+        {
+          "gesto": "CAMINA",
+          "veces": 8,
+          "dice": "Sopla caminando: ocho bloques, sin alejarte"
+        },
+        {
+          "gesto": "PON",
+          "que": "#codecinis:errante_enfria",
+          "cuantos": 0,
+          "dice": "Vuelve y enfríalo con agua o nieve en la mano"
+        }
+      ],
+      "sale": "minecraft:glass_bottle",
+      "cuantos": 1
+    }
+  ]
+}

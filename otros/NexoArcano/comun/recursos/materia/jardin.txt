@@ -1,0 +1,8 @@
+# Materia del Jardín de ceniza: esporas en su cuenco, llamas verdes y ceniza que abona.
+material espora polvo color=c8f07a,9bd64a,e8ffb0,7ab836 densidad=8 resbala=.6
+material llama fuego color=fffbd0,ffe27a,ff9a24,7ab836 vida=15 muere=pavesa:.10
+material pavesa polvo color=a29c97,8f8a86,7a7571,c8f07a densidad=4 resbala=.4
+reaccion pavesa vacio -> vacio vacio .035
+# La que cae del dedo y no se siembra: se deshace. La del cuenco se queda, porque se cuenta.
+material espora_suelta polvo color=c8f07a,9bd64a,e8ffb0,7ab836 densidad=8 resbala=.6
+reaccion espora_suelta vacio -> vacio vacio .014

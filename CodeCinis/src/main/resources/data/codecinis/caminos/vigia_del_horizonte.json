@@ -1,0 +1,75 @@
+{
+  "clase": 6,
+  "dificultad": 2,
+  "pilares": [
+    "vigilia"
+  ],
+  "habitos": [
+    "DISTANCIA",
+    "ALTURA",
+    "RUMBO"
+  ],
+  "eje": 3,
+  "oferta": "Subiste a mirar y te quedaste más de lo necesario. No buscabas nada. Eso es lo que me llamó la atención.",
+  "frase": "Lo que está lejos está llegando; hay que saber cuánto le falta.",
+  "objeto": "Pluma de Alba",
+  "lugar": "Un punto alto, a cielo abierto",
+  "vivencia": {
+    "hecho": "QUIETO",
+    "veces": 1,
+    "cuando": [
+      "en_altura",
+      "amanece"
+    ]
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "PON",
+        "que": "minecraft:paper",
+        "dice": "Papel"
+      },
+      {
+        "gesto": "PON",
+        "que": "minecraft:string",
+        "dice": "Hilo"
+      },
+      {
+        "gesto": "MANTEN",
+        "ticks": 40,
+        "dice": "Suéltalo de a poco"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "GOLPEA",
+    "veces": 3,
+    "cuando": [
+      "lejos"
+    ],
+    "dias": 1
+  },
+  "otra": {
+    "hecho": "BIOMA",
+    "veces": 1,
+    "cuando": [
+      "divisado_antes"
+    ]
+  },
+  "eco": {
+    "dice": "Desde lo alto y sin moverte, ves marcado al más cercano.",
+    "hecho": "QUIETO",
+    "cuando": [
+      "en_altura"
+    ],
+    "efecto": "marca",
+    "cuanto": 6,
+    "descanso": 400
+  },
+  "despide": "Guardé la lista de lugares. Quedaron tres sin ir.",
+  "recibe": "Primero mira. Después camina. Hasta ahora lo hacías al revés, ¿no?"
+}

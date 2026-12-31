@@ -1,0 +1,4 @@
+id heraldo_caido
+material experiencia liquido color=261e30,a987e0
+gesto apaga
+numero a987e0

@@ -1,0 +1,41 @@
+{
+ "recetas": [
+  {
+   "nombre": "vela_de_voto",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:honeycomb",
+     "cuantos": 2,
+     "dice": "Echa el panal"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:string",
+     "cuantos": 1,
+     "dice": "Ahora el hilo: esa es la mecha"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 24,
+     "margen": 9,
+     "dice": "Hunde: mantén y suelta cuando gotee"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 24,
+     "margen": 9,
+     "dice": "Otra capa, sin apurarte"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 24,
+     "margen": 9,
+     "dice": "La última capa"
+    }
+   ],
+   "sale": "codecinis:vela_de_voto",
+   "cuantos": 1
+  }
+ ]
+}

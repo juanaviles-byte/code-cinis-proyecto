@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:resonar",
+ "index": 813,
+ "type": "conjuro",
+ "pillar": "vigilia",
+ "margin": "ancho",
+ "cost": 10,
+ "effect": "codecinis:resonar",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

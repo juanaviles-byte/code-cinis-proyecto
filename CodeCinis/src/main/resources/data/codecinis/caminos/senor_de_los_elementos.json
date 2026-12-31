@@ -1,0 +1,81 @@
+{
+  "clase": 4,
+  "dificultad": 6,
+  "pilares": [
+    "alquimia"
+  ],
+  "habitos": [
+    "AGUA",
+    "FUEGO",
+    "CONJURO"
+  ],
+  "eje": 5,
+  "oferta": "Te metes al agua, juegas con fuego y encima conjuras. Los cuatro se enteraron, y ya están discutiendo.",
+  "frase": "El poder no se tiene: pasa por aquí, y uno le abre camino.",
+  "objeto": "Astilla del Lugar",
+  "lugar": "Donde se vean agua, fuego, piedra y cielo",
+  "vivencia": {
+    "hecho": "BIOMA",
+    "veces": 6,
+    "dias": 3,
+    "cuando": [
+      "extremo"
+    ],
+    "distinto": "bioma"
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "TOCA",
+        "que": "#codecinis:elemento/agua",
+        "veces": 1,
+        "dice": "Agua"
+      },
+      {
+        "gesto": "TOCA",
+        "que": "#codecinis:elemento/fuego",
+        "veces": 1,
+        "dice": "Fuego"
+      },
+      {
+        "gesto": "TOCA",
+        "que": "#codecinis:elemento/piedra",
+        "veces": 1,
+        "dice": "Piedra"
+      },
+      {
+        "gesto": "GOLPEA",
+        "veces": 1,
+        "ticks": 0,
+        "dice": "Al aire, y que se junten"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "VENCE",
+    "veces": 4,
+    "distinto": "elemento"
+  },
+  "otra": {
+    "hecho": "VENCE",
+    "veces": 2,
+    "cuando": [
+      "mal_tiempo"
+    ],
+    "distinto": "elemento"
+  },
+  "eco": {
+    "dice": "Tu primer golpe toma algo del suelo que pisas.",
+    "hecho": "GOLPEA",
+    "cuando": [],
+    "efecto": "suelo",
+    "cuanto": 1,
+    "descanso": 200
+  },
+  "despide": "El fuego preguntó por ti. El agua dijo que no era para tanto.",
+  "recibe": "¿Traes un favorito? No lo digas en voz alta. Se ofenden los otros tres."
+}

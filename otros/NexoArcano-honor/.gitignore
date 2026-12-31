@@ -1,0 +1,13 @@
+salida/
+capturas/tmp/
+herramientas/bibliotecas/
+*.jks
+*.keystore
+firma*.properties
+*.class
+entregas/*.apk
+entregas/*.jar
+capturas/tablet/
+entregas/videos-0.4/
+entregas/punto-de-retorno-*/
+entregas/videos-0.4.6/

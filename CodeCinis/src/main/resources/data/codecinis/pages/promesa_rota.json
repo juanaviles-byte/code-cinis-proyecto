@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:promesa_rota",
+ "index": 878,
+ "type": "conjuro",
+ "pillar": "corrupcion",
+ "margin": "lejos",
+ "cost": 10,
+ "effect": "codecinis:promesa_rota",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

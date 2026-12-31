@@ -1,0 +1,5 @@
+# Baluarte del Temple: piedra con grietas de oro
+id baluarte_del_temple
+material experiencia polvo color=4a4d52,6d7177,93989f,bfc4ca
+gesto recorre
+numero fbd766

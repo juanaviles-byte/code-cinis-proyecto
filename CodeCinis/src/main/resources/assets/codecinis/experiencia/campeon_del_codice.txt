@@ -1,0 +1,5 @@
+# Campeón del Códice: limaduras que forman un filo
+id campeon_del_codice
+material experiencia polvo color=3e444c,656d78,99a3b0,d5dce4
+gesto recorre
+numero ee8a4e

@@ -1,0 +1,6 @@
+*.pem
+*.jks
+*.keystore
+*.p12
+.codecinis/
+.nexoarcano/

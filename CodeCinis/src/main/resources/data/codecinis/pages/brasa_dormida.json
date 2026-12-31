@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:brasa_dormida",
+  "index": 822,
+  "type": "conjuro",
+  "pillar": "alquimia",
+  "margin": "lejos",
+  "cost": 14,
+  "effect": "codecinis:brasa_dormida",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

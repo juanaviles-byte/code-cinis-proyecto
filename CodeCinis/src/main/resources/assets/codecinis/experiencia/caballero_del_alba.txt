@@ -1,0 +1,5 @@
+# Caballero del Alba: arena del amanecer
+id caballero_del_alba
+material experiencia polvo color=b04a6c,f08a5a,ffd27a
+gesto sube
+numero fbd766

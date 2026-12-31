@@ -1,0 +1,42 @@
+{
+ "_": "Los terminos de un trato. Quien firma al otro lado es una parte: para sumar otra basta una entrada aqui y, si pide algo que el juego no sabe hacer, su «hace». El orden de cada lista es el de la rueda.",
+ "partes": {
+  "vecino": {"pide": ["vigila", "avisa", "precio"], "da": ["cubre", "paga", "cuida"], "repara": "pan"},
+  "jefe": {"pide": ["sale_carga", "sale_guardia", "espera_carga"], "da": ["escolta", "cubre_paso", "nada"], "repara": "pan"},
+  "pueblo": {"pide": ["obra_agua", "obra_comida", "obra_abrigo", "obra_seguridad", "obra_animo", "provisiones"], "da": ["trae", "vela", "ley"], "repara": "pan"}
+ },
+ "pide": {
+  "vigila": {"hace": "vigila", "pesa": 2, "plazo": 1, "choca": ["cubre"]},
+  "avisa": {"hace": "avisa", "pesa": 1, "plazo": 1},
+  "precio": {"hace": "precio", "pesa": 2, "plazo": 3},
+  "obra_agua": {"hace": "obra", "cosa": 0, "pesa": 2, "plazo": 3},
+  "obra_comida": {"hace": "obra", "cosa": 1, "pesa": 2, "plazo": 3},
+  "obra_abrigo": {"hace": "obra", "cosa": 2, "pesa": 2, "plazo": 3},
+  "obra_seguridad": {"hace": "obra", "cosa": 3, "pesa": 2, "plazo": 3},
+  "obra_animo": {"hace": "obra", "cosa": 4, "pesa": 2, "plazo": 3},
+  "provisiones": {"hace": "provee", "pesa": 3, "plazo": 3},
+  "sale_carga": {"hace": "episodio", "pesa": 0, "plazo": 0},
+  "sale_guardia": {"hace": "episodio", "pesa": 0, "plazo": 0},
+  "espera_carga": {"hace": "episodio", "pesa": 0, "plazo": 0}
+ },
+ "da": {
+  "cubre": {"hace": "queda", "vale": 3, "segundos": 60},
+  "paga": {"hace": "paga", "vale": 2, "objeto": "minecraft:emerald", "cuantos": 3},
+  "cuida": {"hace": "no_hiere", "vale": 1},
+  "trae": {"hace": "trae", "vale": 4},
+  "vela": {"hace": "vela", "vale": 3, "segundos": 240},
+  "ley": {"hace": "ley", "vale": 2, "cuantos": 2},
+  "escolta": {"hace": "episodio", "vale": 0},
+  "cubre_paso": {"hace": "episodio", "vale": 0},
+  "nada": {"hace": "nada", "vale": 0}
+ },
+ "trae": [
+  {"meta": 16, "minecraft:water_bucket": 4},
+  {"meta": 60, "#comida": 1},
+  {"meta": 48, "#minecraft:wool": 2, "#minecraft:logs": 2, "minecraft:coal": 2, "minecraft:charcoal": 2, "minecraft:leather": 4},
+  {"meta": 32, "minecraft:torch": 1, "minecraft:lantern": 4, "minecraft:iron_ingot": 4, "minecraft:shield": 8, "minecraft:arrow": 1},
+  {"meta": 24, "#minecraft:small_flowers": 2, "#minecraft:candles": 3, "minecraft:cookie": 1, "minecraft:honey_bottle": 3, "minecraft:pumpkin_pie": 4, "minecraft:cake": 12}
+ ],
+ "repara": {"pan": {"objeto": "minecraft:bread", "cuantos": 6}},
+ "numeros": {"cumple": 5, "sellado": 7, "insiste": 10, "corrobora": 40, "sin_firma": 70, "roto": 20, "reparado": 10, "pueblo": 10, "pueblo_sellado": 13, "pueblo_roto": 8, "garantia": 2, "obra": 3, "obra_lejos": 2, "pone": 5, "vela": 4, "ley": 3}
+}

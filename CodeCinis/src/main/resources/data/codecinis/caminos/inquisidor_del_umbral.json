@@ -1,0 +1,94 @@
+{
+  "clase": 12,
+  "dificultad": 4,
+  "pilares": [
+    "vigilia",
+    "sombras"
+  ],
+  "habitos": [
+    "BUSCA",
+    "OSCURIDAD",
+    "ESTUDIO"
+  ],
+  "eje": 3,
+  "oferta": "Abres todo lo que tiene tapa. Yo iba a decir algo y ya estabas en la otra pared.",
+  "frase": "Cada cosa cuenta lo que le hicieron, si uno apoya un papel encima y tiene paciencia.",
+  "objeto": "Vidrio Claro",
+  "lugar": "Cualquier pared con algo que contar",
+  "vivencia": {
+    "hecho": "ABRE",
+    "veces": 4,
+    "dias": 2,
+    "cuando": [
+      "escondido"
+    ],
+    "distinto": "lugar"
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "PON",
+        "que": "minecraft:paper",
+        "dice": "Papel"
+      },
+      {
+        "gesto": "SIGUE",
+        "puntos": [
+          [
+            2,
+            8
+          ],
+          [
+            14,
+            8
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            14,
+            5
+          ]
+        ],
+        "margen": 3,
+        "dice": "Frota de lado a lado"
+      },
+      {
+        "gesto": "GOLPEA",
+        "veces": 1,
+        "ticks": 0,
+        "dice": "Despégalo"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "VENCE",
+    "veces": 1,
+    "cuando": [
+      "estaba_oculto"
+    ]
+  },
+  "otra": {
+    "hecho": "ABRE",
+    "veces": 1,
+    "cuando": [
+      "escondido",
+      "no_se_lleva_nada"
+    ]
+  },
+  "eco": {
+    "dice": "Cerca de un cofre escondido, la mano te avisa.",
+    "hecho": "CAMINA",
+    "cuando": [],
+    "efecto": "avisa",
+    "cuanto": 1,
+    "descanso": 600
+  },
+  "despide": "Te llevas las dudas. El vidrio se queda, que se raya.",
+  "recibe": "Primera regla: a veces la linterna se equivoca. Segunda: tú más."
+}

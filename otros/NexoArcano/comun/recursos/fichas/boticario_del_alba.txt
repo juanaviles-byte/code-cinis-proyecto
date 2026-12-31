@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id boticario_del_alba
+nombre Boticario del Alba
+pilares virtud alquimia
+frase Cada mal tiene su humo. Pregunta dónde duele y después abre la ventana.
+artefacto Cajonera de hierbas
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 3a2a1c 5a4228 c88a18 ffd048 fff2b0
+brasa apagada 5c5450 746a64 4a4440 625854 78706a
+brasa mala 140c18 241a2c 2a1434 4a2450 6c3a68

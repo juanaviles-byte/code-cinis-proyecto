@@ -1,0 +1,4 @@
+id tejedor_de_quimeras
+material experiencia polvo color=f97316,2cb9b2
+gesto onda
+numero 7ce3db

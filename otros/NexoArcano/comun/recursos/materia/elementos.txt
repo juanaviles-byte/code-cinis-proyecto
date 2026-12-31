@@ -1,0 +1,46 @@
+# Los cinco elementos, lo que nace de ellos y lo que tocan. Los nombres y lo que se ve están en datos/materia.txt y datos/choques.txt.
+# Nada termina en nada: lo último siempre es ceniza, agua, barro o vida.
+material ceniza polvo color=8f8a86,7a7571,a29c97,6a6562 densidad=6 resbala=.35
+material brasa polvo color=ff8a24,e2480b,ffb52e,c23410 densidad=9 resbala=.8
+material vaho gas color=dce6ecc0,c4d2dcb0,f0f6f8c0 vida=120 lento=.25 muere=agua:.45
+material espora polvo color=b8e85a,8cc83c,d8f49a densidad=1 resbala=.9 flota=.8
+material savia liquido color=c88a1e,b07414,e0a834 cresta=f4cc60 densidad=7 reparte=2 lento=.72
+material agua liquido color=3f76d8,3868c4,4a84e4 cresta=8cb8ff densidad=4 reparte=6
+material barro polvo color=5c4632,4e3a28,6a523c densidad=8 resbala=.12
+material rescoldo solido color=5a3a30,7a3a22,4a322c,9a4420
+material costra solido color=4a4448,3e3a3e,5a5458
+material ambar solido color=f0a030,e08c1c,ffc050,f8b040
+material brote solido color=4cae3a,3c942e,68c850
+material hongo solido color=c85a48,e0d4bc,b04838,d8765c
+material fuego fuego color=fff2a0,ffd050,ff9a24,f0601a vida=26 muere=ceniza:.45
+material destello fuego color=ffffff,fff2a0,ffe060 vida=12 muere=fuego:.5
+material nube gas color=c8e88ac0,a8d868b0,e0f0c0c0 vida=110 lento=.45 muere=espora:.8
+material nieve solido color=f0f4f8,dde6ee,ffffff
+material hielo solido color=9cc4f0,b4d6f8,88b4e4
+material madera solido color=6a4a30,5a3e28,7a5638 arde=.02 deja=ceniza:.4
+material tierra solido color=7a5638,6a4a30,866244
+material cadáver solido color=8a7a68,766856,a09080
+
+reaccion ceniza agua -> barro barro .10
+reaccion ceniza brasa -> rescoldo rescoldo .03
+reaccion ceniza savia -> costra costra .08
+reaccion ceniza espora -> ceniza brote .03
+reaccion brasa agua -> ceniza vaho .30
+reaccion brasa nieve -> ceniza vaho .12
+reaccion brasa madera -> brasa fuego .03
+reaccion brasa savia -> brasa fuego .20
+reaccion brasa espora -> destello destello .30
+reaccion fuego savia -> fuego fuego .14
+reaccion fuego espora -> fuego destello .25
+reaccion fuego agua -> vaho vaho .20
+reaccion vaho hielo -> agua agua .06
+reaccion vaho ceniza -> vacio barro .06
+reaccion vaho espora -> nube nube .12
+reaccion espora tierra -> hongo tierra .05
+reaccion espora madera -> hongo madera .05
+reaccion espora cadáver -> hongo cadáver .06
+reaccion savia agua -> ambar ambar .10
+reaccion savia espora -> espora espora .02
+reaccion rescoldo agua -> ceniza vaho .12
+reaccion barro brasa -> costra brasa .06
+reaccion brasa vacio -> ceniza vacio .0006

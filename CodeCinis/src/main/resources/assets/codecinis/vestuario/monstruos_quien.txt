@@ -1,0 +1,1140 @@
+# Quién es cada uno: su cuerpo, sus zonas, sus dos mañas y cómo avisa. Se genera.
+# hueso PARTE escala(3) corrimiento(3, Y arriba) giro(3) oculta · postura adelante lado giro cabeza ladeo · ángulos en grados
+quien zombi 0 | El panadero | Le quedaron los antebrazos.
+ hueso T 1 1 1 0 0 0 0 0 0 1
+ hueso D 1 1 1 0 0 0 0 0 0 1
+ hueso I 1 1 1 0 0 0 0 0 0 1
+ hueso E 1 1 1 0 0 0 0 0 0 1
+ hueso Z 1 1 1 0 0 0 0 0 0 1
+ mundo bread*3 A
+ postura 9 0 0 10 0
+ zona viva lado - harina viva_clara:lienzo,viva_clara:olvido_ropa,viva_morena:lienzo,viva_morena:olvido_ropa,viva_oscura:lienzo,viva_oscura:olvido_ropa
+ zona torso libre - polvo olvido_ropa:olvido_ropa
+ zona piernas libre - polvo olvido_tela:olvido_tela
+ forma zombi_0_viva_0 D 0 15.91 -0.07
+ forma zombi_0_viva_1 D -0.07 15.69 -0.1
+ forma zombi_0_viva_2 D 0 16.07 -0.06
+ forma zombi_0_torso_0 T 0 18.09 0
+ forma zombi_0_torso_1 T -0.31 18.51 0
+ forma zombi_0_torso_2 T 0.11 18.15 0
+ forma zombi_0_piernas_0 E -0.01 5.94 -0.03
+ forma zombi_0_piernas_1 Z 0.03 6.1 -0.03
+ forma zombi_0_piernas_2 E -0.01 6.38 0
+ mana SOLO AMASA Solo, amasa el aire con los dos brazos.
+ mana FUEGO CALIENTA Junto a un horno estira la mano y calcula si está listo.
+ aviso AMASA Junta los dos puños arriba antes de pegar.
+quien zombi 1 | El campanero | Le quedó el hombro alto, de tirar la cuerda.
+ hueso T 1 1 1 0 0 0 0 0 0 1
+ hueso D 1 1 1 0 2.4 0 0 0 0 1
+ hueso I 1 1 1 0 -1 0 0 0 0 1
+ hueso E 1 1 1 0 0 0 0 0 0 1
+ hueso Z 1 1 1 0 0 0 0 0 0 1
+ mundo lead A
+ postura 5 14 -16 4 -20
+ zona viva lado - lana lana_guinda:viva_clara,lana_guinda:viva_morena,lana_guinda:viva_oscura,lana_mostaza:viva_clara,lana_mostaza:viva_morena,lana_mostaza:viva_oscura,pano_verde:viva_clara,pano_verde:viva_morena,pano_verde:viva_oscura
+ zona torso lado - polvo olvido_ropa:olvido_ropa
+ zona brazo lado - polvo olvido_piel:olvido_piel
+ zona piernas libre - polvo olvido_tela:olvido_tela
+ forma zombi_1_viva_0 T -4.87 19.38 0
+ forma zombi_1_viva_1 T -4.89 19.59 0
+ forma zombi_1_viva_2 T -4.86 19.23 0
+ forma zombi_1_torso_0 T 0.73 18.22 0
+ forma zombi_1_torso_1 T 0.44 17.76 0
+ forma zombi_1_brazo_0 I 6 18.34 0
+ forma zombi_1_brazo_1 I 5.97 18.74 0.01
+ forma zombi_1_brazo_2 I 6 18.69 0
+ forma zombi_1_piernas_0 E -0.01 5.94 -0.03
+ forma zombi_1_piernas_1 Z 0.03 6.1 -0.03
+ forma zombi_1_piernas_2 E -0.01 6.38 0
+ mana SOLO JALA Solo, tira una cuerda que ya no está. Dos veces.
+ mana CAMPANA EMPINA Si suena una campana, levanta la cabeza antes que nadie.
+ aviso JALA Sube el hombro entero antes de pegar.
+quien zombi 2 | El cartero | Le quedaron las piernas.
+ hueso T 1 1 1 0 0 0 0 0 0 1
+ hueso D 0.85 0.85 0.85 0 0 0 0 0 0 1
+ hueso I 0.85 0.85 0.85 0 0 0 0 0 0 1
+ hueso E 1 1 1 0 2.8 0 0 0 0 1
+ hueso Z 1 1 1 0 2.8 0 0 0 0 1
+ mundo paper*6 A
+ postura -3 0 0 -4 0
+ zona viva lado - cuero pano_correo:lana_mostaza,pano_cafe:lienzo,pano_correo:lana_guinda,pano_verde:lienzo
+ zona torso libre - polvo olvido_ropa:olvido_ropa
+ zona brazos libre - polvo olvido_piel:olvido_piel
+ forma zombi_2_viva_0 E 0 3.96 -0.15
+ forma zombi_2_viva_1 E 0 4.06 -0.17
+ forma zombi_2_viva_2 E 0 4.16 -0.14
+ forma zombi_2_torso_0 T 0 19.41 0
+ forma zombi_2_torso_1 T -0.32 19.74 0
+ forma zombi_2_torso_2 T 0.12 19.43 0
+ forma zombi_2_brazos_0 D -0.36 18.53 0.01
+ forma zombi_2_brazos_1 I 0.02 18.71 0.01
+ forma zombi_2_brazos_2 I 0.31 18.51 0
+ mana PUERTA GOLPETEA En cada puerta golpea dos veces y espera.
+ mana SOLO PISOTEA Marca el paso en el mismo lugar, apurado.
+ aviso PISOTEA Da un pisotón antes de pegar.
+quien zombi 3 | El maestro | Le quedó la mano de la pizarra.
+ hueso T 1 1 1 0 0 0 0 0 0 1
+ hueso D 1 1.1 1 0 0 0 -24 0 0 1
+ hueso I 1 1 1 0 0 0 48 0 0 1
+ hueso E 1 1 1 0 0 0 0 0 0 1
+ hueso Z 1 1 1 0 0 0 0 0 0 1
+ mundo writable_book A
+ postura -4 0 0 -6 6
+ zona viva lado - tiza pano_cafe:cuero_bota,pano_verde:pano_cafe,pano_correo:pano_cafe
+ zona torso lado - polvo olvido_ropa:olvido_ropa
+ zona brazo lado - polvo olvido_piel:olvido_piel
+ zona piernas libre - polvo olvido_tela:olvido_tela
+ forma zombi_3_viva_0 D -5.46 16.75 0.03
+ forma zombi_3_viva_1 D -5.46 16.75 0.03
+ forma zombi_3_viva_2 D -5.46 16.75 0.03
+ forma zombi_3_viva_3 D -5.53 16.71 0.02
+ forma zombi_3_viva_4 D -5.53 16.71 0.02
+ forma zombi_3_viva_5 D -5.53 16.71 0.02
+ forma zombi_3_viva_6 D -5.47 16.79 0.03
+ forma zombi_3_viva_7 D -5.47 16.79 0.03
+ forma zombi_3_viva_8 D -5.47 16.79 0.03
+ forma zombi_3_torso_0 T 0 18.09 0
+ forma zombi_3_torso_1 T -0.31 18.51 0
+ forma zombi_3_torso_2 T 0.11 18.15 0
+ forma zombi_3_brazo_0 I 6 18.34 0
+ forma zombi_3_brazo_1 I 5.97 18.74 0.01
+ forma zombi_3_brazo_2 I 6 18.69 0
+ forma zombi_3_piernas_0 E -0.01 5.94 -0.03
+ forma zombi_3_piernas_1 Z 0.03 6.1 -0.03
+ forma zombi_3_piernas_2 E -0.01 6.38 0
+ mana SOLO APUNTA Solo, escribe en el aire y subraya.
+ mana JUGADOR APUNTA Si lo miran, apunta a quien no estaba escuchando.
+ aviso APUNTA Levanta el dedo antes de pegar.
+quien zombi 4 | La costurera | Le quedaron los dedos.
+ hueso T 1 1 1 0 0 0 0 0 0 1
+ hueso D 1 1 1 0 0 0 0 -10 0 1
+ hueso I 1 1 1 0 0 0 0 10 0 1
+ hueso E 1 1 1 0 0 0 0 0 0 1
+ hueso Z 1 1 1 0 0 0 0 0 0 1
+ mundo string*6 A
+ postura 12 0 0 20 6
+ zona viva lado - lana viva_clara:lana_guinda,viva_clara:lana_mostaza,viva_clara:lienzo,viva_morena:lana_guinda,viva_morena:lana_mostaza,viva_morena:lienzo,viva_oscura:lana_guinda,viva_oscura:lana_mostaza,viva_oscura:lienzo
+ zona torso libre - polvo olvido_ropa:olvido_ropa
+ zona piernas libre - polvo olvido_tela:olvido_tela
+ forma zombi_4_viva_0 D 0 15.72 -0.14
+ forma zombi_4_viva_1 D -0.01 15.72 -0.14
+ forma zombi_4_viva_2 D 0.01 15.72 -0.14
+ forma zombi_4_torso_0 T 0 18.12 0
+ forma zombi_4_torso_1 T -0.29 18.53 0
+ forma zombi_4_torso_2 T 0.1 18.17 0
+ forma zombi_4_piernas_0 E -0.01 5.94 -0.03
+ forma zombi_4_piernas_1 Z 0.03 6.1 -0.03
+ forma zombi_4_piernas_2 E -0.01 6.38 0
+ mana SOLO COSE Solo, enhebra y cose algo que nadie ve.
+ mana COSA CUENTA Si hay algo botado, le toma las medidas con los dedos.
+ aviso COSE Abre los dedos antes de pegar.
+quien zombi 5 | El leñador | Le quedó la espalda.
+ hueso T 1 1 1 0 0 0 0 0 0 1
+ hueso D 1 1 1 -1.6 0 0 0 0 0 1
+ hueso I 1 1 1 1.6 0 0 0 0 0 1
+ hueso E 1 1 1 0 0 0 0 0 0 1
+ hueso Z 1 1 1 0 0 0 0 0 0 1
+ mundo spruce_sapling*2 05
+ postura 14 0 0 -6 0
+ zona viva lado - lana lana_guinda:cuero_bota,pano_verde:cuero_bota,lana_mostaza:cuero_bota,pano_correo:lienzo
+ zona brazos libre - polvo olvido_piel:olvido_piel
+ zona piernas libre - polvo olvido_tela:olvido_tela
+ forma zombi_5_viva_0 T 0 18.67 0.27
+ forma zombi_5_viva_1 T 0 18.72 0.27
+ forma zombi_5_viva_2 T 0 18.61 0.27
+ forma zombi_5_brazos_0 D -0.36 18.53 0.01
+ forma zombi_5_brazos_1 I 0.02 18.71 0.01
+ forma zombi_5_brazos_2 I 0.31 18.51 0
+ forma zombi_5_piernas_0 E -0.01 5.94 -0.03
+ forma zombi_5_piernas_1 Z 0.03 6.1 -0.03
+ forma zombi_5_piernas_2 E -0.01 6.38 0
+ mana TRONCO TALA Junto a un árbol hace el gesto de cortar, y no lo toca.
+ mana SOLO BALANCEA Se acomoda la espalda, primero un lado y después el otro.
+ aviso TALA Lleva los dos brazos atrás antes de pegar.
+quien enderman 0 | El que mide troncos | Los brazos se le curvaron como tenaza.
+ hueso D 1 1 1 0 0 0 0 0 0 1
+ hueso I 1 1 1 0 0 0 0 0 0 1
+ hueso C 1 1 1 0 -1 -3.6 0 0 0 0
+ mundo honeycomb*3 05
+ postura 6 0 0 4 0
+ zona brazos lado - noche muesca:muesca_honda,muesca_honda:muesca_honda,muesca:muesca
+ zona cuello lado - noche muesca:muesca_honda,muesca_honda:muesca_honda,muesca:muesca
+ zona rodillas libre - noche muesca_honda:muesca_honda
+ forma enderman_0_brazos_0 D 0 19.59 -1.09
+ forma enderman_0_brazos_1 D 0 20.32 -1.15
+ forma enderman_0_brazos_2 D 0 19.06 -1.06
+ forma enderman_0_cuello_0 T 0 36.78 -1.86
+ forma enderman_0_cuello_1 T 0 36.78 -1.87
+ forma enderman_0_rodillas_0 E -0.27 14.26 -0.2
+ forma enderman_0_rodillas_1 E -2 12.6 -0.3
+ forma enderman_0_rodillas_2 Z 0.67 13.73 -0.2
+ mana TRONCO ABRAZA Rodea el tronco con los brazos y anota la medida.
+ mana SOLO ABRAZA Mide el aire, por si creció.
+ aviso ABRAZA Abre la tenaza antes de venir.
+quien enderman 1 | El que mide piedra | Una mano le quedó de martillo.
+ hueso D 1 1 1 0 0 0 0 0 0 1
+ hueso I 1 1 1 0 0 0 0 0 0 1
+ hueso C 1 1 1 0 -1 -3 0 0 0 0
+ mundo amethyst_shard*3 4
+ postura 4 -7 0 2 10
+ zona brazos lado - noche muesca:muesca_honda,muesca_honda:muesca_honda,muesca:muesca
+ zona cuello lado - noche muesca:muesca_honda,muesca_honda:muesca_honda,muesca:muesca
+ zona rodillas libre - noche muesca_honda:muesca_honda
+ forma enderman_1_brazos_0 D -1.41 17.55 -1.09
+ forma enderman_1_brazos_1 D -1.63 17.05 -1.16
+ forma enderman_1_brazos_2 D -1.18 18.06 -1.02
+ forma enderman_1_cuello_0 T 0 36.78 -1.55
+ forma enderman_1_cuello_1 T 0 36.78 -1.55
+ forma enderman_1_rodillas_0 E -0.27 14.26 -0.2
+ forma enderman_1_rodillas_1 E -2 12.6 -0.3
+ forma enderman_1_rodillas_2 Z 0.67 13.73 -0.2
+ mana PARED GOLPETEA Golpea la pared y pega la cabeza para oír cuánto demora.
+ mana COSA GOLPETEA Prueba con el nudillo lo que encuentra en el suelo.
+ aviso GOLPETEA Levanta el puño antes de venir.
+quien enderman 2 | El que mide el agua | Un solo dedo, muy largo, y desde la orilla.
+ hueso D 1 1 1 0 0 0 0 0 0 1
+ hueso I 1 1 1 0 0 0 0 0 0 1
+ hueso C 1 1 1 0 -2.4 -4.6 0 0 0 0
+ mundo nautilus_shell 1
+ postura 10 6 0 12 -6
+ zona brazos lado - noche muesca:muesca_honda,muesca_honda:muesca_honda,muesca:muesca
+ zona cuello lado - noche muesca:muesca_honda,muesca_honda:muesca_honda,muesca:muesca
+ zona rodillas libre - noche muesca_honda:muesca_honda
+ forma enderman_2_brazos_0 D -1.55 20.18 -0.61
+ forma enderman_2_brazos_1 D -1.53 20.3 -0.61
+ forma enderman_2_brazos_2 D -1.52 20.39 -0.6
+ forma enderman_2_cuello_0 T 0 36.02 -2.43
+ forma enderman_2_cuello_1 T 0 36.02 -2.44
+ forma enderman_2_rodillas_0 E -0.27 14.26 -0.2
+ forma enderman_2_rodillas_1 E -2 12.6 -0.3
+ forma enderman_2_rodillas_2 Z 0.67 13.73 -0.2
+ mana AGUA SONDEA Acerca el dedo al agua sin tocarla y cuenta las marcas.
+ mana LLUVIA CUENTA Con lluvia cuenta cuánto falta para que le llegue.
+ aviso SONDEA Recoge el dedo largo antes de venir.
+quien enderman 3 | El que mide casas | Hombros y codos en ángulo recto.
+ hueso D 1 1 1 -2 0 0 0 0 0 1
+ hueso I 1 1 1 2 0 0 0 0 0 1
+ hueso C 1 1 1 0 -0.6 -2.8 0 0 0 0
+ mundo brick*8 A
+ postura 0 0 0 0 0
+ zona brazos lado - noche muesca:muesca_honda,muesca_honda:muesca_honda,muesca:muesca
+ zona cuello lado - noche muesca:muesca_honda,muesca_honda:muesca_honda,muesca:muesca
+ zona rodillas libre - noche muesca_honda:muesca_honda
+ forma enderman_3_brazos_0 D -0.1 28.64 -2.44
+ forma enderman_3_brazos_1 D -0.1 27.45 -2.38
+ forma enderman_3_brazos_2 D -0.11 29.25 -2.46
+ forma enderman_3_cuello_0 T 0 37 -1.3
+ forma enderman_3_rodillas_0 E -0.27 14.26 -0.2
+ forma enderman_3_rodillas_1 E -2 12.6 -0.3
+ forma enderman_3_rodillas_2 Z 0.67 13.73 -0.2
+ mana PUERTA ENCUADRA Encuadra la puerta con las manos y ladea la cabeza.
+ mana COFRE ENCUADRA Le toma el alto, el ancho y el fondo.
+ aviso ENCUADRA Junta los codos antes de venir.
+quien enderman 4 | El que mide de luz a luz | El cuello más largo de todos.
+ hueso D 1 1 1 0 0 0 0 0 0 1
+ hueso I 1 1 1 0 0 0 0 0 0 1
+ hueso C 1 1 1 0 3.4 -5 0 0 0 0
+ mundo glowstone_dust*6 A3
+ postura 3 0 0 -4 0
+ zona brazos lado - noche muesca:muesca_honda,muesca_honda:muesca_honda,muesca:muesca
+ zona cuello lado - noche muesca:muesca_honda,muesca_honda:muesca_honda,muesca:muesca
+ zona rodillas libre - noche muesca_honda:muesca_honda
+ forma enderman_4_brazos_0 D -0.3 19.13 -0.17
+ forma enderman_4_brazos_1 D -0.41 19.91 -0.18
+ forma enderman_4_brazos_2 D -0.27 18.86 -0.17
+ forma enderman_4_cuello_0 T 0 38.89 -2.41
+ forma enderman_4_rodillas_0 E -0.27 14.26 -0.2
+ forma enderman_4_rodillas_1 E -2 12.6 -0.3
+ forma enderman_4_rodillas_2 Z 0.67 13.73 -0.2
+ mana LUZ APUNTA Estira el brazo hacia la luz y la tapa con el pulgar.
+ mana SOLO EMPINA Estira el cuello y busca la luz que sigue.
+ aviso EMPINA Recoge el cuello antes de venir.
+quien creeper 0 | Vaina larga | Creció hacia arriba y siguió.
+ hueso T 1 1 1 0 0 0 0 0 0 1
+ hueso C 0.86 1 0.86 0 4.2 0 0 0 0 0
+ mundo bamboo*4 1
+ postura 0 0 0 0 0
+ zona cuerpo lado - vaina tallo:vaina_costilla,vaina_costilla:tallo,vaina_costilla:vaina_costilla
+ zona cuello lado - vaina tallo:vaina_costilla,vaina_costilla:tallo,vaina_costilla:vaina_costilla
+ zona tallo lado cae vaina tallo:tallo
+ zona patas libre - vaina tallo:tallo,vaina_costilla:vaina_costilla
+ forma creeper_0_cuerpo_0 T 0 13.35 -0.28
+ forma creeper_0_cuerpo_1 T 0 13.65 -0.28
+ forma creeper_0_cuerpo_2 T 0 13.06 -0.28
+ forma creeper_0_cuello_0 T 0 21.4 0
+ forma creeper_0_cuello_1 T 0 21.01 -0.71
+ forma creeper_0_cuello_2 T 0 21.15 -0.43
+ forma creeper_0_tallo_0 C 0.83 28.25 1.3
+ forma creeper_0_tallo_1 C -0.57 27.67 0.57
+ forma creeper_0_tallo_2 C -1.66 28.57 1.62
+ forma creeper_0_patas_0 a 0 0.8 0
+ forma creeper_0_patas_1 a 0 0.8 0
+ forma creeper_0_patas_2 a 0 0.8 0
+ mana CULTIVO EMPINA Entre los sembrados se estira: quiere ser el más alto.
+ mana SOLO BALANCEA Se mece como si colgara de una rama.
+ aviso EMPINA Las costillas se separan y la costura se abre.
+quien creeper 1 | Vaina doble | Dos semillas, y ninguna cede.
+ hueso T 1 1 1 0 0 0 0 0 0 1
+ hueso C 1 1 1 0 -3.6 0 0 0 0 0
+ hueso a 1 1 1 -1.3 0 0 0 0 0 0
+ hueso b 1 1 1 1.3 0 0 0 0 0 0
+ hueso c 1 1 1 -1.3 0 0 0 0 0 0
+ hueso d 1 1 1 1.3 0 0 0 0 0 0
+ mundo cocoa_beans*3 0
+ postura 0 0 0 0 0
+ zona cuerpo lado - vaina tallo:vaina_costilla,vaina_costilla:tallo,vaina_costilla:vaina_costilla
+ zona cuello lado - vaina tallo:vaina_costilla,vaina_costilla:tallo,vaina_costilla:vaina_costilla
+ zona tallo lado cae vaina tallo:tallo
+ zona patas libre - vaina tallo:tallo,vaina_costilla:vaina_costilla
+ forma creeper_1_cuerpo_0 T 0 9.39 -0.17
+ forma creeper_1_cuerpo_1 T 0 9.4 -0.17
+ forma creeper_1_cuerpo_2 T 0 9.37 -0.18
+ forma creeper_1_cuello_0 T 0 13.7 0
+ forma creeper_1_cuello_1 T 0 13.37 -0.62
+ forma creeper_1_cuello_2 T 0 13.49 -0.36
+ forma creeper_1_tallo_0 C 0.83 28.25 1.3
+ forma creeper_1_tallo_1 C -0.57 27.67 0.57
+ forma creeper_1_tallo_2 C -1.66 28.57 1.62
+ forma creeper_1_patas_0 a 0 0.8 0
+ forma creeper_1_patas_1 a 0 0.8 0
+ forma creeper_1_patas_2 a 0 0.8 0
+ mana IGUAL IMITA Si ve otra vaina, se compara: cuál está más llena.
+ mana SOLO SACUDE Se sacude para que las dos semillas se acomoden.
+ aviso SACUDE Los dos bultos se hinchan por turno.
+quien creeper 2 | Vaina retorcida | Se enroscó en ella misma.
+ hueso T 1 1 1 0 0 0 0 0 0 1
+ hueso C 1 1 1 -3 0.4 0 0 14 0 0
+ mundo vine*3 5
+ postura 0 0 0 0 16
+ zona cuerpo lado - vaina tallo:vaina_costilla,vaina_costilla:tallo,vaina_costilla:vaina_costilla
+ zona cuello lado - vaina tallo:vaina_costilla,vaina_costilla:tallo,vaina_costilla:vaina_costilla
+ zona tallo lado cae vaina tallo:tallo
+ zona patas libre - vaina tallo:tallo,vaina_costilla:vaina_costilla
+ forma creeper_2_cuerpo_0 T 1.37 11.88 0
+ forma creeper_2_cuerpo_1 T 1.61 11.88 0
+ forma creeper_2_cuerpo_2 T 0.97 11.88 0
+ forma creeper_2_cuello_0 T -2.4 17.5 0
+ forma creeper_2_cuello_1 T -2.4 17.14 -0.68
+ forma creeper_2_cuello_2 T -2.4 17.26 -0.4
+ forma creeper_2_tallo_0 C 0.83 28.25 1.3
+ forma creeper_2_tallo_1 C -0.57 27.67 0.57
+ forma creeper_2_tallo_2 C -1.66 28.57 1.62
+ forma creeper_2_patas_0 a 0 0.8 -4.7
+ forma creeper_2_patas_1 a 0 0.8 0
+ forma creeper_2_patas_2 a 0 0.8 -4.7
+ mana PARED RASCA Busca dónde enroscarse: se refriega contra la pared.
+ mana TRONCO TOCA Prueba si el tronco le sirve para trepar.
+ aviso BALANCEA Se desenrosca de golpe.
+quien creeper 3 | Vaina seca | Se le pasó la fecha.
+ hueso T 1 1 1 0 0 0 0 0 0 1
+ mundo beetroot_seeds*4 3
+ postura 4 0 0 6 0
+ zona cuerpo lado - vaina_seca vaina_seca:vaina_seca,vaina_costilla:vaina_costilla,ala_semilla:ala_semilla
+ zona tallo lado cae vaina_seca tallo:tallo
+ zona cabeza libre - vaina_seca vaina_seca:vaina_seca,ala_semilla:ala_semilla
+ zona patas libre - vaina_seca vaina_seca:vaina_seca,tallo:tallo
+ forma creeper_3_cuerpo_0 T 0 11.31 -0.1
+ forma creeper_3_cuerpo_1 T 0.01 11.26 -0.13
+ forma creeper_3_cuerpo_2 T 0 11.38 -0.1
+ forma creeper_3_tallo_0 C 0.83 28.25 1.3
+ forma creeper_3_tallo_1 C -0.57 27.67 0.57
+ forma creeper_3_tallo_2 C -1.66 28.57 1.62
+ forma creeper_3_cabeza_0 C 0 25.5 0
+ forma creeper_3_cabeza_1 C -1 24.93 0.23
+ forma creeper_3_cabeza_2 C 0 24.21 2.57
+ forma creeper_3_patas_0 a 0 0.8 0
+ forma creeper_3_patas_1 a 0 0.8 0
+ forma creeper_3_patas_2 a 0 0.8 0
+ mana SOLO SACUDE Se sacude y le suenan las semillas.
+ mana JUGADOR QUIETO Si lo miran, no se mueve: con poco basta para que se abra.
+ aviso TIRITA Las cuatro hojas se separan y suena por dentro.
+quien creeper 4 | Vaina con alas | Alas para caer lejos, no para volar.
+ hueso T 1 1 1 0 0 0 0 0 0 1
+ mundo torchflower_seeds 2
+ postura 5 0 0 -4 0
+ zona cuerpo lado - vaina tallo:vaina_costilla,vaina_costilla:tallo,vaina_costilla:vaina_costilla
+ zona cuello lado - vaina tallo:vaina_costilla,vaina_costilla:tallo,vaina_costilla:vaina_costilla
+ zona patas libre - vaina tallo:tallo,vaina_costilla:vaina_costilla
+ forma creeper_4_cuerpo_0 T 0 12.29 1.47
+ forma creeper_4_cuerpo_1 T 0 12.39 1.48
+ forma creeper_4_cuerpo_2 T 0 12.22 1.47
+ forma creeper_4_cuello_0 T 0 17.1 0
+ forma creeper_4_cuello_1 T 0 16.76 -0.64
+ forma creeper_4_cuello_2 T 0 16.88 -0.38
+ forma creeper_4_patas_0 a 0 0.8 -4.7
+ forma creeper_4_patas_1 a 0 0.8 -4.7
+ forma creeper_4_patas_2 a 0 0.8 -4.7
+ mana ALTURA EMPINA En los bordes altos abre las alas y calcula.
+ mana SOLO BALANCEA Prueba de qué lado viene el viento.
+ aviso EMPINA Levanta las dos alas.
+quien esqueleto 0 | El que cuida una puerta | El hueso le creció en el pecho.
+ hueso E 1 1 1 0 0 0 0 0 -6 0
+ hueso Z 1 1 1 0 0 0 0 0 6 0
+ mundo oak_door A
+ postura -4 0 0 0 0
+ zona pecho lado - hueso hueso_jurado:hueso,hueso:hueso_jurado,hueso_jurado:hueso_jurado
+ zona boca lado - hueso hueso_jurado:hueso,hueso:hueso_jurado,hueso_jurado:hueso_jurado
+ zona nudos lado - hueso hueso_jurado:hueso,hueso:hueso_jurado,hueso_jurado:hueso_jurado
+ forma esqueleto_0_pecho_0 T -0.01 18.75 -2.7
+ forma esqueleto_0_pecho_1 T -0.02 18.75 -2.7
+ forma esqueleto_0_pecho_2 T -0.01 18.75 -2.7
+ forma esqueleto_0_boca_0 C 0 24.6 -0.2
+ forma esqueleto_0_boca_1 C 0 24.3 -3.1
+ forma esqueleto_0_nudos_0 T 0 21.07 2.01
+ forma esqueleto_0_nudos_1 T 0 20.88 2.07
+ forma esqueleto_0_nudos_2 T 0 24.3 0
+ mana PUERTA QUIETO Se para en la puerta con los brazos abiertos.
+ mana SOLO ESCUCHA Escucha si alguien viene a golpear.
+ aviso ENCOGE Cierra el pecho antes de tirar.
+quien hielo 0 | El que dejó una puerta | Tachado en el pecho.
+ hueso E 0.85 1 0.85 0 0 0 0 0 -6 0
+ hueso Z 1 1 1 0 0 0 0 0 6 0
+ hueso D 0.85 0.8 0.85 0 0 0 0 0 0 0
+ mundo tripwire_hook -
+ postura -1 11 0 0 -8
+ zona pecho lado - hueso hueso_frio:hueso_gris,hueso_gris:hueso_frio,hueso_frio:hueso_frio
+ zona boca lado - hueso hueso_frio:hueso_gris,hueso_gris:hueso_frio,hueso_frio:hueso_frio
+ zona nudos lado - hueso hueso_frio:hueso_gris,hueso_gris:hueso_frio,hueso_frio:hueso_frio
+ forma hielo_0_pecho_0 T -0.09 18.76 -2.73
+ forma hielo_0_pecho_1 T -0.1 18.76 -2.73
+ forma hielo_0_pecho_2 T -0.09 18.76 -2.73
+ forma hielo_0_boca_0 C 0 24.6 -0.2
+ forma hielo_0_boca_1 C 0 24.3 -3.1
+ forma hielo_0_nudos_0 T 0 21.07 2.01
+ forma hielo_0_nudos_1 T 0 20.88 2.07
+ forma hielo_0_nudos_2 T 0 24.3 0
+ mana PUERTA QUIETO Llega hasta la puerta y no la mira.
+ mana SOLO RASCA Se refriega el renglón. No se borra.
+ aviso ENCOGE Cierra el pecho antes de tirar.
+quien esqueleto 1 | El que cuida un puente | El hueso le creció en los brazos.
+ hueso D 1 1 1 0 0 0 0 0 0 1
+ hueso I 1 1 1 0 0 0 0 0 0 1
+ hueso E 1 1 1 0 0 0 0 0 -4 0
+ hueso Z 1 1 1 0 0 0 0 0 4 0
+ mundo oak_fence*4 1
+ postura 2 0 0 0 0
+ zona brazos lado - hueso hueso_jurado:hueso,hueso:hueso_jurado,hueso_jurado:hueso_jurado
+ zona boca lado - hueso hueso_jurado:hueso,hueso:hueso_jurado,hueso_jurado:hueso_jurado
+ zona nudos lado - hueso hueso_jurado:hueso,hueso:hueso_jurado,hueso_jurado:hueso_jurado
+ forma esqueleto_1_brazos_0 D 0 15.67 0
+ forma esqueleto_1_brazos_1 D 0 15.62 0
+ forma esqueleto_1_brazos_2 D 0 15.73 0
+ forma esqueleto_1_boca_0 C 0 24.6 -0.2
+ forma esqueleto_1_boca_1 C 0 24.3 -3.1
+ forma esqueleto_1_nudos_0 T 0 21.07 2.01
+ forma esqueleto_1_nudos_1 T 0 20.88 2.07
+ forma esqueleto_1_nudos_2 T 0 24.3 0
+ mana AGUA MUESTRA Estira los brazos como barandas.
+ mana IGUAL CUENTA Cuenta a los que pasan, de a uno.
+ aviso MUESTRA Junta las barandas antes de tirar.
+quien hielo 1 | El que dejó un puente | Tachado en los brazos.
+ hueso D 1 1 1 0 0 0 0 0 0 1
+ hueso I 1 1 1 0 0 0 0 0 0 1
+ hueso E 0.85 1 0.85 0 0 0 0 0 -4 0
+ hueso Z 1 1 1 0 0 0 0 0 4 0
+ mundo chain*2 -
+ postura 5 11 0 0 -8
+ zona brazos lado - hueso hueso_frio:hueso_gris,hueso_gris:hueso_frio,hueso_frio:hueso_frio
+ zona boca lado - hueso hueso_frio:hueso_gris,hueso_gris:hueso_frio,hueso_frio:hueso_frio
+ zona nudos lado - hueso hueso_frio:hueso_gris,hueso_gris:hueso_frio,hueso_frio:hueso_frio
+ forma hielo_1_brazos_0 I 0.97 15.7 0
+ forma hielo_1_brazos_1 I 0.98 15.65 0
+ forma hielo_1_brazos_2 I 0.96 15.76 0
+ forma hielo_1_boca_0 C 0 24.6 -0.2
+ forma hielo_1_boca_1 C 0 24.3 -3.1
+ forma hielo_1_nudos_0 T 0 21.07 2.01
+ forma hielo_1_nudos_1 T 0 20.88 2.07
+ forma hielo_1_nudos_2 T 0 24.3 0
+ mana AGUA MUESTRA Baja un brazo: el otro no le obedece.
+ mana SOLO RASCA Se refriega el renglón. No se borra.
+ aviso MUESTRA Junta las barandas antes de tirar.
+quien esqueleto 2 | El que cuida un camino | El hueso le creció en las piernas.
+ hueso E 1 1 1 0 0 0 0 0 0 1
+ hueso Z 1 1 1 0 0 0 0 0 0 1
+ mundo compass 03
+ postura -2 0 0 -3 0
+ zona piernas lado - hueso hueso_jurado:hueso,hueso:hueso_jurado,hueso_jurado:hueso_jurado
+ zona boca lado - hueso hueso_jurado:hueso,hueso:hueso_jurado,hueso_jurado:hueso_jurado
+ zona nudos lado - hueso hueso_jurado:hueso,hueso:hueso_jurado,hueso_jurado:hueso_jurado
+ forma esqueleto_2_piernas_0 E -0.01 4.93 -0.43
+ forma esqueleto_2_piernas_1 E -0.01 5 -0.41
+ forma esqueleto_2_piernas_2 E -0.01 4.87 -0.45
+ forma esqueleto_2_boca_0 C 0 24.6 -0.2
+ forma esqueleto_2_boca_1 C 0 24.3 -3.1
+ forma esqueleto_2_nudos_0 T 0 21.07 2.01
+ forma esqueleto_2_nudos_1 T 0 20.88 2.07
+ forma esqueleto_2_nudos_2 T 0 24.3 0
+ mana SOLO MIRA Mira a un lado del camino y después al otro.
+ mana ALTURA EMPINA Desde lo alto busca hasta dónde llega el camino.
+ aviso PISOTEA Clava los pies antes de tirar.
+quien hielo 2 | El que dejó un camino | Tachado en las piernas.
+ hueso E 1 1 1 0 0 0 0 0 0 1
+ hueso Z 1 1 1 0 0 0 0 0 0 1
+ hueso D 0.85 0.8 0.85 0 0 0 0 0 0 0
+ mundo map -
+ postura 1 11 0 -3 -8
+ zona piernas lado - hueso hueso_frio:hueso_gris,hueso_gris:hueso_frio,hueso_frio:hueso_frio
+ zona boca lado - hueso hueso_frio:hueso_gris,hueso_gris:hueso_frio,hueso_frio:hueso_frio
+ zona nudos lado - hueso hueso_frio:hueso_gris,hueso_gris:hueso_frio,hueso_frio:hueso_frio
+ forma hielo_2_piernas_0 Z 0.45 4.94 -0.45
+ forma hielo_2_piernas_1 Z 0.45 5 -0.43
+ forma hielo_2_piernas_2 Z 0.46 4.87 -0.46
+ forma hielo_2_boca_0 C 0 24.6 -0.2
+ forma hielo_2_boca_1 C 0 24.3 -3.1
+ forma hielo_2_nudos_0 T 0 21.07 2.01
+ forma hielo_2_nudos_1 T 0 20.88 2.07
+ forma hielo_2_nudos_2 T 0 24.3 0
+ mana SOLO MIRA Mira el camino por donde no volvió.
+ mana SOLO RASCA Se refriega el renglón. No se borra.
+ aviso PISOTEA Clava los pies antes de tirar.
+quien esqueleto 3 | El que cuida un fuego | El hueso le creció en las manos.
+ hueso D 1 1 1 0 0 0 0 0 0 1
+ hueso I 1 1 1 0 0 0 0 0 0 1
+ mundo campfire 2
+ postura 8 0 0 8 0
+ zona manos lado - hueso hueso_jurado:hueso,hueso:hueso_jurado,hueso_jurado:hueso_jurado
+ zona boca lado - hueso hueso_jurado:hueso,hueso:hueso_jurado,hueso_jurado:hueso_jurado
+ zona nudos lado - hueso hueso_jurado:hueso,hueso:hueso_jurado,hueso_jurado:hueso_jurado
+ forma esqueleto_3_manos_0 D 0 13.82 0
+ forma esqueleto_3_manos_1 D 0 13.53 0
+ forma esqueleto_3_manos_2 D 0 14.11 0
+ forma esqueleto_3_boca_0 C 0 24.6 -0.2
+ forma esqueleto_3_boca_1 C 0 24.3 -3.1
+ forma esqueleto_3_nudos_0 T 0 21.07 2.01
+ forma esqueleto_3_nudos_1 T 0 20.88 2.07
+ forma esqueleto_3_nudos_2 T 0 24.3 0
+ mana FUEGO CALIENTA Pone las manos alrededor para que el viento no lo apague.
+ mana LLUVIA TAPA Con lluvia hace techo con las palmas.
+ aviso TAPA Sube las palmas antes de tirar.
+quien hielo 3 | El que dejó un fuego | Tachado en las manos.
+ hueso D 1 1 1 0 0 0 0 0 0 1
+ hueso I 1 1 1 0 0 0 0 0 0 1
+ hueso E 0.85 1 0.85 0 0 0 0 0 0 0
+ mundo charcoal*4 -
+ postura 11 11 0 8 -8
+ zona manos lado - hueso hueso_frio:hueso_gris,hueso_gris:hueso_frio,hueso_frio:hueso_frio
+ zona boca lado - hueso hueso_frio:hueso_gris,hueso_gris:hueso_frio,hueso_frio:hueso_frio
+ zona nudos lado - hueso hueso_frio:hueso_gris,hueso_gris:hueso_frio,hueso_frio:hueso_frio
+ forma hielo_3_manos_0 I 0.7 14.43 0
+ forma hielo_3_manos_1 I 0.72 14.18 0
+ forma hielo_3_manos_2 I 0.68 14.67 0
+ forma hielo_3_boca_0 C 0 24.6 -0.2
+ forma hielo_3_boca_1 C 0 24.3 -3.1
+ forma hielo_3_nudos_0 T 0 21.07 2.01
+ forma hielo_3_nudos_1 T 0 20.88 2.07
+ forma hielo_3_nudos_2 T 0 24.3 0
+ mana FUEGO CALIENTA Acerca una sola mano, y la quita.
+ mana SOLO RASCA Se refriega el renglón. No se borra.
+ aviso TAPA Sube las palmas antes de tirar.
+quien esqueleto 4 | El que cuida a alguien | El hueso le creció en la boca.
+ mundo poppy 4
+ postura 12 0 0 -8 0
+ zona boca lado - hueso hueso_jurado:hueso,hueso:hueso_jurado,hueso_jurado:hueso_jurado
+ zona nudos lado - hueso hueso_jurado:hueso,hueso:hueso_jurado,hueso_jurado:hueso_jurado
+ forma esqueleto_4_boca_0 C -0.01 22.68 -0.07
+ forma esqueleto_4_boca_1 C -0.01 22.7 -0.12
+ forma esqueleto_4_boca_2 C -0.01 22.65 -0.02
+ forma esqueleto_4_nudos_0 T 0 21.07 2.01
+ forma esqueleto_4_nudos_1 T 0 20.88 2.07
+ forma esqueleto_4_nudos_2 T 0 24.3 0
+ mana JUGADOR ESCONDE Pone la espalda entre tú y alguien que ya no está.
+ mana RUIDO ESCUCHA Se queda oyendo si lo llaman.
+ aviso ESCONDE Te da el hombro antes de tirar.
+quien hielo 4 | El que dejó a alguien | Tachado en la boca.
+ hueso D 0.85 0.8 0.85 0 0 0 0 0 0 0
+ hueso E 0.85 1 0.85 0 0 0 0 0 0 0
+ mundo blue_orchid -
+ postura 15 11 0 -8 -8
+ zona boca lado - hueso hueso_frio:hueso_gris,hueso_gris:hueso_frio,hueso_frio:hueso_frio
+ zona nudos lado - hueso hueso_frio:hueso_gris,hueso_gris:hueso_frio,hueso_frio:hueso_frio
+ forma hielo_4_boca_0 C -0.01 22.72 -0.23
+ forma hielo_4_boca_1 C -0.01 22.74 -0.28
+ forma hielo_4_boca_2 C -0.01 22.7 -0.18
+ forma hielo_4_nudos_0 T 0 21.07 2.01
+ forma hielo_4_nudos_1 T 0 20.88 2.07
+ forma hielo_4_nudos_2 T 0 24.3 0
+ mana JUGADOR ESCONDE Se tapa la boca con el hombro.
+ mana SOLO RASCA Se refriega el renglón. No se borra.
+ aviso ESCONDE Te da el hombro antes de tirar.
+quien ahogado 0 | El que tiraba del barco | Un hombro crecido de tanto tirar.
+ hueso E 1 1 1 -1.2 0 0 0 0 -7 1
+ hueso Z 1 1 1 1.2 0 0 0 0 7 1
+ hueso T 1 1 1 0 0 0 0 0 0 1
+ hueso D 1 1 1 0 0 0 0 0 0 1
+ hueso I 1 1 1 0 0 0 0 0 0 1
+ mundo lead -
+ postura 24 8 -10 -20 0
+ zona hombro lado - ahogado ahogado_piel:trapo,ahogado_fuerte:trapo_verde,ahogado_piel:trapo_verde,ahogado_fuerte:trapo
+ zona torso lado - trapo ahogado_piel:trapo,ahogado_fuerte:trapo_verde,ahogado_piel:trapo_verde,ahogado_fuerte:trapo
+ zona brazo lado - ahogado ahogado_piel:trapo,ahogado_fuerte:trapo_verde,ahogado_piel:trapo_verde,ahogado_fuerte:trapo
+ zona piernas libre - ahogado ahogado_piel:trapo,ahogado_fuerte:trapo_verde,ahogado_piel:trapo_verde,ahogado_fuerte:trapo
+ forma ahogado_0_hombro_0 T -4.98 19.78 0
+ forma ahogado_0_hombro_1 T -5 20 0
+ forma ahogado_0_hombro_2 T -4.97 19.61 0
+ forma ahogado_0_torso_0 T 0 17.82 0
+ forma ahogado_0_torso_1 T -0.29 17.78 0
+ forma ahogado_0_torso_2 T 0 17.19 0
+ forma ahogado_0_brazo_0 I 6 17.88 0
+ forma ahogado_0_brazo_1 I 6 17.88 0
+ forma ahogado_0_brazo_2 I 6 17.88 0
+ forma ahogado_0_piernas_0 E 0 5.76 -0.17
+ forma ahogado_0_piernas_1 E 0 5.52 -0.17
+ forma ahogado_0_piernas_2 E 0 5.88 -0.17
+ mana SOLO JALA Tira, descansa y vuelve a tirar.
+ mana AGUA ESCUCHA Junto al agua ladea la cabeza, por si dan la orden.
+ aviso JALA Echa el hombro atrás antes de pegar.
+quien ahogado 1 | El que cerraba la compuerta | Las palmas anchas, de empujar.
+ hueso E 1 1 1 -1.2 0 0 0 0 -7 1
+ hueso Z 1 1 1 1.2 0 0 0 0 7 1
+ hueso T 1 1 1 0 0 0 0 0 0 1
+ hueso D 1 1 1 0 0 0 0 0 0 1
+ hueso I 1 1 1 0 0 0 0 0 0 1
+ mundo lever -
+ postura 27 0 0 -22 0
+ zona palmas lado - ahogado ahogado_piel:trapo,ahogado_fuerte:trapo_verde,ahogado_piel:trapo_verde,ahogado_fuerte:trapo
+ zona torso lado - trapo ahogado_piel:trapo,ahogado_fuerte:trapo_verde,ahogado_piel:trapo_verde,ahogado_fuerte:trapo
+ zona piernas libre - ahogado ahogado_piel:trapo,ahogado_fuerte:trapo_verde,ahogado_piel:trapo_verde,ahogado_fuerte:trapo
+ forma ahogado_1_palmas_0 D 0 15.47 -0.08
+ forma ahogado_1_palmas_1 D 0 15.46 -0.08
+ forma ahogado_1_palmas_2 D 0 15.45 -0.08
+ forma ahogado_1_torso_0 T 0 17.82 0
+ forma ahogado_1_torso_1 T -0.29 17.78 0
+ forma ahogado_1_torso_2 T 0 17.19 0
+ forma ahogado_1_piernas_0 E 0 5.76 -0.17
+ forma ahogado_1_piernas_1 E 0 5.52 -0.17
+ forma ahogado_1_piernas_2 E 0 5.88 -0.17
+ mana PUERTA TOCA Empuja la puerta aunque esté abierta.
+ mana PARED TOCA Apoya las palmas en la pared y hace fuerza.
+ aviso EMPINA Junta las palmas antes de pegar.
+quien ahogado 2 | El que traía la red | La espalda se le curvó con el peso.
+ hueso E 1 1 1 -1.2 0 0 0 0 -7 1
+ hueso Z 1 1 1 1.2 0 0 0 0 7 1
+ hueso T 1 1 1 0 0 0 0 0 0 1
+ hueso D 1 1 1 -1 0 0 0 0 0 1
+ hueso I 1 1 1 1 0 0 0 0 0 1
+ mundo cod*3 -
+ postura 34 0 0 -32 0
+ zona espalda lado - ahogado ahogado_piel:trapo,ahogado_fuerte:trapo_verde,ahogado_piel:trapo_verde,ahogado_fuerte:trapo
+ zona brazos libre - ahogado ahogado_piel:trapo,ahogado_fuerte:trapo_verde,ahogado_piel:trapo_verde,ahogado_fuerte:trapo
+ zona piernas libre - ahogado ahogado_piel:trapo,ahogado_fuerte:trapo_verde,ahogado_piel:trapo_verde,ahogado_fuerte:trapo
+ forma ahogado_2_espalda_0 T 0 19.68 1.79
+ forma ahogado_2_espalda_1 T 0 19.66 2.13
+ forma ahogado_2_espalda_2 T 0 19.72 1.52
+ forma ahogado_2_brazos_0 D 0 17.88 0
+ forma ahogado_2_brazos_1 D 0 17.88 0
+ forma ahogado_2_brazos_2 D 0 17.88 0
+ forma ahogado_2_piernas_0 E 0 5.76 -0.17
+ forma ahogado_2_piernas_1 E 0 5.52 -0.17
+ forma ahogado_2_piernas_2 E 0 5.88 -0.17
+ mana SOLO ACOMODA Se acomoda en la espalda un peso que ya no lleva.
+ mana ANIMAL CUENTA Cuenta lo que se mueve cerca, como si fuera pesca.
+ aviso INCLINA Se agacha a juntar fuerza antes de pegar.
+quien ahogado 3 | El que cruzaba a pie | Las piernas anchas, de no dejarse llevar.
+ hueso T 1 1 1 0 0 0 0 0 0 1
+ hueso D 0.88 0.92 0.88 0 0 0 0 0 0 1
+ hueso I 0.88 0.92 0.88 0 0 0 0 0 0 1
+ hueso E 1 1 1 -1.4 0 0 0 0 -8 1
+ hueso Z 1 1 1 1.4 0 0 0 0 8 1
+ mundo kelp*6 -
+ postura 20 -9 8 -16 8
+ zona piernas lado - ahogado ahogado_piel:trapo,ahogado_fuerte:trapo_verde,ahogado_piel:trapo_verde,ahogado_fuerte:trapo
+ zona torso lado - trapo ahogado_piel:trapo,ahogado_fuerte:trapo_verde,ahogado_piel:trapo_verde,ahogado_fuerte:trapo
+ zona brazos libre - ahogado ahogado_piel:trapo,ahogado_fuerte:trapo_verde,ahogado_piel:trapo_verde,ahogado_fuerte:trapo
+ forma ahogado_3_piernas_0 E 0 5.77 -0.28
+ forma ahogado_3_piernas_1 E 0 5.58 -0.28
+ forma ahogado_3_piernas_2 E 0 5.87 -0.28
+ forma ahogado_3_torso_0 T 0 17.39 0
+ forma ahogado_3_torso_1 T -0.27 17.41 0
+ forma ahogado_3_torso_2 T 0 16.86 0
+ forma ahogado_3_brazos_0 D 0 17.88 0
+ forma ahogado_3_brazos_1 D 0 17.88 0
+ forma ahogado_3_brazos_2 D 0 17.88 0
+ mana AGUA PISOTEA Prueba el fondo con un pie antes de dar el paso.
+ mana IGUAL MIRA Mira atrás para ver si la fila sigue completa.
+ aviso PISOTEA Planta los dos pies antes de pegar.
+quien desierto 0 | El que pidió agua | Las manos le quedaron de cuenco.
+ hueso T 1 1 1 0 0 0 0 0 0 1
+ hueso D 1 1 1 0 0 0 0 0 0 1
+ hueso I 1 1 1 0 0 0 0 0 0 1
+ hueso E 1 1 1 0 0 0 0 0 0 1
+ hueso Z 1 1 1 0 0 0 0 0 0 1
+ mundo glass_bottle*3 -
+ postura 8 0 0 8 0
+ zona manos lado - arena seco_ropa:seco_mano,seco_mano:seco_ropa,seco_ropa:seco_ropa
+ zona torso lado - arena seco_ropa:seco_mano,seco_mano:seco_ropa,seco_ropa:seco_ropa
+ zona piernas libre - arena seco_ropa:seco_mano,seco_mano:seco_ropa,seco_ropa:seco_ropa
+ forma desierto_0_manos_0 D 0 15.52 0.1
+ forma desierto_0_manos_1 D 0 15.42 0.09
+ forma desierto_0_manos_2 D 0 15.59 0.1
+ forma desierto_0_torso_0 T 0.01 17.99 0.21
+ forma desierto_0_torso_1 T 0.01 18.04 0.19
+ forma desierto_0_torso_2 T 0.01 17.98 0.23
+ forma desierto_0_piernas_0 E -0.34 6.54 0
+ forma desierto_0_piernas_1 E -0.37 5.42 0
+ forma desierto_0_piernas_2 E -0.32 6 0
+ mana AGUA MUESTRA Junta las manos y espera a que se las llenen.
+ mana LLUVIA MUESTRA Con lluvia estira las manos y mira hacia arriba.
+ aviso MUESTRA Estira el cuenco antes de pegar.
+quien desierto 1 | El que pidió pan | Los dedos se le alargaron de pedir.
+ hueso T 1 1 1 0 0 0 0 0 0 1
+ hueso D 1 1 1 0 0 0 0 0 0 1
+ hueso I 1 1 1 0 0 0 0 0 0 1
+ hueso E 1 1 1 0 0 0 0 0 0 1
+ hueso Z 1 1 1 0 0 0 0 0 0 1
+ mundo cookie*4 -
+ postura 12 0 0 -6 0
+ zona manos lado - arena seco_ropa:seco_mano,seco_mano:seco_ropa,seco_ropa:seco_ropa
+ zona torso lado - arena seco_ropa:seco_mano,seco_mano:seco_ropa,seco_ropa:seco_ropa
+ zona piernas libre - arena seco_ropa:seco_mano,seco_mano:seco_ropa,seco_ropa:seco_ropa
+ forma desierto_1_manos_0 D 0 16.15 0
+ forma desierto_1_manos_1 D 0 15.97 0
+ forma desierto_1_manos_2 D 0 16.33 0
+ forma desierto_1_torso_0 T 0.01 17.99 0.21
+ forma desierto_1_torso_1 T 0.01 18.04 0.19
+ forma desierto_1_torso_2 T 0.01 17.98 0.23
+ forma desierto_1_piernas_0 E -0.34 6.54 0
+ forma desierto_1_piernas_1 E -0.37 5.42 0
+ forma desierto_1_piernas_2 E -0.32 6 0
+ mana COSA INCLINA Si hay algo botado, lo quiere, sea lo que sea.
+ mana CULTIVO CUENTA Cuenta las espigas y elige la más llena.
+ aviso EMPINA Abre los dedos antes de pegar.
+quien desierto 2 | El que no quiso soltar | Una mano no se abre. La otra sigue pidiendo.
+ hueso T 1 1 1 0 0 0 0 0 0 1
+ hueso D 1 1 1 0 0 0 0 0 0 1
+ hueso I 1 1 1 0 0 0 0 0 0 1
+ hueso E 1 1 1 0 0 0 0 0 0 1
+ hueso Z 1 1 1 0 0 0 0 0 0 1
+ mundo gold_ingot -
+ postura 6 -7 0 0 8
+ zona manos lado - arena seco_ropa:seco_mano,seco_mano:seco_ropa,seco_ropa:seco_ropa
+ zona torso lado - arena seco_ropa:seco_mano,seco_mano:seco_ropa,seco_ropa:seco_ropa
+ zona piernas libre - arena seco_ropa:seco_mano,seco_mano:seco_ropa,seco_ropa:seco_ropa
+ forma desierto_2_manos_0 D -0.18 15.9 -0.04
+ forma desierto_2_manos_1 D -0.28 15.98 -0.04
+ forma desierto_2_manos_2 D -0.09 15.82 -0.04
+ forma desierto_2_torso_0 T 0.01 17.99 0.21
+ forma desierto_2_torso_1 T 0.01 18.04 0.19
+ forma desierto_2_torso_2 T 0.01 17.98 0.23
+ forma desierto_2_piernas_0 E -0.34 6.54 0
+ forma desierto_2_piernas_1 E -0.37 5.42 0
+ forma desierto_2_piernas_2 E -0.32 6 0
+ mana IGUAL ESCONDE Esconde el puño si otro se le acerca.
+ mana COFRE TOCA Toca el cofre con la mano que le queda libre.
+ aviso GOLPETEA Levanta el puño antes de pegar.
+quien desierto 3 | El que pidió sombra | Se hizo techo con la mano, y ahí se le quedó.
+ hueso T 1 1 1 0 0 0 0 0 0 1
+ hueso D 1 1 1 0 0 0 -62 0 14 1
+ hueso I 1 1 1 0 0 0 0 0 0 1
+ hueso E 1 1 1 0 0 0 0 0 0 1
+ hueso Z 1 1 1 0 0 0 0 0 0 1
+ mundo dead_bush -
+ postura -4 5 0 -4 0
+ zona manos lado - arena seco_ropa:seco_mano,seco_mano:seco_ropa,seco_ropa:seco_ropa
+ zona torso lado - arena seco_ropa:seco_mano,seco_mano:seco_ropa,seco_ropa:seco_ropa
+ zona piernas libre - arena seco_ropa:seco_mano,seco_mano:seco_ropa,seco_ropa:seco_ropa
+ forma desierto_3_manos_0 D -0.96 16.31 0
+ forma desierto_3_manos_1 D -1.02 16.17 0
+ forma desierto_3_manos_2 D -0.92 16.39 0
+ forma desierto_3_torso_0 T 0.01 17.99 0.21
+ forma desierto_3_torso_1 T 0.01 18.04 0.19
+ forma desierto_3_torso_2 T 0.01 17.98 0.23
+ forma desierto_3_piernas_0 E -0.34 6.54 0
+ forma desierto_3_piernas_1 E -0.37 5.42 0
+ forma desierto_3_piernas_2 E -0.32 6 0
+ mana SOL TAPA Al salir el sol se tapa la cara con la mano.
+ mana TRONCO QUIETO Se para junto a un árbol y no deja lugar para nadie.
+ aviso TAPA Baja la mano de la cara antes de pegar.
+quien arana 0 | La del alero | Su lomo es un techo de dos aguas.
+ hueso B 1 1 1 0 0 0 0 0 0 1
+ mundo oak_stairs*3 A
+ postura 0 0 0 0 0
+ zona lomo lado - lomo lomo:lomo_claro,lomo_claro:lomo,lomo:biombo,lomo:lomo
+ zona frente lado - lomo lomo:lomo_claro,lomo_claro:lomo,lomo:biombo,lomo:lomo
+ zona codos libre - lomo lomo:lomo_claro,lomo_claro:lomo,lomo:biombo,lomo:lomo
+ forma arana_0_lomo_0 B 0 11.15 9.04
+ forma arana_0_lomo_1 B 0 11.28 8.82
+ forma arana_0_lomo_2 B 0 10.98 9.03
+ forma arana_0_frente_0 C 0 12.65 -7.6
+ forma arana_0_frente_1 C 0 13.87 -5.71
+ forma arana_0_codos_0 a 0 9 0.5
+ forma arana_0_codos_1 c 0 9 0.5
+ forma arana_0_codos_2 a 0 9 0.5
+ mana LLUVIA EMPINA Con lluvia levanta el alero, por si alguien quiere pasar.
+ mana ANIMAL EMPINA Le hace lugar a un animal chico bajo el lomo.
+ aviso ENCOGE Baja el alero antes del salto.
+quien arana 1 | La del biombo | Las patas le crecieron como hojas de biombo.
+ hueso B 0.9 0.9 0.9 0 0 0 0 0 0 0
+ mundo scaffolding*3 3
+ postura 0 0 0 0 0
+ zona patas lado - tela biombo:lomo_claro,lomo_claro:biombo,biombo:biombo
+ zona frente lado - lomo lomo:lomo_claro,lomo_claro:lomo,lomo:biombo,lomo:lomo
+ zona lomo lado - lomo lomo:lomo_claro,lomo_claro:lomo,lomo:biombo,lomo:lomo
+ forma arana_1_patas_0 a 0 5.6 0.5
+ forma arana_1_patas_1 a 0 5.1 0.67
+ forma arana_1_patas_2 c 0 6 1
+ forma arana_1_frente_0 C 0 12.65 -7.6
+ forma arana_1_frente_1 C 0 13.87 -5.71
+ forma arana_1_lomo_0 B 0 13.4 9
+ forma arana_1_lomo_1 B 0 13.2 8.39
+ mana IGUAL MUESTRA Abre las patas y tapa a la que tiene al lado.
+ mana LUZ QUIETO Junta las hojas para que la luz no pase.
+ aviso EMPINA Cierra las hojas de adelante antes del salto.
+quien arana 2 | La del montón | El lomo se le puso ancho y bajo, como un montón de hojas.
+ hueso B 1 1 1 0 0 0 0 0 0 1
+ mundo oak_leaves*4 05
+ postura 0 0 0 0 0
+ zona lomo lado - hojas hoja_seca:hoja_ocre,hoja_ocre:lomo_claro,lomo_claro:hoja_seca
+ zona frente lado - lomo hoja_seca:hoja_ocre,lomo:lomo_claro
+ zona codos libre - lomo lomo:lomo_claro,lomo_claro:lomo,lomo:biombo,lomo:lomo
+ forma arana_2_lomo_0 B 0.02 9.5 9.1
+ forma arana_2_lomo_1 B -0.02 9.52 9.11
+ forma arana_2_lomo_2 B -0.01 9.48 9.06
+ forma arana_2_frente_0 C 0 12.65 -7.6
+ forma arana_2_frente_1 C 0 13.87 -5.71
+ forma arana_2_codos_0 a 0 9 0.5
+ forma arana_2_codos_1 c 0 9 0.5
+ forma arana_2_codos_2 a 0 9 0.5
+ mana JUGADOR ENCOGE Si la miran, se echa y se hace montón.
+ mana CAIDO TAPA Se pone encima del que cayó.
+ aviso EMPINA Las hojas se le paran antes del salto.
+quien arana 3 | La que lleva a las crías | El lomo se le ahuecó para que quepan todas.
+ hueso B 1 1 1 0 0 0 0 0 0 1
+ mundo egg*2 5
+ postura 0 0 0 0 0
+ zona lomo lado - lomo lomo:lomo_claro,lomo_claro:lomo,lomo:biombo,lomo:lomo
+ zona frente lado - lomo lomo:lomo_claro,lomo_claro:lomo,lomo:biombo,lomo:lomo
+ zona codos libre - lomo lomo:lomo_claro,lomo_claro:lomo,lomo:biombo,lomo:lomo
+ forma arana_3_lomo_0 B 0 10.33 8.97
+ forma arana_3_lomo_1 B -0.02 10.55 8.93
+ forma arana_3_lomo_2 B -0.02 10.28 9.03
+ forma arana_3_frente_0 C 0 12.65 -7.6
+ forma arana_3_frente_1 C 0 13.87 -5.71
+ forma arana_3_codos_0 a 0 9 0.5
+ forma arana_3_codos_1 c 0 9 0.5
+ forma arana_3_codos_2 a 0 9 0.5
+ mana SOLO INCLINA Baja el lomo y espera a que suba la última.
+ mana RUIDO ENCOGE Con un ruido, las crías se esconden y ella se agacha.
+ aviso ENCOGE Las crías se aplastan antes del salto.
+quien arana 4 | La que oye con hilos | Los pelos del lomo le crecieron tiesos y largos.
+ hueso B 1 1 1 0 0 0 0 0 0 1
+ mundo tripwire_hook 4
+ postura 0 0 0 0 0
+ zona lomo lado - tela lomo:lomo_claro,lomo_claro:lomo,lomo:biombo,lomo:lomo
+ zona frente lado - lomo lomo:lomo_claro,lomo_claro:lomo,lomo:biombo,lomo:lomo
+ zona codos libre - lomo lomo:lomo_claro,lomo_claro:lomo,lomo:biombo,lomo:lomo
+ forma arana_4_lomo_0 B 0.11 12.98 9.7
+ forma arana_4_lomo_1 B 0.46 13.68 10.79
+ forma arana_4_lomo_2 B 0.33 12.45 9.22
+ forma arana_4_frente_0 C 0 12.65 -7.6
+ forma arana_4_frente_1 C 0 13.87 -5.71
+ forma arana_4_codos_0 a 0 9 0.5
+ forma arana_4_codos_1 c 0 9 0.5
+ forma arana_4_codos_2 a 0 9 0.5
+ mana RUIDO ESCUCHA Se queda quieta hasta que los hilos le dicen dónde.
+ mana PUERTA ESCUCHA Oye por debajo de la puerta quién hay.
+ aviso EMPINA Los hilos se tensan antes del salto.
+quien cueva 0 | La del cerrojo | Las patas de adelante se le cruzaron como cerrojo.
+ hueso a 1 1 1 0 0 0 0 -58 24 0
+ hueso b 1 1 1 0 0 0 0 58 -24 0
+ hueso g 1 1 1 0 0 0 0 34 -8 0
+ hueso h 1 1 1 0 0 0 0 -34 8 0
+ hueso B 1 1 1 0 0 0 0 0 0 1
+ mundo iron_door -
+ postura 0 0 0 0 0
+ zona patas lado - lomo lomo_hondo:lomo_hondo_claro,lomo_hondo_claro:lomo_hondo,lomo_hondo:biombo
+ zona lomo lado - lomo lomo_hondo:lomo_hondo_claro,lomo_hondo_claro:lomo_hondo,lomo_hondo:biombo
+ forma cueva_0_patas_0 a 0.25 8.55 -2.84
+ forma cueva_0_patas_1 a -0.24 8.64 -2.73
+ forma cueva_0_patas_2 a 0 8.43 -2.99
+ forma cueva_0_lomo_0 B 0 9.14 9.02
+ forma cueva_0_lomo_1 B 0 9.44 9.02
+ forma cueva_0_lomo_2 B 0 8.84 9.02
+ mana PUERTA QUIETO Se cruza delante de la puerta y no se corre.
+ mana SOLO GOLPETEA Prueba el cerrojo con dos golpes.
+ aviso SACUDE Descorre las patas antes del salto.
+quien cueva 1 | La de la tapa | El techo se le cerró hasta el suelo.
+ hueso B 1 1 1 0 0 0 0 0 0 1
+ hueso c 1 1 1 0 0 0 0 0 -14 0
+ hueso d 1 1 1 0 0 0 0 0 14 0
+ mundo oak_trapdoor -
+ postura 0 0 0 0 0
+ zona lomo lado - lomo lomo_hondo:lomo_hondo_claro,lomo_hondo_claro:lomo_hondo,lomo_hondo:biombo
+ zona codos libre - lomo lomo_hondo:lomo_hondo_claro,lomo_hondo_claro:lomo_hondo,lomo_hondo:biombo
+ forma cueva_1_lomo_0 B 0 8.9 9.04
+ forma cueva_1_lomo_1 B 0 8.81 8.82
+ forma cueva_1_lomo_2 B 0 8.97 9.03
+ forma cueva_1_codos_0 a 0 9 0.5
+ forma cueva_1_codos_1 c 0 9 0.5
+ forma cueva_1_codos_2 a 0 9 0.5
+ mana LUZ ENCOGE Con luz baja la tapa del todo.
+ mana ANIMAL ESCONDE Si algo quiere entrar, le da la espalda.
+ aviso EMPINA Abre la tapa antes del salto.
+quien cueva 2 | La de los ovillos | Envuelve lo que encuentra para que no se vaya.
+ hueso B 1 1 1 0 0 0 0 0 0 1
+ mundo cobweb*2 -
+ postura 0 0 0 0 0
+ zona lomo lado - tela lomo_hondo:lomo_hondo_claro,lomo_hondo_claro:lomo_hondo,lomo_hondo:biombo
+ zona codos libre - lomo lomo_hondo:lomo_hondo_claro,lomo_hondo_claro:lomo_hondo,lomo_hondo:biombo
+ forma cueva_2_lomo_0 B -0.45 11.51 8.69
+ forma cueva_2_lomo_1 B -0.22 11.65 7.53
+ forma cueva_2_lomo_2 B -0.46 11.59 8.42
+ forma cueva_2_codos_0 a 0 9 0.5
+ forma cueva_2_codos_1 c 0 9 0.5
+ forma cueva_2_codos_2 a 0 9 0.5
+ mana COSA TOCA Toca lo que está botado y calcula cuánto hilo lleva.
+ mana SOLO ACOMODA Aprieta un ovillo que ya estaba apretado.
+ aviso SACUDE Los ovillos se bambolean antes del salto.
+quien cueva 3 | La del nudo | Se plegó tanto hacia adentro que quedó hecha nudo.
+ hueso B 1 1 1 0 0 0 0 0 0 1
+ hueso a 1 1 1 0 0 0 0 -30 10 0
+ hueso b 1 1 1 0 0 0 0 30 -10 0
+ hueso c 1 1 1 0 0 0 0 -34 -10 0
+ hueso d 1 1 1 0 0 0 0 34 10 0
+ hueso e 1 1 1 0 0 0 0 34 -10 0
+ hueso f 1 1 1 0 0 0 0 -34 10 0
+ hueso g 1 1 1 0 0 0 0 40 -6 0
+ hueso h 1 1 1 0 0 0 0 -40 6 0
+ mundo string*8 -
+ postura 0 0 0 0 0
+ zona lomo lado - lomo lomo_hondo:lomo_hondo_claro,lomo_hondo_claro:lomo_hondo,lomo_hondo:biombo
+ zona rodillas libre - lomo lomo_hondo:lomo_hondo_claro,lomo_hondo_claro:lomo_hondo,lomo_hondo:biombo
+ forma cueva_3_lomo_0 B 0 11.37 2.66
+ forma cueva_3_lomo_1 B 0 11.37 2.66
+ forma cueva_3_lomo_2 B 0 11.37 2.66
+ forma cueva_3_rodillas_0 a 0 9 0.5
+ forma cueva_3_rodillas_1 a 0 9 -1
+ forma cueva_3_rodillas_2 g 0 9 2
+ mana GOLPE ENCOGE Si le pegan, se cierra más.
+ mana TELA TOCA Tira de una hebra y se aprieta otro poco.
+ aviso EMPINA Se suelta de golpe: ahí salta.
+quien slime 0 | Molde de escalón | Tocó una escalera.
+ hueso K 1 0.58 1 0 0 0 0 0 0 0
+ mundo cobblestone_stairs*3 4
+ postura 0 0 0 0 0
+ zona molde lado - cuajo cuajo:cuajo_claro,cuajo_hondo:cuajo,cuajo_claro:cuajo,cuajo:cuajo_hondo
+ zona gotas libre - cuajo cuajo:cuajo_claro,cuajo_hondo:cuajo,cuajo_claro:cuajo,cuajo:cuajo_hondo
+ zona grumos libre - cuajo cuajo:cuajo_claro,cuajo_hondo:cuajo,cuajo_claro:cuajo,cuajo:cuajo_hondo
+ forma slime_0_molde_0 K 0 6.18 0.95
+ forma slime_0_molde_1 K 0 6.47 1.01
+ forma slime_0_molde_2 K 0 5.93 0.9
+ forma slime_0_gotas_0 K 0.22 0.64 -0.44
+ forma slime_0_gotas_1 K -4.8 0.5 0
+ forma slime_0_grumos_0 K 0.1 2.6 -0.2
+ forma slime_0_grumos_1 K -1.6 3.4 0.4
+ mana PARED EMPINA Se estira contra la pared para probar si sube.
+ mana SOLO BALANCEA Se mece a ver si se le acomoda el borde.
+ aviso ENCOGE Se aplana antes del salto.
+quien slime 1 | Molde de esquina | Tocó un rincón y se quedó con él.
+ hueso K 0.9 0.84 0.9 0 0 0 0 0 0 0
+ mundo bricks*2 4
+ postura 0 0 0 0 0
+ zona molde lado - cuajo cuajo:cuajo_claro,cuajo_hondo:cuajo,cuajo_claro:cuajo,cuajo:cuajo_hondo
+ zona gotas libre - cuajo cuajo:cuajo_claro,cuajo_hondo:cuajo,cuajo_claro:cuajo,cuajo:cuajo_hondo
+ zona grumos libre - cuajo cuajo:cuajo_claro,cuajo_hondo:cuajo,cuajo_claro:cuajo,cuajo:cuajo_hondo
+ forma slime_1_molde_0 K -1.51 4.36 1.55
+ forma slime_1_molde_1 K -1.51 4.76 1.55
+ forma slime_1_molde_2 K -1.5 3.96 1.54
+ forma slime_1_gotas_0 K 0.22 0.64 -0.44
+ forma slime_1_gotas_1 K -4.8 0.5 0
+ forma slime_1_grumos_0 K 0.1 2.6 -0.2
+ forma slime_1_grumos_1 K -1.6 3.4 0.4
+ mana PARED GOLPETEA Busca un rincón que le calce.
+ mana IGUAL MUESTRA Se arrima a otro para ver si juntos hacen una pieza.
+ aviso INCLINA Se echa hacia atrás antes del salto.
+quien slime 2 | Molde de huella | Alguien lo pisó. Guardó la bota.
+ hueso K 1 0.78 1 0 0 0 0 0 0 0
+ mundo leather_boots 1
+ postura 0 0 0 0 0
+ zona molde lado - cuajo cuajo:cuajo_claro,cuajo_hondo:cuajo,cuajo_claro:cuajo,cuajo:cuajo_hondo
+ zona gotas libre - cuajo cuajo:cuajo_claro,cuajo_hondo:cuajo,cuajo_claro:cuajo,cuajo:cuajo_hondo
+ zona grumos libre - cuajo cuajo:cuajo_claro,cuajo_hondo:cuajo,cuajo_claro:cuajo,cuajo:cuajo_hondo
+ forma slime_2_molde_0 K 0.09 6.76 -0.05
+ forma slime_2_molde_1 K 0.09 7.36 -0.05
+ forma slime_2_molde_2 K 0.09 6.16 -0.05
+ forma slime_2_gotas_0 K 0.22 0.64 -0.44
+ forma slime_2_gotas_1 K -4.8 0.5 0
+ forma slime_2_grumos_0 K 0.1 2.6 -0.2
+ forma slime_2_grumos_1 K -1.6 3.4 0.4
+ mana JUGADOR MUESTRA Te muestra la huella, por si es tuya.
+ mana COSA INCLINA Se pone encima de lo que hay en el suelo y lo copia.
+ aviso ENCOGE La huella se cierra antes del salto.
+quien slime 3 | Molde de reja | Pasó por entre unos fierros. No del todo.
+ hueso K 0.94 0.94 0.94 0 0 0 0 0 0 0
+ mundo iron_bars*3 4
+ postura 0 0 0 0 0
+ zona molde lado - cuajo cuajo:cuajo_claro,cuajo_hondo:cuajo,cuajo_claro:cuajo,cuajo:cuajo_hondo
+ zona gotas libre - cuajo cuajo:cuajo_claro,cuajo_hondo:cuajo,cuajo_claro:cuajo,cuajo:cuajo_hondo
+ zona grumos libre - cuajo cuajo:cuajo_claro,cuajo_hondo:cuajo,cuajo_claro:cuajo,cuajo:cuajo_hondo
+ forma slime_3_molde_0 K 0 4.37 0
+ forma slime_3_molde_1 K 0 4.64 0
+ forma slime_3_molde_2 K 0 4.22 0
+ forma slime_3_gotas_0 K 0.22 0.64 -0.44
+ forma slime_3_gotas_1 K -4.8 0.5 0
+ forma slime_3_grumos_0 K 0.1 2.6 -0.2
+ forma slime_3_grumos_1 K -1.6 3.4 0.4
+ mana PUERTA EMPINA Mide si cabe por la puerta.
+ mana TELA TIRITA Prueba a pasar por los huecos.
+ aviso ENCOGE Los barrotes se juntan antes del salto.
+quien slime 4 | Molde de tronco | Tocó un árbol y le quedaron los anillos.
+ hueso K 0.9 0.9 0.9 0 0 0 0 0 0 0
+ mundo oak_log*2 1
+ postura 0 0 0 0 0
+ zona molde lado - cuajo cuajo:cuajo_claro,cuajo_hondo:cuajo,cuajo_claro:cuajo,cuajo:cuajo_hondo
+ zona gotas libre - cuajo cuajo:cuajo_claro,cuajo_hondo:cuajo,cuajo_claro:cuajo,cuajo:cuajo_hondo
+ zona grumos libre - cuajo cuajo:cuajo_claro,cuajo_hondo:cuajo,cuajo_claro:cuajo,cuajo:cuajo_hondo
+ forma slime_4_molde_0 K 0.04 4.9 0
+ forma slime_4_molde_1 K 0.04 5.35 0
+ forma slime_4_molde_2 K 0.04 4.45 0
+ forma slime_4_gotas_0 K 0.22 0.64 -0.44
+ forma slime_4_gotas_1 K -4.8 0.5 0
+ forma slime_4_grumos_0 K 0.1 2.6 -0.2
+ forma slime_4_grumos_1 K -1.6 3.4 0.4
+ mana TRONCO QUIETO Se para junto a un árbol y no se mueve.
+ mana SOLO SACUDE Se sacude y un anillo cambia de lugar.
+ aviso ENCOGE Los anillos se aprietan antes del salto.
+quien bruja 0 | La que dio la voz | En el cuello le crecieron cañas que silban.
+ hueso C 1 1 1 0 1.8 0 0 0 0 0
+ mundo note_block 0
+ postura -3 0 0 -4 0
+ zona cuello lado - cana cana:raiz,raiz:cana,cana:cana
+ zona ruedo libre - polvo cuero_bota:cuero_bota,pano_cafe:pano_cafe,raiz:raiz
+ forma bruja_0_cuello_0 T -0.02 23.77 -0.02
+ forma bruja_0_cuello_1 T 0.07 23.95 0.05
+ forma bruja_0_cuello_2 T 0.01 23.34 -0.12
+ forma bruja_0_ruedo_0 T 0 6.4 0
+ forma bruja_0_ruedo_1 E -0.34 0.83 -0.1
+ forma bruja_0_ruedo_2 T -2.7 7.3 0
+ mana SOLO EMPINA Respira hondo y silba: así habla ahora.
+ mana ANIMAL MIRA Le silba a un animal, y a veces le contesta.
+ aviso EMPINA Silba más agudo antes de lanzar.
+quien bruja 1 | La que dio la sombra del sombrero | Del sombrero solo le quedó el armazón.
+ hueso S 1 1 1 0 0 0 0 0 0 1
+ mundo hay_block 3
+ postura 2 0 0 3 0
+ zona sombrero lado - ramita raiz:cana,corteza_vieja:raiz,sombrero:cana
+ zona ruedo libre - polvo cuero_bota:cuero_bota,pano_cafe:pano_cafe,raiz:raiz
+ forma bruja_1_sombrero_0 C 0 34.92 0
+ forma bruja_1_sombrero_1 C 0 34.64 0
+ forma bruja_1_sombrero_2 C 0 35.23 0
+ forma bruja_1_ruedo_0 T 0 6.4 0
+ forma bruja_1_ruedo_1 E -0.34 0.83 -0.1
+ forma bruja_1_ruedo_2 T -2.7 7.3 0
+ mana LUZ TAPA Con luz se tapa con las manos: el sombrero ya no sirve.
+ mana TRONCO QUIETO Junto a un árbol descansa en una sombra ajena.
+ aviso INCLINA Baja el armazón sobre la cara antes de lanzar.
+quien bruja 2 | La que dio la mano | Era su mano hábil. Le creció otra, de raíz.
+ mundo hanging_roots*2 5
+ postura 3 -5 0 4 8
+ zona mano lado - raiz raiz:corteza_vieja,corteza_vieja:raiz,raiz:raiz
+ zona ruedo libre - polvo cuero_bota:cuero_bota,pano_cafe:pano_cafe,raiz:raiz
+ forma bruja_2_mano_0 M -6.33 13.27 -1.59
+ forma bruja_2_mano_1 M -6.31 13.64 -1.56
+ forma bruja_2_mano_2 M -6.29 13.2 -1.84
+ forma bruja_2_ruedo_0 T 0 6.4 0
+ forma bruja_2_ruedo_1 E -0.34 0.83 -0.1
+ forma bruja_2_ruedo_2 T -2.7 7.3 0
+ mana SOLO MUESTRA Mueve los dedos de raíz, uno por uno.
+ mana FLOR TOCA Toca una flor con la mano nueva, y espera.
+ aviso SACUDE La mano de raíz se estira antes de lanzar.
+quien bruja 3 | La que dio el pelo | Le creció una trenza de raíz que llega al suelo.
+ hueso S 1 1 1 0 0.4 0 0 0 0 0
+ mundo mangrove_roots*2 1
+ postura 6 0 0 -4 0
+ zona trenza lado - raiz raiz:corteza_vieja,corteza_vieja:pelo_cano,raiz:brote_nuevo
+ zona ruedo libre - polvo cuero_bota:cuero_bota,pano_cafe:pano_cafe,raiz:raiz
+ forma bruja_3_trenza_0 T 4.69 19.78 -0.64
+ forma bruja_3_trenza_1 T 4.7 19.76 -0.66
+ forma bruja_3_trenza_2 T 4.67 19.8 -0.62
+ forma bruja_3_ruedo_0 T 0 6.4 0
+ forma bruja_3_ruedo_1 E -0.34 0.83 -0.1
+ forma bruja_3_ruedo_2 T -2.7 7.3 0
+ mana SOLO ACOMODA Se peina la trenza y le saca una hoja.
+ mana AGUA INCLINA Moja la punta de la trenza. Le gusta.
+ aviso SACUDE La trenza da un latigazo antes de lanzar.
+quien bruja 4 | La que dio los años | Entregó los que le quedaban. El hombro se le puso de tronco viejo.
+ hueso C 1 1 1 1 -1.6 -1.4 0 0 0 0
+ mundo clock 2
+ postura 15 12 0 -8 -10
+ zona hombro lado - raiz corteza_vieja:raiz,raiz:corteza_vieja,corteza_vieja:corteza_vieja
+ zona ruedo libre - polvo cuero_bota:cuero_bota,pano_cafe:pano_cafe,raiz:raiz
+ forma bruja_4_hombro_0 T -3.82 20.45 1.21
+ forma bruja_4_hombro_1 T -3.81 20.82 1.17
+ forma bruja_4_hombro_2 T -3.85 20.08 1.26
+ forma bruja_4_ruedo_0 T 0 6.4 0
+ forma bruja_4_ruedo_1 E -0.34 0.83 -0.1
+ forma bruja_4_ruedo_2 T -2.7 7.3 0
+ mana IGUAL CUENTA Cuenta con los dedos cuántos años le quedan al otro.
+ mana CAMPANA ESCUCHA Si suena una campana, saca la cuenta de la hora.
+ aviso ENCOGE Se afirma en el hombro antes de lanzar.
+quien fantasma 0 | El de tiras largas | Ninguna mide lo mismo que otra.
+ hueso P 1 1 1 0 0 0 0 0 0 1
+ hueso Q 1 1 1 0 0 0 0 0 0 1
+ mundo feather*6 -
+ postura 0 0 0 0 0
+ zona alas lado - tela ala_uno:ala_dos,ala_uno:ala_tres,ala_uno:ala_cuatro,ala_dos:ala_uno,ala_dos:ala_tres,ala_dos:ala_cuatro,ala_tres:ala_uno,ala_tres:ala_dos,ala_tres:ala_cuatro,ala_cuatro:ala_uno,ala_cuatro:ala_dos,ala_cuatro:ala_tres
+ zona varas - - hueso varilla:varilla
+ zona cola libre - tela ala_uno:ala_dos,ala_uno:ala_tres,ala_uno:ala_cuatro,ala_dos:ala_uno,ala_dos:ala_tres,ala_dos:ala_cuatro,ala_tres:ala_uno,ala_tres:ala_dos,ala_tres:ala_cuatro,ala_cuatro:ala_uno,ala_cuatro:ala_dos,ala_cuatro:ala_tres
+ forma fantasma_0_alas_0 Q -0.55 25.21 -3.52
+ forma fantasma_0_alas_1 P -0.84 25.2 -3.6
+ forma fantasma_0_alas_2 P -1 25.2 -3.62
+ forma fantasma_0_varas_0 P -0.5 25.9 -7.8
+ forma fantasma_0_varas_1 Q 0.56 25.9 -7.8
+ forma fantasma_0_varas_2 P -3.22 25.9 -7.8
+ forma fantasma_0_cola_0 N -0.5 24.8 9.6
+ forma fantasma_0_cola_1 L -0.7 25 9.19
+ forma fantasma_0_cola_2 L -0.5 25.12 14.17
+ mana SOLO SACUDE Suelta una tira en el aire y deja que se vaya.
+ mana ALTURA BALANCEA Se deja llevar a ver qué se le cae.
+ aviso EMPINA Junta las tiras antes de bajar.
+quien fantasma 1 | El de un ala nueva | Una le acaba de salir. La otra ya se le va.
+ hueso P 1 1 1 0 0 0 0 0 0 1
+ hueso Q 1 1 1 0 0 0 0 0 0 1
+ mundo phantom_membrane*2 2
+ postura 0 8 0 0 0
+ zona alas lado - tela ala_uno:ala_dos,ala_uno:ala_tres,ala_uno:ala_cuatro,ala_dos:ala_uno,ala_dos:ala_tres,ala_dos:ala_cuatro,ala_tres:ala_uno,ala_tres:ala_dos,ala_tres:ala_cuatro,ala_cuatro:ala_uno,ala_cuatro:ala_dos,ala_cuatro:ala_tres
+ zona cola libre - tela ala_uno:ala_dos,ala_uno:ala_tres,ala_uno:ala_cuatro,ala_dos:ala_uno,ala_dos:ala_tres,ala_dos:ala_cuatro,ala_tres:ala_uno,ala_tres:ala_dos,ala_tres:ala_cuatro,ala_cuatro:ala_uno,ala_cuatro:ala_dos,ala_cuatro:ala_tres
+ forma fantasma_1_alas_0 P -6.02 25.35 -3.72
+ forma fantasma_1_alas_1 P -7.06 25.39 -3.89
+ forma fantasma_1_alas_2 P -5.82 25.37 -3.63
+ forma fantasma_1_cola_0 N -0.5 24.8 9.6
+ forma fantasma_1_cola_1 L -0.7 25 9.19
+ forma fantasma_1_cola_2 L -0.5 25.12 14.17
+ mana SOLO MIRA Mira el ala nueva como si fuera de otro.
+ mana IGUAL MUESTRA Le muestra el ala nueva a otro, que ya trae otra.
+ aviso BALANCEA Se carga hacia el ala nueva antes de bajar.
+quien fantasma 2 | El de capas | Cada pasada le deja una capa de otro color.
+ hueso P 1 1 1 0 0 0 0 0 0 1
+ hueso Q 1 1 1 0 0 0 0 0 0 1
+ mundo white_wool*2 0
+ postura 0 0 0 0 0
+ zona alas lado - tela ala_uno:ala_dos,ala_uno:ala_tres,ala_uno:ala_cuatro,ala_dos:ala_uno,ala_dos:ala_tres,ala_dos:ala_cuatro,ala_tres:ala_uno,ala_tres:ala_dos,ala_tres:ala_cuatro,ala_cuatro:ala_uno,ala_cuatro:ala_dos,ala_cuatro:ala_tres
+ zona varas - - hueso varilla:varilla
+ zona cola libre - tela ala_uno:ala_dos,ala_uno:ala_tres,ala_uno:ala_cuatro,ala_dos:ala_uno,ala_dos:ala_tres,ala_dos:ala_cuatro,ala_tres:ala_uno,ala_tres:ala_dos,ala_tres:ala_cuatro,ala_cuatro:ala_uno,ala_cuatro:ala_dos,ala_cuatro:ala_tres
+ forma fantasma_2_alas_0 P -0.89 24.82 -3.17
+ forma fantasma_2_alas_1 Q 0.27 24.82 -3.17
+ forma fantasma_2_alas_2 P -0.85 24.82 -3.17
+ forma fantasma_2_varas_0 P -0.5 25.9 -7.8
+ forma fantasma_2_varas_1 Q 0.56 25.9 -7.8
+ forma fantasma_2_varas_2 P -3.22 25.9 -7.8
+ forma fantasma_2_cola_0 N -0.5 24.8 9.6
+ forma fantasma_2_cola_1 L -0.7 25 9.19
+ forma fantasma_2_cola_2 L -0.5 25.12 14.17
+ mana LLUVIA SACUDE Con lluvia se le despega una capa.
+ mana SOLO BALANCEA Se ordena las capas, y nunca le quedan igual.
+ aviso ENCOGE Las capas se cierran antes de bajar.
+quien fantasma 3 | El de varas al aire | Soltó casi todo. Le quedan las varas y dos retazos.
+ hueso P 1 1 1 0 0 0 0 0 0 1
+ hueso Q 1 1 1 0 0 0 0 0 0 1
+ mundo stick*6 3
+ postura 0 0 0 0 0
+ zona alas lado - tela ala_uno:ala_dos,ala_uno:ala_tres,ala_uno:ala_cuatro,ala_dos:ala_uno,ala_dos:ala_tres,ala_dos:ala_cuatro,ala_tres:ala_uno,ala_tres:ala_dos,ala_tres:ala_cuatro,ala_cuatro:ala_uno,ala_cuatro:ala_dos,ala_cuatro:ala_tres
+ zona cola libre - tela ala_uno:ala_dos,ala_uno:ala_tres,ala_uno:ala_cuatro,ala_dos:ala_uno,ala_dos:ala_tres,ala_dos:ala_cuatro,ala_tres:ala_uno,ala_tres:ala_dos,ala_tres:ala_cuatro,ala_cuatro:ala_uno,ala_cuatro:ala_dos,ala_cuatro:ala_tres
+ forma fantasma_3_alas_0 P -0.72 25.38 -3.48
+ forma fantasma_3_alas_1 Q 0.22 25.38 -3.51
+ forma fantasma_3_alas_2 P -1.04 25.37 -3.52
+ forma fantasma_3_cola_0 N -0.5 24.8 9.6
+ forma fantasma_3_cola_1 L -0.7 25 9.19
+ forma fantasma_3_cola_2 L -0.5 25.12 14.17
+ mana TRONCO TOCA Roza las copas para ver si algo se le prende.
+ mana SOLO TIRITA Las varas le suenan al pasar.
+ aviso EMPINA Cierra las varas antes de bajar.

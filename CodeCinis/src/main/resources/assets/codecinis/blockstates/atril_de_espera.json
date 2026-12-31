@@ -1,0 +1,1 @@
+{"variants": {"facing=north": {"model": "codecinis:block/atril_de_espera", "y": 0}, "facing=east": {"model": "codecinis:block/atril_de_espera", "y": 90}, "facing=south": {"model": "codecinis:block/atril_de_espera", "y": 180}, "facing=west": {"model": "codecinis:block/atril_de_espera", "y": 270}}}

@@ -1,0 +1,10 @@
+{
+ "replace": false,
+ "values": [
+  "minecraft:shield",
+  {
+   "id": "#forge:armors",
+   "required": false
+  }
+ ]
+}

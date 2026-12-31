@@ -1,0 +1,4 @@
+id ballestero_exorcista
+material experiencia polvo color=6b7485,a3adbf,d3dae6,ffffff
+gesto onda
+numero d3dae6

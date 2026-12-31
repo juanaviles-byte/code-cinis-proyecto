@@ -1,0 +1,24 @@
+{
+"fogon": [
+ {"id":"fogon_solo","donde":"muro","plano":[["H","."],["1"]],"es":{"1":"$olla_encima"},"mas":{"rasgo:austera":3},"peso":5},
+ {"id":"fogon_agua","donde":"muro","plano":[["HU",".."],["1 "]],"es":{"1":"$olla_encima"}},
+ {"id":"fogon_mesada","donde":"muro","plano":[["MHb"," . "],["x1s"]],"es":{"1":"$olla_encima"}},
+ {"id":"fogon_chimenea","donde":"muro","plano":[["DHD"," . "],["sDs"],[" D "]],"mas":{"tipo:nieve":2,"tipo:taiga":2,"tipo:cerro":1.5,"tipo:llanura":1.5}},
+ {"id":"fogon_repisa","donde":"muro","plano":[["HhM"," . "],["1 x"],["  S"]],"es":{"1":"$olla_encima"}},
+ {"id":"fogon_rincon","donde":"rincon","plano":[["DHM","M. "],["D1x","x  "],["D  "]],"es":{"1":"$olla_encima"},"mas":{"rasgo:golosa":2,"oficio:cocina":2}},
+ {"id":"fogon_colgados","donde":"muro","plano":[["HMh",".  "],["1 _"],["n n"]],"es":{"1":"$olla_encima"},"mas":{"rasgo:golosa":2,"oficio:cocina":2,"rasgo:coleccionista":1.5}},
+ {"id":"fogon_hogar","donde":"muro","plano":[["D1D"," . "],["DDD"],["o v"]],"es":{"1":"campfire[lit=true]"},"solo":["tipo:nieve","tipo:taiga"],"peso":12},
+ {"id":"fogon_dos","donde":"muro","plano":[["HDH"," . "],["1 1"]],"es":{"1":"$olla_encima"},"mas":{"familia:ninos":2,"rasgo:golosa":2},"peso":5}
+],
+"despensa": [
+ {"id":"desp_barricas","donde":"muro","plano":[["bB"," ."],["O "]]},
+ {"id":"desp_sacos","donde":"rincon","plano":[["YB"," ."],["Y "]]},
+ {"id":"desp_rincon","donde":"rincon","plano":[["bYB","Y. "],["O s"]],"mas":{"rasgo:golosa":2,"familia:ninos":2}},
+ {"id":"desp_alacena","donde":"muro","plano":[["E","."],["B"]],"mas":{"rasgo:ordenada":2}},
+ {"id":"desp_colgada","donde":"muro","plano":[["BM",". "],["_n"],["nn"]]},
+ {"id":"desp_repisas","donde":"muro","plano":[["BO"," ."],["_s"],["SS"]]},
+ {"id":"desp_vasijas","donde":"muro","plano":[["OBO"," . "]],"mas":{"tipo:desierto":2,"tipo:sabana":2,"tipo:cascada":2}},
+ {"id":"desp_poca","donde":"rincon","plano":[["B.","  "]],"peso":3,"mas":{"rasgo:austera":8}},
+ {"id":"desp_pila","donde":"rincon","plano":[["Yb","B."],["Y "],["b "]],"peso":5,"mas":{"rasgo:coleccionista":3,"rasgo:golosa":2}}
+]
+}

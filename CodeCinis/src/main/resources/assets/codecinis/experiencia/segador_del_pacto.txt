@@ -1,0 +1,5 @@
+# Segador del Pacto: arena de un reloj acostado
+id segador_del_pacto
+material experiencia polvo color=e8b8ff,c98af0
+gesto voltea
+numero a987e0

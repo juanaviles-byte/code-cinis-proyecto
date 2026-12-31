@@ -1,0 +1,14 @@
+# La materia del Segador del Pacto: arena que mide un plazo y tinta que lo firma.
+material arena polvo color=e0c088,d2ae74,eccf9c,c49a62,d8b67c cresta=f4dfb4 densidad=8 resbala=.6
+material arena_viva polvo color=e8b8ff,c98af0,f4d6ff,b070e0 cresta=ffffff densidad=8 resbala=.6
+material arena_muerta polvo color=6f6a66,7d7873,625d59,858079 densidad=8 resbala=.02
+material arena_negra polvo color=1c1420,2a1c30,120c16,382440 densidad=8 resbala=.4
+material arena_sube gas color=e0c088,d2ae74,eccf9c,c49a62 lento=.45
+material tinta solido color=3a0e4a
+material tinta_cae liquido color=3a0e4a,4a1660,2a0836 densidad=9 reparte=3 lento=.2
+material cera solido color=8a1450
+
+# El barrido: arena del plazo, violeta mientras vive y dorada al caer.
+material barrido_vivo fuego color=ffffff,e8b8ff,b070e0,5a2a80 vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=e0c088,d2ae74,c49a62,b070e0 densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

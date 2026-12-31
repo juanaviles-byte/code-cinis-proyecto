@@ -1,0 +1,23 @@
+{
+ "maderas": ["spruce", "dark_oak", "oak"],
+ "colores": ["gray orange", "brown yellow", "red gray", "light_gray red", "yellow gray", "orange light_gray", "brown light_gray"],
+ "cosas": {
+  "mesa": ["{m}_slab[type=top] ~2", "{m}_planks", "cobbled_deepslate_slab[type=top]", "crafting_table"],
+  "velador": ["cobbled_deepslate", "{m}_planks", "barrel[facing=up]"],
+  "silla": ["{m}_stairs[half=bottom] ~3", "cobbled_deepslate_stairs[half=bottom]"],
+  "taburete": ["{m}_slab[type=bottom]", "cobbled_deepslate_slab[type=bottom]"],
+  "saco": ["coal_block ~2", "deepslate_iron_ore", "raw_copper_block", "gravel", "farmersdelight:potato_crate"],
+  "poste": ["{m}_fence ~3", "chain"],
+  "viga": ["{m}_log", "stripped_{m}_log"],
+  "ladrillo": ["cobbled_deepslate", "cobblestone ~2", "tuff"],
+  "luz_mesa": ["lantern ~4", "candle[candles=3,lit=true]"],
+  "luz_muro": ["wall_torch"],
+  "maceta": ["potted_brown_mushroom", "potted_red_mushroom", "potted_fern"],
+  "planta": ["$vasija*", "potted_brown_mushroom"],
+  "comida": ["marco[facing=up]|item:baked_potato", "marco[facing=up]|item:mushroom_stew", "marco[facing=up]|item:bread", "marco[facing=up]|item:glow_berries", "marco[facing=up]|item:cooked_beef"],
+  "colgado": ["marco|item:iron_pickaxe", "marco|item:stone_pickaxe", "marco|item:lead", "marco|item:raw_copper", "marco|item:leather_helmet", "marco|item:iron_shovel"],
+  "recuerdo": ["raw_copper_block", "coal_block", "potted_brown_mushroom"]
+ },
+ "puede": ["dark_oak_*", "stripped_dark_oak_*", "*deepslate*", "tuff", "gravel", "coal_block", "deepslate_iron_ore", "raw_copper_block", "*copper*", "rail", "powered_rail", "iron_bars", "anvil", "chipped_anvil", "damaged_anvil", "blast_furnace", "hopper", "glow_lichen", "lever", "polished_*", "campfire"],
+ "jamas": ["*sandstone*", "sand", "potted_cactus", "*ice", "snow*", "mud_*", "mushroom_stem", "shroomlight", "*_mushroom_block", "*coral*", "melon", "honey*", "bee*", "azalea", "*_leaves", "bamboo*", "*_wool_"]
+}

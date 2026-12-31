@@ -1,0 +1,82 @@
+{
+ "monarca_del_abismo": {
+  "golpe": 3.5,
+  "cada": 12,
+  "especial": 3.0,
+  "descansa": 130,
+  "eco": 1.5,
+  "sombra": 2.5,
+  "deshace": 6,
+  "marcha": 4,
+  "dura": 1200
+ },
+ "invocador_de_materia": {
+  "golpe": 3.7,
+  "cada": 14,
+  "especial": 6.0,
+  "descansa": 106,
+  "constructo": 4,
+  "derrumbe": 8,
+  "dura": 900
+ },
+ "juez_crepuscular": {
+  "golpe": 4.9,
+  "cada": 15,
+  "especial": 7.5,
+  "descansa": 65,
+  "cobra": 6,
+  "cita": 60,
+  "filo": 5
+ },
+ "botanico_de_ceniza": {
+  "golpe": 3.5,
+  "cada": 14,
+  "especial": 5.5,
+  "descansa": 123,
+  "riega": 80,
+  "brasa": 7
+ },
+ "cazador_de_sombras": {
+  "golpe": 3.5,
+  "cada": 12,
+  "especial": 2.0,
+  "descansa": 130,
+  "bestia": 1.0,
+  "bestia_cada": 26,
+  "mana": 2.0,
+  "mana_cada": 130,
+  "sujeta": 50,
+  "tendon": 1.3,
+  "vuelta": 28,
+  "lazo": 40,
+  "ensayo_margen": 14
+ },
+ "caballero_de_la_deuda": {
+  "golpe": 5.9,
+  "cada": 12,
+  "especial": 8.1,
+  "descansa": 94,
+  "eslabon_pega": 0.15,
+  "eslabon_lento": 3,
+  "eslabon_largo": 0.7,
+  "arroja": 5,
+  "arroja_mas": 3,
+  "plazo": 24000
+ },
+ "heraldo_de_los_dioses": {
+  "golpe": 5.5,
+  "cada": 12,
+  "descansa": 60,
+  "voto": 400,
+  "cumple": 7
+ },
+ "arquitecto_del_sello": {
+  "golpe": 6,
+  "cada": 12,
+  "especial": 7,
+  "descansa": 60,
+  "cierra": 5,
+  "sello": 240,
+  "ley": 3
+ }
+}

@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Todos los derechos reservados"
+displayTest="IGNORE_ALL_VERSION"
+
+[[mods]]
+modId="nexoarcano_enlace"
+version="0.3.4"
+displayName="Nexo Arcano, enlace con la tablet"
+description='''Manda a la tablet los datos del libro por la red de la casa, y le pide a Code Cinis lo que forjas en ella. El juego decide.'''
+
+[[dependencies.nexoarcano_enlace]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.nexoarcano_enlace]]
+    modId="codecinis"
+    mandatory=false
+    versionRange="[0.1.0,)"
+    ordering="AFTER"
+    side="CLIENT"

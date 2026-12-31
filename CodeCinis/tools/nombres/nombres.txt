@@ -1,0 +1,39 @@
+# privado: no va en ningún paquete ni en GitHub
+redentor_de_ceniza
+heraldo_caido
+martir_del_voto
+usurero_de_almas
+cronista_del_primer_trazo
+asesino_del_vapor
+templario_elemental
+amo_de_la_caceria_salvaje
+monje_de_la_ceniza_calma
+ballestero_exorcista
+custodio_de_reliquias
+escultor_de_serafines
+tejedor_de_quimeras
+arquitecto_del_golem_hueco
+fundidor_de_juramentos
+soberano_de_la_sima
+soberano
+clase:Soberano
+clase:Sima
+=redentor de ceniza
+=heraldo caido
+=martir del voto
+=usurero de almas
+=cronista del primer trazo
+=asesino del vapor
+=templario elemental
+=amo de la caceria salvaje
+=monje de la ceniza calma
+=ballestero exorcista
+=custodio de reliquias
+=escultor de serafines
+=tejedor de quimeras
+=arquitecto del golem hueco
+=fundidor de juramentos
+=soberano de la sima
+=soberano
+artifice_del_azogue
+=artifice del azogue

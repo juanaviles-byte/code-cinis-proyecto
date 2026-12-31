@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:plumas_de_piedra",
+ "index": 872,
+ "type": "conjuro",
+ "pillar": "virtud",
+ "margin": "lejos",
+ "cost": 10,
+ "effect": "codecinis:plumas_de_piedra",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

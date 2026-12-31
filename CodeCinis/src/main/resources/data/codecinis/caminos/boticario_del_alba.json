@@ -1,0 +1,78 @@
+{
+  "clase": 22,
+  "dificultad": 1,
+  "pilares": [
+    "virtud",
+    "alquimia"
+  ],
+  "habitos": [
+    "CUIDADO",
+    "MEZCLA",
+    "SIEMBRA"
+  ],
+  "eje": 0,
+  "oferta": "Andas curando a quien no te sirve de nada. Por eso lo anoté.",
+  "frase": "Todos cojean de algo, y casi nadie lo dice.",
+  "objeto": "Venda con Nombre",
+  "lugar": "Una mesa con hierbas junto a una cama",
+  "vivencia": {
+    "hecho": "CURA",
+    "veces": 3,
+    "distinto": "a_quien",
+    "cuando": [
+      "a_otro"
+    ]
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "PON",
+        "que": "#minecraft:small_flowers",
+        "dice": "Hierba seca"
+      },
+      {
+        "gesto": "GOLPEA",
+        "veces": 4,
+        "ticks": 10,
+        "dice": "Muélela"
+      },
+      {
+        "gesto": "ESPERA",
+        "ticks": 50,
+        "margen": 20,
+        "dice": "Que tome humo"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "CURA",
+    "veces": 1,
+    "cuando": [
+      "a_otro",
+      "muy_herido"
+    ]
+  },
+  "otra": {
+    "hecho": "CURA",
+    "veces": 1,
+    "cuando": [
+      "a_un_enemigo"
+    ]
+  },
+  "eco": {
+    "dice": "Curar a otro te devuelve un poco.",
+    "hecho": "CURA",
+    "cuando": [
+      "a_otro"
+    ],
+    "efecto": "sana",
+    "cuanto": 1,
+    "descanso": 200
+  },
+  "despide": "Quedó un ramo sin prender. Lo cuido yo.",
+  "recibe": "Mira cómo camina la gente. Ahí está escrito casi todo."
+}

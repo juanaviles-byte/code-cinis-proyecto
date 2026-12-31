@@ -1,0 +1,16 @@
+# La materia del Soberano: arena de hierro que se presta y se recoge.
+material arena polvo color=2a2a34,3c3c4a,1e1e27,4a4a5a cresta=5a5a6c densidad=12 resbala=.4
+material arena_viva polvo color=7450d0,8c64f0,5a34b0,b496ff cresta=d8c4ff densidad=12 resbala=.45
+material arena_sube gas color=5a34b0d0,8c64f0d0,3c3c4ac0,b496ffd0 vida=60 lento=.35
+# Faltan materiales: la arena se vuelve ceniza clara. Mala senda: se pone negra y pesada.
+material arena_gris polvo color=74727c,82808a,66646e,8c8a94 densidad=12 resbala=.2
+material arena_negra polvo color=0c0b10,141218,08070b,1c1a22 densidad=14 resbala=.15
+# La costra que suelta un trozo cuando se arrastra.
+material costra polvo color=4a4a5a,2a2a34,6a6a80,5a34b0 densidad=8 resbala=.5
+reaccion costra vacio -> vacio vacio .02
+# La arena llama a la suya: junto a la viva, a veces se enciende.
+reaccion arena arena_viva -> arena arena .01
+# El barrido: granos violetas que dejan arena de hierro.
+material barrido_vivo fuego color=d8c4ff,b496ff,7450d0,3c2a78 vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=2a2a34,3c3c4a,4a4a5a,5a34b0 densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

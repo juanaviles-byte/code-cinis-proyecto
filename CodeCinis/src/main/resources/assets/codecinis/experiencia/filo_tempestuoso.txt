@@ -1,0 +1,5 @@
+# Filo Tempestuoso: limadura cargada de chispas
+id filo_tempestuoso
+material experiencia polvo color=656d78,fdba4d
+gesto recorre
+numero fdba4d

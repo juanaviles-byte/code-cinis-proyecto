@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:renuevo",
+  "index": 823,
+  "type": "conjuro",
+  "pillar": "oficio",
+  "margin": "lejos",
+  "cost": 10,
+  "effect": "codecinis:renuevo",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

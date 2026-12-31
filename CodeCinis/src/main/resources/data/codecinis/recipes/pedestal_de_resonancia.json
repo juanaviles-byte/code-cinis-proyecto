@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    " P ",
+    "PPP"
+  ],
+  "key": {
+    "C": { "item": "minecraft:copper_ingot" },
+    "P": { "tag": "minecraft:stone_crafting_materials" }
+  },
+  "result": { "item": "codecinis:pedestal_de_resonancia" }
+}

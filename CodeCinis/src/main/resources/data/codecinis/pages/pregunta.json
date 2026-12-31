@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:pregunta",
+  "index": 824,
+  "type": "conjuro",
+  "pillar": "vigilia",
+  "margin": "lejos",
+  "cost": 14,
+  "effect": "codecinis:pregunta",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

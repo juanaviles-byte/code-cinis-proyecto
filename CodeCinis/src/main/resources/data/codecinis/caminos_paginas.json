@@ -1,0 +1,1371 @@
+{
+ "25": {
+  "clase": 25,
+  "antes": [],
+  "senal": "Las hojas se ordenan solas cuando bajas el arma.",
+  "objeto": "El arma que no usaste",
+  "lugar": "Donde dejaste ir a un enemigo",
+  "vivencia": {
+   "hecho": "PERDONA",
+   "veces": 5,
+   "dias": 3,
+   "cuando": [
+    "protegia_a_otro"
+   ]
+  },
+  "gesto": {
+   "nombre": "gesto",
+   "pasos": [
+    {
+     "gesto": "HECHO",
+     "hecho": "RUIDO",
+     "veces": 1,
+     "dice": "Alguien vuelve"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "QUIETO",
+     "veces": 6,
+     "dice": "No levantes la mano"
+    }
+   ],
+   "sale": "instrumento",
+   "lejos": 12,
+   "dura": 120
+  },
+  "primerActo": {
+   "hecho": "PERDONA",
+   "veces": 1,
+   "cuando": [
+    "pelea_ganada"
+   ]
+  },
+  "otra": {
+   "hecho": "CURA",
+   "veces": 1,
+   "cuando": [
+    "a_un_enemigo"
+   ]
+  },
+  "eco": {
+   "dice": "Un enemigo que dejaste ir no vuelve a atacarte ese día.",
+   "hecho": "PERDONA",
+   "cuando": [],
+   "efecto": "calma",
+   "cuanto": 1200,
+   "descanso": 0
+  },
+  "despide": "El arma está donde la dejaste. Sin filo, pero está.",
+  "recibe": "¿Cuántas veces pudiste? No me digas las que hiciste. Las que pudiste.",
+  "cuenta": [
+   "Volvió. Traía las manos a la vista.",
+   "Lo tenías. Los dos lo sabían. Y se fue caminando."
+  ],
+  "cumple": "Se puede ganar así. Tarda más y pesa menos.",
+  "otraDice": "Lo curaste y se quedó cerca, sin saber qué hacer con eso.",
+  "deja": "Pasó de largo. Esta vez no era para ti.",
+  "acto": "Deja a un enemigo herido con menos de un cuarto de su vida y no lo toques más. Si a los veinte segundos sigue vivo, cuenta.",
+  "otraManera": "Cura a un enemigo herido. A un aldeano zombi, con una poción de debilidad y una manzana dorada."
+ },
+ "26": {
+  "clase": 26,
+  "antes": [
+   {
+    "clase": "0",
+    "rango": 1
+   }
+  ],
+  "senal": "La cera de la tapa se corre hacia abajo.",
+  "objeto": "La vela del voto roto",
+  "lugar": "Tu antiguo Altar de Promesa, con las velas apagadas",
+  "vivencia": {
+   "hecho": "ROMPE_VOTO",
+   "veces": 1,
+   "cuando": [
+    "voto_a_prueba"
+   ]
+  },
+  "gesto": {
+   "nombre": "gesto",
+   "pasos": [
+    {
+     "gesto": "TOCA",
+     "que": "#minecraft:candles",
+     "veces": 3,
+     "dice": "Reconoce cuál fue"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 40,
+     "dice": "Sostén la vela rota"
+    }
+   ],
+   "sale": "instrumento",
+   "lejos": 12,
+   "dura": 120
+  },
+  "primerActo": {
+   "hecho": "GOLPEA",
+   "veces": 3,
+   "cuando": [
+    "con_bendicion"
+   ]
+  },
+  "otra": {
+   "hecho": "PROTEGE",
+   "veces": 1,
+   "cuando": [
+    "sin_votos"
+   ]
+  },
+  "eco": {
+   "dice": "Romper un encargo te deja un golpe fuerte, una vez.",
+   "hecho": "ROMPE_VOTO",
+   "cuando": [],
+   "efecto": "golpe",
+   "cuanto": 50,
+   "descanso": 0
+  },
+  "despide": "Te quedó una marca de cera. No sale con agua.",
+  "recibe": "Aquí nadie se hace el limpio. Es un alivio, vas a ver.",
+  "cuenta": [
+   "Era esa. Costó decirlo, se te notó.",
+   "Salió al revés. Hirió igual de bien que antes cuidaba."
+  ],
+  "cumple": "Lo dijiste, no lo hiciste, y aquí sigues. A mí no me sirve la vergüenza. El trabajo, sí.",
+  "otraDice": "Sin jurar nada, te pusiste delante. Entonces no era la vela.",
+  "deja": "Prendiste otra. La cera vieja quedó debajo.",
+  "acto": "Hiere tres veces a enemigos mientras llevas encima un efecto bueno: fuerza, regeneración o cualquiera que ayude.",
+  "otraManera": "Sin ningún encargo aceptado, vence a un enemigo que ataca a otro."
+ },
+ "27": {
+  "clase": 27,
+  "antes": [],
+  "senal": "La tapa se tensa cuando alguien grita cerca.",
+  "objeto": "Un trozo de lo que llevabas puesto",
+  "lugar": "Donde casi moriste por otro",
+  "vivencia": {
+   "hecho": "PROTEGE",
+   "veces": 3,
+   "dias": 3,
+   "cuando": [
+    "recibe_por_otro"
+   ]
+  },
+  "gesto": {
+   "nombre": "gesto",
+   "pasos": [
+    {
+     "gesto": "HECHO",
+     "hecho": "RECIBE",
+     "veces": 3,
+     "dice": "Iban al libro. Ponte"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "QUIETO",
+     "veces": 4,
+     "dice": "Respira"
+    }
+   ],
+   "sale": "instrumento",
+   "lejos": 12,
+   "dura": 120
+  },
+  "primerActo": {
+   "hecho": "RECIBE",
+   "veces": 1,
+   "cuando": [
+    "ajeno"
+   ]
+  },
+  "otra": {
+   "hecho": "BLOQUEA",
+   "veces": 1,
+   "cuando": [
+    "cubre_a_otro",
+    "golpe_mortal"
+   ]
+  },
+  "eco": {
+   "dice": "Un golpe a quien está contigo te llega a la mitad, una vez por pelea.",
+   "hecho": "RECIBE",
+   "cuando": [
+    "ajeno"
+   ],
+   "efecto": "reparte",
+   "cuanto": 50,
+   "descanso": 300
+  },
+  "despide": "El hilo queda amarrado a la tapa. Por si alguien tira.",
+  "recibe": "Primera regla, y va en serio: tú también cuentas como alguien.",
+  "cuenta": [
+   "Los tres eran para mí. No te lo pedí. Gracias, igual.",
+   "No te tocaba y te tocó. Lo elegiste."
+  ],
+  "cumple": "Cuidar también es pedir ayuda. Eso va antes que todo lo demás en esta página.",
+  "otraDice": "Paraste el que no se paraba. Quedaron los dos de pie. Prefiero esta versión.",
+  "deja": "Esta vez se cubrieron entre todos. Mejor.",
+  "acto": "Recibe el golpe de un enemigo que iba por otro: un aldeano, un animal tuyo o un compañero.",
+  "otraManera": "Con el escudo, para un golpe que te habría vencido, con alguien detrás de ti."
+ },
+ "28": {
+  "clase": 28,
+  "antes": [],
+  "senal": "Aparece una columna de números en el margen.",
+  "objeto": "Moneda que Nadie Pidió",
+  "lugar": "Una mesa de trueque, de noche",
+  "vivencia": {
+   "hecho": "INTERCAMBIA",
+   "veces": 3,
+   "dias": 3,
+   "cuando": [
+    "con_riesgo"
+   ],
+   "distinto": "pacto"
+  },
+  "gesto": {
+   "nombre": "gesto",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:gold_nugget",
+     "dice": "Una moneda"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 50,
+     "dice": "Préstame tu Brasa"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "ticks": 0,
+     "dice": "Cóbrala"
+    }
+   ],
+   "sale": "instrumento",
+   "lejos": 12,
+   "dura": 120
+  },
+  "primerActo": {
+   "hecho": "PAGA",
+   "veces": 1,
+   "cuando": [
+    "le_pagan_a_el"
+   ]
+  },
+  "otra": {
+   "hecho": "PERDONA",
+   "veces": 1,
+   "cuando": [
+    "deuda_de_otro"
+   ]
+  },
+  "eco": {
+   "dice": "El primer enemigo que cae te devuelve algo de Brasa.",
+   "hecho": "VENCE",
+   "cuando": [],
+   "efecto": "brasa",
+   "cuanto": 4,
+   "descanso": 1200
+  },
+  "despide": "Hay una moneda en la última página. No es mía.",
+  "recibe": "¿Cuánto vale un favor? Mal. Vale lo que alguien esté dispuesto a deber.",
+  "cuenta": [
+   "Me la devolviste completa. Y con algo encima. Qué manera de tratar a un socio.",
+   "Prestaste, esperaste y volvió doble. No voy a preguntar de dónde la sacó."
+  ],
+  "cumple": "Todos te van a deber algo. Cuidado con a quién le sonríes.",
+  "otraDice": "Rompiste el papel delante de él. No supo qué hacer con las manos.",
+  "deja": "La mesa quedó vacía. Las cuentas, parejas.",
+  "acto": "Véndele algo a un aldeano y que te pague con esmeraldas.",
+  "otraManera": "Deja ir vivo a un enemigo que te haya herido."
+ },
+ "29": {
+  "clase": 29,
+  "antes": [],
+  "senal": "Una frase vieja aparece en una hoja nueva.",
+  "objeto": "Tu nota más antigua",
+  "lugar": "El primer lugar que anotaste",
+  "vivencia": {
+   "hecho": "BIOMA",
+   "veces": 6,
+   "dias": 4,
+   "distinto": "bioma",
+   "cuando": [
+    "anotado"
+   ]
+  },
+  "gesto": {
+   "nombre": "gesto",
+   "pasos": [
+    {
+     "gesto": "CAMINA",
+     "veces": 12,
+     "dice": "Camina lo que caminaste"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:writable_book",
+     "dice": "Tu nota"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 30,
+     "dice": "Escríbelo otra vez"
+    }
+   ],
+   "sale": "instrumento",
+   "lejos": 12,
+   "dura": 120
+  },
+  "primerActo": {
+   "hecho": "HACE",
+   "veces": 1,
+   "cuando": [
+    "sello_repetido"
+   ]
+  },
+  "otra": {
+   "hecho": "BIOMA",
+   "veces": 1,
+   "cuando": [
+    "vuelve_al_primero",
+    "no_cambia_nada"
+   ]
+  },
+  "eco": {
+   "dice": "Donde ya peleaste una vez, tu primer golpe se repite.",
+   "hecho": "GOLPEA",
+   "cuando": [
+    "peleo_aqui"
+   ],
+   "efecto": "golpe",
+   "cuanto": 40,
+   "descanso": 600
+  },
+  "despide": "Te llevas la tinta en los dedos. Dura semanas.",
+  "recibe": "Escribe la fecha. No sé por qué. Después se sabe por qué.",
+  "cuenta": [
+   "Hiciste los mismos pasos. Hasta el tropezón.",
+   "Eso ya había pasado en otra parte. Lo trajiste escrito."
+  ],
+  "cumple": "Los lugares se acuerdan. Ahora tú puedes leérselo en voz alta.",
+  "otraDice": "Volviste, leíste y no corregiste nada. Hace falta carácter.",
+  "deja": "Guardaste la nota. Sigue diciendo lo mismo, que es lo bueno de las notas.",
+  "acto": "En otro bioma, vuelve a escribir una página que ya habías escrito, igual. O copia un mapa.",
+  "otraManera": "Vuelve al primer lugar que anotaste y quédate ahí veinte segundos sin poner ni romper nada."
+ },
+ "30": {
+  "clase": 30,
+  "antes": [],
+  "senal": "La tapa amanece mojada.",
+  "objeto": "Gota que no Cayó",
+  "lugar": "Una grieta con agua y magma",
+  "vivencia": {
+   "hecho": "VENCE",
+   "veces": 3,
+   "dias": 2,
+   "cuando": [
+    "dentro_del_humo",
+    "te_buscaba"
+   ]
+  },
+  "gesto": {
+   "nombre": "gesto",
+   "pasos": [
+    {
+     "gesto": "HECHO",
+     "hecho": "CORRE",
+     "veces": 3,
+     "dice": "Cruza los tres chorros"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "QUIETO",
+     "veces": 2,
+     "dice": "Ahora no estás"
+    }
+   ],
+   "sale": "instrumento",
+   "lejos": 12,
+   "dura": 120
+  },
+  "primerActo": {
+   "hecho": "GOLPEA",
+   "veces": 1,
+   "cuando": [
+    "atraviesa"
+   ]
+  },
+  "otra": {
+   "hecho": "CORRE",
+   "veces": 1,
+   "cuando": [
+    "atraviesa",
+    "sin_pelear"
+   ]
+  },
+  "eco": {
+   "dice": "Una vez por pelea, un golpe te pasa de largo.",
+   "hecho": "RECIBE",
+   "cuando": [],
+   "efecto": "esquiva",
+   "cuanto": 1,
+   "descanso": 600
+  },
+  "despide": "Tengo una hoja ondulada por tu culpa.",
+  "recibe": "Sécate antes de tocarme. Es la única regla.",
+  "cuenta": [
+   "Pasaste entre los tres. Uno te salió por la espalda, y era tuyo.",
+   "Estaba mirándote de frente cuando le pegaste de atrás."
+  ],
+  "cumple": "Tener forma es una costumbre. Se deja y se retoma.",
+  "otraDice": "Lo cruzaste y seguiste. Ni se enteró. Qué educación.",
+  "deja": "Se enfrió la grieta. Quedó agua, nada más.",
+  "acto": "Hiere a un enemigo de un lado, crúzalo y vuelve a herirlo desde el otro antes de cuatro segundos.",
+  "otraManera": "Pasa corriendo junto a un enemigo, de un lado al otro, sin pelear."
+ },
+ "31": {
+  "clase": 31,
+  "antes": [],
+  "senal": "La tapa cambia de temperatura con el clima.",
+  "objeto": "Placa quemada, mojada, helada y partida",
+  "lugar": "Entre los cuatro elementos",
+  "vivencia": {
+   "hecho": "RECIBE",
+   "veces": 4,
+   "dias": 2,
+   "distinto": "elemento",
+   "cuando": [
+    "en_pelea"
+   ]
+  },
+  "gesto": {
+   "nombre": "gesto",
+   "pasos": [
+    {
+     "gesto": "HECHO",
+     "hecho": "RECIBE",
+     "veces": 4,
+     "dice": "Uno por uno"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "ticks": 0,
+     "dice": "Devuélvelo"
+    }
+   ],
+   "sale": "instrumento",
+   "lejos": 12,
+   "dura": 120
+  },
+  "primerActo": {
+   "hecho": "GOLPEA",
+   "veces": 1,
+   "cuando": [
+    "devuelve_elemento"
+   ]
+  },
+  "otra": {
+   "hecho": "RECIBE",
+   "veces": 1,
+   "cuando": [
+    "elemento",
+    "ajeno"
+   ]
+  },
+  "eco": {
+   "dice": "El último elemento que te hirió te hiere menos.",
+   "hecho": "RECIBE",
+   "cuando": [
+    "elemento"
+   ],
+   "efecto": "resiste",
+   "cuanto": 30,
+   "descanso": 200
+  },
+  "despide": "El peto se queda. Todavía cruje cuando llueve.",
+  "recibe": "No lo esquives. Escúchalo llegar. Ya sé, ya sé que duele.",
+  "cuenta": [
+   "Los cuatro, de a uno, y no diste ni un paso. Yo sí me corrí.",
+   "Llegó como fuego y se fue como algo peor."
+  ],
+  "cumple": "Lo que te pega se queda contigo hasta que decidas a quién le toca.",
+  "otraDice": "Ese rayo no era para ti. Ahora sí es tuyo.",
+  "deja": "La placa se enfrió. Quedó con cuatro colores.",
+  "acto": "Devuelve el último elemento que te hirió: si fue fuego, hiere a un enemigo que arda; si fue agua, a uno mojado.",
+  "otraManera": "Recibe fuego, frío, rayo o agua de un enemigo que iba por otro."
+ },
+ "32": {
+  "clase": 32,
+  "antes": [
+   {
+    "clase": "14",
+    "rango": 1
+   }
+  ],
+  "senal": "Hay pelos entre las hojas, de más de un animal.",
+  "objeto": "Collar gastado",
+  "lugar": "Un claro, de noche, con tu manada",
+  "vivencia": {
+   "hecho": "AMANECE",
+   "veces": 2,
+   "dias": 2,
+   "cuando": [
+    "con_dos_bestias",
+    "pelearon"
+   ]
+  },
+  "gesto": {
+   "nombre": "gesto",
+   "pasos": [
+    {
+     "gesto": "HECHO",
+     "hecho": "QUIETO",
+     "veces": 6,
+     "dice": "Que se acerquen"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 20,
+     "dice": "El silbo"
+    }
+   ],
+   "sale": "instrumento",
+   "lejos": 12,
+   "dura": 120
+  },
+  "primerActo": {
+   "hecho": "VENCE",
+   "veces": 1,
+   "cuando": [
+    "dos_bestias_a_la_vez"
+   ]
+  },
+  "otra": {
+   "hecho": "CURA",
+   "veces": 2,
+   "distinto": "a_quien",
+   "cuando": [
+    "a_su_bestia"
+   ]
+  },
+  "eco": {
+   "dice": "Tus bestias se reparten la herida de una.",
+   "hecho": "RECIBE",
+   "cuando": [
+    "a_su_bestia"
+   ],
+   "efecto": "reparte",
+   "cuanto": 50,
+   "descanso": 600
+  },
+  "despide": "Ellas deciden si se quedan. Dos ya decidieron.",
+  "recibe": "Son varias y todas tienen opinión. Yo soy una más. Hazme un hueco.",
+  "cuenta": [
+   "Cada una dejó algo suyo y ninguna gruñó. No se había visto.",
+   "Uno por la izquierda, otro por la derecha. Tú, silbando."
+  ],
+  "cumple": "No mandas. Vas adelante, que es distinto y cansa más.",
+  "otraDice": "Primero comieron ellas. Tú, lo que sobró. Se dieron cuenta.",
+  "deja": "Cada una volvió a su monte. La más vieja se demoró.",
+  "acto": "Vence a un enemigo que hayan mordido dos animales tuyos en la misma pelea.",
+  "otraManera": "Cura a dos animales tuyos de especies distintas."
+ },
+ "33": {
+  "clase": 33,
+  "antes": [],
+  "senal": "El libro pesa un poco menos.",
+  "objeto": "Nada: se llega con las manos vacías",
+  "lugar": "Cualquier lugar vacío",
+  "vivencia": {
+   "hecho": "AMANECE",
+   "veces": 3,
+   "dias": 3,
+   "cuando": [
+    "enemigo_cerca",
+    "sin_pelear"
+   ]
+  },
+  "gesto": {
+   "nombre": "gesto",
+   "pasos": [
+    {
+     "gesto": "HECHO",
+     "hecho": "QUIETO",
+     "veces": 20,
+     "dice": ""
+    }
+   ],
+   "sale": "instrumento",
+   "lejos": 12,
+   "dura": 120
+  },
+  "primerActo": {
+   "hecho": "VENCE",
+   "veces": 1,
+   "cuando": [
+    "un_solo_golpe",
+    "tras_quieto"
+   ]
+  },
+  "otra": {
+   "hecho": "PERDONA",
+   "veces": 2,
+   "cuando": [
+    "calma_a_dos"
+   ]
+  },
+  "eco": {
+   "dice": "Tras cinco segundos sin moverte, tu primer golpe no falla.",
+   "hecho": "QUIETO",
+   "cuando": [],
+   "efecto": "golpe",
+   "cuanto": 25,
+   "descanso": 300
+  },
+  "despide": "Queda un silencio en la mitad del libro. Lo voy a dejar.",
+  "recibe": "Deja eso. Eso también. Ahora siéntate.",
+  "cuenta": [
+   "Se queda quieto. El libro no dice nada.",
+   "Uno. Bastaba con uno."
+  ],
+  "cumple": "No tengo mucho que agregar. Está bien así.",
+  "otraDice": "Dejaron de pelear porque tú no te moviste. Lo escribo y no lo entiendo.",
+  "deja": "Te levantaste. Hacía frío.",
+  "acto": "Quédate quieto cinco segundos y vence a un enemigo de un solo golpe.",
+  "otraManera": "Dos veces: quédate quieto hasta que dos enemigos que te buscaban dejen de hacerlo."
+ },
+ "34": {
+  "clase": 34,
+  "antes": [],
+  "senal": "Una campana suena dentro del lomo, muy bajo.",
+  "objeto": "Virote sin Disparar",
+  "lugar": "Una hilera de campanas",
+  "vivencia": {
+   "hecho": "VENCE",
+   "veces": 3,
+   "dias": 3,
+   "cuando": [
+    "corta_un_llamado"
+   ]
+  },
+  "gesto": {
+   "nombre": "gesto",
+   "pasos": [
+    {
+     "gesto": "GOLPEA",
+     "veces": 3,
+     "ticks": 18,
+     "dice": "Antes de que suene"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 20,
+     "dice": "Sin disparar"
+    }
+   ],
+   "sale": "instrumento",
+   "lejos": 12,
+   "dura": 120
+  },
+  "primerActo": {
+   "hecho": "GOLPEA",
+   "veces": 1,
+   "cuando": [
+    "corta_un_llamado",
+    "lejos"
+   ]
+  },
+  "otra": {
+   "hecho": "GOLPEA",
+   "veces": 1,
+   "cuando": [
+    "suelta_lo_pegado"
+   ]
+  },
+  "eco": {
+   "dice": "Tu primer golpe a quien está conjurando lo interrumpe.",
+   "hecho": "GOLPEA",
+   "cuando": [
+    "conjurando"
+   ],
+   "efecto": "corta",
+   "cuanto": 1,
+   "descanso": 400
+  },
+  "despide": "El virote sigue sin disparar. Es el mejor que tuviste.",
+  "recibe": "Aprende a oír lo que todavía no suena. Empieza por mí, que estoy por hablar.",
+  "cuenta": [
+   "Tres campanas y ninguna alcanzó a sonar. El pueblo creyó que se había quedado sordo.",
+   "Abrió la boca y no le salió. El virote ya estaba."
+  ],
+  "cumple": "Hay cosas que solo necesitan que las callen a tiempo.",
+  "otraDice": "Le sacaste eso de encima y el animal salió corriendo, liviano.",
+  "deja": "Dejaste que sonaran. Tocaban bastante bien.",
+  "acto": "Desde veinte bloques o más, hiere a un enemigo justo antes de que dispare, conjure o estalle.",
+  "otraManera": "Con la mano vacía, golpea a un animal envenenado o que arde: le quitas el mal y no le duele."
+ },
+ "35": {
+  "clase": 35,
+  "antes": [
+   {
+    "clase": "cualquiera",
+    "rango": 1
+   },
+   {
+    "clase": "otra",
+    "rango": 1
+   }
+  ],
+  "senal": "El libro se abre siempre en páginas viejas.",
+  "objeto": "La pieza más vieja",
+  "lugar": "Una repisa con piezas de tus clases pasadas",
+  "vivencia": {
+   "hecho": "CAMBIA",
+   "veces": 2,
+   "cuando": [
+    "llego_a_llama"
+   ]
+  },
+  "gesto": {
+   "nombre": "gesto",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "#codecinis:pieza_propia",
+     "dice": "La primera"
+    },
+    {
+     "gesto": "PON",
+     "que": "#codecinis:pieza_propia",
+     "dice": "La que siguió"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 30,
+     "dice": "Como las viviste"
+    }
+   ],
+   "sale": "instrumento",
+   "lejos": 12,
+   "dura": 120
+  },
+  "primerActo": {
+   "hecho": "HACE",
+   "veces": 1,
+   "cuando": [
+    "firma_antigua"
+   ]
+  },
+  "otra": {
+   "hecho": "HACE",
+   "veces": 1,
+   "cuando": [
+    "entrega_reliquia"
+   ]
+  },
+  "eco": {
+   "dice": "Conservas dos ecos en lugar de uno.",
+   "hecho": "CAMBIA",
+   "cuando": [],
+   "efecto": "dos_ecos",
+   "cuanto": 1,
+   "descanso": 0
+  },
+  "despide": "Te guardé un lugar. Otro más.",
+  "recibe": "¿Qué trajiste? Todo. Bien. Aquí se guarda todo.",
+  "cuenta": [
+   "En orden. Hasta la que te daba vergüenza.",
+   "Ese gesto lo hacías hace mucho. Te salió mejor ahora."
+  ],
+  "cumple": "No dejaste de ser ninguno. Los tienes puestos en fila.",
+  "otraDice": "Regalaste la más vieja. Hay que haberla querido para poder hacerlo.",
+  "deja": "Desarmaste la repisa. Cada cosa volvió a su cajón.",
+  "acto": "Hiere a un enemigo con el instrumento de una clase que dejaste.",
+  "otraManera": "Suelta algo hecho por ti junto a un aldeano, un piglin u otra persona."
+ },
+ "36": {
+  "clase": 36,
+  "antes": [
+   {
+    "clase": "0",
+    "rango": 1
+   }
+  ],
+  "senal": "Cae polvo blanco cuando lo abres.",
+  "objeto": "La primera piedra que tallaste mal",
+  "lugar": "Un bloque de cuarzo sin tallar",
+  "vivencia": {
+   "hecho": "CUMPLE",
+   "veces": 3,
+   "dias": 3,
+   "cuando": [
+    "voto_a_prueba"
+   ]
+  },
+  "gesto": {
+   "nombre": "gesto",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:quartz_block",
+     "dice": "Cuarzo"
+    },
+    {
+     "gesto": "SIGUE",
+     "puntos": [
+      [
+       8,
+       2
+      ],
+      [
+       8,
+       14
+      ],
+      [
+       3,
+       8
+      ],
+      [
+       13,
+       8
+      ]
+     ],
+     "margen": 3,
+     "dice": "La línea del cuerpo"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "QUIETO",
+     "veces": 8,
+     "dice": "Sostén la pose"
+    }
+   ],
+   "sale": "instrumento",
+   "lejos": 12,
+   "dura": 120
+  },
+  "primerActo": {
+   "hecho": "PROTEGE",
+   "veces": 1,
+   "cuando": [
+    "con_guardian"
+   ]
+  },
+  "otra": {
+   "hecho": "PONE",
+   "veces": 1,
+   "cuando": [
+    "guardian_en_puerta_ajena"
+   ]
+  },
+  "eco": {
+   "dice": "Quedarte quieto te cubre un golpe por delante.",
+   "hecho": "QUIETO",
+   "cuando": [],
+   "efecto": "tapa",
+   "cuanto": 1,
+   "descanso": 400
+  },
+  "despide": "Queda uno sin cara. Me lo voy a encontrar siempre.",
+  "recibe": "Sobra piedra. Siempre sobra. Ese es todo el oficio.",
+  "cuenta": [
+   "Sostuviste la pose hasta que la piedra la entendió. Te tiemblan los brazos.",
+   "Levantó el ala justo a tiempo. Tú le habías enseñado eso."
+  ],
+  "cumple": "Le diste forma a algo que cuida. No todos los días.",
+  "otraDice": "Lo dejaste en la puerta de otra gente. Ellos no saben quién lo hizo.",
+  "deja": "El bloque sigue entero. Tiene una esquina rota, eso sí.",
+  "acto": "Con un gólem cerca, vence a un enemigo que ataca a otro.",
+  "otraManera": "Arma un gólem de hierro o de nieve dentro de una aldea."
+ },
+ "37": {
+  "clase": 37,
+  "antes": [],
+  "senal": "Hay una puntada nueva en el lomo. No la hice yo.",
+  "objeto": "Hilo de dos criaturas que te siguieron",
+  "lugar": "Un telar entre dos postes",
+  "vivencia": {
+   "hecho": "VENCE",
+   "veces": 2,
+   "dias": 2,
+   "distinto": "criatura_propia",
+   "cuando": [
+    "con_su_criatura"
+   ]
+  },
+  "gesto": {
+   "nombre": "gesto",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:string",
+     "dice": "Hilo"
+    },
+    {
+     "gesto": "SIGUE",
+     "puntos": [
+      [
+       2,
+       4
+      ],
+      [
+       6,
+       12
+      ],
+      [
+       10,
+       4
+      ],
+      [
+       14,
+       12
+      ]
+     ],
+     "margen": 3,
+     "dice": "Cose sin que se corte"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "ticks": 0,
+     "dice": "Remata"
+    }
+   ],
+   "sale": "instrumento",
+   "lejos": 12,
+   "dura": 120
+  },
+  "primerActo": {
+   "hecho": "VENCE",
+   "veces": 1,
+   "cuando": [
+    "con_criatura_cosida"
+   ]
+  },
+  "otra": {
+   "hecho": "CURA",
+   "veces": 1,
+   "cuando": [
+    "a_su_criatura",
+    "cosida"
+   ]
+  },
+  "eco": {
+   "dice": "Tu criatura se queda con un rasgo de la que tuviste antes.",
+   "hecho": "CAMBIA",
+   "cuando": [],
+   "efecto": "rasgo",
+   "cuanto": 1,
+   "descanso": 0
+  },
+  "despide": "Se llevaron el telar a cuestas. Se las ve bien.",
+  "recibe": "Trae hilo. Mucho. Y paciencia, que se acaba antes.",
+  "cuenta": [
+   "No se cortó. Se miraron las dos mitades y siguieron.",
+   "Trepó con unas patas y mordió con la otra cabeza. Coordinó mejor que tú."
+  ],
+  "cumple": "No es ninguna de las dos. Es la tercera, y ya tiene hambre.",
+  "otraDice": "Le soltaste un punto que tiraba. Se acomodó en tu bota.",
+  "deja": "Cada hilo por su lado. También eran bonitas así.",
+  "acto": "Que el cuerpo que armaste en la mesa de costura venza a un enemigo.",
+  "otraManera": "Con ese cuerpo herido, cúralo: dale una manzana, miel o pan."
+ },
+ "38": {
+  "clase": 38,
+  "antes": [
+   {
+    "clase": "7",
+    "rango": 1
+   }
+  ],
+  "senal": "Suena hueco cuando lo golpeas.",
+  "objeto": "Su última piedra",
+  "lugar": "El hueco de un constructo caído",
+  "vivencia": {
+   "hecho": "MUERE_CONSTRUCTO",
+   "veces": 1,
+   "cuando": [
+    "defendia"
+   ]
+  },
+  "gesto": {
+   "nombre": "gesto",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "#codecinis:resto_de_constructo",
+     "dice": "Una pieza"
+    },
+    {
+     "gesto": "CAMINA",
+     "veces": 10,
+     "dice": "Cárgala"
+    },
+    {
+     "gesto": "PON",
+     "que": "#codecinis:resto_de_constructo",
+     "dice": "La que falta"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 40,
+     "dice": "Levántalo"
+    }
+   ],
+   "sale": "instrumento",
+   "lejos": 12,
+   "dura": 120
+  },
+  "primerActo": {
+   "hecho": "BLOQUEA",
+   "veces": 3,
+   "cuando": [
+    "con_golem"
+   ]
+  },
+  "otra": {
+   "hecho": "PROTEGE",
+   "veces": 1,
+   "cuando": [
+    "golem_cuida_casa"
+   ]
+  },
+  "eco": {
+   "dice": "El primer golpe fuerte de una pelea se lo lleva una placa vacía.",
+   "hecho": "RECIBE",
+   "cuando": [
+    "contra_fuerte"
+   ],
+   "efecto": "tapa",
+   "cuanto": 1,
+   "descanso": 900
+  },
+  "despide": "El gólem se queda en la puerta. Dice que espera. No sé cómo lo dice.",
+  "recibe": "Haz espacio primero. Lo demás se construye alrededor.",
+  "cuenta": [
+   "Las cargaste todas tú. La última pesaba lo mismo que antes, y no.",
+   "Aguantó. Ahora hay lugar adentro."
+  ],
+  "cumple": "Lo rehiciste con un hueco en el medio. No fue un error, ¿cierto?",
+  "otraDice": "Lo dejaste cuidando la casa. Se ve cómodo. Es enorme y se ve cómodo.",
+  "deja": "Quedaron las piedras en círculo. Nadie las ha movido.",
+  "acto": "Contigo cerca, que tu gólem reciba tres golpes de enemigos.",
+  "otraManera": "Que un gólem venza a un enemigo cerca de tu cama."
+ },
+ "39": {
+  "clase": 39,
+  "antes": [
+   {
+    "clase": "0",
+    "rango": 1
+   }
+  ],
+  "senal": "Tres renglones tachados se juntan en uno.",
+  "objeto": "Tus tres promesas rotas",
+  "lugar": "Un yunque con tres votos escritos",
+  "vivencia": {
+   "hecho": "ROMPE_VOTO",
+   "veces": 3,
+   "dias": 3,
+   "cuando": [
+    "voto_a_prueba"
+   ]
+  },
+  "gesto": {
+   "nombre": "gesto",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:paper",
+     "dice": "El primero"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:paper",
+     "dice": "El segundo"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:paper",
+     "dice": "El tercero"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 3,
+     "ticks": 14,
+     "dice": "Elige cuál se funde"
+    }
+   ],
+   "sale": "instrumento",
+   "lejos": 12,
+   "dura": 120
+  },
+  "primerActo": {
+   "hecho": "GOLPEA",
+   "veces": 1,
+   "cuando": [
+    "con_voto_fundido"
+   ]
+  },
+  "otra": {
+   "hecho": "CUMPLE",
+   "veces": 1,
+   "cuando": [
+    "voto_que_rompio"
+   ]
+  },
+  "eco": {
+   "dice": "Un encargo abandonado te sirve de placa por una pelea.",
+   "hecho": "ROMPE_VOTO",
+   "cuando": [],
+   "efecto": "dorado",
+   "cuanto": 2,
+   "descanso": 0
+  },
+  "despide": "Queda una argolla sin cerrar.",
+  "recibe": "¿Cuál te pesa? Esa. Por esa partimos.",
+  "cuenta": [
+   "Elegiste cuál. Los otros dos quedaron en el papel.",
+   "Pegó con todo el peso de lo que no hiciste."
+  ],
+  "cumple": "Una promesa rota sigue siendo metal. Ahora sabes para qué.",
+  "otraDice": "Volviste a cumplir la primera, tarde y completa. El yunque no supo qué hacer.",
+  "deja": "Los tres papeles siguen legibles. Los guardé boca abajo.",
+  "acto": "Con un arma hecha por ti, hiere a un enemigo de treinta o más de vida.",
+  "otraManera": "Acepta otra vez un encargo que habías abandonado y entrégalo."
+ },
+ "41": {
+  "clase": 41,
+  "antes": [
+   {
+    "clase": "11",
+    "rango": 0
+   }
+  ],
+  "senal": "Hay una hebra blanca entre dos hojas.",
+  "objeto": "Espora que no Quemaste",
+  "lugar": "Un tronco caído y húmedo, de noche",
+  "vivencia": {
+   "hecho": "SIEMBRA",
+   "veces": 3,
+   "dias": 3,
+   "cuando": [
+    "espora_sin_quemar",
+    "pudo_usarla"
+   ]
+  },
+  "gesto": {
+   "nombre": "gesto",
+   "pasos": [
+    {
+     "gesto": "HECHO",
+     "hecho": "QUIETO",
+     "veces": 12,
+     "dice": ""
+    }
+   ],
+   "sale": "instrumento",
+   "lejos": 12,
+   "dura": 120
+  },
+  "primerActo": {
+   "hecho": "CAMINA",
+   "veces": 1,
+   "cuando": [
+    "esbirro_te_sigue_a_casa"
+   ]
+  },
+  "otra": {
+   "hecho": "CURA",
+   "veces": 1,
+   "cuando": [
+    "a_un_hongo"
+   ]
+  },
+  "eco": {
+   "dice": "Cerca de un hongo, tus heridas chicas se cierran.",
+   "hecho": "QUIETO",
+   "cuando": [
+    "junto_a_hongos"
+   ],
+   "efecto": "sana",
+   "cuanto": 1,
+   "descanso": 300
+  },
+  "despide": "Dejaron un sombrerito en la tapa. No me lo saques.",
+  "recibe": "Pisa con cuidado. Ya no eres lo más importante del suelo.",
+  "cuenta": [
+   "Llegó sola. No la apuraste.",
+   "Te siguió hasta la puerta y se quedó mirando la olla."
+  ],
+  "cumple": "No lo sembraste para usarlo. Por eso vino.",
+  "otraDice": "Lo cuidaste antes de saber si servía. Creo que no sirve. Te adora.",
+  "deja": "El tronco sigue húmedo. Ellos no se apuran con nada.",
+  "acto": "El pequeño que llegó te sigue. Llévalo hasta tu cama. Si lo pierdes, vuelve a quedarte quieto de noche junto a un hongo.",
+  "otraManera": "Está herido. Cúralo: dale una manzana, miel o pan."
+ },
+ "42": {
+  "clase": 42,
+  "antes": [
+   {
+    "clase": "mascara",
+    "rango": 5
+   }
+  ],
+  "senal": "El libro se corre hacia el brazo.",
+  "objeto": "La máscara",
+  "lugar": "Donde la encontraste",
+  "vivencia": {
+   "hecho": "MASCARA",
+   "veces": 5,
+   "cuando": [
+    "paso_completo"
+   ]
+  },
+  "gesto": {
+   "nombre": "gesto",
+   "pasos": [
+    {
+     "gesto": "MANTEN",
+     "ticks": 60,
+     "dice": "Sostenla frente a ti"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "RECIBE",
+     "veces": 1,
+     "dice": ""
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "QUIETO",
+     "veces": 5,
+     "dice": ""
+    }
+   ],
+   "sale": "instrumento",
+   "lejos": 12,
+   "dura": 120
+  },
+  "primerActo": {
+   "hecho": "HACE",
+   "veces": 1,
+   "cuando": [
+    "primer_corrupto"
+   ]
+  },
+  "otra": {
+   "hecho": "VENCE",
+   "veces": 1,
+   "cuando": [
+    "sin_corte",
+    "con_mascara"
+   ]
+  },
+  "eco": {
+   "dice": "La máscara sigue contigo en cualquier clase.",
+   "hecho": "CAMBIA",
+   "cuando": [],
+   "efecto": "mascara",
+   "cuanto": 1,
+   "descanso": 0
+  },
+  "despide": "No se queda. Va contigo. Yo tampoco me la quedaría.",
+  "recibe": "Vienes con ella puesta. Entonces ya conversaron.",
+  "cuenta": [
+   "Pudiste sacártela. La dejaste.",
+   "Se levantó lo que habías vencido, y te esperó."
+  ],
+  "cumple": "Cinco veces preguntó quién mandaba. Ya no pregunta.",
+  "otraDice": "Peleaste sin llamar a nadie. La arena se quedó quieta, por respeto.",
+  "deja": "La llevas igual. Con otra clase abajo, pero la llevas.",
+  "acto": "Vence a un enemigo y espera a que uno se levante a tu lado.",
+  "otraManera": "Con la máscara puesta, vence a un enemigo sin nadie de tu lado."
+ },
+ "44": {
+  "clase": 44,
+  "antes": [
+   {
+    "clase": "43",
+    "rango": 1
+   }
+  ],
+  "senal": "Las letras se mueven un poco cuando hay metal cerca.",
+  "objeto": "La primera gota que obedeció",
+  "lugar": "La terminal: una percha y una pila",
+  "vivencia": {
+   "hecho": "FUNDE",
+   "veces": 5,
+   "distinto": "metal",
+   "cuando": [
+    "metal_especial"
+   ]
+  },
+  "gesto": {
+   "nombre": "gesto",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "#codecinis:metal_especial",
+     "dice": "Un metal"
+    },
+    {
+     "gesto": "PON",
+     "que": "#codecinis:metal_especial",
+     "dice": "Otro"
+    },
+    {
+     "gesto": "PON",
+     "que": "#codecinis:metal_especial",
+     "dice": "El que falta"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 60,
+     "dice": "Escribe la primera orden"
+    }
+   ],
+   "sale": "instrumento",
+   "lejos": 12,
+   "dura": 120
+  },
+  "primerActo": {
+   "hecho": "GOLPEA",
+   "veces": 5,
+   "cuando": [
+    "con_metal_vivo"
+   ]
+  },
+  "otra": {
+   "hecho": "PROTEGE",
+   "veces": 1,
+   "cuando": [
+    "orden_escrita"
+   ]
+  },
+  "eco": {
+   "dice": "Tu armadura cambia de lugar una placa al recibir un golpe.",
+   "hecho": "RECIBE",
+   "cuando": [],
+   "efecto": "firme",
+   "cuanto": 2,
+   "descanso": 200
+  },
+  "despide": "Una gota se quedó en la tapa. Copia mi firma. Mal, por ahora.",
+  "recibe": "Todo lo que sabes hacer, escríbelo. Alguien va a tener que hacerlo por ti.",
+  "cuenta": [
+   "Leyó la orden, la cumplió y se quedó esperando la siguiente.",
+   "Tocó cinco cosas y ya sabe a qué se parecen."
+  ],
+  "cumple": "Los metales aprendieron a leer. Ahora cuida la ortografía.",
+  "otraDice": "Cubrió a otro porque se lo habías escrito. Lo escribiste antes de que hiciera falta.",
+  "deja": "La terminal quedó encendida. Dice que espera.",
+  "acto": "Hiere cinco veces a enemigos con un arma tratada por ti en la herrería.",
+  "otraManera": "Lleva encima un libro escrito por ti y vence a un enemigo que ataca a otro."
+ }
+}

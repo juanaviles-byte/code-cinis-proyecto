@@ -1,0 +1,12 @@
+{
+  "id": "codecinis:costra",
+  "index": 881,
+  "type": "conjuro",
+  "pillar": "oficio",
+  "margin": "ancho",
+  "cost": 10,
+  "effect": "codecinis:costra",
+  "sources": [
+    { "from": "la_clase", "mark": "ceniza" }
+  ]
+}

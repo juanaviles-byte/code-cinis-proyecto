@@ -1,0 +1,19 @@
+# La materia del Destilador Sombrío: una niebla violeta que siempre pesa lo mismo.
+material niebla solido color=6a3ca8,8c5cd0,b48af0,4a2a78
+material niebla_corre gas color=6a3ca8,8c5cd0,b48af0,4a2a78 vida=15 lento=1
+material niebla_fria gas color=c8dce8,e4f0f8,ffffff,a8c0d0 vida=15 lento=1
+material niebla_mala gas color=34101c,501424,1c0e1c,7c2030 vida=15 lento=1
+material niebla_suelta gas color=b48af0a0,8c5cd080,dcc4ff70,6a3ca850 vida=70 lento=.5
+material rocio liquido color=a8c8d8,c8e0ec,88a8bc cresta=e8f8ff densidad=9 reparte=2 lento=.55
+material llama_fria fuego color=e8f0ff,a8b8ff,7a6cf0,4838a0 vida=14
+
+# Sin calor la niebla se hiela y cae; en la mala senda se vuelve negra y se escapa por las grietas.
+material escarcha polvo color=ffffff,e4f0f8,c8dce8,a8c0d0 densidad=5 resbala=.3 lento=.3
+reaccion escarcha vacio -> vacio vacio .002
+material niebla_negra polvo color=1c0e1c,34101c,0c0810,501424 densidad=4 resbala=.9
+reaccion niebla_negra vacio -> vacio vacio .006
+
+# El barrido: borde de luz violeta que deja escarcha.
+material barrido_vivo fuego color=f4ecff,c8a4ff,8c5cd0,4a2a78 vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=b48af0,c8dce8,6a3ca8,8aa4b8 densidad=5 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

@@ -1,0 +1,10 @@
+# Pruebas sin juego que hoy fallan y se conocen. Se sacan de aqui a medida que se arreglan.
+# Avisos de Forge con el mismo nombre: vieja
+HandlerNamesTest
+# Piden archivos de apoyo que no estan en este proyecto (tools/equilibrio, docs/experiencia)
+PressureTest
+SpellNumbersTest
+XpBarTest
+# Compara con textos y modelos anteriores a la 14: hay que ponerlas al dia
+VozTest
+TumbaTest

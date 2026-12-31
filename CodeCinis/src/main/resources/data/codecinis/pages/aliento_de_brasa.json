@@ -1,0 +1,12 @@
+{
+  "id": "codecinis:aliento_de_brasa",
+  "index": 2,
+  "type": "conjuro",
+  "pillar": "alquimia",
+  "margin": "ancho",
+  "cost": 12,
+  "effect": "codecinis:aliento_de_brasa",
+  "sources": [
+    { "from": "hoguera", "mark": "hollin" }
+  ]
+}

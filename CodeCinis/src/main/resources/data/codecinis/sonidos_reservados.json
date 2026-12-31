@@ -1,0 +1,515 @@
+{
+ "clase.ingeniero_de_lo_arcano.brasa": [
+  0.03,
+  [
+   "codecinis:clase.ingeniero_de_lo_arcano.brasa",
+   0.6,
+   1,
+   0
+  ]
+ ],
+ "clase.ingeniero_de_lo_arcano.cambia": [
+  0.03,
+  [
+   "minecraft:item.armor.equip_chain",
+   0.6,
+   1.4,
+   0
+  ]
+ ],
+ "clase.ingeniero_de_lo_arcano.enfria": [
+  0.05,
+  [
+   "codecinis:clase.ingeniero_de_lo_arcano.enfria",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "clase.ingeniero_de_lo_arcano.especial": [
+  0.05,
+  [
+   "codecinis:clase.ingeniero_de_lo_arcano.especial",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "clase.ingeniero_de_lo_arcano.espera": [
+  0.03,
+  [
+   "codecinis:clase.ingeniero_de_lo_arcano.espera",
+   0.6,
+   1,
+   0
+  ]
+ ],
+ "clase.ingeniero_de_lo_arcano.golpe": [
+  0.07,
+  [
+   "codecinis:clase.ingeniero_de_lo_arcano.golpe",
+   0.7,
+   1,
+   0
+  ]
+ ],
+ "clase.ingeniero_de_lo_arcano.l2": [
+  0.05,
+  [
+   "codecinis:clase.ingeniero_de_lo_arcano.l2",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "clase.ingeniero_de_lo_arcano.mazo": [
+  0.07,
+  [
+   "codecinis:clase.ingeniero_de_lo_arcano.mazo",
+   0.7,
+   1,
+   0
+  ]
+ ],
+ "clase.ingeniero_de_lo_arcano.objeto": [
+  0.03,
+  [
+   "codecinis:clase.ingeniero_de_lo_arcano.objeto",
+   0.6,
+   1,
+   0
+  ]
+ ],
+ "clase.ingeniero_de_lo_arcano.oficio": [
+  0.07,
+  [
+   "codecinis:clase.ingeniero_de_lo_arcano.oficio",
+   0.7,
+   1,
+   0
+  ]
+ ],
+ "clase.ingeniero_de_lo_arcano.pide": [
+  0.03,
+  [
+   "minecraft:block.tripwire.attach",
+   0.5,
+   1.3,
+   0
+  ],
+  [
+   "minecraft:block.tripwire.attach",
+   0.35,
+   1.378,
+   5
+  ]
+ ],
+ "clase.ingeniero_de_lo_arcano.taladro": [
+  0.07,
+  [
+   "codecinis:clase.ingeniero_de_lo_arcano.taladro",
+   0.7,
+   1,
+   0
+  ]
+ ],
+ "clase.ingeniero_de_lo_arcano.termina": [
+  0.02,
+  [
+   "codecinis:clase.ingeniero_de_lo_arcano.termina",
+   0.9,
+   1,
+   0
+  ]
+ ],
+ "clase.ingeniero_de_lo_arcano.virote": [
+  0.07,
+  [
+   "codecinis:clase.ingeniero_de_lo_arcano.virote",
+   0.7,
+   1,
+   0
+  ]
+ ],
+ "clase.maestro_fungico.brasa": [
+  0.03,
+  [
+   "codecinis:clase.maestro_fungico.brasa",
+   0.6,
+   1,
+   0
+  ]
+ ],
+ "clase.maestro_fungico.cambia": [
+  0.03,
+  [
+   "minecraft:block.fungus.hit",
+   0.8,
+   1.7,
+   0
+  ]
+ ],
+ "clase.maestro_fungico.especial": [
+  0.05,
+  [
+   "codecinis:clase.maestro_fungico.especial",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "clase.maestro_fungico.espera": [
+  0.03,
+  [
+   "codecinis:clase.maestro_fungico.espera",
+   0.6,
+   1,
+   0
+  ]
+ ],
+ "clase.maestro_fungico.golpe": [
+  0.07,
+  [
+   "codecinis:clase.maestro_fungico.golpe",
+   0.7,
+   1,
+   0
+  ]
+ ],
+ "clase.maestro_fungico.l2": [
+  0.05,
+  [
+   "codecinis:clase.maestro_fungico.l2",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "clase.maestro_fungico.objeto": [
+  0.03,
+  [
+   "codecinis:clase.maestro_fungico.objeto",
+   0.6,
+   1,
+   0
+  ]
+ ],
+ "clase.maestro_fungico.oficio": [
+  0.07,
+  [
+   "codecinis:clase.maestro_fungico.oficio",
+   0.7,
+   1,
+   0
+  ]
+ ],
+ "clase.maestro_fungico.pide": [
+  0.03,
+  [
+   "minecraft:block.fungus.step",
+   0.9,
+   1.3,
+   0
+  ],
+  [
+   "minecraft:block.fungus.step",
+   0.63,
+   1.378,
+   5
+  ]
+ ],
+ "clase.maestro_fungico.planta": [
+  0.05,
+  [
+   "codecinis:clase.maestro_fungico.planta",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "clase.maestro_fungico.revienta": [
+  0.05,
+  [
+   "codecinis:clase.maestro_fungico.revienta",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "clase.maestro_fungico.termina": [
+  0.02,
+  [
+   "codecinis:clase.maestro_fungico.termina",
+   0.9,
+   1,
+   0
+  ]
+ ],
+ "clase.soberano_de_la_sima.brasa": [
+  0.03,
+  [
+   "codecinis:clase.soberano_de_la_sima.brasa",
+   0.6,
+   1,
+   0
+  ]
+ ],
+ "clase.soberano_de_la_sima.cambia": [
+  0.03,
+  [
+   "minecraft:block.soul_sand.step",
+   0.7,
+   0.7,
+   0
+  ]
+ ],
+ "clase.soberano_de_la_sima.dardo": [
+  0.07,
+  [
+   "codecinis:clase.soberano_de_la_sima.dardo",
+   0.7,
+   1,
+   0
+  ]
+ ],
+ "clase.soberano_de_la_sima.especial": [
+  0.05,
+  [
+   "codecinis:clase.soberano_de_la_sima.especial",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "clase.soberano_de_la_sima.espera": [
+  0.03,
+  [
+   "codecinis:clase.soberano_de_la_sima.espera",
+   0.6,
+   1,
+   0
+  ]
+ ],
+ "clase.soberano_de_la_sima.garra": [
+  0.07,
+  [
+   "codecinis:clase.soberano_de_la_sima.garra",
+   0.7,
+   1,
+   0
+  ]
+ ],
+ "clase.soberano_de_la_sima.golpe": [
+  0.07,
+  [
+   "codecinis:clase.soberano_de_la_sima.golpe",
+   0.7,
+   1,
+   0
+  ]
+ ],
+ "clase.soberano_de_la_sima.l2": [
+  0.05,
+  [
+   "codecinis:clase.soberano_de_la_sima.l2",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "clase.soberano_de_la_sima.lanza": [
+  0.07,
+  [
+   "codecinis:clase.soberano_de_la_sima.lanza",
+   0.7,
+   1,
+   0
+  ]
+ ],
+ "clase.soberano_de_la_sima.objeto": [
+  0.03,
+  [
+   "codecinis:clase.soberano_de_la_sima.objeto",
+   0.6,
+   1,
+   0
+  ]
+ ],
+ "clase.soberano_de_la_sima.oficio": [
+  0.07,
+  [
+   "codecinis:clase.soberano_de_la_sima.oficio",
+   0.7,
+   1,
+   0
+  ]
+ ],
+ "clase.soberano_de_la_sima.pide": [
+  0.03,
+  [
+   "minecraft:block.soul_soil.step",
+   0.9,
+   0.5,
+   0
+  ],
+  [
+   "minecraft:block.soul_soil.step",
+   0.63,
+   0.53,
+   5
+  ]
+ ],
+ "clase.soberano_de_la_sima.recoge": [
+  0.05,
+  [
+   "codecinis:clase.soberano_de_la_sima.recoge",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "clase.soberano_de_la_sima.termina": [
+  0.02,
+  [
+   "codecinis:clase.soberano_de_la_sima.termina",
+   0.9,
+   1,
+   0
+  ]
+ ],
+ "conjuro.costra": [
+  0.05,
+  [
+   "codecinis:conjuro.costra",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "conjuro.esporada": [
+  0.05,
+  [
+   "codecinis:conjuro.esporada",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "conjuro.mano_de_abajo": [
+  0.05,
+  [
+   "codecinis:conjuro.mano_de_abajo",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "conjuro.plomada": [
+  0.05,
+  [
+   "codecinis:conjuro.plomada",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "conjuro.puerta": [
+  0.05,
+  [
+   "codecinis:conjuro.puerta",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "conjuro.raicilla": [
+  0.05,
+  [
+   "codecinis:conjuro.raicilla",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "clase.artifice_del_azogue.cubre": [
+  0.05,
+  [
+   "codecinis:clase.artifice_del_azogue.cubre",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "clase.artifice_del_azogue.guarda": [
+  0.05,
+  [
+   "codecinis:clase.artifice_del_azogue.guarda",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "clase.artifice_del_azogue.golpe": [
+  0.05,
+  [
+   "codecinis:clase.artifice_del_azogue.golpe",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "clase.artifice_del_azogue.pesado": [
+  0.05,
+  [
+   "codecinis:clase.artifice_del_azogue.pesado",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "clase.artifice_del_azogue.fuerte": [
+  0.05,
+  [
+   "codecinis:clase.artifice_del_azogue.fuerte",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "clase.artifice_del_azogue.cambia": [
+  0.05,
+  [
+   "codecinis:clase.artifice_del_azogue.cambia",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "clase.artifice_del_azogue.come": [
+  0.05,
+  [
+   "codecinis:clase.artifice_del_azogue.come",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "clase.artifice_del_azogue.sale": [
+  0.05,
+  [
+   "codecinis:clase.artifice_del_azogue.sale",
+   0.8,
+   1,
+   0
+  ]
+ ],
+ "clase.artifice_del_azogue.construye": [
+  0.05,
+  [
+   "codecinis:clase.artifice_del_azogue.construye",
+   0.8,
+   1,
+   0
+  ]
+ ]
+}

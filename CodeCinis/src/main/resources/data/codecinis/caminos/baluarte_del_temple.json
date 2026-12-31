@@ -1,0 +1,74 @@
+{
+  "clase": 9,
+  "dificultad": 2,
+  "pilares": [
+    "temple"
+  ],
+  "habitos": [
+    "ESCUDO",
+    "FIRME",
+    "QUIETUD"
+  ],
+  "eje": 1,
+  "oferta": "Te pegan y tus pies siguen en el mismo sitio. Las marcas están en el escudo. En la espalda, ninguna.",
+  "frase": "Lo que se rompió y se arregló con calma es lo más firme que hay.",
+  "objeto": "Laja de Pie Firme",
+  "lugar": "Una pared con una grieta",
+  "vivencia": {
+    "hecho": "BLOQUEA",
+    "veces": 12,
+    "dias": 2,
+    "cuando": [
+      "sin_retroceder"
+    ]
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "PON",
+        "que": "minecraft:gold_nugget",
+        "dice": "Pepita de oro"
+      },
+      {
+        "gesto": "GOLPEA",
+        "veces": 3,
+        "ticks": 12,
+        "dice": "Rellena la grieta"
+      },
+      {
+        "gesto": "HECHO",
+        "hecho": "QUIETO",
+        "veces": 4,
+        "dice": "Deja que agarre"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "BLOQUEA",
+    "veces": 1,
+    "cuando": [
+      "golpe_mortal"
+    ]
+  },
+  "otra": {
+    "hecho": "BLOQUEA",
+    "veces": 3,
+    "cuando": [
+      "cubre_a_otro"
+    ]
+  },
+  "eco": {
+    "dice": "Tras parar un golpe, el siguiente no te mueve.",
+    "hecho": "BLOQUEA",
+    "cuando": [],
+    "efecto": "firme",
+    "cuanto": 3,
+    "descanso": 100
+  },
+  "despide": "Las vetas se quedan. Arreglado no es lo mismo que nuevo; es más.",
+  "recibe": "¿Sabes estar quieto cuando duele? Empieza por cuando no duele."
+}

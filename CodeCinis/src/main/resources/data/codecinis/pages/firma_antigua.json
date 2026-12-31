@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:firma_antigua",
+ "index": 870,
+ "type": "conjuro",
+ "pillar": "virtud",
+ "margin": "lejos",
+ "cost": 10,
+ "effect": "codecinis:firma_antigua",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

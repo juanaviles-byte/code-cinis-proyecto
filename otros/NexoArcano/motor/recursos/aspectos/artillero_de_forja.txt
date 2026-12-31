@@ -1,0 +1,415 @@
+# Híbrida de Oficio y Alquimia. Imagen: 08, libro 2. Pieza grande: lámina 7, libro 2. Verde botella, latón, cobre y vapor.
+gesto tiro
+signos tubos
+papel eae2ce f4ecdc
+tinta 201612 201612
+cuero 2e6454
+metal d8a850
+canto c4bca4
+brasa viva roca=2a211c calor=1
+brasa apagada roca=5e5a56 calor=0.05
+brasa mala roca=141010 calor=0.03
+chispas ffb040 fff0a0
+flota polvo 12 ffc060 8cd4b8
+pagina Mete una cápsula, gira la llave y corre el resorte, en el orden que quieras. | Toca la tapa para cerrarlo.
+arbol 2e6454 ffb040 d8a850 fff0a0
+senda 5aa890 d8a850 3a2e28 1c1512
+marca 4.1 .26 7 4.0
+# tapa cerrada: cuero verde botella con chapas de latón remachadas, el medidor cuadrado y tres tubos que giran hacia afuera
+tapa cuero 8.1 0.03 0 15.7 0.14 20.6 2e6656
+tapa cuero 8.2 0.09 -5.6 2.2 0.12 1.4 275a4b
+tapa cuero 2.6 0.09 -1.6 2.4 0.12 2 387563
+tapa cuero 10.6 0.09 1.9 2 0.12 1.4 275a4b
+tapa cuero 8.8 0.09 8.9 2.6 0.12 1.6 387563
+tapa cuero 3 0.09 2.9 2 0.12 1.2 275a4b
+tapa cuero 13.8 0.09 -4.9 1.6 0.12 1.2 387563
+tapa cuero 14.6 0.09 2.2 1.4 0.12 1.4 387563
+tapa metal 3.2 0.2 -8.55 5.4 0.36 3.3 dca850
+tapa metal 2 0.2 -6.1 3 0.36 1.8 dca850
+tapa metal 12.1 0.2 8.4 5.2 0.36 3.4 dca850
+tapa metal 13.4 0.2 6.2 2.6 0.36 1.4 dca850
+tapa metal 1.1 0.34 -9.6 0.5 0.3 0.5 f6d48c
+tapa metal 5.3 0.34 -9.6 0.5 0.3 0.5 f6d48c
+tapa metal 5.3 0.34 -7.5 0.5 0.3 0.5 f6d48c
+tapa metal 1.1 0.34 -5.8 0.5 0.3 0.5 f6d48c
+tapa metal 2.9 0.34 -5.8 0.5 0.3 0.5 f6d48c
+tapa metal 10.1 0.34 7.3 0.5 0.3 0.5 f6d48c
+tapa metal 10.1 0.34 9.5 0.5 0.3 0.5 f6d48c
+tapa metal 14.1 0.34 5.9 0.5 0.3 0.5 f6d48c
+tapa metal 6.7 0.3 -1.9 7 0.5 5.4 96692c
+tapa metal 6.7 0.3 -1.9 5.4 0.5 7 96692c
+tapa metal 6.7 0.55 -1.9 6.3 0.5 4.7 dca850
+tapa metal 6.7 0.55 -1.9 4.7 0.5 6.3 dca850
+tapa cuero 6.7 0.8 -1.9 5.1 0.14 3.7 f2e8d2 0.12
+tapa cuero 6.7 0.8 -1.9 3.7 0.14 5.1 f2e8d2 0.12
+tapa cuero 4.82 0.9 -0.77 0.55 0.1 0.55 3a7a66 0.25
+tapa cuero 4.79 0.9 -2.03 0.55 0.1 0.55 3a7a66 0.25
+tapa cuero 5.5 0.9 -3.05 0.55 0.1 0.55 3a7a66 0.25
+tapa cuero 6.7 0.9 -3.45 0.55 0.1 0.55 dca850 0.25
+tapa cuero 7.9 0.9 -3.05 0.55 0.1 0.55 dca850 0.25
+tapa cuero 8.61 0.9 -2.03 0.55 0.1 0.55 c8401e 0.25
+tapa cuero 8.58 0.9 -0.77 0.55 0.1 0.55 c8401e 0.25
+tapa cuero 6.25 1 -0.95 0.42 0.2 0.46 e0401c 0.35
+tapa cuero 6.52 1 -1.31 0.42 0.2 0.46 e0401c 0.35
+tapa cuero 6.79 1 -1.67 0.42 0.2 0.46 e0401c 0.35
+tapa cuero 7.06 1 -2.03 0.42 0.2 0.46 e0401c 0.35
+tapa cuero 7.33 1 -2.39 0.42 0.2 0.46 e0401c 0.35
+tapa cuero 7.6 1 -2.75 0.42 0.2 0.46 e0401c 0.35
+tapa cuero 7.87 1 -3.11 0.42 0.2 0.46 e0401c 0.35
+tapa metal 6.25 1.1 -0.95 1 0.4 1 8a4a2c
+tapa metal 11.9 0.7 -4.2 4.6 1 1.2 cc7c4c
+tapa metal 10.5 0.75 -4.2 0.5 1.3 1.6 eeaa80
+tapa metal 14.2 0.95 -4.2 1 1.5 1.9 eeaa80
+tapa metal 15.1 1.35 -5.15 2.5 1.5 0.55 dca850
+tapa metal 15.1 1.35 -3.25 2.5 1.5 0.55 dca850
+tapa metal 14.12 1.35 -4.2 0.55 1.5 1.4 dca850
+tapa metal 16.08 1.35 -4.2 0.55 1.5 1.4 dca850
+tapa cuero 15.1 1.2 -4.2 1.5 0.6 1.4 16120e
+tapa metal 13.4 0.75 -4.2 0.45 1.5 1.9 8a4a2c
+tapa metal 6.7 0.7 2.6 1.2 1 2.8 cc7c4c
+tapa metal 6.7 0.75 1.7 1.6 1.3 0.5 eeaa80
+tapa metal 10.2 0.7 3.6 8.2 1 1.2 cc7c4c
+tapa metal 9.4 0.75 3.6 0.5 1.3 1.7 eeaa80
+tapa metal 14.2 0.95 3.6 1 1.5 1.9 eeaa80
+tapa metal 15.1 1.35 2.65 2.5 1.5 0.55 dca850
+tapa metal 15.1 1.35 4.55 2.5 1.5 0.55 dca850
+tapa metal 14.12 1.35 3.6 0.55 1.5 1.4 dca850
+tapa metal 16.08 1.35 3.6 0.55 1.5 1.4 dca850
+tapa cuero 15.1 1.2 3.6 1.5 0.6 1.4 16120e
+tapa metal 13.4 0.75 3.6 0.45 1.5 1.9 8a4a2c
+tapa metal 11.9 0.7 -6.7 1.2 1 4 cc7c4c
+tapa metal 11.9 0.75 -5.7 1.6 1.3 0.5 eeaa80
+tapa metal 11.9 0.75 -8.3 1.6 1.3 0.5 eeaa80
+tapa metal 11.9 1.35 -10.35 2.5 1.5 0.5 dca850
+tapa metal 11.9 1.35 -8.65 2.5 1.5 0.5 dca850
+tapa metal 10.9 1.35 -9.5 0.5 1.5 1.3 dca850
+tapa metal 12.9 1.35 -9.5 0.5 1.5 1.3 dca850
+tapa cuero 11.9 1.2 -9.5 1.5 0.6 1.3 16120e
+tapa cuero 12.1 2.4 -9.9 0.95 0.76 0.95 f4f6ee 0.35
+tapa cuero 11.5 2.9 -10.6 0.7 0.56 0.7 f4f6ee 0.35
+tapa cuero 15.1 2.4 -4.7 0.95 0.76 0.95 f4f6ee 0.35
+tapa cuero 14.6 2.9 -5.5 0.7 0.56 0.7 f4f6ee 0.35
+tapa cuero 15.1 2.4 3.1 0.95 0.76 0.95 f4f6ee 0.35
+tapa cuero 14.6 2.9 2.3 0.7 0.56 0.7 f4f6ee 0.35
+tapa cuero 7.8 0.5 -8.6 2.6 0.8 2.2 a8dccc 0.2
+tapa cuero 7.8 0.5 -8.6 3.2 0.7 1.5 a8dccc 0.2
+tapa cuero 7.6 0.95 -8.45 2 0.2 1.3 ff9a28 0.9
+tapa cuero 7.1 1.08 -8.7 0.5 0.12 0.4 ffe28e 1
+tapa metal 9.7 0.5 -8.6 0.8 0.9 1.3 dca850
+tapa metal 10.2 0.5 -8.6 0.4 1.1 1.7 f6d48c
+tapa metal -0.35 -0.75 -6.6 2.2 2.2 1.5 cc7c4c
+tapa metal -0.35 -0.75 -7.4 2.45 2.4 0.4 dca850
+tapa metal -0.35 -0.75 -5.8 2.45 2.4 0.4 dca850
+tapa metal -0.35 0.24 -6.6 0.7 0.5 0.6 f6d48c
+tapa metal -0.35 -0.75 0 2.2 2.2 1.5 cc7c4c
+tapa metal -0.35 -0.75 -0.8 2.45 2.4 0.4 dca850
+tapa metal -0.35 -0.75 0.8 2.45 2.4 0.4 dca850
+tapa metal -0.35 0.24 0 0.7 0.5 0.6 f6d48c
+tapa metal -0.35 -0.75 6.6 2.2 2.2 1.5 cc7c4c
+tapa metal -0.35 -0.75 5.8 2.45 2.4 0.4 dca850
+tapa metal -0.35 -0.75 7.4 2.45 2.4 0.4 dca850
+tapa metal -0.35 0.24 6.6 0.7 0.5 0.6 f6d48c
+# abierto: el medidor quedó en la cabeza del lomo y dos tubos giran hacia afuera, echando vapor
+grupo 1 0 1.2 2.2 .5
+grupo 2 -3.6 2.5 .95 0
+grupo 3 3.6 2.5 .95 0
+pieza barra 1 0 0.5 1.5 0.9 0.8 1.1 cc7c4c
+pieza barra 1 0 0.55 1.75 1.3 1 0.3 eeaa80
+pieza barra 1 0 0.5 -0.2 2.9 0.7 2.3 96692c
+pieza barra 1 0 0.5 -0.2 2.3 0.7 2.9 96692c
+pieza barra 1 0 0.65 -0.2 2.65 0.7 2.05 dca850
+pieza barra 1 0 0.65 -0.2 2.05 0.7 2.65 dca850
+pieza barra 1 0 0.98 -0.2 2.2 0.12 1.6 f2e8d2 0.12
+pieza barra 1 0 0.98 -0.2 1.6 0.12 2.2 f2e8d2 0.12
+pieza barra 1 -0.86 1.06 0.1 0.26 0.08 0.26 3a7a66 0.25
+pieza barra 1 -0.61 1.06 -0.57 0.26 0.08 0.26 3a7a66 0.25
+pieza barra 1 0 1.06 -0.85 0.26 0.08 0.26 dca850 0.25
+pieza barra 1 0.61 1.06 -0.57 0.26 0.08 0.26 c8401e 0.25
+pieza barra 1 0.86 1.06 0.1 0.26 0.08 0.26 c8401e 0.25
+pieza barra 1 -0.1 1.1 0.4 0.24 0.1 0.26 e0401c 0.35
+pieza barra 1 0.04 1.1 0.18 0.24 0.1 0.26 e0401c 0.35
+pieza barra 1 0.18 1.1 -0.04 0.24 0.1 0.26 e0401c 0.35
+pieza barra 1 0.32 1.1 -0.26 0.24 0.1 0.26 e0401c 0.35
+pieza barra 1 0.46 1.1 -0.48 0.24 0.1 0.26 e0401c 0.35
+pieza barra 1 -0.1 1.14 0.42 0.46 0.2 0.46 8a4a2c
+pieza barra 1 0 0.5 -1.75 0.5 0.5 0.4 cc7c4c
+pieza barra 1 0 0.55 -2 0.9 0.6 0.26 f6d48c
+pieza barra 2 0 0.36 0.45 0.6 0.56 0.8 cc7c4c
+pieza barra 2 0 0.36 0.66 0.92 0.7 0.26 dca850
+pieza barra 2 0 0.38 -0.08 0.72 0.66 0.56 eeaa80
+pieza barra 2 -0.42 0.36 -0.08 0.4 0.54 0.46 cc7c4c
+pieza barra 2 -0.68 0.38 -0.08 0.24 0.78 0.8 dca850
+pieza barra 2 -0.81 0.4 -0.08 0.05 0.46 0.46 16120e
+pieza barra 2 -1 0.45 -0.2 0.26 0.26 0.26 f4f6ee 0.4
+pieza barra 2 -1.2 0.55 -0.35 0.2 0.2 0.2 f4f6ee 0.4
+pieza barra 3 0 0.36 0.45 0.6 0.56 0.8 cc7c4c
+pieza barra 3 0 0.36 0.66 0.92 0.7 0.26 dca850
+pieza barra 3 0 0.38 -0.08 0.72 0.66 0.56 eeaa80
+pieza barra 3 0.42 0.36 -0.08 0.4 0.54 0.46 cc7c4c
+pieza barra 3 0.68 0.38 -0.08 0.24 0.78 0.8 dca850
+pieza barra 3 0.81 0.4 -0.08 0.05 0.46 0.46 16120e
+pieza barra 3 1 0.45 -0.2 0.26 0.26 0.26 f4f6ee 0.4
+pieza barra 3 1.2 0.55 -0.35 0.2 0.2 0.2 f4f6ee 0.4
+pieza barra 0 -1.05 0.22 5.72 0.62 0.4 0.9 a8dccc 0.15
+pieza barra 0 -1.05 0.22 5.72 0.42 0.38 1.2 a8dccc 0.15
+pieza barra 0 -1.05 0.4 5.8 0.36 0.12 0.66 ff9a28 0.85
+pieza barra 0 -1.05 0.26 4.98 0.34 0.42 0.34 dca850
+pieza barra 0 -1.05 0.28 4.76 0.52 0.48 0.18 f6d48c
+pieza barra 0 1.05 0.22 9.42 0.62 0.4 0.9 a8dccc 0.15
+pieza barra 0 1.05 0.22 9.42 0.42 0.38 1.2 a8dccc 0.15
+pieza barra 0 1.05 0.4 9.5 0.36 0.12 0.66 ff9a28 0.85
+pieza barra 0 1.05 0.26 8.68 0.34 0.42 0.34 dca850
+pieza barra 0 1.05 0.28 8.46 0.52 0.48 0.18 f6d48c
+pieza barra 0 -1.05 0.22 13.12 0.62 0.4 0.9 a8dccc 0.15
+pieza barra 0 -1.05 0.22 13.12 0.42 0.38 1.2 a8dccc 0.15
+pieza barra 0 -1.05 0.4 13.2 0.36 0.12 0.66 ff9a28 0.85
+pieza barra 0 -1.05 0.26 12.38 0.34 0.42 0.34 dca850
+pieza barra 0 -1.05 0.28 12.16 0.52 0.48 0.18 f6d48c
+pieza barra 0 1.05 0.22 16.82 0.62 0.4 0.9 a8dccc 0.15
+pieza barra 0 1.05 0.22 16.82 0.42 0.38 1.2 a8dccc 0.15
+pieza barra 0 1.05 0.4 16.9 0.36 0.12 0.66 ff9a28 0.85
+pieza barra 0 1.05 0.26 16.08 0.34 0.42 0.34 dca850
+pieza barra 0 1.05 0.28 15.86 0.52 0.48 0.18 f6d48c
+# dibujo vivo: el cañón de taller con su medidor, vapor en la boca y al lado la ampolla cargada
+color g 3a7a66 .05 .9 0
+color k 6cb69c .1 1 0
+color n 245044 .03 .7 0
+color l f6d48c .15 1.3 0
+color m d8a044 .1 1.2 0
+color d 96692c .05 1 0
+color q 16120e 0 .3 0
+color t 7a4c2c .03 .8 0
+color u a8703e .06 1.4 0
+color p f6eedc .15 1.5 0
+color z e0401c .4 1.7 0
+color y fbfcf6 .35 .6 1
+color v dfe8e2 .25 .5 1
+color h b4e4d6 .25 .9 0
+color o ff9a28 .9 .7 2
+color a ffe28e 1 .8 2
+dibujo
+................................
+................................
+.............................yyy
+........................y.....v.
+........................vvyyyy..
+.....mmmmmm.............vvvvvv..
+....mppppppm............yyvvvv..
+....mppppzpm...........yyyy.....
+....mpppzppm...........vvvv.....
+....mppzpppm....ll.q...vvvv.....
+....mppppppm....lllqq...vv......
+.....mmmmmm....kkllmq...........
+.......mm....kkkkmmmqq..........
+.......mm.lllkkkggmmmqq.........
+.......mm.kllkggggmmd...........
+........kkkkmmgggnnddd..........
+.....lkkkkkgmmmgnnn.d...........
+....lllkkggggmmnn...............
+....kllkgggggddd..........mm....
+.....kmmgggnnnd...........mm....
+...mmgmmmnnuuuuu.........mllm...
+...mmmgmdnuu...uu.........hh....
+....mmnddu.tt.tt.u.......h..h...
+.......nuu.tt.tt.uu.....h.oo.h..
+........u...mmm...u.....hoooah..
+.......uutttmmmtttu.....hoaooh..
+.....uutu...mmm...u.....hooaoh..
+...uutttuu.tt.tt.uu.....hoaooh..
+.uutttt..u.tt.tt.u.......hooh...
+.tttt.....uu...uu.........hh....
+.tt........uuuuu.......uuuuuuuu.
+.tttttttttttttttttttttttttttttt.
+................................
+fin
+# ==== objetos y tapa abierta (los escribe herramientas/vestir.py) ====
+cubierta cuero 2e6656 2e6656
+farol ffb050
+eje -1.7 7 0 2 .42
+# Guía: una caldera chica con su rejilla encendida; el tubo gira hacia afuera y echa vapor
+ficha farol 5.2 0 0.2 0
+objeto farol metal caja 96692c 0 -2.4 0.5 1.8 1.1 1.2 1.1 0.16
+objeto farol metal caja 96692c 0 2.4 0.5 1.8 1.1 1.2 1.1 0.16
+objeto farol metal caja 96692c 0 0 0.5 -2.6 1.1 1.2 1.1 0.16
+objeto farol metal torno 62a68e 0 0 0 0 0 16 2.6 0.9 3.6 1.5 3.8 2.4 3.8 5.6 3.2 6.9 1.8 7.5 0 7.6
+objeto farol metal aro dca850 0 0 2 0 3.75 3.75 0.36 1
+objeto farol metal aro dca850 0 0 6 0 3.62 3.62 0.36 1
+objeto farol metal caja dca850 0 0 4 3.4 4.2 3.4 1 0.2
+objeto farol llama caja ff9a28 1 0 4 3.75 3.2 2.4 0.5 0.08
+objeto farol llama caja ffe28e 1 0 3.4 3.85 2.4 1 0.5 0.08
+objeto farol metal caja 8a4a2c 0 -0.9 4 4.15 0.34 2.6 0.3 0.06
+objeto farol metal caja 8a4a2c 0 0 4 4.15 0.34 2.6 0.3 0.06
+objeto farol metal caja 8a4a2c 0 0.9 4 4.15 0.34 2.6 0.3 0.06
+objeto farol metal torno cc7c4c 0 -0.9 0 0 0 10 1.35 7.2 1.35 7.8 0.95 7.9 0.95 9.4
+objeto farol metal caja cc7c4c 0 -0.9 10 0 2.1 1.9 2.1 0.4
+objeto farol metal torno cc7c4c 0 0.1 10 0 2 10 0.85 0 0.85 1.4 1.4 1.5 1.4 2.1 0.8 2.1 0.8 1.6 0 1.6
+objeto farol luz caja f4f6ee 0.4 3.1 10.6 0 1.4 1.4 1.4 0.28
+objeto farol luz caja f4f6ee 0.4 3.9 11.7 0 1.1 1.1 1.1 0.28
+objeto farol luz caja f4f6ee 0.4 3.4 12.7 0 0.75 0.75 0.75 0.28
+# Misión: un piñón de latón con su aguja de presión
+ficha brujula 0.7 0 0.22 42
+objeto brujula metal torno dca850 0 0 0 0 0 20 0 0 3.8 0 3.8 1.2 3.3 1.4 3.1 0.95
+objeto brujula papel torno f2e8d2 0 0 0 0 0 20 3.15 0.95 0 0.95
+objeto brujula metal caja eeaa80 0 0 0.6 -4.02 1.25 1.15 1.05 0.14 1 0
+objeto brujula metal caja dca850 0 2.36 0.6 -3.25 1.25 1.15 1.05 0.14 1 -36
+objeto brujula metal caja eeaa80 0 3.82 0.6 -1.24 1.25 1.15 1.05 0.14 1 -72
+objeto brujula metal caja dca850 0 3.82 0.6 1.24 1.25 1.15 1.05 0.14 1 -108
+objeto brujula metal caja eeaa80 0 2.36 0.6 3.25 1.25 1.15 1.05 0.14 1 -144
+objeto brujula metal caja dca850 0 0 0.6 4.02 1.25 1.15 1.05 0.14 1 -180
+objeto brujula metal caja eeaa80 0 -2.36 0.6 3.25 1.25 1.15 1.05 0.14 1 -216
+objeto brujula metal caja dca850 0 -3.82 0.6 1.24 1.25 1.15 1.05 0.14 1 -252
+objeto brujula metal caja eeaa80 0 -3.82 0.6 -1.24 1.25 1.15 1.05 0.14 1 -288
+objeto brujula metal caja dca850 0 -2.36 0.6 -3.25 1.25 1.15 1.05 0.14 1 -324
+objeto brujula luz caja 3a7a66 0.1 0 1.05 -2.5 0.42 0.14 0.8 0.04 1 0
+objeto brujula luz caja 3a7a66 0.1 2.5 1.05 -0 0.42 0.14 0.8 0.04 1 -90
+objeto brujula luz caja 3a7a66 0.1 0 1.05 2.5 0.42 0.14 0.8 0.04 1 -180
+objeto brujula luz caja 3a7a66 0.1 -2.5 1.05 0 0.42 0.14 0.8 0.04 1 -270
+objeto brujula gira caja d8482a 0.2 0 1.45 -2.35 0.5 0.4 0.7 0.06
+objeto brujula gira caja d8482a 0.2 0 1.45 -1.7 0.9 0.4 0.7 0.06
+objeto brujula gira caja d8482a 0.2 0 1.45 -0.8 1.3 0.4 1.3 0.06
+objeto brujula gira caja dca850 0.06 0 1.5 0.25 1.5 0.6 1.2 0.2
+objeto brujula gira caja 8a4a2c 0 0 1.45 1.5 0.8 0.4 1.6 0.08
+# Dibujar: frasco de tinta verde apretado por un resorte de latón, y pluma con caña de cobre
+ficha tintero 5.6 -0.2 0.2 0
+objeto tintero metal torno dca850 0 0 0 0 0 16 3.7 0 3.7 0.7 3 0.9
+objeto tintero luz torno 3fae88 0.35 0 0 0 0 16 2.7 0.8 2.8 1.6 2.7 4.1 0 4.1
+objeto tintero metal tubo f6d48c 0 0.3 3.15 1.2 0 2.23 1.32 2.23 0 1.45 3.15 -2.23 1.57 2.23 -3.15 1.7 0 -2.23 1.82 -2.23 -0 1.95 -3.15 2.23 2.08 -2.23 3.15 2.2 -0 2.23 2.33 2.23 0 2.45 3.15 -2.23 2.58 2.23 -3.15 2.7 0 -2.23 2.83 -2.23 -0 2.95 -3.15 2.23 3.08 -2.23 3.15 3.2 -0 2.23 3.33 2.23 0 3.45 3.15 -2.23 3.58 2.23 -3.15 3.7 0 -2.23 3.83 -2.23 -0 3.95 -3.15 2.23 4.08 -2.23 3.15 4.2 -0
+objeto tintero metal torno dca850 0 0 0 0 0 16 3.1 4.2 3.1 4.8 1.8 5.1 1.7 5.9 2.2 6 2.2 6.5 1.5 6.5
+objeto tintero luz torno 6fe0b4 0.5 0 0 0 0 16 1.6 6.3 0 6.35
+objeto tintero metal tubo cc7c4c 0 0.26 -0.1 5.8 0 0.7 8.4 -0.2 2.1 13 -0.6
+objeto tintero luz caja 7cc0a6 0.15 0.05 8.4 -0.25 1.42 0.98 0.3 0.05 2 -24
+objeto tintero luz caja 7cc0a6 0.15 1.31 8.7 -0.25 1.42 0.98 0.3 0.05 2 24
+objeto tintero luz caja f2e8d2 0.15 0 9.32 -0.33 2.18 0.98 0.3 0.05 2 -24
+objeto tintero luz caja f2e8d2 0.15 1.94 9.62 -0.33 2.18 0.98 0.3 0.05 2 24
+objeto tintero luz caja 7cc0a6 0.15 0.13 10.24 -0.41 2.56 0.98 0.3 0.05 2 -24
+objeto tintero luz caja 7cc0a6 0.15 2.39 10.54 -0.41 2.56 0.98 0.3 0.05 2 24
+objeto tintero luz caja f2e8d2 0.15 0.5 11.16 -0.49 2.38 0.98 0.3 0.05 2 -24
+objeto tintero luz caja f2e8d2 0.15 2.6 11.46 -0.49 2.38 0.98 0.3 0.05 2 24
+objeto tintero luz caja 7cc0a6 0.15 1.08 12.08 -0.57 1.71 0.98 0.3 0.05 2 -24
+objeto tintero luz caja 7cc0a6 0.15 2.6 12.38 -0.57 1.71 0.98 0.3 0.05 2 24
+objeto tintero luz caja c8401e 0.15 1.75 13 -0.65 0.85 0.98 0.3 0.05 2 -24
+objeto tintero luz caja c8401e 0.15 2.51 13.3 -0.65 0.85 0.98 0.3 0.05 2 24
+# Accesos: el bolso de taller, con su llave de tuercas, su martillo y una ampolla a mano
+ficha mochila 4.8 0 0.2 0
+objeto mochila cuero caja 3a7a66 0 0 2.6 0 8.8 5.2 4.4 0.4
+objeto mochila metal caja dca850 0 0 5.2 0 9 0.7 4.6 0.14
+objeto mochila cuero caja 1e4438 0 0 5.45 0 7.8 0.4 3.4
+objeto mochila cuero caja 9a5a34 0 -3 2.7 2.25 1.1 5 0.4 0.1
+objeto mochila metal caja f6d48c 0 -3 3.4 2.5 1.5 1.1 0.3 0.1
+objeto mochila cuero caja 9a5a34 0 3 2.7 2.25 1.1 5 0.4 0.1
+objeto mochila metal caja f6d48c 0 3 3.4 2.5 1.5 1.1 0.3 0.1
+objeto mochila metal caja b4bcc0 0 -2.3 7.4 0 1.3 5 0.8 0.12 2 8
+objeto mochila metal caja b4bcc0 0 -2.75 10 0 3.4 1.4 1 0.2 2 8
+objeto mochila metal caja b4bcc0 0 -4.15 11.3 0 1.05 1.8 1 0.18 2 8
+objeto mochila metal caja b4bcc0 0 -1.75 11.3 0 1.05 1.8 1 0.18 2 8
+objeto mochila madera caja 8a5834 0 1.9 7.2 -0.3 1 4.4 1 0.14 2 -8
+objeto mochila metal caja cc7c4c 0 2.2 9.6 -0.3 4.2 2 2 0.22 2 -8
+objeto mochila llama torno ff9a28 0.9 0 1.2 2.7 0 8 0.2 0 1 0.3 1 2 0.5 2.6
+objeto mochila metal torno dca850 0 0 1.2 2.7 0 8 0.75 2.5 0.75 3.3 0 3.3
+# PC: una bomba de mano; su brazo baja y sube la presión
+ficha palanca 4.6 -0.2 0.18 6
+objeto palanca metal caja 96692c 0 -0.6 0.45 0 7.4 0.9 5.4 0.2
+objeto palanca metal torno 62a68e 0 -1.7 0 0 0 12 2.2 0.8 2.2 1.4 1.5 1.6 1.5 4.8 1.9 4.9 1.9 5.5 0 5.6
+objeto palanca metal aro dca850 0 -1.7 2.2 0 1.55 1.55 0.3 1
+objeto palanca metal caja dca850 0 -1.7 6.3 -0.85 1.3 2.2 0.45
+objeto palanca metal caja dca850 0 -1.7 6.3 0.85 1.3 2.2 0.45
+objeto palanca metal torno cc7c4c 0 -2.6 3.6 0 2 8 0.75 0 0.75 -1 1.15 -1.1 1.15 -1.6 0 -1.6
+objeto palanca metal caja dca850 0 2 1.5 0 1.6 1.4 1.6 0.2
+objeto palanca gira caja f6d48c 0.05 1.88 0.68 0 6 0.95 0.9 0.16 2 20
+objeto palanca gira caja c8401e 0.05 5.07 1.85 0 2.6 1.7 1.7 0.16 2 20
+objeto palanca gira caja cc7c4c 0.05 -1.6 -0.58 0 1.3 1.5 1.4 0.16 2 20
+objeto palanca gira torno 8a4a2c 0 0 0 0 1 8 0 -1.3 0.65 -1.3 0.65 1.3 0 1.3
+# Apoyar: el volante de una válvula, con seis radios y su tuerca
+ficha broche 0.8 0 0.24 42
+objeto broche metal torno 3a7a66 0 0 0 0 0 10 0 0 1.9 0 1.9 0.7 1.3 0.9
+objeto broche metal aro dca850 0 0 1.1 0 3.75 3.75 0.6 1
+objeto broche metal caja eeaa80 0 0 1.1 -2.1 0.85 0.6 3.3 0.12 1 0
+objeto broche metal caja f6d48c 0 1.98 1.15 -3.42 1 1.2 0.9 0.24 1 -30
+objeto broche metal caja eeaa80 0 1.82 1.1 -1.05 0.85 0.6 3.3 0.12 1 -60
+objeto broche metal caja f6d48c 0 3.95 1.15 0 1 1.2 0.9 0.24 1 -90
+objeto broche metal caja eeaa80 0 1.82 1.1 1.05 0.85 0.6 3.3 0.12 1 -120
+objeto broche metal caja f6d48c 0 1.97 1.15 3.42 1 1.2 0.9 0.24 1 -150
+objeto broche metal caja eeaa80 0 0 1.1 2.1 0.85 0.6 3.3 0.12 1 -180
+objeto broche metal caja f6d48c 0 -1.98 1.15 3.42 1 1.2 0.9 0.24 1 -210
+objeto broche metal caja eeaa80 0 -1.82 1.1 1.05 0.85 0.6 3.3 0.12 1 -240
+objeto broche metal caja f6d48c 0 -3.95 1.15 -0 1 1.2 0.9 0.24 1 -270
+objeto broche metal caja eeaa80 0 -1.82 1.1 -1.05 0.85 0.6 3.3 0.12 1 -300
+objeto broche metal caja f6d48c 0 -1.97 1.15 -3.42 1 1.2 0.9 0.24 1 -330
+objeto broche metal caja c8401e 0 0 1.4 0 1.7 1.1 1.7 0.16 1 20
+# tapa abierta: una cañería de latón da la vuelta; piñones engranados a un lado, resorte y ampolla al otro
+marco borde/2.6 * cuero caja 1e4438 0 0 0.06 0.28 2.6 0.14 0.6
+marco borde/2.6 * metal torno dca850 0 0 0.26 0.28 2 8 0.21 -1.31 0.21 1.31
+marco borde/2.6 * metal torno cc7c4c 0 0 0.26 0.28 2 8 0.22 -0.3 0.33 -0.3 0.33 -0.1 0.24 -0.1 0.24 0.1 0.33 0.1 0.33 0.3 0.22 0.3
+marco columna i cuero caja 1e4438 0 0 0.08 5.75 2.3 0.16 9.4
+marco columna i metal torno dca850 0 -0.05 0.2 2.6 0 16 0 0 0.82 0 0.82 0.5 0.57 0.5 0.53 0.35 0.28 0.35 0 0.35
+marco columna i metal caja dca850 0 -0.05 0.45 1.65 0.4 0.5 0.32 0.05 1 -0
+marco columna i metal caja dca850 0 0.56 0.45 1.87 0.4 0.5 0.32 0.05 1 -40
+marco columna i metal caja dca850 0 0.89 0.45 2.44 0.4 0.5 0.32 0.05 1 -80
+marco columna i metal caja dca850 0 0.77 0.45 3.07 0.4 0.5 0.32 0.05 1 -120
+marco columna i metal caja dca850 0 0.27 0.45 3.49 0.4 0.5 0.32 0.05 1 -160
+marco columna i metal caja dca850 0 -0.37 0.45 3.49 0.4 0.5 0.32 0.05 1 -200
+marco columna i metal caja dca850 0 -0.87 0.45 3.08 0.4 0.5 0.32 0.05 1 -240
+marco columna i metal caja dca850 0 -0.99 0.45 2.44 0.4 0.5 0.32 0.05 1 -280
+marco columna i metal caja dca850 0 -0.66 0.45 1.87 0.4 0.5 0.32 0.05 1 -320
+marco columna i metal caja 8a4a2c 0 -0.05 0.62 2.6 0.4 0.35 0.4 0.08
+marco columna i metal torno eeaa80 0 0.4 0.25 4.42 0 16 0 0 0.58 0 0.58 0.5 0.41 0.5 0.38 0.35 0.2 0.35 0 0.35
+marco columna i metal caja eeaa80 0 0.63 0.5 3.78 0.36 0.5 0.23 0.05 1 -20
+marco columna i metal caja eeaa80 0 1.04 0.5 4.2 0.36 0.5 0.23 0.05 1 -71.43
+marco columna i metal caja eeaa80 0 0.97 0.5 4.79 0.36 0.5 0.23 0.05 1 -122.86
+marco columna i metal caja eeaa80 0 0.47 0.5 5.1 0.36 0.5 0.23 0.05 1 -174.29
+marco columna i metal caja eeaa80 0 -0.09 0.5 4.89 0.36 0.5 0.23 0.05 1 -225.71
+marco columna i metal caja eeaa80 0 -0.27 0.5 4.34 0.36 0.5 0.23 0.05 1 -277.14
+marco columna i metal caja eeaa80 0 0.05 0.5 3.84 0.36 0.5 0.23 0.05 1 -328.57
+marco columna i metal caja 96692c 0 0.4 0.68 4.42 0.29 0.35 0.29 0.08
+marco columna i metal torno dca850 0 -0.12 0.2 6.05 0 16 0 0 0.71 0 0.71 0.5 0.49 0.5 0.46 0.35 0.25 0.35 0 0.35
+marco columna i metal caja dca850 0 0.05 0.45 5.25 0.4 0.5 0.28 0.05 1 -12
+marco columna i metal caja dca850 0 0.57 0.45 5.6 0.4 0.5 0.28 0.05 1 -57
+marco columna i metal caja dca850 0 0.68 0.45 6.22 0.4 0.5 0.28 0.05 1 -102
+marco columna i metal caja dca850 0 0.33 0.45 6.74 0.4 0.5 0.28 0.05 1 -147
+marco columna i metal caja dca850 0 -0.29 0.45 6.85 0.4 0.5 0.28 0.05 1 -192
+marco columna i metal caja dca850 0 -0.81 0.45 6.5 0.4 0.5 0.28 0.05 1 -237
+marco columna i metal caja dca850 0 -0.92 0.45 5.88 0.4 0.5 0.28 0.05 1 -282
+marco columna i metal caja dca850 0 -0.57 0.45 5.36 0.4 0.5 0.28 0.05 1 -327
+marco columna i metal caja 8a4a2c 0 -0.12 0.62 6.05 0.34 0.35 0.34 0.08
+marco columna i metal torno cc7c4c 0 0.55 0.45 8.5 1 8 0.3 -1.1 0.3 1.3
+marco columna i metal caja cc7c4c 0 0.55 0.45 9.9 0.75 0.7 0.7 0.16
+marco columna i metal torno cc7c4c 0 0.4 0.45 9.9 2 8 0.3 0 0.3 -0.7 0.48 -0.75 0.48 -1.05 0 -1.05
+marco columna i metal caja dca850 0 0.55 0.45 7.5 0.85 0.8 0.26 0.08
+marco columna i metal caja dca850 0 0.55 0.45 8.9 0.85 0.8 0.26 0.08
+marco columna i luz caja f4f6ee 0.4 -0.72 0.6 9.45 0.4 0.4 0.4 0.08
+marco columna i luz caja f4f6ee 0.4 -0.85 0.6 8.95 0.32 0.32 0.32 0.08
+marco columna i luz caja f4f6ee 0.4 -0.65 0.6 8.5 0.24 0.24 0.24 0.08
+marco columna d cuero caja 1e4438 0 0 0.08 5.75 2.3 0.16 9.4
+marco columna d metal caja dca850 0 0 0.5 1.6 2 0.85 0.5
+marco columna d metal caja f6d48c 0 0 0.95 1.6 0.5 0.2 0.3 0.05
+marco columna d metal caja dca850 0 0 0.5 5.7 2 0.85 0.5
+marco columna d metal caja f6d48c 0 0 0.95 5.7 0.5 0.2 0.3 0.05
+marco columna d metal torno 7c848c 0 0 0.5 3.65 1 6 0.2 -1.9 0.2 1.9
+marco columna d metal tubo d4dade 0 0.13 0.62 0.55 1.9 0.44 0.99 1.99 0 1.17 2.07 -0.44 0.99 2.16 -0.62 0.55 2.25 -0.44 0.11 2.34 -0 -0.07 2.42 0.44 0.11 2.51 0.62 0.55 2.6 0.44 0.99 2.69 0 1.17 2.77 -0.44 0.99 2.86 -0.62 0.55 2.95 -0.44 0.11 3.04 -0 -0.07 3.12 0.44 0.11 3.21 0.62 0.55 3.3 0.44 0.99 3.39 0 1.17 3.47 -0.44 0.99 3.56 -0.62 0.55 3.65 -0.44 0.11 3.74 -0 -0.07 3.83 0.44 0.11 3.91 0.62 0.55 4 0.44 0.99 4.09 -0 1.17 4.17 -0.44 0.99 4.26 -0.62 0.55 4.35 -0.44 0.11 4.44 -0 -0.07 4.53 0.44 0.11 4.61 0.62 0.55 4.7 0.44 0.99 4.79 -0 1.17 4.88 -0.44 0.99 4.96 -0.62 0.55 5.05 -0.44 0.11 5.14 -0 -0.07 5.22 0.44 0.11 5.31 0.62 0.55 5.4
+marco columna d metal caja dca850 0 0 0.5 6.75 0.95 0.8 0.55
+marco columna d metal torno dca850 0 0 0.5 7.2 1 8 0.4 -0.4 0.4 0.2
+marco columna d luz torno ff9a28 0.6 0 0.5 8.6 1 10 0 -0.35 0.7 -0.3 0.74 0.8 0.34 1.35 0 1.4
+marco columna d luz torno dcf6ec 0.15 0 0.42 8.6 1 10 0.3 -1.4 0.44 -1 0.72 -0.38 0 -0.36
+marco columna d luz caja ffe28e 1 -0.32 1.12 8.75 0.16 0.14 0.75 0.05
+marco columna d vidrio torno cfeee4 0 0 0.5 8.6 1 12 0.42 -1.3 0.5 -1 0.92 -0.4 0.92 1 0.4 1.6 0 1.65
+marco columna d metal caja 96692c 0 0 0.3 10.3 1.5 0.4 0.3 0.08
+marco alta * cuero caja 3a7a66 0 1.2 0.1 0.55 2.4 0.2 1
+marco alta * cuero caja 3a7a66 0 0.55 0.1 1.3 1 0.2 0.9
+marco alta * metal caja dca850 0 0.5 0.36 0.5 0.72 0.6 0.72 0.18
+marco alta * metal caja dca850 0 1.4 0.36 0.5 1.3 0.44 0.46
+marco alta * metal caja dca850 0 0.5 0.36 1.3 0.46 0.44 1.1
+marco alta * metal caja cc7c4c 0 1.95 0.38 0.5 0.3 0.62 0.8 0.1
+marco alta * metal caja cc7c4c 0 0.5 0.38 1.7 0.8 0.62 0.3 0.1
+marco entre * metal torno dca850 0 0 0.2 -0.2 1 8 0.13 -1 0.13 1
+marco entre * metal caja cc7c4c 0 0 0.2 -1.1 0.5 0.34 0.2 0.05
+marco entre * metal caja cc7c4c 0 0 0.2 0.1 0.5 0.34 0.2 0.05
+marco entre * metal torno f6d48c 0 0 0.1 0.75 0 16 0 0 0.29 0 0.29 0.3 0.2 0.3 0.19 0.21 0.1 0.21 0 0.21
+marco entre * metal caja f6d48c 0 0 0.25 0.41 0.2 0.3 0.12 0.05 1 -0
+marco entre * metal caja f6d48c 0 0.29 0.25 0.58 0.2 0.3 0.12 0.05 1 -60
+marco entre * metal caja f6d48c 0 0.29 0.25 0.92 0.2 0.3 0.12 0.05 1 -120
+marco entre * metal caja f6d48c 0 0 0.25 1.09 0.2 0.3 0.12 0.05 1 -180
+marco entre * metal caja f6d48c 0 -0.29 0.25 0.92 0.2 0.3 0.12 0.05 1 -240
+marco entre * metal caja f6d48c 0 -0.29 0.25 0.58 0.2 0.3 0.12 0.05 1 -300
+marco entre * metal caja 8a4a2c 0 0 0.35 0.75 0.14 0.21 0.14 0.08
+marco entre * llama caja ff9a28 0.9 0 0.22 -1.55 0.34 0.32 0.55 0.1
+marco entre * metal caja dca850 0 0 0.22 -1.95 0.24 0.28 0.22 0.05

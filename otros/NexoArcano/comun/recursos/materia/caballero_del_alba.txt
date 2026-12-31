@@ -1,0 +1,22 @@
+# La materia del Caballero del Alba: pintura que escurre, polvo de oro, luz de amanecer y tela que se deshace.
+material blanca liquido color=fff8ec,f4e8d8,fffdf6 cresta=ffffff densidad=11 reparte=1 lento=.75
+reaccion blanca vacio -> vacio vacio .03
+material dorada liquido color=f0b830,d89a20,ffd060 cresta=fff0a0 densidad=11 reparte=1 lento=.75
+reaccion dorada vacio -> vacio vacio .03
+material rosada liquido color=e88098,d4647e,f8a4b4 cresta=ffd4dc densidad=11 reparte=1 lento=.75
+reaccion rosada vacio -> vacio vacio .03
+material azul liquido color=4a74b8,3a5e9c,6c94d0 cresta=b0ccf0 densidad=11 reparte=1 lento=.75
+reaccion azul vacio -> vacio vacio .03
+material oro fuego color=fffbe0,ffe890,ffc850,f0a030 vida=34
+material petalo polvo color=ffd4b8,ffb8a0,fff0d8 densidad=3 resbala=.6
+reaccion petalo vacio -> vacio vacio .03
+
+# Lo que se pudre.
+material jiron polvo color=1c1418,2c2024,120c10 densidad=5 resbala=.4
+reaccion jiron vacio -> vacio vacio .012
+material tizne_a gas color=2a1c2490,3c283080,1a101440 vida=80 lento=.5
+
+# El barrido: luz de amanecer que deja pétalos.
+material barrido_vivo fuego color=fffbe0,ffe090,ffb870,f09080 vida=22 muere=barrido_resto:.35
+material barrido_resto polvo color=ffd4b8,f8a4b4,fff0d8,f0b830 densidad=4 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

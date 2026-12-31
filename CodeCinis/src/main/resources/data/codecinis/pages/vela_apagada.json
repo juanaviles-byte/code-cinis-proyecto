@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:vela_apagada",
+ "index": 853,
+ "type": "conjuro",
+ "pillar": "sombras",
+ "margin": "lejos",
+ "cost": 14,
+ "effect": "codecinis:vela_apagada",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

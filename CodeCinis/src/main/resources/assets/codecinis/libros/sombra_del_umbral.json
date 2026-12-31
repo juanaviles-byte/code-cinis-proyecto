@@ -1,0 +1,416 @@
+{
+ "nombre": "Libro de la Sombra del Umbral",
+ "orden": 13,
+ "clase": 8,
+ "tapa_frente": "c0",
+ "tapa_atras": "c0",
+ "lomo": "lomo_c",
+ "costilla": "costilla_c",
+ "esquinas": "esquina_c",
+ "esquinas_lomo": false,
+ "brasa": [
+  "sombras"
+ ],
+ "materiales": {
+  "c0": {
+   "colores": [
+    "#2B2338",
+    "#272032",
+    "#3A3246",
+    "#231D2E"
+   ]
+  },
+  "c1": {
+   "colores": [
+    "#9A5CD8",
+    "#8B53C2",
+    "#A167DB",
+    "#7E4BB1"
+   ]
+  },
+  "c2": {
+   "colores": [
+    "#7A3CB8",
+    "#6E36A6",
+    "#834ABD",
+    "#643197"
+   ]
+  },
+  "c3": {
+   "colores": [
+    "#4A3D68",
+    "#43375E",
+    "#574B73",
+    "#3D3255"
+   ]
+  },
+  "c4": {
+   "colores": [
+    "#B070FF"
+   ],
+   "patron": "liso",
+   "encendido": [
+    "#D0A9FF"
+   ]
+  },
+  "c5": {
+   "colores": [
+    "#3A3050",
+    "#342B48",
+    "#483E5C",
+    "#302742"
+   ]
+  },
+  "lomo_c": {
+   "colores": [
+    "#08060D",
+    "#07060B",
+    "#09070E",
+    "#07050A"
+   ]
+  },
+  "costilla_c": {
+   "colores": [
+    "#16131B",
+    "#24222A",
+    "#0B0810"
+   ]
+  },
+  "esquina_c": {
+   "colores": [
+    "#6A34A0",
+    "#5B2D8A",
+    "#7948AA"
+   ]
+  },
+  "pagina": {
+   "colores": [
+    "#1C1626",
+    "#1B1525",
+    "#55505C"
+   ]
+  },
+  "mancha": {
+   "colores": [
+    "#3A3442"
+   ]
+  },
+  "tinta": {
+   "colores": [
+    "#ECDCFF",
+    "#D0C2E0"
+   ],
+   "patron": "ruido",
+   "encendido": [
+    "#FFA040",
+    "#FFE0A0"
+   ]
+  }
+ },
+ "leyenda": {
+  "A": "c0",
+  "B": "c1",
+  "C": "c2",
+  "D": "c3",
+  "E": "c4",
+  "F": "c5"
+ },
+ "portada": [
+  "AAAAAAAAAAAAAAAA",
+  "AAAAAAAAAAAAAAAA",
+  "ACCCCCCCCCCAAAAA",
+  "ACCCCCCCCCAAAAAA",
+  "ACAAAAAAAAAAAAAA",
+  "ACAAAAAAAAAAAAAA",
+  "ACAAFFAAAAAAAAAA",
+  "ACAAFFAAAAAAAAAA",
+  "ACAAAAAAAAAAAAAA",
+  "ACAAAAAAAAAAAAAA",
+  "ACAAAAAAAAAAAAAA",
+  "ACAAAAAAAAAAAAAA",
+  "ACAAAAAAAAAAAAAA",
+  "ACAAAAAFFAAAAAAA",
+  "ACAAAAAFFAAAAAAA",
+  "ACAAFAAAAAAAAAAA",
+  "ACCCCCCCCAAAAAAA",
+  "ACCCCCCCCAAAAAAA",
+  "AAAAAAAAAAAAAAAA",
+  "AAAAAAAAAAAAAAAA"
+ ],
+ "piezas": [
+  {
+   "nombre": "relieve",
+   "en": "frente_tapa",
+   "pivote": [
+    8,
+    0,
+    10
+   ],
+   "cajas": [
+    {
+     "de": [
+      13.03,
+      0.55,
+      13.97
+     ],
+     "a": [
+      13.78,
+      1.25,
+      14.66
+     ],
+     "mat": "c4",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      12.16,
+      0.55,
+      17.7
+     ],
+     "a": [
+      12.92,
+      1.25,
+      18.38
+     ],
+     "mat": "c4",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      12.81,
+      0.55,
+      2.79
+     ],
+     "a": [
+      13.57,
+      1.25,
+      3.48
+     ],
+     "mat": "c4",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      7.68,
+      0.04,
+      0.1
+     ],
+     "a": [
+      11.35,
+      0.64,
+      1.86
+     ],
+     "mat": "c1"
+    },
+    {
+     "de": [
+      14.36,
+      1.48,
+      6.86
+     ],
+     "a": [
+      15.48,
+      2.52,
+      7.88
+     ],
+     "mat": "c3"
+    },
+    {
+     "de": [
+      8.11,
+      0.04,
+      17.94
+     ],
+     "a": [
+      10.49,
+      0.64,
+      20.1
+     ],
+     "mat": "c1"
+    },
+    {
+     "de": [
+      -0.97,
+      0.04,
+      -0.1
+     ],
+     "a": [
+      1.41,
+      0.64,
+      2.06
+     ],
+     "mat": "c1"
+    },
+    {
+     "de": [
+      -0.97,
+      0.04,
+      17.94
+     ],
+     "a": [
+      1.41,
+      0.64,
+      20.1
+     ],
+     "mat": "c1"
+    },
+    {
+     "de": [
+      14.07,
+      1.88,
+      15.15
+     ],
+     "a": [
+      15.12,
+      2.86,
+      16.11
+     ],
+     "mat": "c1"
+    },
+    {
+     "de": [
+      13.98,
+      1.97,
+      4.72
+     ],
+     "a": [
+      14.99,
+      2.89,
+      5.63
+     ],
+     "mat": "c1"
+    },
+    {
+     "de": [
+      13.99,
+      1.97,
+      17.11
+     ],
+     "a": [
+      14.99,
+      2.89,
+      18.01
+     ],
+     "mat": "c3"
+    },
+    {
+     "de": [
+      15.65,
+      1.62,
+      6.1
+     ],
+     "a": [
+      16.57,
+      2.46,
+      6.94
+     ],
+     "mat": "c5"
+    },
+    {
+     "de": [
+      13.92,
+      1.06,
+      13.1
+     ],
+     "a": [
+      14.84,
+      1.9,
+      13.93
+     ],
+     "mat": "c5"
+    },
+    {
+     "de": [
+      14.6,
+      0.05,
+      13.56
+     ],
+     "a": [
+      15.89,
+      1.24,
+      14.73
+     ],
+     "mat": "c3"
+    },
+    {
+     "de": [
+      14.82,
+      -0.01,
+      1.05
+     ],
+     "a": [
+      16.1,
+      1.17,
+      2.21
+     ],
+     "mat": "c1"
+    },
+    {
+     "de": [
+      14.76,
+      1.97,
+      0.43
+     ],
+     "a": [
+      15.51,
+      2.66,
+      1.1
+     ],
+     "mat": "c3"
+    },
+    {
+     "de": [
+      13.92,
+      1.26,
+      16.21
+     ],
+     "a": [
+      14.62,
+      1.92,
+      16.85
+     ],
+     "mat": "c5"
+    },
+    {
+     "de": [
+      14.77,
+      0.21,
+      3.79
+     ],
+     "a": [
+      15.93,
+      1.28,
+      4.84
+     ],
+     "mat": "c3"
+    },
+    {
+     "de": [
+      15.44,
+      0.92,
+      2.78
+     ],
+     "a": [
+      16.12,
+      1.54,
+      3.4
+     ],
+     "mat": "c5"
+    },
+    {
+     "de": [
+      14.69,
+      0.1,
+      18.43
+     ],
+     "a": [
+      15.79,
+      1.12,
+      19.43
+     ],
+     "mat": "c1"
+    }
+   ]
+  }
+ ]
+}

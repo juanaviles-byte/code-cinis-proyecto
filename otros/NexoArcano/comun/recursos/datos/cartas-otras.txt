@@ -1,0 +1,34 @@
+# Las otras cartas. id|tipo|nombre|cuesta|texto|al reves|gesto|libre: se juega sin criatura propia
+pradera|suelo|Pradera|1|Aquí, las de Naturaleza y Virtud golpean con 1 más.|||0
+desierto|suelo|Desierto|1|Aquí nadie se cura.|||0
+lava|suelo|Lava|1|Al final del turno, quema 1 a todas las de aquí.|||0
+nieve|suelo|Nieve|2|Aquí todas golpean con 1 menos.|||0
+cueva|suelo|Cueva|1|Aquí, las de Sombras y Vigilia golpean con 1 más.|||0
+aldea|suelo|Aldea|1|Quien tenga una criatura aquí recupera 1 cada turno.|||0
+caminante|conjuro|El Caminante|1|Robas una carta.|La manda a otra fila vacía.|empuja|1
+mano|conjuro|La Mano|2|Golpea dos veces este turno.|Le quita 1 de golpe y se lo da a la tuya de enfrente.|toca|0
+guardiana|conjuro|La Guardiana|1|El próximo golpe no la toca.|Le quita 1 de golpe y 1 de aguante.|junta|0
+huerta|conjuro|La Huerta|2|Le da 2 de aguante y recuperas 2 de vida.|Pierde 1 de golpe por cada criatura tuya.|junta|0
+baluarte|conjuro|El Baluarte|2|Todas las tuyas ganan 1 de aguante.|Todas las del rival reciben 1.|empuja|1
+maestro|conjuro|El Maestro|3|Tu criatura crece ahora.|Le quita un crecimiento, o 2 de aguante.|gira|0
+compadres|conjuro|Los Compadres|2|Gana 1 y 1 por cada otra criatura tuya.|Recibe 2, o 4 si tienes dos criaturas.|toca|0
+carreta|conjuro|La Carreta|1|Pasa a una fila vacía y gana 1 de golpe.|La manda a otra fila vacía.|empuja|0
+bestia|conjuro|La Bestia|2|Este turno golpea el doble.|La tuya de enfrente la golpea antes.|empuja|0
+farol|conjuro|El Farol|1|Robas una y descubres un pacto del rival.|Todo golpe le hace 1 más, para siempre.|junta|1
+molino|conjuro|El Molino|3|Robas 2 cartas.|Devuelve esa criatura a su mano.|gira|1
+balanza|conjuro|La Balanza|2|Recuperas la mitad de la vida que te falta para igualarlo, hasta 4.|Su golpe y su aguante bajan al menor de los dos.|gira|1
+volteado|conjuro|El Volteado|1|Cambia golpe por aguante.|Cambia golpe por aguante.|gira|0
+cosecha|conjuro|La Cosecha|3|La entregas: robas 2 y recuperas 3 de vida.|La hace caer si le quedan 3 o menos.|empuja|0
+aguas|conjuro|Las Dos Aguas|2|Todas las tuyas sanan 2.|Le quita 2 de aguante y se los da a la tuya de enfrente.|junta|1
+trato|conjuro|El Trato|2|Pagas 3 de vida: gana 2 y 3.|Pagas 3 de vida: recibe 5.|toca|0
+torre|conjuro|La Torre|2|Le da 3 de aguante.|Le hace 3 de daño.|empuja|0
+estrella|conjuro|La Estrella|2|La sana y recuperas 3 de vida.|Le quita 2 de golpe.|junta|0
+luna|conjuro|La Luna|2|Este turno golpea directo.|No ataca este turno.|toca|0
+sol|conjuro|El Sol|2|Le da 2 de golpe.|Le borra las tintas.|gira|0
+campana|conjuro|La Campana|3|Vuelve la última criatura de tu Ceniza, si la fila está vacía.|Recibe 2 y el rival pierde una carta.|toca|1
+arbol|conjuro|El Árbol|5|Todas las tuyas ganan 2 y 2.|Todas las del rival reciben 3.|junta|1
+juramento|pacto|El Juramento|1|Cuando una tuya vaya a caer, queda con 1.|||0
+deuda|pacto|La Deuda|1|Cuando te golpeen directo, esa criatura pierde 3.|||0
+silencio|pacto|El Silencio|2|Anula el próximo conjuro del rival.|||0
+espada|cosa|La Espada|1|Le da 2 de golpe a una tuya.|||0
+escudo|cosa|El Escudo|1|Le da 3 de aguante a una tuya.|||0

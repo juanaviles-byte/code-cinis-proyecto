@@ -1,0 +1,22 @@
+{
+ "type": "codecinis:aldea_firme",
+ "biomes": "#minecraft:has_structure/village_plains",
+ "planos": [
+  "llanura_a",
+  "llanura_b"
+ ],
+ "respaldo": true,
+ "size": 6,
+ "spawn_overrides": {},
+ "start_height": {
+  "absolute": 0
+ },
+ "start_pool": "minecraft:village/plains/town_centers",
+ "step": "surface_structures",
+ "terrain_adaptation": "none",
+ "sobre_el_suelo": true,
+ "radio": 40,
+ "desnivel": 24,
+ "agua": true,
+ "cimientos": 0
+}

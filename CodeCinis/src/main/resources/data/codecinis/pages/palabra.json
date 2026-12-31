@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:palabra",
+ "index": 879,
+ "type": "conjuro",
+ "pillar": "temple",
+ "margin": "lejos",
+ "cost": 14,
+ "effect": "codecinis:palabra",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

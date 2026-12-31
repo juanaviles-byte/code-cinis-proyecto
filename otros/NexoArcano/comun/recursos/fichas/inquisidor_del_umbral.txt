@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id inquisidor_del_umbral
+nombre Inquisidor del Umbral
+pilares vigilia sombras
+frase Acerca la luz. No acuses todavía. Casi todo se delata solo cuando nadie le habla.
+artefacto Tres pruebas
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 14141e 24263a 8a3ae0 78d8ff f0fcff
+brasa apagada 45464a 5b5d64 37383c 4a4c52 5e6068
+brasa mala 0c0a10 1a161e 24101a 3a1424 5a2036

@@ -1,0 +1,9 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id inicial
+nombre Libro inicial
+saludo Hola
+frase Soy un libro. De ti no sé nada, y tampoco pregunté.
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 1c1613 2c221e b02c08 ff6a10 ffc04a
+brasa apagada 45423f 5d5a57 3a3735 4c4845 605b57
+brasa mala 060404 100d0c 080606 1d110b 3a1c0e

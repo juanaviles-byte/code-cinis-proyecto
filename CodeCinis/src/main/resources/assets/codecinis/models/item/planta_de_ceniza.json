@@ -1,0 +1,44 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "codecinis:block/ceniza_brote"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "codecinis:item/ceniza_flor"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "codecinis:item/ceniza_hueso"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "codecinis:item/ceniza_lana"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "codecinis:item/ceniza_hoja"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "codecinis:item/ceniza_madera"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "codecinis:item/ceniza_brasa"
+    }
+  ]
+}

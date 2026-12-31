@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:sombra_larga",
+ "index": 802,
+ "type": "conjuro",
+ "pillar": "corrupcion",
+ "margin": "lejos",
+ "cost": 12,
+ "effect": "codecinis:sombra_larga",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "codecinis:llamado",
+  "index": 7,
+  "type": "conjuro",
+  "pillar": "oficio",
+  "margin": "para_otro",
+  "cost": 10,
+  "effect": "codecinis:llamado",
+  "sources": [
+    { "from": "el_jardin_que_pidio_fuego", "mark": "polen" }
+  ]
+}

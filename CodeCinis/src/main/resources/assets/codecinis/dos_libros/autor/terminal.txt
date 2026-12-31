@@ -1,0 +1,28 @@
+# si|id|texto  ·  haz|id|texto|cuesta  ·  metal|n|si que enseña|haz que enseña|con que
+si|nada|nada
+si|rodeado|me rodean
+si|cambio|cambio de mano
+si|tormenta|hay tormenta
+si|cerca|se acercan
+si|caida|caigo
+si|herido|me queda poca vida
+si|aire|salto
+si|disparo|me disparan
+si|golpe|me golpean
+haz|nada|nada|0
+haz|traje|sale el traje|0
+haz|espinas|espinas|10
+haz|salto|rayo que salta|12
+haz|brazos|un brazo dispara|8
+haz|atrae|atrae|8
+haz|cierra|cierra la herida|15
+haz|sostiene|me sostiene|4
+haz|pasa|deja pasar el tiro|8
+haz|devuelve|devuelve el golpe|8
+metal|1|tormenta|salto|Lo enseña un pararrayos o Fulgurio.
+metal|2|cerca|brazos|Lo enseña una amatista o Resonita.
+metal|3|caida|atrae|Lo enseña una piedra imán o Gravita.
+metal|4|herido|cierra|Lo enseña una esmeralda o Verdacero.
+metal|5|aire|sostiene|Lo enseña una membrana de fantasma o Nubarita.
+metal|6|disparo|pasa|Lo enseña una perla de ender o Vacuita.
+metal|7|golpe|devuelve|Lo enseña una lágrima de ghast o Rencorio.

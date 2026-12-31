@@ -1,0 +1,7 @@
+{
+  "id": "codecinis:humo_campo_de_mas",
+  "index": 1022,
+  "type": "lugar",
+  "pilar": "virtud",
+  "sources": [{ "from": "prueba", "mark": "barro" }]
+}

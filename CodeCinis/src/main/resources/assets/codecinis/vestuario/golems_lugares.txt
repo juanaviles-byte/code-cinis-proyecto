@@ -1,0 +1,71 @@
+# Qué gólem toca en cada lugar. Primero el propio; después los seis que también pueden salir ahí.
+# lugar NOMBRE estructura propio otros biomas (para los que arma el jugador). «#» parte una etiqueta.
+lugar llanura minecraft:village_plains encalado espigado,lanudo,torcido,equilibrado,copista,remendado minecraft:plains,minecraft:sunflower_plains,minecraft:river
+lugar desierto minecraft:village_desert tinajero maceta,tallado,equilibrado,engrasado,lanudo,copista minecraft:desert,#forge:is_desert
+lugar sabana minecraft:village_savanna sombrilla espigado,lanudo,tinajero,torcido,caminante,tallado #minecraft:is_savanna
+lugar nieve minecraft:village_snowy abrigado caminante,lanudo,tejuela,torcido,remendado,equilibrado minecraft:snowy_plains,minecraft:ice_spikes,minecraft:frozen_river,minecraft:snowy_beach,#forge:is_snowy
+lugar taiga minecraft:village_taiga tejuela caminante,abrigado,ladeado,apuntalado,lanudo,hilvanado #minecraft:is_taiga
+lugar copas codecinis:aldea_copas cuelgafaroles caminante,ladeado,maceta,copista,acequiero,hilvanado #minecraft:is_jungle,#minecraft:is_forest
+lugar islas codecinis:aldea_islas contraviento redero,lanudo,encalado,equilibrado,coralino,espigado #minecraft:is_ocean
+lugar herreros codecinis:aldea_herreros escoriado remendado,engrasado,apuntalado,torcido,tiznado,tallado minecraft:stony_peaks,minecraft:jagged_peaks,minecraft:frozen_peaks,minecraft:snowy_slopes,#minecraft:is_nether
+lugar hongal codecinis:aldea_hongal sombrerudo zancudo,tiznado,hilvanado,ladeado,tapado,cuelgafaroles minecraft:mushroom_fields
+# las que vienen: el nombre de la estructura es el que se espera, y se cambia aquí
+lugar palafitos codecinis:aldea_palafitos zancudo redero,cuelgafaroles,sombrerudo,abrochado,tapado,tejuela minecraft:swamp,minecraft:mangrove_swamp,nyctophobia:marshlands
+lugar cerro codecinis:aldea_cerro pintado acequiero,contraviento,remendado,maceta,copista,torcido #minecraft:is_hill,minecraft:meadow,minecraft:grove
+lugar quebrada codecinis:aldea_quebrada tallado tinajero,apuntalado,sombrilla,pintado,caminante,escoriado #minecraft:is_badlands
+lugar caleta codecinis:aldea_caleta redero coralino,contraviento,zancudo,pintado,abrochado,encalado #minecraft:is_beach
+lugar terrazas codecinis:aldea_terrazas acequiero maceta,pintado,lanudo,contraviento,copista,espigado minecraft:cherry_grove
+lugar faroles codecinis:aldea_faroles tapado hilvanado,ladeado,cuelgafaroles,sombrerudo,caminante,abrochado minecraft:dark_forest,nyctophobia:haunted_forest,nyctophobia:deep_dark_forest,nyctophobia:burnt_forest,nyctophobia:haunted_lakes
+lugar hundida codecinis:aldea_hundida coralino redero,zancudo,abrochado,engrasado,contraviento,encalado
+lugar jardines codecinis:aldea_jardines maceta tinajero,acequiero,tallado,sombrilla,copista,equilibrado
+lugar socavon codecinis:aldea_socavon apuntalado escoriado,remendado,engrasado,sombrerudo,torcido,tallado minecraft:dripstone_caves,minecraft:lush_caves,minecraft:deep_dark
+lugar maquinaria codecinis:aldea_maquinaria engrasado remendado,escoriado,apuntalado,pintado,contraviento,copista
+lugar circulo codecinis:aldea_circulo copista encalado,maceta,espigado,equilibrado,lanudo,cuelgafaroles minecraft:flower_forest
+lugar muralla codecinis:aldea_muralla torcido caminante,remendado,equilibrado,encalado,apuntalado,abrigado
+lugar herbolario codecinis:aldea_herbolario equilibrado maceta,espigado,acequiero,copista,sombrerudo,lanudo
+lugar balanza codecinis:aldea_balanza equilibrado torcido,copista,abrochado,encalado,tapado,pintado
+lugar palenque codecinis:aldea_palenque torcido sombrilla,tallado,contraviento,escoriado,engrasado,tinajero
+lugar lonja codecinis:aldea_lonja redero abrochado,tapado,equilibrado,coralino,contraviento,copista
+lugar hondonada codecinis:aldea_hondonada tiznado caminante,ladeado,apuntalado,hilvanado,tapado,espigado
+lugar penumbra codecinis:aldea_penumbra tapado ladeado,hilvanado,caminante,cuelgafaroles,zancudo,tiznado
+lugar observatorio codecinis:aldea_observatorio contraviento copista,abrigado,torcido,pintado,caminante,tejuela
+lugar alambiques codecinis:aldea_alambiques tinajero engrasado,escoriado,tallado,remendado,maceta,sombrerudo
+
+# los biomas oscuros se meten en cualquier aldea que caiga en ellos
+oscuro nyctophobia:haunted_forest hilvanado
+oscuro nyctophobia:deep_dark_forest ladeado
+oscuro nyctophobia:burnt_forest tiznado
+oscuro nyctophobia:haunted_lakes abrochado
+oscuro nyctophobia:marshlands zancudo
+
+# los que arma el jugador: lo que hay alrededor pesa. Con 3 puntos manda el bloque; con menos, el bioma.
+bloque encalado 1 minecraft:white_concrete,minecraft:white_terracotta,minecraft:calcite,minecraft:quartz_block
+bloque tinajero 1 minecraft:decorated_pot*3,minecraft:terracotta,#minecraft:terracotta
+bloque sombrilla 1 minecraft:acacia_planks,minecraft:acacia_slab,minecraft:acacia_stairs
+bloque abrigado 1 minecraft:snow_block,minecraft:packed_ice,minecraft:powder_snow
+bloque tejuela 1 minecraft:spruce_stairs,minecraft:spruce_slab,minecraft:spruce_planks
+bloque cuelgafaroles 1 minecraft:lantern*2,minecraft:chain*2
+bloque escoriado 1 minecraft:blast_furnace*3,minecraft:smithing_table*3,minecraft:magma_block,minecraft:lava,minecraft:blackstone
+bloque sombrerudo 1 minecraft:red_mushroom_block,minecraft:brown_mushroom_block,minecraft:mushroom_stem,minecraft:mycelium
+bloque zancudo 1 minecraft:lily_pad*2,minecraft:mud,minecraft:mangrove_planks,minecraft:mangrove_roots
+bloque pintado 1 minecraft:red_concrete,minecraft:yellow_concrete,minecraft:light_blue_concrete,minecraft:lime_concrete,minecraft:orange_concrete,minecraft:cartography_table*3
+bloque tallado 1 minecraft:red_sandstone,minecraft:cut_red_sandstone,minecraft:chiseled_red_sandstone,minecraft:chiseled_sandstone
+bloque redero 1 minecraft:barrel*3,minecraft:tripwire
+bloque acequiero 1 minecraft:bamboo_block,minecraft:bamboo_planks,minecraft:bamboo_mosaic,minecraft:cherry_planks,minecraft:cherry_leaves
+bloque tapado 1 minecraft:soul_lantern*3,minecraft:soul_campfire*3
+bloque apuntalado 1 minecraft:rail*2,minecraft:powered_rail*2,minecraft:dark_oak_fence
+bloque coralino 1 minecraft:prismarine,minecraft:prismarine_bricks,minecraft:dark_prismarine,minecraft:sea_lantern*2,#minecraft:coral_blocks
+bloque maceta 1 #minecraft:flower_pots*3,minecraft:azalea*2,minecraft:flowering_azalea*2,minecraft:vine
+bloque engrasado 1 minecraft:piston*3,minecraft:sticky_piston*3,minecraft:observer*3,minecraft:copper_block,minecraft:cut_copper,minecraft:redstone_block*2
+bloque copista 1 minecraft:lectern*3,minecraft:bookshelf,minecraft:chiseled_bookshelf*2
+bloque hilvanado 1 minecraft:cobweb*2,minecraft:stripped_oak_log,minecraft:stripped_dark_oak_log
+bloque ladeado 1 minecraft:dark_oak_log,minecraft:dark_oak_leaves
+bloque tiznado 1 minecraft:coal_block*2,minecraft:campfire*3
+bloque abrochado 1 minecraft:cauldron*2,minecraft:water_cauldron*3
+bloque remendado 1 #minecraft:anvil*3,minecraft:grindstone*3
+bloque caminante 1 minecraft:smoker*3,minecraft:oak_log,minecraft:spruce_log,minecraft:birch_log
+bloque torcido 1 minecraft:stonecutter*3,minecraft:stone_bricks,minecraft:cobblestone,minecraft:mossy_cobblestone,#minecraft:banners*3
+bloque equilibrado 1 minecraft:brewing_stand*3,minecraft:gold_block*2
+bloque espigado 1 minecraft:hay_block*2,minecraft:composter*3,minecraft:wheat,minecraft:farmland
+bloque lanudo 1 minecraft:loom*3,#minecraft:wool
+bloque contraviento 1 minecraft:lightning_rod*3,minecraft:end_rod*2

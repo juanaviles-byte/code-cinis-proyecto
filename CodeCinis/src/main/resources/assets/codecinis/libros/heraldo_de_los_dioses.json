@@ -1,0 +1,439 @@
+{
+ "nombre": "Libro del Heraldo de los Dioses",
+ "orden": 5,
+ "clase": 0,
+ "tapa_frente": "c0",
+ "tapa_atras": "c0",
+ "lomo": "lomo_c",
+ "costilla": "costilla_c",
+ "esquinas": "esquina_c",
+ "esquinas_lomo": false,
+ "brasa": [
+  "virtud"
+ ],
+ "materiales": {
+  "c0": {
+   "colores": [
+    "#DDD0B8",
+    "#C7BBA6",
+    "#DFD3BD",
+    "#B5AB97"
+   ]
+  },
+  "c1": {
+   "colores": [
+    "#74502C",
+    "#684828",
+    "#7E5C3B",
+    "#5F4224"
+   ]
+  },
+  "c2": {
+   "colores": [
+    "#E2A62C",
+    "#CB9528",
+    "#E4AC3B",
+    "#B98824"
+   ]
+  },
+  "c3": {
+   "colores": [
+    "#FFE9B8",
+    "#E6D2A6",
+    "#FFEBBD",
+    "#D1BF97"
+   ]
+  },
+  "c4": {
+   "colores": [
+    "#FFB82E"
+   ],
+   "patron": "liso",
+   "encendido": [
+    "#FFD482"
+   ]
+  },
+  "c5": {
+   "colores": [
+    "#FFF6D8"
+   ],
+   "patron": "liso",
+   "encendido": [
+    "#FFFAE8"
+   ]
+  },
+  "c6": {
+   "colores": [
+    "#FFF2A8"
+   ],
+   "patron": "liso",
+   "encendido": [
+    "#FFF7CB"
+   ]
+  },
+  "lomo_c": {
+   "colores": [
+    "#4D341C",
+    "#442E19",
+    "#54381E",
+    "#3E2916"
+   ]
+  },
+  "costilla_c": {
+   "colores": [
+    "#745131",
+    "#7C5C3E",
+    "#634324"
+   ]
+  },
+  "esquina_c": {
+   "colores": [
+    "#D69C2A",
+    "#B88624",
+    "#DAA63F"
+   ]
+  },
+  "pagina": {
+   "colores": [
+    "#F4EAD2",
+    "#EBE2CB",
+    "#F7EFDD"
+   ]
+  },
+  "mancha": {
+   "colores": [
+    "#D4CCB7"
+   ]
+  },
+  "tinta": {
+   "colores": [
+    "#2A1808",
+    "#251507"
+   ],
+   "patron": "ruido",
+   "encendido": [
+    "#FFA040",
+    "#FFE0A0"
+   ]
+  }
+ },
+ "leyenda": {
+  "A": "c0",
+  "B": "c1",
+  "C": "c2",
+  "D": "c3",
+  "E": "c4",
+  "F": "c5",
+  "H": "c6"
+ },
+ "portada": [
+  "BBBAAAAAAAAAAAAA",
+  "CCCACCCCCCCCCCCA",
+  "CCCACAAAAAAAAACA",
+  "BBBACAAAAAAAAACA",
+  "BBBACAAAAAAAAACA",
+  "CCCACAAAAAAAAACA",
+  "CCCACAAAAAAAAACA",
+  "BBBACAAAAAAAAACA",
+  "BBBACAAAAAAAAACA",
+  "CCCACAAAAAAAAACA",
+  "CCCACAAAAAAAAACA",
+  "BBBACAAAAAAAAACA",
+  "BBBACAAAAAAAAACA",
+  "CCCACAAAAAAAAACA",
+  "CCCACAAAAAAAAACA",
+  "BBBACAAAAAAAAACA",
+  "BBBACAAAAAAAAACA",
+  "CCCACAAAAAAAAACA",
+  "CCCACCCCCCCCCCCA",
+  "BBBAAAAAAAAAAAAA"
+ ],
+ "piezas": [
+  {
+   "nombre": "relieve",
+   "en": "frente_tapa",
+   "pivote": [
+    8,
+    0,
+    10
+   ],
+   "cajas": [
+    {
+     "de": [
+      0.05,
+      0.5,
+      1.13
+     ],
+     "a": [
+      1.89,
+      3.6,
+      2.79
+     ],
+     "mat": "c3"
+    },
+    {
+     "de": [
+      0.05,
+      0.5,
+      17.21
+     ],
+     "a": [
+      1.89,
+      3.1,
+      18.87
+     ],
+     "mat": "c3"
+    },
+    {
+     "de": [
+      0.05,
+      0.5,
+      5.15
+     ],
+     "a": [
+      1.89,
+      3.0,
+      6.81
+     ],
+     "mat": "c3"
+    },
+    {
+     "de": [
+      0.05,
+      0.5,
+      13.19
+     ],
+     "a": [
+      1.89,
+      2.7,
+      14.85
+     ],
+     "mat": "c3"
+    },
+    {
+     "de": [
+      0.05,
+      0.5,
+      9.17
+     ],
+     "a": [
+      1.89,
+      3.3,
+      10.83
+     ],
+     "mat": "c3"
+    },
+    {
+     "de": [
+      0.46,
+      3.1,
+      17.57
+     ],
+     "a": [
+      1.49,
+      3.8,
+      18.5
+     ],
+     "mat": "c4",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      0.46,
+      3.0,
+      5.51
+     ],
+     "a": [
+      1.49,
+      3.7,
+      6.45
+     ],
+     "mat": "c4",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      0.46,
+      2.7,
+      13.55
+     ],
+     "a": [
+      1.49,
+      3.4,
+      14.49
+     ],
+     "mat": "c4",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      0.46,
+      3.6,
+      1.5
+     ],
+     "a": [
+      1.49,
+      4.3,
+      2.43
+     ],
+     "mat": "c4",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      0.46,
+      3.3,
+      9.53
+     ],
+     "a": [
+      1.49,
+      4.0,
+      10.47
+     ],
+     "mat": "c4",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      1.41,
+      1.4,
+      10.34
+     ],
+     "a": [
+      2.05,
+      3.08,
+      10.93
+     ],
+     "mat": "c5",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      1.41,
+      1.33,
+      18.38
+     ],
+     "a": [
+      2.05,
+      2.89,
+      18.97
+     ],
+     "mat": "c5",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      1.41,
+      1.49,
+      2.3
+     ],
+     "a": [
+      2.05,
+      3.35,
+      2.89
+     ],
+     "mat": "c5",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      1.41,
+      1.2,
+      14.36
+     ],
+     "a": [
+      2.05,
+      2.52,
+      14.95
+     ],
+     "mat": "c5",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      1.41,
+      1.3,
+      6.32
+     ],
+     "a": [
+      2.05,
+      2.8,
+      6.91
+     ],
+     "mat": "c5",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      0.7,
+      4.2,
+      1.72
+     ],
+     "a": [
+      1.24,
+      4.7,
+      2.21
+     ],
+     "mat": "c6",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      0.7,
+      3.6,
+      5.74
+     ],
+     "a": [
+      1.24,
+      4.1,
+      6.23
+     ],
+     "mat": "c6",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      0.7,
+      3.9,
+      9.75
+     ],
+     "a": [
+      1.24,
+      4.4,
+      10.25
+     ],
+     "mat": "c6",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      0.7,
+      3.3,
+      13.77
+     ],
+     "a": [
+      1.24,
+      3.8,
+      14.26
+     ],
+     "mat": "c6",
+     "brillo": "fijo"
+    },
+    {
+     "de": [
+      0.7,
+      3.7,
+      17.79
+     ],
+     "a": [
+      1.24,
+      4.2,
+      18.28
+     ],
+     "mat": "c6",
+     "brillo": "fijo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "type": "codecinis:aldea_firme",
+ "biomes": "#codecinis:aldea/islas",
+ "planos": [
+  "islas_a"
+ ],
+ "respaldo": false,
+ "size": 3,
+ "spawn_overrides": {},
+ "start_height": {
+  "absolute": 0
+ },
+ "start_pool": "minecraft:empty",
+ "step": "surface_structures",
+ "terrain_adaptation": "none",
+ "sobre_el_suelo": true,
+ "radio": 0,
+ "desnivel": 0,
+ "agua": true,
+ "cimientos": 30,
+ "cerca_de": "raro"
+}

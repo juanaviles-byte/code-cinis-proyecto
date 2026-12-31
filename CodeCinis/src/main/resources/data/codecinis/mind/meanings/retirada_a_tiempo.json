@@ -1,0 +1,10 @@
+{
+  "id": "codecinis:retirada_a_tiempo",
+  "fact": "huye_de_combate",
+  "when": {
+    "range": { "vida": { "max": 35 } }
+  },
+  "meaning": "prudencia",
+  "axes": { "valor": 1 },
+  "weight": 10
+}

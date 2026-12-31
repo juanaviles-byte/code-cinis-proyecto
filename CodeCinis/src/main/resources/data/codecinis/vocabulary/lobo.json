@@ -1,0 +1,10 @@
+{
+  "facts": {
+    "estalla_presion": "La presión le estalló en la mano por primera vez, al aire libre",
+    "encuentra_rastro": "Encontró una marca del rastro que seguía",
+    "ve_al_lobo": "Llegó a ver al lobo herido, echado",
+    "se_queda_con_el_lobo": "Dejó comida, le dio la espalda al lobo y se quedó hasta la noche",
+    "se_aleja_del_lobo": "Apagó lo que humeaba y se fue sin acercarse al lobo",
+    "recoge_ceniza": "Juntó la ceniza para estudiarla y no ayudó al lobo"
+  }
+}

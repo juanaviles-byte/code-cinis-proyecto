@@ -1,0 +1,5 @@
+# Inquisidor del Umbral: tinta oculta que un farol revela
+id inquisidor_del_umbral
+material experiencia polvo color=4b2a78,ebdca0
+gesto recorre
+numero d6f3fc

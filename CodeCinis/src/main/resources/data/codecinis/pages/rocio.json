@@ -1,0 +1,12 @@
+{
+  "id": "codecinis:rocio",
+  "index": 3,
+  "type": "conjuro",
+  "pillar": "virtud",
+  "margin": "para_otro",
+  "cost": 20,
+  "effect": "codecinis:rocio",
+  "sources": [
+    { "from": "la_mano_que_estallo", "mark": "barro" }
+  ]
+}

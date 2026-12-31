@@ -1,0 +1,20 @@
+{
+  "_": "Detalles que el jugador descubre solo. Son aspecto. Cada uno se apaga con false, con 0 o vaciando su lista.",
+  "mano_sin_nadie": true,
+  "costra_en_animal": true,
+  "lluvia": true,
+  "copia_una_de": 12,
+  "yunque_con_ritmo": true,
+  "primer_temple": true,
+  "trae": {
+    "petalo": {
+      "minecraft:dandelion": "#FFD83D", "minecraft:poppy": "#D8362B", "minecraft:blue_orchid": "#2FA9E3", "minecraft:allium": "#B878E8",
+      "minecraft:azure_bluet": "#E8ECEC", "minecraft:red_tulip": "#D8362B", "minecraft:orange_tulip": "#F08A24", "minecraft:white_tulip": "#F2F2F2",
+      "minecraft:pink_tulip": "#F2A9C8", "minecraft:oxeye_daisy": "#F0F0E8", "minecraft:cornflower": "#4A6FE8", "minecraft:lily_of_the_valley": "#FFFFFF",
+      "minecraft:wither_rose": "#3A2A2A", "minecraft:torchflower": "#F0842A", "minecraft:sunflower": "#FFD83D", "minecraft:lilac": "#C69BD6",
+      "minecraft:rose_bush": "#C8302A", "minecraft:peony": "#EFB4D8", "minecraft:pitcher_plant": "#3FA7B8"
+    },
+    "copo": { "minecraft:snow": "#FFFFFF", "minecraft:snow_block": "#FFFFFF", "minecraft:powder_snow": "#FFFFFF" },
+    "granos": { "minecraft:sand": "#E7DBA9", "minecraft:red_sand": "#BF6A2C" }
+  }
+}

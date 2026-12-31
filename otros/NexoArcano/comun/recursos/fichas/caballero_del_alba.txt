@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id caballero_del_alba
+nombre Caballero del Alba
+pilares temple virtud
+frase Alguien duerme tranquilo porque tú madrugas. Pinta tu pendón. Luego di por quién lo alzas.
+artefacto Pendón
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 3a241c 6a3c28 b03c20 ffc83a fff6c8
+brasa apagada 5a5856 6e6c6a 484644 5e5c5a 727070
+brasa mala 140e10 221618 4a1c28 7a2c3c a84a58

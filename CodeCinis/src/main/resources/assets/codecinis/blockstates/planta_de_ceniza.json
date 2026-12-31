@@ -1,0 +1,40 @@
+{
+  "variants": {
+    "aspecto=0,brote=true": {
+      "model": "codecinis:block/ceniza_brote"
+    },
+    "aspecto=0,brote=false": {
+      "model": "codecinis:block/ceniza_flor"
+    },
+    "aspecto=1,brote=true": {
+      "model": "codecinis:block/ceniza_brote"
+    },
+    "aspecto=1,brote=false": {
+      "model": "codecinis:block/ceniza_hueso"
+    },
+    "aspecto=2,brote=true": {
+      "model": "codecinis:block/ceniza_brote"
+    },
+    "aspecto=2,brote=false": {
+      "model": "codecinis:block/ceniza_lana"
+    },
+    "aspecto=3,brote=true": {
+      "model": "codecinis:block/ceniza_brote"
+    },
+    "aspecto=3,brote=false": {
+      "model": "codecinis:block/ceniza_hoja"
+    },
+    "aspecto=4,brote=true": {
+      "model": "codecinis:block/ceniza_brote"
+    },
+    "aspecto=4,brote=false": {
+      "model": "codecinis:block/ceniza_madera"
+    },
+    "aspecto=5,brote=true": {
+      "model": "codecinis:block/ceniza_brote"
+    },
+    "aspecto=5,brote=false": {
+      "model": "codecinis:block/ceniza_brasa"
+    }
+  }
+}

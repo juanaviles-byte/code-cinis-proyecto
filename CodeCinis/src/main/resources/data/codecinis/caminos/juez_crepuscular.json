@@ -1,0 +1,76 @@
+{
+  "clase": 10,
+  "dificultad": 5,
+  "pilares": [
+    "vigilia",
+    "sombras"
+  ],
+  "habitos": [
+    "PERDONA",
+    "NOCHE",
+    "FILO"
+  ],
+  "eje": 2,
+  "oferta": "A uno lo dejaste ir y al otro no. Los dos se parecían bastante. Me gustaría saber qué viste.",
+  "frase": "Todo tiene dos lados y ninguno dice la verdad completa.",
+  "objeto": "Moneda Partida",
+  "lugar": "El borde entre la luz y la sombra",
+  "vivencia": {
+    "hecho": "VENCE",
+    "veces": 5,
+    "dias": 2,
+    "cuando": [
+      "borde_luz"
+    ]
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "PON",
+        "que": "#codecinis:juez_dio",
+        "dice": "Lo que dio"
+      },
+      {
+        "gesto": "PON",
+        "que": "#codecinis:juez_quito",
+        "dice": "Lo que quitó"
+      },
+      {
+        "gesto": "GOLPEA",
+        "veces": 1,
+        "ticks": 0,
+        "dice": "Elige un lado y dicta"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "VENCE",
+    "veces": 2,
+    "cuando": [
+      "atardece"
+    ]
+  },
+  "otra": {
+    "hecho": "PERDONA",
+    "veces": 2,
+    "cuando": [
+      "borde_luz"
+    ]
+  },
+  "eco": {
+    "dice": "Quien cruza de la luz a la sombra queda marcado una vez por pelea.",
+    "hecho": "GOLPEA",
+    "cuando": [
+      "borde_luz"
+    ],
+    "efecto": "marca",
+    "cuanto": 5,
+    "descanso": 300
+  },
+  "despide": "Quedaron dos casos sin cerrar. Los guardo separados, para que no conversen.",
+  "recibe": "Escucha a los dos. Después desconfía de los dos."
+}

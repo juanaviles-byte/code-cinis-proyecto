@@ -1,0 +1,147 @@
+{
+ "recetas": [
+  {
+   "nombre": "cuelga_veneno",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:oxeye_daisy",
+     "dice": "Pon la flor"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:string",
+     "dice": "Ahora hilo, para colgarla"
+    }
+   ],
+   "sale": "minecraft:string"
+  },
+  {
+   "nombre": "cuelga_herida",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:poppy",
+     "dice": "Pon la flor"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:string",
+     "dice": "Ahora hilo, para colgarla"
+    }
+   ],
+   "sale": "minecraft:string"
+  },
+  {
+   "nombre": "cuelga_fuego",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:blue_orchid",
+     "dice": "Pon la flor"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:string",
+     "dice": "Ahora hilo, para colgarla"
+    }
+   ],
+   "sale": "minecraft:string"
+  },
+  {
+   "nombre": "cuelga_frio",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:dandelion",
+     "dice": "Pon la flor"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:string",
+     "dice": "Ahora hilo, para colgarla"
+    }
+   ],
+   "sale": "minecraft:string"
+  },
+  {
+   "nombre": "cuelga_miedo",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:azure_bluet",
+     "dice": "Pon la flor"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:string",
+     "dice": "Ahora hilo, para colgarla"
+    }
+   ],
+   "sale": "minecraft:string"
+  },
+  {
+   "nombre": "cuelga_maldicion",
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:allium",
+     "dice": "Pon la flor"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:string",
+     "dice": "Ahora hilo, para colgarla"
+    }
+   ],
+   "sale": "minecraft:string"
+  },
+  {
+   "nombre": "muele",
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:bowl",
+     "cuantos": 0,
+     "dice": "Pon el cuenco"
+    },
+    {
+     "gesto": "SIGUE",
+     "puntos": [
+      [
+       8,
+       13
+      ],
+      [
+       13,
+       8
+      ],
+      [
+       8,
+       3
+      ],
+      [
+       3,
+       8
+      ],
+      [
+       8,
+       13
+      ]
+     ],
+     "margen": 4,
+     "dice": "Muele: mantén R2 y sigue el círculo"
+    },
+    {
+     "gesto": "PON",
+     "que": "#minecraft:coals",
+     "dice": "Enciéndelo con carbón"
+    }
+   ],
+   "sale": "minecraft:bowl",
+   "raroDeCada100": 7,
+   "raro": "minecraft:wither_rose"
+  }
+ ]
+}

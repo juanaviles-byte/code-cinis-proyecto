@@ -1,0 +1,1 @@
+{ "size": 1, "order": 20, "icon": "codecinis:slot/mazo", "drop_rule": "ALWAYS_KEEP", "add_cosmetic": false, "render_toggle": false, "validators": ["curios:tag"] }

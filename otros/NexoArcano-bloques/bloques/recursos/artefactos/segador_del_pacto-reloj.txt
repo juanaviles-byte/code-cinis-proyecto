@@ -1,0 +1,44 @@
+# Ficha común: vale para la versión base (libro) y la cúbica (Bloques).
+id segador_del_pacto-reloj
+nombre Reloj de arena
+clase segador_del_pacto
+pilares sombras temple
+pedido plazo | propuesta: el juego todavía no lo tiene | un byte con los días: 1, 3 o 7
+
+[gesto] igual en las dos
+Elegir una bolsa de arena, firmar con la pluma y dar vuelta el reloj.
+Usa los gestos comunes «pactar» (la firma) y «verter» (la arena).
+Se puede deshacer hasta 1,2 segundos después de darlo vuelta: girarlo de nuevo, o borrar la firma. Repetirlo no da nada.
+
+[estados] iguales en las dos
+quieto            reloj vacío, pergamino sin firma
+tomado            la bolsa elegida llena el vidrio; la tinta sigue a la pluma
+listo             firmado y dado vuelta: la arena cae y todavía se puede devolver
+aceptado          sello de lacre; la arena se vuelve violeta al pasar la cintura
+faltan materiales la arena se pone gris y se traba
+aquí no se puede  la arena sube en vez de caer
+mala senda        arena negra, el reloj tiembla y la firma se escurre
+
+[materia viva] recursos/materia/segador_del_pacto.txt
+suelta     arena dorada y tinta
+reacciona  la arena se vuelve violeta si el juego acepta; gris, liviana o negra si no
+deja       un montón de arena bajo la cintura; la tinta de mala senda escurre y se borra
+barrido    granos blancos y violetas que caen dorados
+
+[diseño base] base/nexo/motor/RelojBase.java
+Reloj de madera con herrajes metálicos y vidrio de borde azul, de pie sobre una mesa de tablas en la página izquierda.
+A su lado, el pergamino entre dos varas y las tres bolsas adelante. Al aceptar, brillan seis marcas violetas y la arena alumbra la página.
+colores madera 66402a 80543a · metal 6a6878 · vidrio 2b3c58 cfdfe8 · lacre 8a1450
+
+[diseño cúbico] src/nexo/bloques/RelojArena.java
+Reloj de tablas y vidrio de cuadritos dentro de un panel, con pizarra detrás. El pergamino cuelga a la izquierda y las bolsas van en casillas hundidas.
+Al aceptar, el marco toma el brillo de los objetos encantados.
+colores madera 24140c 4e2e1c 66402a 80543a · vidrio e0dcf0 9a94b4 · pizarra 24232e 30303c
+
+[en el juego] propuesta, sin construir
+Reloj de arena de un bloque de alto sobre su mesa. Mientras corre el plazo cae arena violeta, visible de cerca.
+Al cumplirse, el último grano deshace el reloj con el barrido de la clase. Qué ocurre si el pacto no se cumple lo decide el juego.
+
+[peso de dibujo] medido en el PC
+cúbico  7 llamadas y unos 2.940 triángulos en toda la pantalla; 804 son del reloj
+base    unos 4.600 triángulos del reloj, sumados a los del libro

@@ -1,0 +1,42 @@
+{
+ "recetas": [
+  {
+   "nombre": "volantin",
+   "lejos": 14,
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:paper",
+     "cuantos": 1,
+     "dice": "Papel para el volantín"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:string",
+     "cuantos": 1,
+     "dice": "Ahora el hilo"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 40,
+     "margen": 14,
+     "dice": "Dale hilo: mantén y suelta arriba"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "PROPIO_B",
+     "veces": 2,
+     "dice": "Cuando cabecee, recoge con L2"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 1,
+     "dice": "Un tirón seco: baja el viento"
+    }
+   ],
+   "sale": "minecraft:string",
+   "cuantos": 1
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "maderas": ["acacia", "acacia", "birch"],
+ "colores": ["orange white", "cyan white", "yellow red", "light_blue white", "red orange", "white cyan", "yellow brown"],
+ "cosas": {
+  "mesa": ["smooth_sandstone_slab[type=top] ~3", "cut_sandstone_slab[type=top] ~2", "smooth_red_sandstone_slab[type=top]", "{m}_slab[type=top]"],
+  "velador": ["chiseled_sandstone", "cut_sandstone", "smooth_sandstone"],
+  "silla": ["smooth_sandstone_stairs[half=bottom] ~2", "sandstone_stairs[half=bottom] ~2", "{m}_stairs[half=bottom]"],
+  "taburete": ["{c}_carpet ~2", "sandstone_slab[type=bottom]"],
+  "barrica": ["decorated_pot ~4", "barrel[facing=up]", "chest"],
+  "alacena": ["chest", "decorated_pot"],
+  "poste": ["sandstone_wall ~2", "{m}_fence"],
+  "viga": ["stripped_{m}_log", "cut_sandstone"],
+  "repisa": ["smooth_sandstone_slab[type=top] ~2", "{m}_trapdoor[half=top,open=false]"],
+  "ladrillo": ["cut_sandstone", "sandstone", "terracotta", "orange_terracotta"],
+  "luz_mesa": ["{c}_candle[candles=3,lit=true] ~2", "candle[candles=4,lit=true]", "lantern"],
+  "maceta": ["potted_cactus", "potted_dead_bush", "potted_acacia_sapling", "potted_bamboo"],
+  "saco": ["hay_block", "decorated_pot ~2", "farmersdelight:potato_crate"],
+  "planta": ["potted_cactus", "potted_dead_bush", "decorated_pot"],
+  "comida": ["marco[facing=up]|item:cooked_rabbit", "marco[facing=up]|item:bread", "marco[facing=up]|item:melon_slice", "marco[facing=up]|item:glass_bottle", "marco[facing=up]|item:beetroot_soup"],
+  "colgado": ["marco|item:rabbit_hide", "marco|item:glass_bottle", "marco|item:dried_kelp", "marco|item:string"],
+  "recuerdo": ["cut_sandstone", "decorated_pot", "potted_cactus"],
+  "agua": ["water_cauldron[level=2]"]
+ },
+ "puede": ["acacia_*", "stripped_acacia_*", "birch_*", "stripped_birch_*", "*sandstone*", "terracotta", "*_terracotta", "*_stained_glass*", "sand", "melon"],
+ "jamas": ["mossy_*", "*moss*", "*ice", "snow*", "*_mushroom*", "mushroom_stem", "shroomlight", "mud_*", "*copper*", "deepslate*", "oak_log", "spruce_*", "mangrove_*", "jungle_*", "prismarine*"]
+}

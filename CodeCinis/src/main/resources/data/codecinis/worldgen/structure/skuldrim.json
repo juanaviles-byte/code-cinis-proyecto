@@ -1,0 +1,17 @@
+{
+ "type": "codecinis:aldea_firme",
+ "biomes": "#codecinis:pulso/skuldrim",
+ "size": 1,
+ "spawn_overrides": {},
+ "start_height": {
+  "absolute": -9
+ },
+ "start_pool": "codecinis:pulso/skuldrim",
+ "step": "surface_structures",
+ "terrain_adaptation": "none",
+ "sobre_el_suelo": true,
+ "radio": 8,
+ "desnivel": 3,
+ "agua": false,
+ "cimientos": 12
+}

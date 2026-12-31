@@ -1,0 +1,22 @@
+package nexo.bloques;
+
+/** PC: vincular, enviar una frase y mover el puntero. Aquí está el aspecto y lo que pide; la conexión es de la app. */
+final class Enlace extends Gesto {
+    private static final String[] TECLAS = {"1", "2", "3", "4", "5", "6", "7", "8", "9", "Borra", "0", "Listo"}; private boolean marca, toca; private String codigo = ""; private float px, py, x0, y0; private int tx, ty, ta, tl, v = 1; private boolean corrio;
+    Enlace(Interfaz u) { super(u); } String titulo() { return marca ? "El código del televisor" : "Tu PC"; } void entrar() {} void fondo(Lienzo l, int x, int y) {} void actualizar(float dt) {} String huella() { return codigo; }
+    /** El PC mostró un código: se pasa directo al teclado de números. */ void pedir() { marca = true; codigo = ""; u.cambio(); }
+    void boton(int i) {
+        if (marca) { if (i == 9) codigo = codigo.isEmpty() ? "" : codigo.substring(0, codigo.length() - 1); else if (i == 11) { if (codigo.length() == 6) { u.app.enlace("codigo", codigo); u.textoPC = "Código enviado. Espera al PC."; } else u.textoPC = "El código tiene seis números."; marca = false; codigo = ""; u.renovar(-1); return; } else if (codigo.length() < 6) codigo += TECLAS[i]; u.cambio(); return; }
+        switch (i) { case 0: marca = true; codigo = ""; u.app.enlace("vincular", ""); u.renovar(1); break; case 1: u.app.enlace("frase", ""); u.textoPC = "La frase va en camino."; break; case 2: u.app.enlace("bluetooth", ""); u.textoPC = "La app encenderá el Bluetooth."; break; case 3: u.app.enlace("visible", ""); u.textoPC = "Busca esta tablet en tu PC."; break; default: v = 1 - v; u.app.enlace("teclado", v == 1 ? "latino" : "españa"); } u.cambio();
+    }
+    private boolean panelToca(float x, float y) { return x + this.x >= tx && y + this.y >= ty && x + this.x < tx + ta && y + this.y < ty + tl; }
+    boolean abajo(float x, float y) { if (marca || !panelToca(x, y)) return false; toca = true; corrio = false; x0 = px = x; y0 = py = y; u.cambio(); return true; }
+    void mueve(float x, float y) { if (!toca) return; if (Math.hypot(x - x0, y - y0) > 3) corrio = true; int a = Math.round((x - px) * 5), b = Math.round((y - py) * 5); if (a != 0 || b != 0) u.app.enlace("mueve", a + "," + b); px = x; py = y; u.cambio(); }
+    void arriba() { if (toca && !corrio) u.app.enlace("toca", ""); toca = false; u.cambio(); }
+    void panel(Lienzo l, int x, int y, int an, int al) {
+        if (marca) { int a = u.parado ? 60 : 50, h = u.parado ? 30 : 24, tx0 = u.parado ? x + (an - 3 * a - 8) / 2 : x + an - 3 * a - 12, ty0 = u.parado ? y + 92 : y + 14; int j = u.parrafo(l, x + 1, y + 4, u.parado ? an - 4 : tx0 - x - 14, "Escribe los seis números que muestra el televisor.", Interfaz.TINTA); int cx = x + 2, cw = u.parado ? an - 4 : tx0 - x - 14; l.caja(cx, j + 8, cw, 28, 0xff000000); l.borde(cx, j + 8, cw, 28, 0xffa0a0a0, 0xffa0a0a0); StringBuilder s = new StringBuilder(); for (int i = 0; i < 6; i++) s.append(i < codigo.length() ? codigo.charAt(i) : '-').append(i < 5 ? "  " : ""); l.centrado(cx + cw / 2, j + 19, s.toString(), Interfaz.CLARO, true); for (int i = 0; i < 12; i++) u.botonDe(l, tx0 + i % 3 * (a + 4), ty0 + i / 3 * h, a, TECLAS[i], i); return; }
+        int a = u.parado ? an : 150, j = u.parrafo(l, x + 1, y + 2, a - 2, u.textoPC, Interfaz.TINTA); String[] t = {"Vincular", "Enviar frase", "Bluetooth", "Hacer visible", v == 1 ? "Teclado: Latino" : "Teclado: España"}; int b0 = y + (u.parado ? 26 : 30), m = (a - 4) / 2; for (int i = 0; i < 5; i++) u.botonDe(l, x + (i == 4 ? 0 : i % 2 * (m + 4)), b0 + i / 2 * 24, i == 4 ? a : m, t[i], i);
+        tx = u.parado ? x : x + a + 8; ty = u.parado ? b0 + 78 : y + 1; ta = u.parado ? an : an - a - 8; tl = y + al - ty - 2; l.caja(tx, ty, ta, tl, 0xff1a1a1e); l.borde(tx, ty, ta, tl, 0xff000000, 0xffffffff); for (int q = 8; q < tl - 4; q += 8) for (int p = 8; p < ta - 4; p += 8) l.punto(tx + p, ty + q, 0xff3a3a42); l.centrado(tx + ta / 2, ty + tl / 2 - 9, "Panel táctil", Interfaz.CLARO, true); l.centrado(tx + ta / 2, ty + tl / 2 + 3, "desliza y toca", Interfaz.CLARO, true); if (toca) { int a0 = Math.round(this.x + px), c0 = Math.round(this.y + py); for (int k = 0; k < 9; k++) { l.caja(Math.max(tx, a0 - k / 2 + 0), Math.max(ty, c0 + k), Math.max(1, k / 2 + 1), 1, 0xffffffff); } }
+        if (!u.parado) u.parrafo(l, x + 1, b0 + 74, a - 2, "Sin PC, el libro practica contigo y acepta todo.", Interfaz.TINTA);
+    }
+}

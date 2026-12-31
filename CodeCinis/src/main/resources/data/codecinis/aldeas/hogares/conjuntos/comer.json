@@ -1,0 +1,32 @@
+{
+"comer_solo": [
+ {"id":"solo_de_frente","donde":"muro","plano":[["M","f","."],["x"]]},
+ {"id":"solo_de_lado","donde":"muro","plano":[["iM"," ."],[" x"]]},
+ {"id":"solo_mesa_larga","donde":"muro","plano":[["MM","f.",". "],["xv"]]},
+ {"id":"solo_ventana","donde":"ventana","plano":[["M","f","."],["x"]],"mas":{"rasgo:callada":4,"rasgo:sonadora":3,"rasgo:miedosa":0.2}},
+ {"id":"solo_barra","donde":"muro","plano":[["mMM","T. "],["s x"]],"mas":{"oficio:taberna":3,"rasgo:golosa":2}},
+ {"id":"solo_en_el_piso","donde":"muro","plano":[["M","1","."],["x"]],"es":{"1":"$piso_blando"},"solo":["tipo:desierto","tipo:sabana","tipo:nieve","tipo:hongal"],"peso":8},
+ {"id":"solo_barrica","donde":"rincon","plano":[["1f"," ."],["x"]],"es":{"1":"barrel[facing=up]","f":"$silla[facing=@der]"},"mas":{"rasgo:austera":3,"tipo:caleta":3,"oficio:pesca":2}},
+ {"id":"solo_de_pie","donde":"rincon","peso":3,"plano":[["MT","."],["x"]],"mas":{"rasgo:austera":4}}
+],
+"comer_dos": [
+ {"id":"dos_de_frente","donde":"muro","plano":[["iMd"," . "],[" x "]]},
+ {"id":"dos_al_centro","donde":"centro","plano":[[" . ","iMd"," . "],["   "," x "]]},
+ {"id":"dos_banca","donde":"muro","plano":[["aa","MM",".."],["  ","xv"]]},
+ {"id":"dos_ventana","donde":"ventana","plano":[["iMd"," . "],[" x "]],"mas":{"pasado:se_caso":2}},
+ {"id":"dos_mesa_larga","donde":"muro","plano":[["iMMd"," .. "],[" xx "]]},
+ {"id":"dos_en_el_piso","donde":"centro","plano":[[" . ","1M1"," . "],["   "," x "]],"es":{"1":"$piso_blando"},"solo":["tipo:desierto","tipo:sabana","tipo:nieve"]},
+ {"id":"dos_rincon","donde":"rincon","plano":[["Ma","i."],["x"]],"es":{"i":"$silla[facing=@frente]"},"mas":{"rasgo:tierna":2}}
+],
+"comer_varios": [
+ {"id":"varios_larga","donde":"centro","plano":[["aaa.","MMM.","fff."],["    ","xvx"]]},
+ {"id":"varios_banco","donde":"muro","plano":[["aaa","MMM",".f."],["   ","xvx"]]},
+ {"id":"varios_redonda","donde":"centro","plano":[[".a.","iMd",".f."],["   "," x "]]},
+ {"id":"varios_rincon","donde":"rincon","plano":[["aaa","iMM"," .."],["   "," xx"]]},
+ {"id":"varios_doble","donde":"centro","plano":[["a a.","MMM.","f f."],["    ","xvx"]]},
+ {"id":"varios_de_lado","donde":"muro","plano":[["iMMd"," f. "],[" xv "]],"peso":7},
+ {"id":"varios_chica","donde":"muro","plano":[["iMd"," f "," . "],[" x "]],"peso":6},
+ {"id":"varios_en_el_piso","donde":"centro","plano":[["1111","1MM1","1..1"],["    "," xx "]],"es":{"1":"$piso_blando"},"solo":["tipo:desierto","tipo:sabana","tipo:nieve"],"peso":12},
+ {"id":"varios_al_fuego","donde":"centro","plano":[["aaa","i1d"," . "]],"es":{"1":"campfire[lit=true]"},"solo":["tipo:nieve"],"peso":8}
+]
+}

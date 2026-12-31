@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:cambio_de_suelo",
+ "index": 809,
+ "type": "conjuro",
+ "pillar": "alquimia",
+ "margin": "ancho",
+ "cost": 10,
+ "effect": "codecinis:cambio_de_suelo",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

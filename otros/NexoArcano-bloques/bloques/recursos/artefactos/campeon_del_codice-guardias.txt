@@ -1,0 +1,43 @@
+# Ficha común: vale para la versión base (libro) y la cúbica (Bloques).
+id campeon_del_codice-guardias
+nombre Tres guardias
+clase campeon_del_codice
+pilares temple
+pedido guardias | propuesta: el juego todavía no lo tiene | tres bytes, las guardias en orden y sin repetir: 0 Alta, 1 Media, 2 Baja
+
+[gesto] igual en las dos
+Arrastrar las tres marcas a los tres espacios. También sirve tocarlas: van al primer espacio libre. La espada las repite en ese orden.
+No usa ninguno de los siete gestos comunes: su acción es ordenar.
+Se puede deshacer: una marca se saca o se cambia por otra las veces que quieras, y la guardia se suelta hasta 1,4 segundos después de elegirla. Repetirla no da nada.
+
+[estados] iguales en las dos
+quieto            la espada descansa inclinada y las marcas esperan a un lado
+tomado            la espada toma la pose de cada marca; con las tres puestas, las repite en orden
+listo             la espada se alza y espera; todavía se puede soltar
+aceptado          la hoja guarda las tres marcas, encendidas, en el orden elegido
+faltan materiales el filo se mella, se vuelve óxido y lo suelta
+aquí no se puede  la espada choca, rebota y se baja; las marcas vuelven a su lugar
+mala senda        una mancha oscura avanza por la hoja desde la guarda
+
+[materia viva] recursos/materia/campeon_del_codice.txt
+suelta     chispas de acero, más en la punta, que va más rápido
+reacciona  la chispa que se enfría queda en limadura
+deja       limadura y óxido en la repisa: se deshacen solos
+barrido    un filo encendido que deja limaduras y tela roja
+
+[diseño base] base/nexo/motor/GuardiasBase.java
+Un atril de madera de pie con tela roja y esquinas de acero, la espada delante y las tres marcas en una repisa.
+colores tela 6a1f2a 7c2834 · acero a8b4c2 e8eef4 · guarda 646c7a · cuero 603a26 7e2a36 · gema e84c58
+Por ahora muestra los estados con el orden Alta, Media, Baja; falta unirla al dedo.
+
+[diseño cúbico] src/nexo/bloques/GuardiasBloques.java
+El mismo atril en cubos. Las marcas son placas de cuero y acero; los espacios llevan uno, dos y tres puntos.
+colores tela 5a1823 · acero 98a4b2 e8eef4 · guarda 4c525e 9ca6b4 · cuero 4a2c1c 7a4c30 · marcas encendidas ff7a50 fff0c8
+
+[en el juego] propuesta, sin construir
+La persona toma las tres guardias en ese orden y la hoja muestra cuál sigue.
+Qué detiene cada guardia y cuánto dura lo decide el juego.
+
+[peso de dibujo] medido en el PC
+cúbico  13 llamadas y unos 4.820 triángulos en toda la pantalla; 1.182 son de la espada, el atril y las marcas. Un cuadro en uso tarda unos 0,6 ms
+base    unos 5.400 triángulos del artefacto, sumados a los del libro

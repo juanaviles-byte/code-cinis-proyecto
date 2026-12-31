@@ -1,0 +1,34 @@
+{
+  "recetas": [
+    {
+      "nombre": "ronda",
+      "lejos": 40,
+      "dura": 150,
+      "pasos": [
+        {
+          "gesto": "TOCA",
+          "que": "#minecraft:doors",
+          "veces": 1,
+          "dice": "Parte de tu puerta"
+        },
+        {
+          "gesto": "TOCA",
+          "veces": 4,
+          "dice": "Toca cuatro cosas que quieras cuidar"
+        },
+        {
+          "gesto": "CAMINA",
+          "veces": 6,
+          "dice": "Vuelve a la puerta, al mismo paso"
+        },
+        {
+          "gesto": "GOLPEA",
+          "veces": 1,
+          "dice": "Un golpe de vara para cerrar la vuelta"
+        }
+      ],
+      "sale": "minecraft:stick",
+      "cuantos": 1
+    }
+  ]
+}

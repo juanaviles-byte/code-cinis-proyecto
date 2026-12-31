@@ -1,0 +1,1 @@
+{"variants": {"facing=north": {"model": "codecinis:block/altar_de_arcanos", "y": 0}, "facing=east": {"model": "codecinis:block/altar_de_arcanos", "y": 90}, "facing=south": {"model": "codecinis:block/altar_de_arcanos", "y": 180}, "facing=west": {"model": "codecinis:block/altar_de_arcanos", "y": 270}}}

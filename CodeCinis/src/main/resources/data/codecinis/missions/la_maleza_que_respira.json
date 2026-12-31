@@ -1,0 +1,36 @@
+{
+  "id": "codecinis:la_maleza_que_respira",
+  "type": "rumor",
+  "start": {
+    "fact": "animal_advierte",
+    "when": { "has": ["animal.lobo", "amenaza.zarza_errante"] },
+    "text": "El mejor pasto del bosque, y el lobo da la vuelta. Uno de los dos sabe algo."
+  },
+  "trail": [
+    { "fact": "llega_al_lugar", "text": "El pasto se inclina contra el viento, y no a favor." },
+    { "fact": "llega_al_lugar", "text": "Hay un mechón de lana en el suelo. Al tirar de él, algo tira desde abajo." },
+    { "fact": "llega_al_lugar", "text": "Bajo las hojas falsas quedan flores de verdad, blancas y ahogadas." },
+    {
+      "fact": "llega_al_lugar",
+      "silent": true,
+      "text": "En el centro, la maleza respira. Es una Zarza Errante. Espera a que el jugador esté cerca y le cierra las raíces en los tobillos."
+    }
+  ],
+  "outcomes": [
+    {
+      "key": "la_maleza_que_respira_quemar",
+      "fact": "quema_maleza",
+      "text": "Se acabó la trampa. También las flores que tenía debajo. Escribí las dos cosas."
+    },
+    {
+      "key": "la_maleza_que_respira_sanar",
+      "fact": "sana_maleza",
+      "text": "Raíz por raíz, hasta con las uñas. Una se nos fue por debajo; la sentí pasar."
+    },
+    {
+      "key": "la_maleza_que_respira_sembrar",
+      "fact": "siembra_claro",
+      "text": "Le pusiste un cerco y la dejaste vivir. El lobo no lo entiende. Yo lo estoy pensando."
+    }
+  ]
+}

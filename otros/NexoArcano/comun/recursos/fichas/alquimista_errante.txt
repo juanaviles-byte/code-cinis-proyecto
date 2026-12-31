@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id alquimista_errante
+nombre Alquimista Errante
+pilares alquimia oficio
+frase Pantano, duna, nieve: un frasco de cada uno. Ponles nombre antes de confundirte.
+artefacto Cinturón de frascos
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 20180e 342818 3e8a14 ff941e e8ff8a
+brasa apagada 4c4840 625e54 3e3a32 545046 6a665c
+brasa mala 0c0c08 181810 1a2410 3a4a1a 5a6a2a

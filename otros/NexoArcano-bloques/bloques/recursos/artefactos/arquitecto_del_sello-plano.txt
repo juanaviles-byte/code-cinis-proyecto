@@ -1,0 +1,43 @@
+# Ficha común: vale para la versión base (libro) y la cúbica (Bloques).
+id arquitecto_del_sello-plano
+nombre Plano del sello
+clase arquitecto_del_sello
+pilares vigilia
+pedido sello | propuesta: el juego todavía no lo tiene | un byte de ley (0 el fuego no hiere, 1 los golpes pesan menos, 2 quien ataca queda marcado; se elige una sola) y hasta 48 casillas, una por byte: fila por 16 más columna, en una cuadrícula de 16 por 16
+
+[gesto] igual en las dos
+Elegir una ley, dibujar una línea con el dedo y cerrarla donde empezó. La ley va antes que la zona, como dice la bitácora.
+No usa ninguno de los siete gestos comunes: su acción es trazar un recinto.
+Se puede deshacer: volver sobre la línea la recoge, «Borrar la línea» empieza de nuevo, un toque suelto no borra nada, y la ley se cambia o se quita hasta 1,4 segundos después de sellar. Repetirlo no da nada.
+
+[estados] iguales en las dos
+quieto            el plano está limpio y la tiza descansa junto a las columnas; el cuño toma el dibujo de la ley elegida
+tomado            la línea se hunde en el plano; al cerrarla, la luz entra por lo más alto y corre como agua hasta llenarla
+listo             con la línea llena, el cuño baja solo y deja su marca en medio; todavía se puede quitar
+aceptado          la línea se levanta como muralla baja de luz, con almenas
+faltan materiales la luz se vuelve tinta seca, parda y agrietada
+aquí no se puede  la línea se borra desde sus dos puntas
+mala senda        la tinta se vuelve negra, se sale de la línea y escurre por el plano
+
+[materia viva] recursos/materia/arquitecto_del_sello.txt
+suelta     luz que corre por la línea hundida, y polvo de tiza al trazar
+reacciona  la luz se seca, se borra o se vuelve negra según la respuesta
+deja       nada: el polvo y la tinta se deshacen solos
+barrido    luz clara que deja polvo de piedra
+
+[diseño base] base/nexo/motor/PlanoBase.java
+Un plano azul de pie entre cuatro columnas de piedra clara. Los tres cuños esperan delante. La línea tiene orilla de luz y la muralla sale hacia afuera.
+colores piedra a8a0a0 d8d0cc · plano 2c4666 7aa4c4 · luz b8ecff dff6ff · cobre b0803a
+Por ahora muestra los estados; falta unirla al dedo.
+
+[diseño cúbico] src/nexo/bloques/PlanoBloques.java
+La mesa de piedra vista desde arriba, con una columna en cada esquina, regla de cobre, lámpara y un cuño con mango. El plano es una cuadrícula de 16 por 16.
+colores piedra a8a0a0 d8d0cc · plano 20344e 2c4666 · luz 98dcf8 ffffff · tinta mala 0c0812
+
+[en el juego] propuesta, sin construir
+La línea aparece en el suelo, alrededor de la persona, con la forma dibujada.
+Cuánto mide, cuánto dura y qué hace cada ley lo decide el juego.
+
+[peso de dibujo] medido en el PC
+cúbico  8 llamadas y unos 5.050 triángulos en toda la pantalla; 3.300 son del plano y su mesa. Un cuadro en uso tarda entre 0,2 y 0,6 ms
+base    unos 7.150 triángulos del artefacto, sumados a los del libro

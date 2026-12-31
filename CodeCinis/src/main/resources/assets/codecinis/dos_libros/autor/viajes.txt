@@ -1,0 +1,19 @@
+# solo la edicion del autor
+41|brote|Planta un hongo de paso|Entra por uno y sale por el otro|Hilos blancos entre los hongos
+42|puerta|Deja un corte en el aire|El corte se abre de pie y lo cruza|Lo hundido se ve en hueco
+44|rastro|Deja una gota de metal en el suelo|Se deshace aquí y se arma allá|Una fila de gotas que late
+25|llamado|Deja un eslabón abierto|Alguien tira de la cadena y te trae|Papel gris con grietas claras
+26|llamado|Cuelga una vela apagada|La vela se prende al revés y te lleva|Papel tiznado con cera
+27|llamado|Amarra un hilo rojo|El hilo se tensa y te trae|Tela cruda con hilo rojo
+28|llamado|Deja una moneda|Te cobran el viaje y llegas|Hojas de cuentas
+29|rastro|Escribe el nombre del lugar|Se borra aquí y se escribe allá|Tinta sobre papel viejo
+30|salto|Deja un vaho en el aire|Se hace vapor y se junta allá|Vidrio empañado
+31|llamado|Clava el mazo|La tormenta te levanta y te deja allá|Hierro con cuatro bandas
+32|rastro|Deja un hueso marcado|La manada te lleva corriendo|Cuero con huellas
+33|rastro|Deja un cuenco de ceniza|Cierra los ojos aquí y los abre allá|Papel liso, casi vacío
+34|puerta|Clava un virote en un muro|Suena la campana y sales por el otro|Pizarra con cobre
+35|puerta|Deja una llave puesta|Gira la llave y abre allá|Catálogo con cerraduras
+36|puerta|Talla una marca en la piedra|La talla se abre|Yeso y cuarzo
+37|brote|Entierra un ovillo|Se descose aquí y se cose allá|Pieles cosidas
+38|puerta|Pone un ladrillo hueco|El muro se corre y pasas|Plano en barro seco
+39|llamado|Deja media argolla|La otra mitad la llama|Metal vertido

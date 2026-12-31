@@ -1,0 +1,22 @@
+{
+ "maderas": ["jungle", "jungle", "oak", "spruce"],
+ "colores": ["yellow orange", "lime white", "green yellow", "orange white", "light_blue yellow", "yellow white", "red yellow"],
+ "cosas": {
+  "mesa": ["{m}_slab[type=top]", "{m}_trapdoor[half=top,open=false] ~2", "stripped_{m}_wood", "bamboo_mosaic_slab[type=top]"],
+  "velador": ["honeycomb_block", "stripped_{m}_wood", "{m}_planks", "bamboo_block"],
+  "taburete": ["{m}_slab[type=bottom]", "stripped_{m}_log[axis=y]", "bamboo_mosaic_slab[type=bottom]"],
+  "silla": ["{m}_stairs[half=bottom] ~3", "bamboo_stairs[half=bottom]"],
+  "barrica": ["barrel[facing=up]", "barrel", "farmersdelight:wooden_basket", "farmersdelight:bamboo_basket", "farmersdelight:{m}_cabinet", "composter"],
+  "saco": ["honeycomb_block", "hay_block", "farmersdelight:bamboo_basket"],
+  "poste": ["{m}_fence", "bamboo_fence"],
+  "ladrillo": ["cobblestone", "mossy_cobblestone", "bricks"],
+  "luz_mesa": ["yellow_candle[candles=3,lit=true] ~2", "{c}_candle[candles=2,lit=true]", "candle[candles=4,lit=true]", "lantern"],
+  "maceta": ["potted_jungle_sapling", "potted_azalea_bush", "potted_bamboo", "potted_orange_tulip", "potted_fern", "potted_dandelion"],
+  "planta": ["oak_leaves[persistent=true]", "potted_azalea_bush", "potted_jungle_sapling", "potted_bamboo"],
+  "comida": ["marco[facing=up]|item:honey_bottle", "marco[facing=up]|item:apple", "marco[facing=up]|item:cookie", "marco[facing=up]|item:melon_slice", "marco[facing=up]|item:glow_berries"],
+  "colgado": ["marco|item:feather", "marco|item:honeycomb", "marco|item:string", "marco|item:bow", "marco|item:glow_berries", "marco|item:lead"],
+  "recuerdo": ["honeycomb_block", "potted_jungle_sapling"]
+ },
+ "puede": ["birch_log", "jungle_*", "stripped_jungle_*", "bamboo_*", "honeycomb_block", "honey_block", "beehive", "bee_nest", "azalea", "flowering_azalea", "*_leaves", "moss_carpet", "moss_block", "mossy_cobblestone*", "vine", "scaffolding", "cocoa"],
+ "jamas": ["*sandstone*", "sand", "potted_cactus", "*ice", "snow*", "deepslate*", "*copper*", "mud_*", "*coral*", "terracotta", "*_terracotta", "mushroom_stem", "shroomlight", "*blackstone*", "anvil"]
+}

@@ -1,0 +1,7 @@
+{
+  "clase": 2,
+  "nota": "Con el matraz en la mano. Si lo cargas de más, estalla.",
+  "cerrado": [
+    { "boton": "L2+", "hace": "Carga el matraz; suelta y lánzalo", "cuando": "matraz" }
+  ]
+}

@@ -1,0 +1,23 @@
+# La materia del Filo Tempestuoso: chispas que saltan de las vetas, ascuas que gotean de las puntas y lluvia que las apaga.
+material veta solido color=3a1c12
+material chispa_v fuego color=fff0b0,ffc040,ff8a1c,c84a10 vida=18
+material ascua polvo color=ffd060,ff9c28,f0681a,c8420e densidad=9 resbala=.7
+reaccion ascua vacio -> vacio vacio .03
+material lluvia liquido color=5a7a94,7a9cb4,46647c cresta=a8c4d4 densidad=8 reparte=30
+reaccion lluvia vacio -> vacio vacio .03
+reaccion lluvia ascua -> vaho escoria .4
+material vaho gas color=dce4e8a0,b4c0c880,8a98a450 vida=50 lento=.4
+
+# Lo que sale cuando la hoja se vacía, y lo que la ensucia.
+material colada liquido color=ff9a28,f0701a,ffb848,d04a10 cresta=ffe090 densidad=13 reparte=6 lento=.4
+reaccion colada vacio -> escoria vacio .012
+material escoria polvo color=4a4644,5c5654,38343a densidad=12 resbala=.3
+reaccion escoria vacio -> vacio vacio .012
+material verdin liquido color=5c7a1c,46601a,7a9a28 cresta=b0cc48 densidad=12 reparte=2 lento=.7
+reaccion verdin vacio -> vacio vacio .004
+material peste gas color=8aa03490,5c701c80,38441450 vida=70 lento=.5
+
+# El barrido: vetas encendidas que dejan óxido.
+material barrido_vivo fuego color=fff0b0,ffb840,ff8a1c,a84010 vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=8a4a2c,a86038,4a5662,6a3420 densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

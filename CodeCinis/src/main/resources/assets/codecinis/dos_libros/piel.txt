@@ -1,0 +1,8 @@
+# id|nombre|botón|Brasa|qué hace
+cubre|Cubrirse|Cruceta abajo, mantener|1 cada 10 partes|La piel sale del cierre y corre por el cuerpo
+palma|Palma|R2, mano vacía|6|Dispara a 18 bloques
+atrapa|Atrapar|L2, un toque|8|Si justo te pegan de frente, lo sujetas
+golpe|Golpe|R2, con alguien sujeto|0|Lo devuelve lejos
+tira|Tirar|Cruceta izquierda, rueda|15|Trae al enemigo que miras
+cupula|Cúpula|Cruceta izquierda, rueda|35|Frena lo que disparan desde afuera
+cuna|La cuna|Cruceta izquierda, rueda|0|Junto a un yunque, alto horno o pedestal, el metal te arma entero

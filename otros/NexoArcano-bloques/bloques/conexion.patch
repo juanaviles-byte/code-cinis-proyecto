@@ -1,0 +1,175 @@
+--- a/herramientas/apk.sh
++++ b/herramientas/apk.sh
+@@ -3,14 +3,14 @@
+ set -e; cd "$(dirname "$0")/.."; J="/c/Program Files/Microsoft/jdk-17.0.21.103-hotspot/bin"; S=C:/Users/PC/herramientas-android/sdk; B=$S/build-tools/36.0.0; P=$S/platforms/android-37.0/android.jar; O=salida/apk; F="$HOME/.nexoarcano/firma"
+ memoria() { local n=0; while [ "$(awk '/MemFree/{print $2}' /proc/meminfo)" -le 900000 ]; do n=$((n+1)); [ $n -lt 150 ] || { echo "Diez minutos con menos de 900 MB libres: me detengo antes de $1."; exit 3; }; sleep 4; done; echo "· $1"; }
+ VER=${1:?falta versión}; NUM=${2:?falta número}; grep -q "VERSION = \"$VER\"" app/src/nexo/app/Principal.java || { echo "Principal.java no dice $VER."; exit 1; }; mkdir -p $O/gen $O/recursos $O/clases $O/dex $O/activos $O/paquete entregas
+-rm -rf $O/activos/*; cp -r motor/recursos/* $O/activos/; for f in $(cat motor/recursos/aspectos/pendientes.txt); do rm -f $O/activos/aspectos/$f.txt $O/activos/materia/$f.txt; done; $B/aapt2.exe compile --dir app/res -o $O/recursos.zip
++rm -rf $O/activos/*; cp -r motor/recursos/* $O/activos/; for f in $(cat motor/recursos/aspectos/pendientes.txt); do rm -f $O/activos/aspectos/$f.txt $O/activos/materia/$f.txt; done; mkdir -p $O/activos/bloques; tar c -C bloques/recursos --exclude=./base --exclude=./artefactos . | tar x -C $O/activos/bloques; $B/aapt2.exe compile --dir app/res -o $O/recursos.zip
+ $B/aapt2.exe link -o $O/base.apk -I $P --manifest app/AndroidManifest.xml --java $O/gen --min-sdk-version 30 --target-sdk-version 34 --version-code $NUM --version-name $VER $O/recursos.zip
+-memoria "compilar la app"; rm -rf $O/clases/*; "$J/javac" -J-Xmx300m -encoding UTF-8 --release 11 -Xlint:-options -cp "$P" -d $O/clases $(find comun/src motor/src app/src $O/gen -name '*.java')
++memoria "compilar la app"; rm -rf $O/clases/*; "$J/javac" -J-Xmx300m -encoding UTF-8 --release 11 -Xlint:-options -cp "$P" -d $O/clases $(find comun/src motor/src app/src bloques/src bloques/app/src $O/gen -name '*.java' -not -path 'bloques/src/nexo/materia/*' -not -path 'bloques/app/src/nexo/prueba/*')
+ "$J/jar" -J-Xmx100m cf $O/app.jar -C $O/clases .
+ memoria "convertir para Android"; "$J/java" -Xmx512m -cp $B/lib/d8.jar com.android.tools.r8.D8 --release --min-api 30 --lib $P --output $O/dex $O/app.jar
+ rm -rf $O/paquete/* $O/activos/materiales; [ ! -f $O/dex/classes2.dex ] || { echo "La app ya no cabe en un solo archivo de código."; exit 1; }; cp $O/dex/classes.dex $O/paquete/; cp $O/base.apk $O/sin.apk
+ cp -r $O/activos $O/paquete/assets # aapt2 en Windows los guarda con la barra al revés y Android no los encuentra: entran con jar
+-(cd $O/paquete && "$J/jar" -J-Xmx100m uf0M ../sin.apk $(find . -type f | sed 's|^\./||')); "$J/jar" tf $O/sin.apk > $O/lista.txt; ! grep -q "\\\\" $O/lista.txt && grep -qx assets/sombreadores/pieza.vert $O/lista.txt || { echo "Faltan archivos del libro dentro del APK."; exit 1; }
++(cd $O/paquete && "$J/jar" -J-Xmx100m uf0M ../sin.apk $(find . -type f | sed 's|^\./||')); "$J/jar" tf $O/sin.apk > $O/lista.txt; ! grep -q "\\\\" $O/lista.txt && grep -qx assets/sombreadores/pieza.vert $O/lista.txt && grep -qx assets/bloques/sombreadores/bloque.vert $O/lista.txt || { echo "Faltan archivos del libro dentro del APK."; exit 1; }
+ $B/zipalign.exe -f -P 16 4 $O/sin.apk $O/listo.apk
+ "$J/java" -Xmx300m -jar $B/lib/apksigner.jar sign --ks "$(cygpath -m "$F/nexo-arcano.p12")" --ks-type PKCS12 --ks-key-alias nexo --ks-pass "file:$(cygpath -m "$F/clave.txt")" --out entregas/NexoArcano-$VER.apk $O/listo.apk; rm -f entregas/*.idsig
+ "$J/java" -Xmx200m -jar $B/lib/apksigner.jar verify --verbose entregas/NexoArcano-$VER.apk | head -4
+--- a/app/src/nexo/app/Principal.java
++++ b/app/src/nexo/app/Principal.java
+@@ -37,29 +37,58 @@
+         libro = new HiloLibro(vista, n -> getAssets().open(n), this); azul = new TecladoBluetooth(this, this); sensores = getSystemService(SensorManager.class);
+         WifiManager w = getApplicationContext().getSystemService(WifiManager.class); radio = w.createWifiLock(WifiManager.WIFI_MODE_FULL_LOW_LATENCY, "nexo"); radio.setReferenceCounted(false); difusion = w.createMulticastLock("nexo"); difusion.setReferenceCounted(false);
+         try { ClavesArchivo c = new ClavesArchivo(new File(getFilesDir(), "vinculos.properties")); enlace = new EnlaceTablet(c.id(), Build.MODEL, c, this); descarga = new Descarga(new File(getFilesDir(), "version"), Instalador.codigo(this), m -> enlace.enviar(m), novedad); } catch (IOException e) { decir("No pude leer los vínculos: " + e.getMessage()); }
++        if (memoria().getBoolean("bloques", false)) interfaz(true);
+     }
+     /** Por ahora la meta es 60 cuadros parejos: 120 queda para después. */
+     private void rapida() { Display d = getDisplay(); if (d == null) return; Display.Mode ya = d.getMode(), mejor = ya; for (Display.Mode m : d.getSupportedModes()) if (m.getPhysicalWidth() == ya.getPhysicalWidth() && Math.abs(m.getRefreshRate() - 60) < Math.abs(mejor.getRefreshRate() - 60)) mejor = m; WindowManager.LayoutParams p = getWindow().getAttributes(); p.preferredDisplayModeId = mejor.getModeId(); p.rotationAnimation = WindowManager.LayoutParams.ROTATION_ANIMATION_JUMPCUT; getWindow().setAttributes(p); }
+     private void entera() { getWindow().setDecorFitsSystemWindows(false); WindowInsetsController c = getWindow().getInsetsController(); if (c != null) { c.hide(WindowInsets.Type.systemBars()); c.setSystemBarsBehavior(WindowInsetsController.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE); } }
+     @Override public void onWindowFocusChanged(boolean si) { super.onWindowFocusChanged(si); if (si) entera(); else if (azul != null) azul.soltar(); }
+ 
+-    @Override protected void onResume() { super.onResume(); Instalador.oyente = t -> ui.post(() -> { ofrecer(otraVez(), t); decir(t); }); if (faltaPermiso) { faltaPermiso = false; if (getPackageManager().canRequestPackageInstalls()) instalar(); else ofrecer(otraVez(), "Falta ese permiso para poder instalarla."); } libro.seguir(); radio.acquire(); difusion.acquire(); if (enlace != null) enlace.iniciar(); Sensor s = sensores.getDefaultSensor(Sensor.TYPE_GRAVITY); if (s != null) sensores.registerListener(this, s, SensorManager.SENSOR_DELAY_GAME); Sensor l = sensores.getDefaultSensor(Sensor.TYPE_LIGHT); if (l != null) sensores.registerListener(this, l, SensorManager.SENSOR_DELAY_NORMAL); }
++    @Override protected void onResume() { super.onResume(); Instalador.oyente = t -> ui.post(() -> { ofrecer(otraVez(), t); decir(t); }); if (faltaPermiso) { faltaPermiso = false; if (getPackageManager().canRequestPackageInstalls()) instalar(); else ofrecer(otraVez(), "Falta ese permiso para poder instalarla."); } if (enCubos) cubos.seguir(); else libro.seguir(); radio.acquire(); difusion.acquire(); if (enlace != null) enlace.iniciar(); Sensor s = sensores.getDefaultSensor(Sensor.TYPE_GRAVITY); if (s != null) sensores.registerListener(this, s, SensorManager.SENSOR_DELAY_GAME); Sensor l = sensores.getDefaultSensor(Sensor.TYPE_LIGHT); if (l != null) sensores.registerListener(this, l, SensorManager.SENSOR_DELAY_NORMAL); }
+     /** Permite iniciar las pruebas desde el PC, por USB. */
+     @Override protected void onNewIntent(Intent i) { super.onNewIntent(i); String p = i.getStringExtra("prueba"); if (p == null) return; if (p.equals("corta") || p.equals("larga")) medir(p.equals("larga")); else if (p.startsWith("demo-")) { mostrar(null); libro.demostrar(p.substring(5)); } else if (p.startsWith("libro-")) vestir(p.substring(6)); else if (p.startsWith("tanteo-")) { String[] n = p.substring(7).split("-"); int[] v = new int[n.length]; for (int k = 0; k < v.length; k++) v[k] = Integer.parseInt(n[k]); libro.tantear(v); } else if (p.startsWith("pliego-")) { int k = Integer.parseInt(p.substring(7)); libro.haz(s -> s.saltar(k)); } else if (p.equals("libros")) recorrer(); else if (p.equals("estante")) abrirEstante(); else if (p.equals("bluetooth")) { mostrar(pPC); activarAzul(); } else if (p.equals("apoyar")) apoyar(true); else if (p.equals("girar")) girarSola(8); }
+     /** Prueba por USB: la app se gira sola ocho veces y al final vuelve a obedecer a la tablet. */
+     private void girarSola(int quedan) { setRequestedOrientation(quedan == 0 ? ActivityInfo.SCREEN_ORIENTATION_FULL_USER : quedan % 2 == 0 ? ActivityInfo.SCREEN_ORIENTATION_PORTRAIT : ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE); if (quedan > 0) ui.postDelayed(() -> girarSola(quedan - 1), 3000); }
+-    @Override protected void onPause() { sensores.unregisterListener(this); azul.soltar(); libro.pausar(); if (enlace != null) { EnlaceTablet e = enlace; envios.execute(e::detener); } radio.release(); difusion.release(); super.onPause(); }
+-    @Override protected void onDestroy() { Instalador.oyente = null; if (estante != null) estante.terminar(); azul.cerrar(); libro.terminar(); envios.shutdown(); super.onDestroy(); }
++    @Override protected void onPause() { sensores.unregisterListener(this); azul.soltar(); libro.pausar(); if (cubos != null) cubos.pausar(); if (enlace != null) { EnlaceTablet e = enlace; envios.execute(e::detener); } radio.release(); difusion.release(); super.onPause(); }
++    @Override protected void onDestroy() { Instalador.oyente = null; if (estante != null) estante.terminar(); azul.cerrar(); libro.terminar(); if (cubos != null) cubos.terminar(); envios.shutdown(); super.onDestroy(); }
+     @SuppressLint("GestureBackNavigation") @Override public void onBackPressed() {
+         long t = SystemClock.uptimeMillis(); if (libro.midiendo()) { libro.parar(); return; } if (estante != null && estante.abierto()) { guardarEstante(); return; } if (panel != null) { mostrar(null); return; }
++        if (enCubos) { if (midiendoCubos) cubos.parar(); else cubos.atras(this::salir); return; }
+         if (t - toqueLibro < 900) { atras++; informe.pon("Gesto atrás al hojear", atras + " veces. Se ignoró."); return; } // vino de pasar una hoja
+-        if (apoyada) return; if (t - pideSalir < 2500) moveTaskToBack(true); else { pideSalir = t; decir("Vuelve atrás otra vez para salir del libro."); }
++        if (apoyada) return; salir();
+     }
++    private void salir() { long t = SystemClock.uptimeMillis(); if (t - pideSalir < 2500) moveTaskToBack(true); else { pideSalir = t; decir("Vuelve atrás otra vez para salir."); } }
+     @Override public void onConfigurationChanged(android.content.res.Configuration c) { super.onConfigurationChanged(c); if (libro != null) libro.vaAGirar(); }
+     /** Mientras se ve el libro, los bordes son suyos: Android no toma el roce como «atrás». Con un panel abierto, sí. */
+     private void bordes() { vista.setSystemGestureExclusionRects(panel == null ? Collections.singletonList(new android.graphics.Rect(0, 0, vista.getWidth(), vista.getHeight())) : Collections.emptyList()); }
+     private void apoyar(boolean si) { if (si) { guardarEstante(); mostrar(null); } apoyada = si; broche.setVisibility(si ? View.VISIBLE : View.GONE); if (si) { broche.mostrar(); libro.haz(Escena::cancelar); } setRequestedOrientation(si ? ActivityInfo.SCREEN_ORIENTATION_LOCKED : ActivityInfo.SCREEN_ORIENTATION_FULL_USER); libro.suave(s -> { s.conNombres = !si; s.apoyada = si; }); if (!si) decir("El libro despierta."); }
+ 
++    // ---------- la otra vista: Bloques ----------
++    private Cubos cubos; private volatile boolean enCubos; private boolean midiendoCubos, malaAhora; private float brasaAhora = .75f;
++    /** Cambia de vista. Solo una está despierta: la otra suelta la pantalla y no gasta. */
++    private void interfaz(boolean bloques) {
++        guardarEstante(); mostrar(null); memoria().edit().putBoolean("bloques", bloques).apply(); if (bloques == enCubos) return; enCubos = bloques;
++        if (bloques) { if (cubos == null) { cubos = new Cubos(this, casa); raiz.addView(cubos, 1, new FrameLayout.LayoutParams(-1, -1)); cubos.brasa(brasaAhora); cubos.mala(malaAhora); } else cubos.vestir(memoria().getString("clase", "inicial")); libro.pausar(); vista.setVisibility(View.GONE); cubos.setVisibility(View.VISIBLE); cubos.seguir(); }
++        else { cubos.pausar(); cubos.setVisibility(View.GONE); vista.setVisibility(View.VISIBLE); String id = memoria().getString("clase", "inicial"); libro.seguir(); libro.haz(s -> s.vestir(id)); marcarClase(id); }
++    }
++    private void alPC(String t) { if (cubos != null) cubos.estadoPC(t); }
++    private final Cubos.Casa casa = new Cubos.Casa() {
++        @Override public void pedir(String c, byte[] d) { Principal.this.pedir(c, d); } @Override public void guardar(String n, byte[] d) { envios.execute(() -> escribir(n, d)); } @Override public String clase() { return nexo.motor.Aspecto.completo(memoria().getString("clase", "inicial")); }
++        @Override public byte[] leer(String n) { File f = new File(getFilesDir(), n); if (!f.isFile() || f.length() != 1024) return null; try (DataInputStream e = new DataInputStream(new FileInputStream(f))) { byte[] d = new byte[1024]; e.readFully(d); return d; } catch (IOException e) { return null; } }
++        @Override public int ajuste(String n, int si) { return memoria().getInt("bloques-" + n, si); }
++        @Override public void guardaAjuste(String n, int v) {
++            if (n.equals("apoyada")) { setRequestedOrientation(v == 1 ? ActivityInfo.SCREEN_ORIENTATION_LOCKED : ActivityInfo.SCREEN_ORIENTATION_FULL_USER); return; } memoria().edit().putInt("bloques-" + n, v).apply(); if (n.equals("luz")) { modoLuz = v; alumbrar(); } else if (n.equals("cuadros")) cuadros.setVisibility(v == 1 ? View.VISIBLE : View.GONE);
++        }
++        @Override public void enlace(String q, String d) {
++            switch (q) { case "clase": memoria().edit().putString("clase", d).apply(); break; case "interfaz": interfaz(false); break; case "version": mostrar(pFluidez); actualizar(); break; case "prueba": cubos.probar(d.equals("larga")); break; case "compartir": compartir(); break;
++                case "vincular": if (enlace != null) enlace.vincular(true); alPC("Buscando el PC. El código aparecerá en el televisor."); break; case "codigo": codigo.offer(d); break; case "frase": enviarTexto(FRASE); break; case "bluetooth": activarAzul(); break; case "visible": visible(); break; case "teclado": azul.espana = d.equals("españa"); break;
++                case "mueve": { String[] n = d.split(","); azul.mouse(0, Integer.parseInt(n[0]), Integer.parseInt(n[1]), 0); break; } case "toca": azul.mouse(1, 0, 0, 0); azul.mouse(0, 0, 0, 0); break; default: }
++        }
++        @Override public void cuadros(String t) { cuadros.setText(t); } @Override public void medido(String n, String t) { informe.pon("Bloques: " + n, t); decir("Listo. Los resultados están en «Compartir resultados»."); }
++        @Override public void avance(String t) { midiendoCubos = t != null; progreso.setVisibility(t == null ? View.GONE : View.VISIBLE); if (t != null) progreso.setText(t); } @Override public void falla(String q) { decir("Algo falló en Bloques: " + q); } @Override public String ambiente() { return Principal.this.ambiente(); }
++    };
++
++
+     // ---------- pantalla ----------
+     private int dp(float v) { return Piedra.dp(this, v); }
+     private TextView boton(String t, Runnable r) { return Piedra.boton(this, t, r); }
+@@ -93,6 +122,7 @@
+     }
+     private ScrollView panelFluidez() {
+         LinearLayout c = Piedra.columna(this); Piedra.pon(c, Piedra.texto(this, "Cómo se ve y cómo se mueve el libro.", 23, Piedra.TINTA), 8);
++        Piedra.pon(c, Piedra.texto(this, "Vista", 27, Piedra.COBRE), 14); Piedra.pon(c, Piedra.fila(this, boton("Libro en 3D", () -> interfaz(false)), boton("Bloques", () -> interfaz(true))), 4);
+         Piedra.pon(c, Piedra.texto(this, "Libro", 27, Piedra.COBRE), 14); tLibro = Piedra.texto(this, "", 25, Piedra.TINTA); Piedra.pon(c, tLibro, 4); Piedra.pon(c, boton("Elegir en el estante", this::abrirEstante), 6);
+         Piedra.pon(c, Piedra.texto(this, "Versión", 27, Piedra.COBRE), 14); tVersion = Piedra.texto(this, TENGO + " Con el PC vinculado puedo buscar una nueva.", 23, Piedra.TINTA); Piedra.pon(c, tVersion, 4); bVersion = boton("Buscar versión nueva", this::actualizar); Piedra.pon(c, bVersion, 6);
+         Piedra.pon(c, Piedra.texto(this, "Detalle", 27, Piedra.COBRE), 14); String[] n = {"", "Ligero", "Medio"}; for (int i = 1; i < 3; i++) { int k = i; bNivel[i] = boton(n[i], () -> libro.nivel(k)); } Piedra.pon(c, Piedra.fila(this, bNivel[1], bNivel[2]), 4);
+@@ -107,7 +137,7 @@
+     // brillo nocturno: baja la luz del libro y la de la pantalla; en automático lo decide el sensor de luz
+     private static final String[] LUZ = {"Brillo nocturno: automático", "Brillo nocturno: encendido", "Brillo nocturno: apagado"}; private int modoLuz; private boolean oscuro, noche; private long cambiaLuz;
+     private void alumbrar() { boolean n = modoLuz == 1 || modoLuz == 0 && oscuro; if (n == noche) return; noche = n; WindowManager.LayoutParams p = getWindow().getAttributes(); p.screenBrightness = n ? .13f : WindowManager.LayoutParams.BRIGHTNESS_OVERRIDE_NONE; getWindow().setAttributes(p); libro.suave(e -> e.noche = n); }
+-    private void recorrer() { guardarEstante(); mostrar(null); if (apoyada) apoyar(false); setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_LOCKED); libro.recorrer(() -> setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_FULL_USER)); }
++    private void recorrer() { if (enCubos) interfaz(false); guardarEstante(); mostrar(null); if (apoyada) apoyar(false); setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_LOCKED); libro.recorrer(() -> setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_FULL_USER)); }
+     private String cuandoLibros = ""; @Override public void recorrido(String t, boolean fin) { if (cuandoLibros.isEmpty()) cuandoLibros = new java.text.SimpleDateFormat("dd-MM-yyyy HH:mm", Locale.ROOT).format(new Date()) + (raiz.getWidth() > raiz.getHeight() ? ", acostada" : ", parada"); informe.pon("Prueba de los libros", "Empezó el " + cuandoLibros + (fin ? "" : ". Sin terminar") + "\nlibro;cuadros;1 % más lento (ms);atrasados (%);grados;aviso de calor;batería (%)\n" + t); if (!fin) return; cuandoLibros = ""; setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_FULL_USER); StringBuilder s = new StringBuilder("Cuadros por segundo · el 1 % más lento · grados · batería\n"); for (String l : t.trim().split("\n")) { String[] p = l.split(";"); if (p.length < 7) s.append(l).append('\n'); else s.append(bClase.getOrDefault(p[0], p[0])).append(":  ").append(p[1]).append("  ·  ").append(p[2]).append(" ms  ·  ").append(p[4]).append("  ·  ").append(p[6]).append(" %\n"); } tabla.setText(s.toString().trim()); if (panel != pFluidez) mostrar(pFluidez); }
+     private void medir(boolean larga) { guardarEstante(); mostrar(null); libro.medir(larga); }
+     private void compartir() { startActivity(Intent.createChooser(new Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, "Nexo Arcano " + VERSION + " en " + Build.MODEL + ", Android " + Build.VERSION.RELEASE + "\n\n" + informe.texto()), "Compartir resultados")); }
+@@ -134,10 +164,10 @@
+     // ---------- lo que hago en el libro y lo que contesta el juego ----------
+     private final Map<String, String> bClase = new LinkedHashMap<>(); private volatile int espera; private boolean primera = true; private final Object turno = new Object();
+     private SharedPreferences memoria() { return getSharedPreferences("libro", MODE_PRIVATE); }
+-    private void vestir(String id0) { String id = nexo.motor.Aspecto.completo(id0); if (!bClase.containsKey(id)) return; memoria().edit().putString("clase", id).apply(); marcarClase(id); libro.dato(s -> s.vestir(id)); }
++    private void vestir(String id0) { String id = nexo.motor.Aspecto.completo(id0); if (enCubos) { memoria().edit().putString("clase", id).apply(); cubos.vestir(id); } if (!bClase.containsKey(id)) return; memoria().edit().putString("clase", id).apply(); marcarClase(id); libro.dato(s -> s.vestir(id)); }
+     private String puesta = "inicial"; private void marcarClase(String id) { puesta = id; tLibro.setText(bClase.getOrDefault(id, "")); }
+     // ---------- el estante ----------
+-    private void abrirEstante() { if (bClase.isEmpty() || libro.midiendo()) return; mostrar(null); if (estante == null) { estante = new EstanteVista(this, new ArrayList<>(bClase.keySet()), new ArrayList<>(bClase.values()), new EstanteVista.Oyente() { @Override public void elegido(String id) { guardarEstante(); vestir(id); } @Override public void cerrado() { guardarEstante(); } }); raiz.addView(estante, raiz.indexOfChild(aviso), new FrameLayout.LayoutParams(-1, -1)); } libro.haz(Escena::cancelar); estante.abrir(puesta); libro.tapado = true; }
++    private void abrirEstante() { if (enCubos) interfaz(false); if (bClase.isEmpty() || libro.midiendo()) return; mostrar(null); if (estante == null) { estante = new EstanteVista(this, new ArrayList<>(bClase.keySet()), new ArrayList<>(bClase.values()), new EstanteVista.Oyente() { @Override public void elegido(String id) { guardarEstante(); vestir(id); } @Override public void cerrado() { guardarEstante(); } }); raiz.addView(estante, raiz.indexOfChild(aviso), new FrameLayout.LayoutParams(-1, -1)); } libro.haz(Escena::cancelar); estante.abrir(puesta); libro.tapado = true; }
+     private void guardarEstante() { libro.tapado = false; if (estante != null && estante.abierto()) estante.cerrar(); }
+     @Override public void listo(Escena s) {
+         s.avisos = new Escena.Avisos() { @Override public void pedir(String c, byte[] d) { Principal.this.pedir(c, d); } @Override public void guardar(String n, byte[] d) { envios.execute(() -> escribir(n, d)); } };
+@@ -152,7 +182,7 @@
+         byte[] d = datos.clone(); envios.execute(() -> { if (!enlace.enviar(Mensaje.pedido(id, clave, d))) contestar(id, false, "lugar"); }); ui.postDelayed(() -> contestar(id, false, "lugar"), 2500);
+     }
+     /** Solo vale la primera respuesta al último pedido. */
+-    private void contestar(int id, boolean si, String razon) { synchronized (turno) { if (espera != id) return; espera = 0; } libro.suave(s -> s.respuesta(si, razon)); }
++    private void contestar(int id, boolean si, String razon) { synchronized (turno) { if (espera != id) return; espera = 0; } if (enCubos) cubos.responder(si, razon); else libro.suave(s -> s.respuesta(si, razon)); }
+     @Override public void demostrado(String cual, String fila) { informe.pon("Dinámica " + cual, "dinámica;cuadros;1 % más lento (ms);atrasados (%);grados;aviso de calor;batería (%)\n" + fila); }
+     private void enviarTexto(String t) { envios.execute(() -> { int id = numero.getAndIncrement(); salidas.put(id, System.nanoTime()); if (enlace == null || !enlace.enviar(Mensaje.texto(id, t))) { salidas.remove(id); ui.post(() -> redResultado.setText("Todavía no hay un PC conectado.")); } }); }
+ 
+@@ -187,16 +217,16 @@
+     }
+ 
+     // ---------- red ----------
+-    @Override public void conectado(String d) { ui.post(() -> { conectada = true; nombre(10, "PC unido", Escena.UNIDO); redEstado.setText("Conectada con el PC."); marcador.setVisibility(View.GONE); if (enlace != null) enlace.vincular(false); decir("Tu PC y tu libro ya se conocen."); libro.haz(Escena::despertar); }); libro.suave(s -> s.palancaArriba = true); }
+-    @Override public void cortado(String m) { salidas.clear(); ui.post(() -> { conectada = false; nombre(10, "PC", Escena.CREMA); redEstado.setText("Se cortó. Se reconectará sola."); }); libro.suave(s -> s.palancaArriba = false); }
+-    @Override public void aviso(String t) { ui.post(() -> { redEstado.setText(t); marcador.setVisibility(View.GONE); }); }
++    @Override public void conectado(String d) { ui.post(() -> { conectada = true; nombre(10, "PC unido", Escena.UNIDO); redEstado.setText("Conectada con el PC."); alPC("Conectada con el PC."); marcador.setVisibility(View.GONE); if (enlace != null) enlace.vincular(false); decir("Tu PC y tu libro ya se conocen."); libro.haz(Escena::despertar); }); libro.suave(s -> s.palancaArriba = true); }
++    @Override public void cortado(String m) { salidas.clear(); ui.post(() -> { conectada = false; nombre(10, "PC", Escena.CREMA); redEstado.setText("Se cortó. Se reconectará sola."); alPC("Se cortó. Se reconectará sola."); }); libro.suave(s -> s.palancaArriba = false); }
++    @Override public void aviso(String t) { ui.post(() -> { redEstado.setText(t); alPC(t); marcador.setVisibility(View.GONE); }); }
+     @Override public void llego(Mensaje m) {
+         if (descarga != null && descarga.llego(m)) return;
+         if (m.tipo == Tipos.ACUSE) { Long s = salidas.remove(m.id()); if (s == null) return; long ms = Math.round((System.nanoTime() - s) / 1e6); List<Long> v = tiempos; if (v != null) { v.add(ms); return; } ui.post(() -> { redResultado.setText("Llegó y volvió la respuesta en " + ms + " ms."); if (panel != pPC) decir("Llegó a tu PC. Ida y vuelta: " + ms + " ms."); }); }
+         else if (m.tipo == Tipos.RESPUESTA_JUEGO && m.sano()) contestar(m.id(), m.si(), m.razon());
+-        else if (m.tipo == Tipos.ESTADO) for (String d : m.letras().split("\n")) { if (d.startsWith("libro=")) { String id = d.substring(6); ui.post(() -> vestir(id)); } else if (d.startsWith("mala=")) { boolean mala = d.equals("mala=si"); libro.dato(s -> s.malaSenda = mala); } else if (d.startsWith("brasa=")) try { float f = Math.max(0, Math.min(1, Float.parseFloat(d.substring(6)))); libro.dato(s -> s.brasa = f); } catch (NumberFormatException e) { /* dato dañado: se ignora */ } else if (d.equals("pide=letrero")) ui.post(() -> decir("El juego pide texto. Aquí aparecerá tu teclado.")); }
++        else if (m.tipo == Tipos.ESTADO) for (String d : m.letras().split("\n")) { if (d.startsWith("libro=")) { String id = d.substring(6); ui.post(() -> vestir(id)); } else if (d.startsWith("mala=")) { boolean mala = d.equals("mala=si"); libro.dato(s -> s.malaSenda = mala); ui.post(() -> { malaAhora = mala; if (cubos != null) cubos.mala(mala); }); } else if (d.startsWith("brasa=")) try { float f = Math.max(0, Math.min(1, Float.parseFloat(d.substring(6)))); libro.dato(s -> s.brasa = f); ui.post(() -> { brasaAhora = f; if (cubos != null) cubos.brasa(f); }); } catch (NumberFormatException e) { /* dato dañado: se ignora */ } else if (d.equals("pide=letrero")) ui.post(() -> decir("El juego pide texto. Aquí aparecerá tu teclado.")); }
+     }
+-    @Override public String pedirCodigo() throws IOException { codigo.clear(); ui.post(() -> { cifras.setLength(0); muestraCodigo.setText("_ _ _   _ _ _"); marcador.setVisibility(View.VISIBLE); redEstado.setText("Escribe el código que ves en el televisor."); if (panel != pPC) mostrar(pPC); }); try { return codigo.poll(90, TimeUnit.SECONDS); } catch (InterruptedException e) { throw new IOException(e); } }
++    @Override public String pedirCodigo() throws IOException { codigo.clear(); ui.post(() -> { cifras.setLength(0); muestraCodigo.setText("_ _ _   _ _ _"); marcador.setVisibility(View.VISIBLE); redEstado.setText("Escribe el código que ves en el televisor."); if (enCubos) cubos.pedirCodigo(); else if (panel != pPC) mostrar(pPC); }); try { return codigo.poll(90, TimeUnit.SECONDS); } catch (InterruptedException e) { throw new IOException(e); } }
+     private void cifra(String k) { if (k.equals("Borrar")) { if (cifras.length() > 0) cifras.setLength(cifras.length() - 1); } else if (k.equals("Listo")) { if (cifras.length() == 6) { codigo.offer(cifras.toString()); redEstado.setText("Comprobando…"); } return; } else if (cifras.length() < 6) cifras.append(k); StringBuilder s = new StringBuilder(); for (int i = 0; i < 6; i++) { s.append(i < cifras.length() ? cifras.charAt(i) : '_'); if (i < 5) s.append(i == 2 ? "   " : " "); } muestraCodigo.setText(s); }
+ 
+     // ---------- Bluetooth ----------
+@@ -221,6 +251,6 @@
+     @Override public void falla(String q) { decir("Algo falló en el libro: " + q); }
+     @Override public void onSensorChanged(SensorEvent e) {
+         if (e.sensor.getType() == Sensor.TYPE_LIGHT) { boolean o = oscuro ? e.values[0] < 25 : e.values[0] < 8; long t = SystemClock.uptimeMillis(); if (o == oscuro) cambiaLuz = t; else if (t - cambiaLuz > 3000) { oscuro = o; cambiaLuz = t; alumbrar(); } return; } // espera tres segundos: una sombra no cuenta
+-        int r = getDisplay() == null ? 0 : getDisplay().getRotation(); float x = e.values[0], y = e.values[1]; float a = r == Surface.ROTATION_90 ? -y : r == Surface.ROTATION_270 ? y : r == Surface.ROTATION_180 ? -x : x, b = r == Surface.ROTATION_90 ? x : r == Surface.ROTATION_270 ? -x : r == Surface.ROTATION_180 ? -y : y; float ix = Math.max(-1, Math.min(1, -a / 4.5f)), iy = Math.max(-1, Math.min(1, (b - 5) / 5)); libro.suave(s -> { s.inclinaX = ix; s.inclinaY = iy; }); }
++        int r = getDisplay() == null ? 0 : getDisplay().getRotation(); float x = e.values[0], y = e.values[1]; float a = r == Surface.ROTATION_90 ? -y : r == Surface.ROTATION_270 ? y : r == Surface.ROTATION_180 ? -x : x, b = r == Surface.ROTATION_90 ? x : r == Surface.ROTATION_270 ? -x : r == Surface.ROTATION_180 ? -y : y; float ix = Math.max(-1, Math.min(1, -a / 4.5f)), iy = Math.max(-1, Math.min(1, (b - 5) / 5)); if (enCubos) cubos.inclina(ix); else libro.suave(s -> { s.inclinaX = ix; s.inclinaY = iy; }); }
+     @Override public void onAccuracyChanged(Sensor s, int a) {}
+ }
+--- a/app/src/nexo/app/tres/HiloLibro.java
++++ b/app/src/nexo/app/tres/HiloLibro.java
+@@ -14,7 +14,7 @@
+     private long antes, desde, toque; private int cuantos, atrasados; private float peor; private volatile float hz = 60; private int salto;
+     private static final float[] ESCALA = {0, .70f, .78f, 1f};
+ 
+-    public HiloLibro(SurfaceView v, Recursos rec, Oyente o) { vista = v; this.rec = rec; oye = o; hilo.start(); h = new Handler(hilo.getLooper()); v.getHolder().addCallback(this); h.post(this::preparar); }
++    public HiloLibro(SurfaceView v, Recursos rec, Oyente o) { vista = v; this.rec = rec; oye = o; hilo.start(); h = new Handler(hilo.getLooper()); v.getHolder().addCallback(this); }
+ 
+     private void preparar() {
+         try {
+@@ -44,7 +44,8 @@
+     public void vaAGirar() { long t = System.nanoTime(); h.post(() -> { if (escena == null) return; escena.cancelar(); giroAntes = escena.huella(); giroListo = false; giro = t; }); }
+     @Override public void surfaceDestroyed(SurfaceHolder s) { java.util.concurrent.CountDownLatch c = new java.util.concurrent.CountDownLatch(1); h.post(() -> { if (motor != null) motor.sinSuperficie(); sup = null; c.countDown(); }); try { c.await(3, java.util.concurrent.TimeUnit.SECONDS); } catch (InterruptedException e) { Thread.currentThread().interrupt(); } }
+ 
+-    public void seguir() { h.post(() -> { if (!activo) { activo = true; antes = 0; toque = System.nanoTime(); reiniciarCuenta(); Choreographer.getInstance().postFrameCallback(this); } }); }
++    /** El libro se arma la primera vez que se muestra: si la persona usa Bloques, no gasta memoria. */
++    public void seguir() { h.post(() -> { if (escena == null) preparar(); if (!activo) { activo = true; antes = 0; toque = System.nanoTime(); reiniciarCuenta(); Choreographer.getInstance().postFrameCallback(this); } }); }
+     public void pausar() { h.post(() -> { activo = false; if (midiendo) cortar(); if (paseo != null) finPaseo("La prueba se interrumpió."); Choreographer.getInstance().removeFrameCallback(this); }); }
+     public void terminar() { h.post(() -> { activo = false; if (motor != null) motor.cerrar(); motor = null; }); hilo.quitSafely(); }
+ 

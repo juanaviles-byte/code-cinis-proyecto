@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id monarca_del_abismo
+nombre Monarca del Abismo
+pilares corrupcion
+frase Quien manda a la sombra camina delante de ella. No la obligues a quedarse. Dale un lugar.
+artefacto Corte de sombras
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 100708 201012 5c0a1a b8203a ff6474
+brasa apagada 45423f 5d5a57 3a3735 4c4845 605b57
+brasa mala 0a0808 1a1014 2a0a16 5a1028 8a1c3c

@@ -1,0 +1,67 @@
+# Cartas de criatura. id|nombre|cuesta|golpe|aguante|tinta|texto. Las primeras son las del mazo de cada clase; las demás se capturan.
+sobre|El Sobre|1|1|1||Al entrar, robas una carta.
+hongo|El Hongo|1|1|3||
+cuervo|El Cuervo|2|3|2||
+sota|La Sota|2|2|3||
+grabadora|La Grabadora|2|1|4||Al entrar, recuperas 2 de vida.
+lobo|El Lobo|3|3|4||
+arana|La Araña|3|2|4||Al entrar, la de enfrente no ataca este turno.
+caballero|El Caballero|4|4|4||
+golem|El Naipe|4|2|6||
+buho|El Búho|2|2|2||Al entrar, quita un pacto del rival.
+tortuga|La Tortuga|3|1|7||
+zorro|El Zorro|2|2|2||Al entrar, si tienes menos cartas que el rival, robas una.
+abeja|La Abeja|1|2|1||
+serpiente|La Serpiente|3|3|3||Al entrar, la de enfrente pierde 1 de golpe.
+ciervo|El Ciervo|4|3|5||Al entrar, recuperas 3 de vida.
+comodin|El Comodín|6|6|7||Rito: cuesta 1 menos por cada criatura tuya en la Ceniza, hasta 3.
++zombie|Zombi|2|2|4|corrupcion|
++husk|Zombi del desierto|2|2|4|corrupcion|
++drowned|Ahogado|2|2|4|naturaleza|
++skeleton|Esqueleto|2|3|2|sombras|
++stray|Esqueleto de la nieve|2|3|2|temple|
++wither_skeleton|Esqueleto del Wither|4|4|4|corrupcion|
++spider|Araña|1|2|2|naturaleza|
++cave_spider|Araña de cueva|2|3|2|sombras|
++creeper|Creeper|3|5|2|alquimia|
++enderman|Enderman|4|4|5|sombras|
++slime|Slime|1|1|3|alquimia|
++magma_cube|Cubo de magma|2|2|4|alquimia|
++blaze|Blaze|3|4|3|alquimia|
++phantom|Fantasma nocturno|3|4|2|sombras|
++guardian|Guardián|4|4|5|vigilia|
++hoglin|Hoglin|5|5|6|temple|
++ravager|Devastador|6|6|8|temple|
++shulker|Shulker|3|2|6|temple|
++witch|Bruja|3|2|4|alquimia|
++silverfish|Lepisma|1|1|2|oficio|
++endermite|Endermita|1|2|1|sombras|
++ghast|Ghast|5|6|4|corrupcion|
++piglin|Piglin|2|3|3|oficio|
++zombified_piglin|Piglin zombificado|3|4|3|corrupcion|
++wolf|Lobo|2|3|3|naturaleza|
++fox|Zorro|1|2|2|naturaleza|
++cat|Gato|1|1|3|vigilia|
++bee|Abeja|1|2|1|naturaleza|
++bat|Murciélago|1|1|1|vigilia|
++cow|Vaca|2|1|5|naturaleza|
++pig|Cerdo|1|1|3|naturaleza|
++sheep|Oveja|1|1|3|virtud|
++chicken|Gallina|1|1|2|virtud|
++rabbit|Conejo|1|1|2|virtud|
++horse|Caballo|3|3|5|temple|
++goat|Cabra|2|3|3|temple|
++frog|Rana|1|2|2|alquimia|
++axolotl|Ajolote|1|1|3|virtud|
++turtle|Tortuga|2|1|6|temple|
++squid|Calamar|1|1|3|vigilia|
++parrot|Loro|1|1|2|virtud|
++panda|Panda|4|3|7|virtud|
++polar_bear|Oso polar|4|5|5|temple|
++llama|Llama|2|2|4|oficio|
++strider|Lavagante|2|1|5|oficio|
++iron_golem|Gólem de hierro|6|5|9|oficio|
++snow_golem|Gólem de nieve|1|1|2|oficio|
++allay|Allay|1|1|2|virtud|
++mooshroom|Champivaca|2|1|5|naturaleza|
++dolphin|Delfín|2|3|3|vigilia|

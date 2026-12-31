@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["T", "H", "P"], "key": {"T": {"tag": "minecraft:planks"}, "H": {"item": "codecinis:hilo_rojo"}, "P": {"item": "minecraft:stick"}}, "result": {"item": "codecinis:carrete", "count": 1}}

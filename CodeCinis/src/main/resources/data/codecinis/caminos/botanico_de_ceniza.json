@@ -1,0 +1,76 @@
+{
+  "clase": 11,
+  "dificultad": 2,
+  "pilares": [
+    "naturaleza",
+    "alquimia"
+  ],
+  "habitos": [
+    "SIEMBRA",
+    "FUEGO",
+    "BESTIA"
+  ],
+  "eje": 5,
+  "oferta": "Prendes fuego y después siembras. La mayoría hace una sola de las dos, y mal.",
+  "frase": "Un incendio no es un final: es alguien preparando la tierra.",
+  "objeto": "Brote de Ceniza",
+  "lugar": "Tierra que quemaste tú, con cerco",
+  "vivencia": {
+    "hecho": "SIEMBRA",
+    "veces": 3,
+    "dias": 2,
+    "cuando": [
+      "tierra_quemada"
+    ]
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "TOCA",
+        "que": "#minecraft:dirt",
+        "veces": 4,
+        "dice": "Marca el cerco"
+      },
+      {
+        "gesto": "PON",
+        "que": "#minecraft:flowers",
+        "dice": "Lo que va a arder"
+      },
+      {
+        "gesto": "MANTEN",
+        "ticks": 40,
+        "dice": "Sopla y para a tiempo"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "SIEMBRA",
+    "veces": 1,
+    "cuando": [
+      "brota"
+    ]
+  },
+  "otra": {
+    "hecho": "ESCAMPA",
+    "veces": 1,
+    "cuando": [
+      "junto_a_lo_sembrado"
+    ]
+  },
+  "eco": {
+    "dice": "Plantar donde hubo fuego te devuelve algo de vida.",
+    "hecho": "SIEMBRA",
+    "cuando": [
+      "tierra_quemada"
+    ],
+    "efecto": "sana",
+    "cuanto": 2,
+    "descanso": 600
+  },
+  "despide": "Le dije al huerto que venías menos. Un brote se hizo el que no oía.",
+  "recibe": "Traes semillas en el pelo. No sé si es a propósito."
+}

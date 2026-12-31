@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": { "layer0": "codecinis:item/matraz_frio" },
+  "overrides": [
+    { "predicate": { "codecinis:presion": 0.33 }, "model": "codecinis:item/matraz_tibio" },
+    { "predicate": { "codecinis:presion": 0.66 }, "model": "codecinis:item/matraz_caliente" },
+    { "predicate": { "codecinis:presion": 1.0 }, "model": "codecinis:item/matraz_rojo_vivo" }
+  ]
+}

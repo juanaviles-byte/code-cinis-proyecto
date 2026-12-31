@@ -1,0 +1,40 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Todos los derechos reservados"
+
+[[mods]]
+modId="codecinis"
+version="15.0"
+displayName="Code Cinis"
+authors="juanaviles-byte"
+description='''Un libro vivo que nace entre cenizas y se escribe con lo que haces.'''
+
+[[dependencies.codecinis]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.codecinis]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+# Opcional. El libro se conserva al morir también si está en una de sus ranuras.
+[[dependencies.codecinis]]
+    modId="curios"
+    mandatory=false
+    versionRange="[5.14,)"
+    ordering="NONE"
+    side="BOTH"
+
+# Opcional. Con él, la tumba toma la forma de la clase de quien cayó. Sin él, no hay tumbas, como siempre.
+[[dependencies.codecinis]]
+    modId="gravestone"
+    mandatory=false
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="BOTH"

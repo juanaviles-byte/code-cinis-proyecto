@@ -1,0 +1,15 @@
+{
+  "id": "codecinis:relevo",
+  "index": 831,
+  "type": "conjuro",
+  "pillar": "virtud",
+  "margin": "lejos",
+  "cost": 10,
+  "effect": "codecinis:relevo",
+  "sources": [
+    {
+      "from": "la_clase",
+      "mark": "ceniza"
+    }
+  ]
+}

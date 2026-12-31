@@ -1,0 +1,4 @@
+id arquitecto_del_golem_hueco
+material experiencia polvo color=4a4d52,6d7177,93989f,bfc4ca
+gesto sube
+numero fdba4d

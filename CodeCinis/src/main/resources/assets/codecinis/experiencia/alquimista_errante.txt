@@ -1,0 +1,5 @@
+# Alquimista Errante: un líquido por cada lugar que pisas
+id alquimista_errante
+material experiencia liquido color=3f8f3a,d8b45a,3a7fd0,c8e4f0,8a4ab0,e07a30,5c7a3a
+gesto sube
+numero 7ce3db

@@ -1,0 +1,9 @@
+# clase|boton~orden: lo que puede pedir con una carta. Las que no salen solo la miran
+1|Llamarla~llama
+2|Llamarla~llama
+4|Llamarla~llama
+7|Llamarla~llama
+8|Llamarla~llama
+11|Llamarla~llama
+14|Llamarla~llama
+20|Llamarla~llama

@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:rendicion",
+ "index": 850,
+ "type": "conjuro",
+ "pillar": "virtud",
+ "margin": "lejos",
+ "cost": 10,
+ "effect": "codecinis:rendicion",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+# Canciller del Velo: limadura de laton que se ordena en una torre
+id arquitecto_del_sello
+material experiencia polvo color=103e40,2a7476,cb9b54,f0d49a
+gesto onda
+numero f0d49a

@@ -1,0 +1,25 @@
+{
+  "recetas": [
+    {"nombre": "fiel", "pasos": [
+      {"gesto": "PON", "que": "minecraft:iron_ingot", "dice": "Pon la cosa que vas a pesar"},
+      {"gesto": "PON", "que": "#codecinis:juez_dio", "dice": "Pon algo que da: carbón, trigo, manzana, antorcha"},
+      {"gesto": "PON", "que": "#codecinis:juez_quito", "dice": "Pon algo que quita: hueso, hilo, pólvora, pedernal"},
+      {"gesto": "CAMINA", "veces": 2, "dice": "Camina: en la luz absuelves, en la sombra condenas"},
+      {"gesto": "GOLPEA", "veces": 1, "dice": "Golpea para dictar"}],
+      "sale": "minecraft:iron_ingot", "cuantos": 1},
+    {"nombre": "pan", "pasos": [
+      {"gesto": "PON", "que": "minecraft:bread", "cuantos": 2, "dice": "Pon dos panes"},
+      {"gesto": "PON", "que": "#codecinis:juez_dio", "dice": "Pon algo que da: carbón, trigo, manzana, antorcha"},
+      {"gesto": "PON", "que": "#codecinis:juez_quito", "dice": "Pon algo que quita: hueso, hilo, pólvora, pedernal"},
+      {"gesto": "CAMINA", "veces": 2, "dice": "Camina: en la luz absuelves, en la sombra condenas"},
+      {"gesto": "GOLPEA", "veces": 1, "dice": "Golpea para dictar"}],
+      "sale": "minecraft:bread", "cuantos": 2},
+    {"nombre": "flecha", "pasos": [
+      {"gesto": "PON", "que": "minecraft:arrow", "cuantos": 8, "dice": "Pon ocho flechas"},
+      {"gesto": "PON", "que": "#codecinis:juez_dio", "dice": "Pon algo que da: carbón, trigo, manzana, antorcha"},
+      {"gesto": "PON", "que": "#codecinis:juez_quito", "dice": "Pon algo que quita: hueso, hilo, pólvora, pedernal"},
+      {"gesto": "CAMINA", "veces": 2, "dice": "Camina: en la luz absuelves, en la sombra condenas"},
+      {"gesto": "GOLPEA", "veces": 1, "dice": "Golpea para dictar"}],
+      "sale": "minecraft:arrow", "cuantos": 8}
+  ]
+}

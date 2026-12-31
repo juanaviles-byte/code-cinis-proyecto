@@ -1,0 +1,29 @@
+# pueblo o *|trae o vence|que|cuantos|como se dice
+herreros|trae|minecraft:coal|16|Trae 16 de carbón para la fragua
+herreros|trae|minecraft:raw_iron|12|Trae 12 de hierro sin fundir
+herreros|vence|minecraft:creeper|2|Vence a dos creepers que rondan los rieles
+copas|trae|minecraft:string|10|Trae 10 hilos para los puentes
+copas|vence|minecraft:spider|4|Vence a cuatro arañas que suben de noche
+hongal|trae|minecraft:bone_meal|16|Trae 16 de polvo de hueso para los hongos
+hongal|vence|minecraft:zombie|5|Vence a cinco zombis que pisan el hongal
+islas|trae|minecraft:cod|8|Trae 8 bacalaos
+islas|vence|minecraft:drowned|3|Vence a tres ahogados
+*|trae|minecraft:wheat|20|Trae 20 de trigo
+*|trae|minecraft:oak_log|16|Trae 16 troncos de roble
+*|vence|minecraft:zombie|5|Vence a cinco zombis
+*|vence|minecraft:skeleton|3|Vence a tres esqueletos
+llanura|trae|minecraft:iron_ingot|6|Trae 6 lingotes de hierro para las herramientas
+desierto|trae|minecraft:oak_log|12|Trae 12 troncos: aquí no hay madera
+sabana|trae|minecraft:water_bucket|1|Trae un cubo de agua para el aljibe
+nieve|trae|minecraft:coal|16|Trae 16 de carbón para la sala del fuego
+taiga|trae|minecraft:wheat|16|Trae 16 de trigo, que aquí no se da
+palafitos|trae|minecraft:cobblestone|24|Trae 24 de piedra para los pilotes
+palafitos|vence|minecraft:drowned|3|Vence a tres ahogados que rondan el muelle
+caleta|trae|minecraft:oak_log|16|Trae 16 troncos de roble para un bote
+caleta|vence|minecraft:drowned|3|Vence a tres ahogados que salen con la marea
+cerro|trae|minecraft:coal|12|Trae 12 de carbón para las cocinas
+cerro|vence|minecraft:skeleton|3|Vence a tres esqueletos de la ladera
+socavon|trae|minecraft:torch|24|Trae 24 antorchas para las galerías
+socavon|vence|minecraft:cave_spider|2|Vence a dos arañas de cueva
+cascada|trae|minecraft:wheat|16|Trae 16 de trigo: detrás del agua no crece
+cascada|vence|minecraft:zombie|5|Vence a cinco zombis de la entrada

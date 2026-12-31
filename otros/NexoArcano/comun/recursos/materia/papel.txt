@@ -1,0 +1,11 @@
+# Materia de lo que se quema en el papel: Mi trazo, Mi marca y Juramento.
+material ascua solido color=fff0b0,ffc850,ff8a20,e0500c
+material quemado solido color=2a1a12,1e120c,38241a,241610
+reaccion ascua vacio -> quemado vacio .03
+reaccion ascua quemado -> quemado quemado .025
+material pavesa polvo color=8f8a86,7a7571,a29c97,5a5450 densidad=5 resbala=.4
+reaccion pavesa vacio -> vacio vacio .012
+material llama fuego color=fff6c8,ffd050,ff9a24,c2500c vida=14 muere=pavesa:.12
+# Al jurar, la firma vuelve a arder y se hunde en el papel.
+material juramento solido color=fff6c8,ffd050,ff8a20,ffb040
+reaccion juramento vacio -> llama vacio .05

@@ -1,0 +1,18 @@
+# La materia del Baluarte del Temple: oro que llena las grietas de abajo hacia arriba y se endurece.
+material oro liquido color=ffd040,f8bc2c,ffe070,f0a820 cresta=fff6c0 densidad=12 reparte=24
+material oro_firme solido color=f0ac24,e09a1c,f8bc3a,d08a14
+material oro_vivo solido color=fff6c0,ffe890,ffffff
+material plomo polvo color=74706c,625e5a,86827e,565250 densidad=12 resbala=.35
+reaccion plomo vacio -> vacio vacio .008
+material hiel liquido color=1c1016,2a141c,0e080c densidad=12 reparte=8 lento=.4
+reaccion hiel vacio -> vacio vacio .004
+material golpe_oro fuego color=fffbe0,ffd860,f0ac24 vida=24
+material polvo_oro polvo color=ffd860,f0ac24,ffe890 densidad=7 resbala=.6
+reaccion polvo_oro vacio -> vacio vacio .02
+material polvo_piedra polvo color=5c565e,48434a,6a646c densidad=9 resbala=.3
+reaccion polvo_piedra vacio -> vacio vacio .02
+
+# El barrido: vetas de oro que dejan polvo de piedra.
+material barrido_vivo fuego color=fffbe0,ffd860,f0a020,8a5a0c vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=5c565e,48434a,f0ac24,6a646c densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

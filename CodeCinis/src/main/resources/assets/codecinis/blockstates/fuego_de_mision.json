@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "edad=0": [ { "model": "codecinis:block/fuego_de_mision_0" }, { "model": "codecinis:block/fuego_de_mision_1" } ],
+    "edad=1": [ { "model": "codecinis:block/fuego_de_mision_0" }, { "model": "codecinis:block/fuego_de_mision_1" } ],
+    "edad=2": [ { "model": "codecinis:block/fuego_de_mision_0" }, { "model": "codecinis:block/fuego_de_mision_1" } ],
+    "edad=3": { "model": "codecinis:block/rescoldo" }
+  }
+}

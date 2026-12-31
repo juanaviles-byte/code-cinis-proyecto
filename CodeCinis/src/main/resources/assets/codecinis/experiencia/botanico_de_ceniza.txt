@@ -1,0 +1,5 @@
+# Botánico de Ceniza: semillas que brotan en la ceniza
+id botanico_de_ceniza
+material experiencia polvo color=86c84a,7e7e86,f97316
+gesto quema
+numero bdeb7e

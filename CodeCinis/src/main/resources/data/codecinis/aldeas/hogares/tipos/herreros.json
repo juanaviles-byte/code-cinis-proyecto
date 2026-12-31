@@ -1,0 +1,27 @@
+{
+ "maderas": ["dark_oak", "spruce", "dark_oak"],
+ "colores": ["orange gray", "red gray", "yellow gray", "light_gray orange", "brown orange", "red light_gray", "orange brown"],
+ "cosas": {
+  "mesa": ["{m}_slab[type=top]", "polished_deepslate_slab[type=top] ~2", "waxed_cut_copper_slab[type=top] ~2", "smooth_stone_slab[type=top]"],
+  "velador": ["polished_deepslate", "{m}_planks", "smithing_table", "waxed_cut_copper"],
+  "silla": ["{m}_stairs[half=bottom] ~2", "polished_deepslate_stairs[half=bottom]", "deepslate_tile_stairs[half=bottom]"],
+  "taburete": ["{m}_slab[type=bottom]", "polished_deepslate_slab[type=bottom]"],
+  "fogon": ["furnace[lit=true] ~2", "blast_furnace[lit=true] ~2", "smoker[lit=true]"],
+  "barrica": ["barrel[facing=up]", "barrel ~2", "chest"],
+  "saco": ["coal_block", "deepslate_iron_ore", "raw_copper_block ~2", "farmersdelight:beetroot_crate"],
+  "poste": ["iron_bars", "chain", "{m}_fence"],
+  "viga": ["polished_basalt", "stripped_{m}_log"],
+  "repisa": ["{m}_trapdoor[half=top,open=false]", "polished_deepslate_slab[type=top]", "waxed_cut_copper_slab[type=top]"],
+  "ladrillo": ["deepslate_bricks", "polished_deepslate", "deepslate_tiles", "bricks"],
+  "luz_mesa": ["lantern ~3", "{c}_candle[candles=2,lit=true]"],
+  "luz_muro": ["wall_torch"],
+  "maceta": ["potted_brown_mushroom", "potted_fern", "potted_dead_bush"],
+  "planta": ["$vasija*", "coal_block", "potted_brown_mushroom"],
+  "agua": ["water_cauldron[level=3]"],
+  "comida": ["marco[facing=up]|item:mushroom_stew", "marco[facing=up]|item:baked_potato", "marco[facing=up]|item:bread", "marco[facing=up]|item:cooked_beef", "marco[facing=up]|item:bowl"],
+  "colgado": ["marco|item:iron_pickaxe", "marco|item:iron_ingot", "marco|item:copper_ingot", "marco|item:flint_and_steel", "marco|item:shears", "marco|item:iron_axe"],
+  "recuerdo": ["waxed_cut_copper", "raw_copper_block"]
+ },
+ "puede": ["dark_oak_*", "stripped_dark_oak_*", "*deepslate*", "polished_basalt", "basalt", "*copper*", "*_copper", "deepslate_iron_ore", "coal_block", "iron_bars", "anvil", "chipped_anvil", "damaged_anvil", "blast_furnace", "lightning_rod", "hopper", "smooth_stone*", "polished_*", "lava_cauldron", "rail"],
+ "jamas": ["*sandstone*", "sand", "potted_cactus", "*ice", "snow*", "*moss*", "mud_*", "*_mushroom_block", "mushroom_stem", "shroomlight", "*coral*", "melon", "honey*", "bee*", "azalea", "*_leaves", "bamboo*"]
+}

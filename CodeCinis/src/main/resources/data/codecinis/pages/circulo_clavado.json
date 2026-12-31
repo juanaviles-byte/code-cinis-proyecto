@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:circulo_clavado",
+ "index": 869,
+ "type": "conjuro",
+ "pillar": "virtud",
+ "margin": "lejos",
+ "cost": 14,
+ "effect": "codecinis:circulo_clavado",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+#!/bin/bash
+# Arma la app de esta edición: nombre, paquete, llave y archivo de actualización propios. Nada de aquí se ofrece a la tablet.
+# Uso: armar.sh versión número «qué trae». Con COMPILA=1 solo revisa que el código compile.
+set -e; cd "$(dirname "$0")"; R=../..; J="/c/Program Files/Microsoft/jdk-17.0.21.103-hotspot/bin"; S=C:/Users/PC/herramientas-android/sdk; B=$S/build-tools/36.0.0; P=$S/platforms/android-37.0/android.jar; VER=${1:?falta versión}; NUM=${2:?falta número}; O=salida/armado-$$; F=llave
+memoria() { local n=0; while [ "$(awk '/MemFree/{print $2}' /proc/meminfo)" -le 900000 ]; do n=$((n+1)); [ $n -lt 60 ] || { echo "Menos de 900 MB libres: me detengo antes de $1."; exit 3; }; sleep 4; done; echo "· $1"; }
+grep -q "VERSION = \"$VER\"" src/nexo/honor/app/Micelio.java || { echo "Micelio.java no dice $VER."; exit 1; }; mkdir -p $O/{gen,base,clases,dex,paquete,assets} entrega $F; trap 'rm -rf "$O"' EXIT
+python adapta.py $R $O/base "$VER"; $B/aapt2.exe compile --dir res -o $O/recursos.zip; $B/aapt2.exe link -o $O/sin.apk -I $P --manifest AndroidManifest.xml --java $O/gen --min-sdk-version 30 --target-sdk-version 34 --version-code $NUM --version-name $VER $O/recursos.zip
+memoria "compilar"; "$J/javac" -J-Xmx300m -encoding UTF-8 --release 11 -Xlint:-options -cp "$P" -d $O/clases $(find $R/comun/src $R/motor/src $R/bloques/src $R/bloques/app/src $R/app/src/nexo/app/tres $R/honor/clase src $O/base $O/gen -name '*.java'); [ -z "$COMPILA" ] || { echo "Compila."; exit 0; }
+"$J/jar" -J-Xmx100m cf $O/app.jar -C $O/clases .; memoria "convertir para Android"; "$J/java" -Xmx512m -cp $B/lib/d8.jar com.android.tools.r8.D8 --release --min-api 30 --lib $P --output $O/dex $O/app.jar; [ ! -f $O/dex/classes2.dex ] || { echo "No cabe en un solo archivo de código."; exit 1; }
+A=$O/paquete/assets; mkdir -p $A/comun $A/bloques; cp -r $R/motor/recursos/* $A/; cp -r $R/comun/recursos/fichas $R/comun/recursos/materia $A/comun/; tar c -C $R/bloques/recursos . | tar x -C $A/bloques; python clase.py $R $A; cp -r activos/micelio $A/; cp activos/maestro_fungico.jpg $A/tapas/; cp $O/dex/classes.dex $O/paquete/
+(cd $O/paquete && "$J/jar" -J-Xmx100m uf0M ../sin.apk $(find . -type f | sed 's|^\./||')); $B/zipalign.exe -f -P 16 4 $O/sin.apk $O/listo.apk
+# la llave de esta edición se crea una vez, queda fuera del guardado y no es la firma de Nexo Arcano
+[ -f $F/honor.p12 ] || { head -c 24 /dev/urandom | od -An -tx1 | tr -d ' \n' > $F/clave.txt; "$J/keytool" -genkeypair -keystore $F/honor.p12 -storetype PKCS12 -alias honor -keyalg RSA -keysize 3072 -validity 12000 -dname "CN=Nexo Fungico" -storepass:file $F/clave.txt 2>/dev/null; }
+"$J/java" -Xmx300m -jar $B/lib/apksigner.jar sign --ks $F/honor.p12 --ks-type PKCS12 --ks-key-alias honor --ks-pass file:$F/clave.txt --v4-signing-enabled false --out entrega/NexoFungico-$VER.apk $O/listo.apk
+"$J/java" -Xmx200m -jar $B/lib/apksigner.jar verify --verbose --print-certs entrega/NexoFungico-$VER.apk | grep -v 'SHA-1\|MD5' | head -8
+{ echo "edicion=honor"; echo "codigo=$NUM"; echo "nombre=$VER"; echo "archivo=NexoFungico-$VER.apk"; echo "huella=$(sha256sum entrega/NexoFungico-$VER.apk | cut -c1-64)"; echo "novedades=${3:-}"; } > entrega/actualizacion.properties; ls -l entrega

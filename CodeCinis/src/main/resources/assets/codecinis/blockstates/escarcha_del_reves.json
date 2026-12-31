@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "codecinis:block/escarcha_del_reves"
+   },
+   {
+    "model": "codecinis:block/escarcha_del_reves",
+    "y": 90
+   }
+  ]
+ }
+}

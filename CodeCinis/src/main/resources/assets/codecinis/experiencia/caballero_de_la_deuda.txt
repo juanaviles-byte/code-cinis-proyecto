@@ -1,0 +1,5 @@
+# Caballero de la Deuda: hierro al rojo que cierra eslabones
+id caballero_de_la_deuda
+material experiencia polvo color=c2410c,f97316,fdba4d,fff1c2
+gesto recorre
+numero d8445f

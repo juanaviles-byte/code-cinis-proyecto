@@ -1,0 +1,276 @@
+{
+  "FILO": [
+    {
+      "hecho": "GOLPEA",
+      "cuando": [
+        "muy_cerca"
+      ],
+      "puntos": 1
+    }
+  ],
+  "DISTANCIA": [
+    {
+      "hecho": "GOLPEA",
+      "cuando": [
+        "lejos"
+      ],
+      "puntos": 3
+    }
+  ],
+  "ESCUDO": [
+    {
+      "hecho": "BLOQUEA",
+      "cuando": [],
+      "puntos": 2
+    }
+  ],
+  "FIRME": [
+    {
+      "hecho": "VENCE",
+      "cuando": [
+        "vida_baja"
+      ],
+      "puntos": 5
+    },
+    {
+      "hecho": "BLOQUEA",
+      "cuando": [
+        "sin_retroceder"
+      ],
+      "puntos": 1
+    }
+  ],
+  "SIGILO": [
+    {
+      "hecho": "GOLPEA",
+      "cuando": [
+        "sin_ser_visto"
+      ],
+      "puntos": 4
+    }
+  ],
+  "NOCHE": [
+    {
+      "hecho": "VENCE",
+      "cuando": [
+        "noche"
+      ],
+      "puntos": 2
+    }
+  ],
+  "OSCURIDAD": [
+    {
+      "hecho": "VENCE",
+      "cuando": [
+        "oscuro"
+      ],
+      "puntos": 2
+    }
+  ],
+  "QUIETUD": [
+    {
+      "hecho": "QUIETO",
+      "cuando": [],
+      "puntos": 1
+    }
+  ],
+  "CARRERA": [
+    {
+      "hecho": "CORRE",
+      "cuando": [],
+      "puntos": 1
+    }
+  ],
+  "RUMBO": [
+    {
+      "hecho": "BIOMA",
+      "cuando": [],
+      "puntos": 4
+    }
+  ],
+  "ALTURA": [
+    {
+      "hecho": "QUIETO",
+      "cuando": [
+        "en_altura"
+      ],
+      "puntos": 3
+    }
+  ],
+  "CUIDADO": [
+    {
+      "hecho": "CURA",
+      "cuando": [
+        "a_otro"
+      ],
+      "puntos": 5
+    }
+  ],
+  "PROTEGE": [
+    {
+      "hecho": "PROTEGE",
+      "cuando": [],
+      "puntos": 5
+    }
+  ],
+  "BESTIA": [
+    {
+      "hecho": "VENCE",
+      "cuando": [
+        "con_bestia"
+      ],
+      "puntos": 4
+    }
+  ],
+  "MEZCLA": [
+    {
+      "hecho": "MEZCLA",
+      "cuando": [],
+      "puntos": 4
+    }
+  ],
+  "METAL": [
+    {
+      "hecho": "FUNDE",
+      "cuando": [],
+      "puntos": 2
+    },
+    {
+      "hecho": "HACE",
+      "cuando": [],
+      "puntos": 3
+    }
+  ],
+  "OBRA": [
+    {
+      "hecho": "PONE",
+      "cuando": [],
+      "puntos": 1
+    }
+  ],
+  "SIEMBRA": [
+    {
+      "hecho": "SIEMBRA",
+      "cuando": [],
+      "puntos": 2
+    }
+  ],
+  "FUEGO": [
+    {
+      "hecho": "PONE",
+      "cuando": [
+        "cerca_del_fuego"
+      ],
+      "puntos": 3
+    }
+  ],
+  "BUSCA": [
+    {
+      "hecho": "ABRE",
+      "cuando": [],
+      "puntos": 4
+    }
+  ],
+  "USO": [
+    {
+      "hecho": "QUIEBRA",
+      "cuando": [],
+      "puntos": 6
+    }
+  ],
+  "TRATO": [
+    {
+      "hecho": "INTERCAMBIA",
+      "cuando": [],
+      "puntos": 3
+    }
+  ],
+  "CUMPLE": [
+    {
+      "hecho": "CUMPLE",
+      "cuando": [],
+      "puntos": 6
+    }
+  ],
+  "ESTUDIO": [
+    {
+      "hecho": "VENCE",
+      "cuando": [
+        "especie_nueva_hoy"
+      ],
+      "puntos": 3
+    }
+  ],
+  "CONJURO": [
+    {
+      "hecho": "LANZA",
+      "cuando": [],
+      "puntos": 1
+    }
+  ],
+  "TORMENTA": [
+    {
+      "hecho": "VENCE",
+      "cuando": [
+        "mal_tiempo",
+        "a_cielo_abierto"
+      ],
+      "puntos": 4
+    }
+  ],
+  "AGUA": [
+    {
+      "hecho": "COME",
+      "cuando": [
+        "toma_agua"
+      ],
+      "puntos": 3
+    },
+    {
+      "hecho": "RECIBE",
+      "cuando": [
+        "sin_aire"
+      ],
+      "puntos": 4
+    }
+  ],
+  "DEUDA": [
+    {
+      "hecho": "PAGA",
+      "cuando": [],
+      "puntos": 6
+    }
+  ],
+  "PIEDRA": [
+    {
+      "hecho": "ROMPE",
+      "cuando": [
+        "piedra"
+      ],
+      "puntos": 1
+    }
+  ],
+  "PERDONA": [
+    {
+      "hecho": "PERDONA",
+      "cuando": [],
+      "puntos": 6
+    }
+  ],
+  "ALDEA": [
+    {
+      "hecho": "VENCE",
+      "cuando": [
+        "cerca_de_aldea"
+      ],
+      "puntos": 4
+    },
+    {
+      "hecho": "AMANECE",
+      "cuando": [
+        "cerca_de_aldea"
+      ],
+      "puntos": 3
+    }
+  ]
+}

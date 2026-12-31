@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " I ",
+  "CIC",
+  "PPP"
+ ],
+ "key": {
+  "I": {
+   "item": "minecraft:iron_ingot"
+  },
+  "C": {
+   "item": "minecraft:chain"
+  },
+  "P": {
+   "item": "minecraft:polished_deepslate"
+  }
+ },
+ "result": {
+  "item": "codecinis:percha"
+ }
+}

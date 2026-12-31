@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:apagon",
+ "index": 817,
+ "type": "conjuro",
+ "pillar": "sombras",
+ "margin": "ancho",
+ "cost": 10,
+ "effect": "codecinis:apagon",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

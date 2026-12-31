@@ -1,0 +1,106 @@
+{
+ "ambientocclusion": false,
+ "textures": {
+  "particle": "minecraft:block/rooted_dirt",
+  "tierra": "minecraft:block/rooted_dirt",
+  "luz": "minecraft:block/warped_wart_block",
+  "cuerpo": "codecinis:block/cama_cuerpo",
+  "cara": "codecinis:block/cama_cara",
+  "sombrero": "codecinis:block/cama_manso"
+ },
+ "elements": [
+  {
+   "from": [
+    4.0,
+    6,
+    6.5
+   ],
+   "to": [
+    7.0,
+    9,
+    9.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#cara",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#cuerpo"
+    },
+    "east": {
+     "texture": "#cuerpo"
+    },
+    "west": {
+     "texture": "#cuerpo"
+    }
+   }
+  },
+  {
+   "from": [
+    3.1,
+    8.6,
+    5.6
+   ],
+   "to": [
+    7.9,
+    9.8,
+    10.4
+   ],
+   "faces": {
+    "north": {
+     "texture": "#sombrero"
+    },
+    "south": {
+     "texture": "#sombrero"
+    },
+    "east": {
+     "texture": "#sombrero"
+    },
+    "west": {
+     "texture": "#sombrero"
+    },
+    "up": {
+     "texture": "#sombrero"
+    },
+    "down": {
+     "texture": "#sombrero"
+    }
+   }
+  },
+  {
+   "from": [
+    4.0,
+    9.8,
+    6.5
+   ],
+   "to": [
+    7.0,
+    11,
+    9.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#sombrero"
+    },
+    "south": {
+     "texture": "#sombrero"
+    },
+    "east": {
+     "texture": "#sombrero"
+    },
+    "west": {
+     "texture": "#sombrero"
+    },
+    "up": {
+     "texture": "#sombrero"
+    }
+   }
+  }
+ ]
+}

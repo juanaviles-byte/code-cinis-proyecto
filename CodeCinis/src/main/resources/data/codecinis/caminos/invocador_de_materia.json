@@ -1,0 +1,75 @@
+{
+  "clase": 7,
+  "dificultad": 4,
+  "pilares": [
+    "naturaleza",
+    "oficio"
+  ],
+  "habitos": [
+    "PIEDRA",
+    "OBRA",
+    "ESTUDIO"
+  ],
+  "eje": 5,
+  "oferta": "Le hablaste a una pared. No te rías, te oí. Lo raro es que la pared quedó mejor puesta.",
+  "frase": "Todo bloque estuvo antes en otra parte y tiene una opinión sobre eso.",
+  "objeto": "Bloque con Nombre",
+  "lugar": "Un bloque de tu primera casa",
+  "vivencia": {
+    "hecho": "ROMPE",
+    "veces": 4,
+    "distinto": "material",
+    "cuando": [
+      "puesto_por_el"
+    ]
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "GOLPEA",
+        "veces": 5,
+        "ticks": 10,
+        "dice": "Busca la veta"
+      },
+      {
+        "gesto": "PON",
+        "que": "#codecinis:bloque_propio",
+        "dice": "Otro encima"
+      },
+      {
+        "gesto": "GOLPEA",
+        "veces": 1,
+        "ticks": 0,
+        "dice": "Dile qué fue"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "PROTEGE",
+    "veces": 1,
+    "cuando": [
+      "con_constructo"
+    ]
+  },
+  "otra": {
+    "hecho": "PONE",
+    "veces": 1,
+    "cuando": [
+      "devuelto_a_su_lugar"
+    ]
+  },
+  "eco": {
+    "dice": "Un bloque recién puesto delante de ti para el primer golpe.",
+    "hecho": "PONE",
+    "cuando": [],
+    "efecto": "tapa",
+    "cuanto": 1,
+    "descanso": 300
+  },
+  "despide": "La pared de tu casa preguntó. Le dije que estabas de viaje.",
+  "recibe": "Antes de usar algo, pregúntale de dónde viene. La gente se corre un poco. Es normal."
+}

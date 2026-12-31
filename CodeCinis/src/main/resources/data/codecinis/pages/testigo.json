@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:testigo",
+ "index": 800,
+ "type": "conjuro",
+ "pillar": "virtud",
+ "margin": "lejos",
+ "cost": 12,
+ "effect": "codecinis:testigo",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

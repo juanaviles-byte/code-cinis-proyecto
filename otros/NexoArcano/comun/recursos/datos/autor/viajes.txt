@@ -1,0 +1,4 @@
+# solo la edicion del autor
+41|brote|Planta un hongo de paso|Entra por uno y sale por el otro|Hilos blancos entre los hongos
+42|puerta|Deja un corte en el aire|El corte se abre de pie y lo cruza|Lo hundido se ve en hueco
+44|rastro|Deja una gota de metal en el suelo|Se deshace aquí y se arma allá|Una fila de gotas que late

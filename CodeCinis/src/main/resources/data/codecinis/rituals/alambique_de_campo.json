@@ -1,0 +1,10 @@
+{
+  "id": "codecinis:alambique_de_campo",
+  "archetype": "codecinis:gran_alquimista",
+  "pattern": [
+    { "at": [2, 0, 0], "block": ["minecraft:cauldron", "minecraft:water_cauldron"] },
+    { "at": [2, -1, 0], "block": ["#minecraft:campfires", "minecraft:fire", "minecraft:lava"] },
+    { "at": [-2, 0, 0], "block": ["minecraft:lightning_rod"] }
+  ],
+  "offering": "minecraft:glass_bottle"
+}

@@ -1,0 +1,9 @@
+# Las ocho tintas. id|nombre|en la mesa|con tres iguales
+virtud|Virtud|El primer golpe no la toca.|Recuperas 2 de vida.
+vigilia|Vigilia|La de enfrente recibe 1 más.|Robas 2 cartas.
+alquimia|Alquimia|Al caer, estalla: 2 al frente.|2 de daño a todas las del rival.
+naturaleza|Naturaleza|Recupera 2 cada turno.|Las tuyas sanan y ganan 1 y 1.
+temple|Temple|Cada golpe le quita 1 menos.|Las tuyas ganan 2 de aguante.
+sombras|Sombras|Golpea directo al rival.|3 directo al rival.
+corrupcion|Corrupción|Cada golpe te cura 1 y la hace golpear 1 más fuerte.|3 directo al rival, y los recuperas.
+oficio|Oficio|Golpea otra vez con 2.|Las tuyas ganan 1 de golpe.

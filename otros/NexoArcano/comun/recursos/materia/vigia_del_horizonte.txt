@@ -1,0 +1,17 @@
+# La materia del Vigía del Horizonte: luz de estrellas que queda colgada en hilos, y la que sobra cae y se junta en los montes.
+material hilo_luz solido color=fff6d0,ffe8a0,d8e4ff,ffffff
+material polvo_luz polvo color=ffe8a0,fff6d0,b8ccff,8aa4e0 densidad=5 resbala=.5 lento=.35
+reaccion polvo_luz vacio -> vacio vacio .009
+material centella fuego color=ffffff,ffe8a0,ffc060,8aa4e0 vida=18 muere=polvo_luz:.25
+
+# Lo que queda cuando se apagan, cuando se rompen y cuando pasa una nube.
+material polvo_gris polvo color=74747e,5c5c66,8c8c96,4a4a54 densidad=9 resbala=.4
+reaccion polvo_gris vacio -> vacio vacio .009
+material luz_rota polvo color=d88ab0,a84a78,6a2a58,ffb0d0 densidad=7 resbala=.5
+reaccion luz_rota vacio -> vacio vacio .009
+material niebla gas color=d4dcf0a0,aab6d280,8c9abc50 vida=80 lento=.5
+
+# El barrido: un borde de luz que deja noche y estrellas.
+material barrido_vivo fuego color=ffffff,ffe8a0,8aa4ff,3a4a98 vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=1c2a58,2c3a6a,c87848,ffe8a0 densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

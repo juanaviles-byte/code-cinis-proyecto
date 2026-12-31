@@ -1,0 +1,462 @@
+{
+ "nombre": "Libro del Maestro del Crisol",
+ "orden": 24,
+ "clase": 19,
+ "tapa_frente": "c0",
+ "tapa_atras": "c0",
+ "lomo": "lomo_c",
+ "costilla": "costilla_c",
+ "esquinas": "esquina_c",
+ "esquinas_lomo": false,
+ "brasa": [
+  "alquimia",
+  "oficio"
+ ],
+ "materiales": {
+  "c0": {
+   "colores": [
+    "#2A1A16",
+    "#261714",
+    "#392A26",
+    "#221512"
+   ]
+  },
+  "c1": {
+   "colores": [
+    "#3A3338",
+    "#342E32",
+    "#484146",
+    "#302A2E"
+   ]
+  },
+  "c2": {
+   "colores": [
+    "#C4683C",
+    "#B05E36",
+    "#C8734A",
+    "#A15531"
+   ]
+  },
+  "c3": {
+   "colores": [
+    "#DC9C30",
+    "#C68C2B",
+    "#DEA33E",
+    "#B48027"
+   ]
+  },
+  "c4": {
+   "colores": [
+    "#4A4650",
+    "#433F48",
+    "#57535C",
+    "#3D3942"
+   ]
+  },
+  "c5": {
+   "colores": [
+    "#70727E",
+    "#656771",
+    "#7A7C87",
+    "#5C5D67"
+   ]
+  },
+  "c6": {
+   "colores": [
+    "#FF6A10"
+   ],
+   "patron": "liso",
+   "encendido": [
+    "#FFA670"
+   ]
+  },
+  "c7": {
+   "colores": [
+    "#FFCC48"
+   ],
+   "patron": "liso",
+   "encendido": [
+    "#FFE091"
+   ]
+  },
+  "c8": {
+   "colores": [
+    "#FFE07A"
+   ],
+   "patron": "liso",
+   "encendido": [
+    "#FFECAF"
+   ]
+  },
+  "c9": {
+   "colores": [
+    "#F0BA50",
+    "#D8A748",
+    "#F1BF5C",
+    "#C59942"
+   ]
+  },
+  "c10": {
+   "colores": [
+    "#D8845A",
+    "#C27751",
+    "#DB8D66",
+    "#B16C4A"
+   ]
+  },
+  "c11": {
+   "colores": [
+    "#5C5E6A",
+    "#53555F",
+    "#676974",
+    "#4B4D57"
+   ]
+  },
+  "c12": {
+   "colores": [
+    "#A85430",
+    "#974C2B",
+    "#AE603E",
+    "#8A4527"
+   ]
+  },
+  "c13": {
+   "colores": [
+    "#C08424",
+    "#AD7720",
+    "#C48D33",
+    "#9D6C1E"
+   ]
+  },
+  "lomo_c": {
+   "colores": [
+    "#2B1C18",
+    "#261915",
+    "#2F1E1A",
+    "#231613"
+   ]
+  },
+  "costilla_c": {
+   "colores": [
+    "#46312B",
+    "#513E38",
+    "#38241F"
+   ]
+  },
+  "esquina_c": {
+   "colores": [
+    "#D07A4A",
+    "#B36940",
+    "#D5875C"
+   ]
+  },
+  "pagina": {
+   "colores": [
+    "#E2D4C8",
+    "#DACDC1",
+    "#E9DFD6"
+   ]
+  },
+  "mancha": {
+   "colores": [
+    "#C5B8AE"
+   ]
+  },
+  "tinta": {
+   "colores": [
+    "#1C100C",
+    "#190E0B"
+   ],
+   "patron": "ruido",
+   "encendido": [
+    "#FFA040",
+    "#FFE0A0"
+   ]
+  }
+ },
+ "leyenda": {
+  "A": "c0",
+  "B": "c1",
+  "C": "c2",
+  "D": "c3",
+  "E": "c4",
+  "F": "c5",
+  "H": "c6",
+  "I": "c7",
+  "J": "c8",
+  "L": "c9",
+  "M": "c10",
+  "N": "c11",
+  "O": "c12",
+  "P": "c13"
+ },
+ "portada": [
+  "ACMMCCHIHCCMMMCC",
+  "AMMMMCHIHCCMMMCC",
+  "ACCCCCCJIHCCCCCC",
+  "ACCCOOCHIHOOOOCC",
+  "ACCCOOCIJCOOOOCC",
+  "AAFFNNFIJFFNNNFF",
+  "AAFFNNFFIHFNNNFF",
+  "AAFFFFFFIHFFFFFF",
+  "AAFFFFFFFIHFFFFF",
+  "AAFFFFFFJIHFFFFF",
+  "ALLLDDDDIHDPPDDD",
+  "DLLLDDDDIHDPPDDD",
+  "DDDDDDDHHDDDDDDD",
+  "DDDDPPPHJDDDLLLD",
+  "ADDDPPPDHIDDLLLD",
+  "ABBBBBBBHJBEEEBB",
+  "ABBBBBBBBHIEEEEB",
+  "ABBBBBBBBJHEEEBB",
+  "ABBBBBBBHIBBBAAB",
+  "ABBBBBBBHIBBBAAB"
+ ],
+ "piezas": [
+  {
+   "nombre": "relieve",
+   "en": "frente_tapa",
+   "pivote": [
+    8,
+    0,
+    10
+   ],
+   "cajas": [
+    {
+     "de": [
+      13.84,
+      -0.45,
+      -1.47
+     ],
+     "a": [
+      16.22,
+      1.45,
+      0.69
+     ],
+     "mat": "c4"
+    },
+    {
+     "de": [
+      11.78,
+      -0.25,
+      -1.91
+     ],
+     "a": [
+      14.16,
+      1.25,
+      -0.64
+     ],
+     "mat": "c4"
+    },
+    {
+     "de": [
+      15.3,
+      -0.25,
+      0.39
+     ],
+     "a": [
+      16.7,
+      1.25,
+      2.55
+     ],
+     "mat": "c4"
+    },
+    {
+     "de": [
+      14.43,
+      1.3,
+      -0.93
+     ],
+     "a": [
+      15.62,
+      1.7,
+      0.15
+     ],
+     "mat": "c10"
+    },
+    {
+     "de": [
+      15.03,
+      -0.25,
+      2.45
+     ],
+     "a": [
+      16.54,
+      1.25,
+      4.02
+     ],
+     "mat": "c4"
+    },
+    {
+     "de": [
+      10.16,
+      -0.25,
+      -1.76
+     ],
+     "a": [
+      11.89,
+      1.25,
+      -0.39
+     ],
+     "mat": "c4"
+    },
+    {
+     "de": [
+      12.92,
+      0.35,
+      3.14
+     ],
+     "a": [
+      15.19,
+      1.35,
+      4.51
+     ],
+     "mat": "c5"
+    },
+    {
+     "de": [
+      9.62,
+      0.35,
+      -0.64
+     ],
+     "a": [
+      11.14,
+      1.35,
+      1.23
+     ],
+     "mat": "c5"
+    },
+    {
+     "de": [
+      15.76,
+      -0.05,
+      -1.45
+     ],
+     "a": [
+      17.11,
+      1.05,
+      -0.51
+     ],
+     "mat": "c4"
+    },
+    {
+     "de": [
+      16.73,
+      -0.05,
+      -1.64
+     ],
+     "a": [
+      18.08,
+      1.05,
+      -0.71
+     ],
+     "mat": "c4"
+    },
+    {
+     "de": [
+      17.81,
+      -0.05,
+      -1.84
+     ],
+     "a": [
+      19.16,
+      1.05,
+      -0.91
+     ],
+     "mat": "c4"
+    },
+    {
+     "de": [
+      18.78,
+      -0.05,
+      -2.03
+     ],
+     "a": [
+      20.14,
+      1.05,
+      -1.1
+     ],
+     "mat": "c4"
+    },
+    {
+     "de": [
+      19.86,
+      -0.05,
+      -2.23
+     ],
+     "a": [
+      21.22,
+      1.05,
+      -1.3
+     ],
+     "mat": "c5"
+    },
+    {
+     "de": [
+      16.19,
+      -0.05,
+      0.07
+     ],
+     "a": [
+      17.32,
+      1.05,
+      1.1
+     ],
+     "mat": "c4"
+    },
+    {
+     "de": [
+      17.7,
+      -0.05,
+      1.37
+     ],
+     "a": [
+      18.84,
+      1.05,
+      2.4
+     ],
+     "mat": "c4"
+    },
+    {
+     "de": [
+      19.32,
+      -0.05,
+      2.66
+     ],
+     "a": [
+      20.46,
+      1.05,
+      3.69
+     ],
+     "mat": "c5"
+    },
+    {
+     "de": [
+      16.95,
+      -0.05,
+      0.72
+     ],
+     "a": [
+      18.08,
+      1.05,
+      1.75
+     ],
+     "mat": "c4"
+    },
+    {
+     "de": [
+      18.57,
+      -0.05,
+      2.01
+     ],
+     "a": [
+      19.7,
+      1.05,
+      3.04
+     ],
+     "mat": "c4"
+    }
+   ]
+  }
+ ]
+}

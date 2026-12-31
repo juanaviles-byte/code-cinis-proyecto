@@ -1,0 +1,77 @@
+{
+  "clase": 43,
+  "dificultad": 5,
+  "pilares": [
+    "oficio",
+    "temple"
+  ],
+  "habitos": [
+    "METAL",
+    "OBRA",
+    "CONJURO"
+  ],
+  "eje": 4,
+  "oferta": "Desarmaste algo que andaba bien, para ver si podía andar mejor. Y después anduvo. Eso no se perdona, se contrata.",
+  "frase": "Todo lo que llevas puesto lo hizo alguien. Mejor si fuiste tú.",
+  "objeto": "Gota de Piel",
+  "lugar": "Tu herrería: yunque, alto horno y caldero",
+  "vivencia": {
+    "hecho": "HACE",
+    "veces": 5,
+    "dias": 3,
+    "distinto": "pieza"
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "PON",
+        "que": "minecraft:iron_ingot",
+        "dice": "Hierro"
+      },
+      {
+        "gesto": "PON",
+        "que": "minecraft:copper_ingot",
+        "dice": "Cobre"
+      },
+      {
+        "gesto": "GOLPEA",
+        "veces": 4,
+        "ticks": 12,
+        "dice": "Dale forma"
+      },
+      {
+        "gesto": "MANTEN",
+        "ticks": 30,
+        "dice": "Que tome tu medida"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "RECIBE",
+    "veces": 1,
+    "cuando": [
+      "cubierto_por_lo_suyo"
+    ]
+  },
+  "otra": {
+    "hecho": "HACE",
+    "veces": 1,
+    "cuando": [
+      "para_otro"
+    ]
+  },
+  "eco": {
+    "dice": "La pieza que hiciste tú se gasta más lento.",
+    "hecho": "HACE",
+    "cuando": [],
+    "efecto": "cuida",
+    "cuanto": 1,
+    "descanso": 0
+  },
+  "despide": "Quedaron tres tornillos sobre la mesa. Sobraban o faltaban, nunca supe.",
+  "recibe": "No me digas qué quieres ser. Dime qué quieres que haga."
+}

@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id arquitecto_del_sello
+nombre Arquitecto del Sello
+pilares vigilia
+frase Una sola ley, y con buena letra. Aquí adentro la cumplen todos. Tú también. Sobre todo tú.
+artefacto Plano del sello
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 5c5a62 7a7680 5cb4dc b0e8ff ffffff
+brasa apagada 5a5856 6e6c6a 4c4a4a 5e5c5c 747270
+brasa mala 141216 1e1c22 181020 2e2238 4a3a58

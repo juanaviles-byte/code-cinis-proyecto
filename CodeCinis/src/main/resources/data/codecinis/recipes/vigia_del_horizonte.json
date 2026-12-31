@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "VCP",
+  "PSC",
+  " PV"
+ ],
+ "key": {
+  "V": {
+   "item": "minecraft:glass_pane"
+  },
+  "C": {
+   "item": "minecraft:copper_ingot"
+  },
+  "P": {
+   "item": "minecraft:paper"
+  },
+  "S": {
+   "item": "minecraft:string"
+  }
+ },
+ "result": {
+  "item": "codecinis:vigia_del_horizonte"
+ }
+}

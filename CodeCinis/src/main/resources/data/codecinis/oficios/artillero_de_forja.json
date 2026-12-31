@@ -1,0 +1,24 @@
+{
+ "recetas": [
+  {
+   "nombre": "capsula",
+   "dura": 120,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "minecraft:paper",
+     "dice": "Pon papel"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "PROPIO_A",
+     "veces": 1,
+     "dice": "L2 echa capas. R2 aprieta. R2 mantenido, la mecha"
+    }
+   ],
+   "sale": "minecraft:paper",
+   "raroDeCada100": 7,
+   "raro": "minecraft:fire_charge"
+  }
+ ]
+}

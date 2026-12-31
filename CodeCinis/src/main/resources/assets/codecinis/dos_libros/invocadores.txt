@@ -1,0 +1,50 @@
+# El duelo de invocadores. Lo que dice cada carta con estas reglas. id|en lo tuyo|en lo del rival. Con ~, una tinta: ~id|texto|con tres iguales. Con @, un escenario: @id|texto|tintas que lo aprovechan
+sobre|Al entrar, robas una carta.|
+grabadora|Al entrar, recuperas 1 de vida.|
+arana|Al entrar, la más fuerte del rival no ataca en su próximo turno.|
+buho|Al entrar, quita un pacto del rival.|
+zorro|Al entrar, si tienes menos cartas que el rival, robas una.|
+serpiente|Al entrar, la más fuerte del rival pierde 1 de golpe.|
+ciervo|Al entrar, recuperas 1 de vida.|
+comodin|Cuesta 1 menos por cada criatura tuya en la Ceniza, hasta 3.|
+caminante|Robas una carta.|Cambia su postura.
+mano|Ataca dos veces este turno.|Le quita 1 de golpe y se lo da a tu más fuerte.
+guardiana|El próximo golpe no la toca.|Pierde 1 de golpe y 1 de aguante.
+huerta|Gana 2 de aguante y recuperas 2 de vida.|Pierde 1 de golpe por cada criatura tuya.
+baluarte|Todas las tuyas ganan 1 de aguante.|Todas las del rival pierden 1 de aguante.
+maestro|Crece ahora: gana 1 y 1.|Pierde un crecimiento, o 2 de aguante.
+compadres|Gana 1 y 1 por cada otra criatura tuya.|Pierde 2 de aguante, o 4 si tienes dos criaturas.
+carreta|Gana 1 de golpe y cambia de postura.|Pierde 1 de golpe y cambia de postura.
+bestia|Este turno golpea el doble.|Tu más fuerte la golpea sin riesgo.
+farol|Robas una carta y rompes un pacto del rival.|Todo golpe le quita 1 más, para siempre.
+molino|Robas 2 cartas.|Vuelve a la mano del rival.
+balanza|Recuperas la mitad de la vida que te falta para igualarlo, hasta 4.|Su golpe y su aguante bajan al menor de los dos.
+volteado|Cambia golpe por aguante.|Cambia golpe por aguante.
+cosecha|La entregas: robas 2 y recuperas 3 de vida.|Cae si le quedan 3 de aguante o menos.
+aguas|Todas las tuyas recuperan 2 de aguante.|Pierde 2 de aguante y los gana tu más fuerte.
+trato|Pagas 3 de vida: gana 2 y 3.|Pagas 3 de vida: pierde 5 de aguante.
+torre|Gana 3 de aguante.|Pierde 3 de aguante.
+estrella|Se recupera entera y recuperas 3 de vida.|Pierde 2 de golpe.
+luna|Este turno golpea directo al rival.|No ataca en su próximo turno.
+sol|Gana 2 de golpe.|Le borra las tintas.
+campana|Vuelve la última criatura de tu Ceniza.|Pierde 2 de aguante y el rival, una carta.
+arbol|Todas las tuyas ganan 2 y 2.|Todas las del rival pierden 3 de aguante.
+juramento|Cuando una tuya vaya a caer, queda con 1. Salta solo.|
+deuda|Cuando te golpeen directo, esa criatura pierde 3 de aguante.|
+silencio|Anula un conjuro o un cambio de escenario del rival.|
+espada|Gana 2 de golpe.|
+escudo|Gana 3 de aguante.|
+~virtud|El primer golpe no la toca.|Recuperas 1 de vida.
+~vigilia|Al atacar a otra criatura, golpea con 1 más.|Robas 2 cartas.
+~alquimia|Al caer, estalla: quita 1 a quien la venció.|1 menos de aguante a todas las del rival.
+~naturaleza|Al empezar tu turno, recupera 2 de aguante.|Las tuyas ganan 1 y 1.
+~temple|En guardia, cada golpe le quita 1 menos, y devuelve 1.|Las tuyas ganan 1 y 2.
+~sombras|Puede golpear directo con la mitad de su fuerza.|3 directo al rival.
+~corrupcion|Al vencer a otra, gana 1 de golpe.|2 directo al rival, y los recuperas.
+~oficio|Al atacar, además le quita 1 de vida al rival.|Las tuyas ganan 1 de golpe.
+@pradera|Las de Naturaleza y Virtud golpean con 1 más.|naturaleza,virtud
+@cueva|Las de Sombras y Vigilia golpean con 1 más.|sombras,vigilia
+@lava|Al empezar cada turno, pierden 1 de aguante las que no sean de Alquimia o Corrupción.|alquimia,corrupcion
+@nieve|Todas golpean con 1 menos, salvo las de Temple.|temple
+@desierto|Nadie se cura. Las de Oficio golpean con 1 más.|oficio
+@aldea|Al empezar tu turno, si tienes menos vida que el rival, recuperas 1.|virtud,oficio

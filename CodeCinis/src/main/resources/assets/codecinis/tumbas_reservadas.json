@@ -1,0 +1,200 @@
+{
+ "tumbas": {
+  "redentor_de_ceniza": {
+   "modelo": "codecinis:block/tumba/redentor_de_ceniza",
+   "placa": {
+    "x": 8.0,
+    "y": 4.25,
+    "z": 8.2,
+    "ancho": 12.0
+   },
+   "gema": "#E9E4D8",
+   "cubierta_para_otros": true
+  },
+  "heraldo_caido": {
+   "modelo": "codecinis:block/tumba/heraldo_caido",
+   "placa": {
+    "x": 8.0,
+    "y": 4.25,
+    "z": 9,
+    "ancho": 12.0
+   },
+   "gema": "#8C929E",
+   "cubierta_para_otros": true
+  },
+  "martir_del_voto": {
+   "modelo": "codecinis:block/tumba/martir_del_voto",
+   "placa": {
+    "x": 8.0,
+    "y": 4.25,
+    "z": 9.2,
+    "ancho": 12.0
+   },
+   "gema": "#C23A36",
+   "cubierta_para_otros": true
+  },
+  "usurero_de_almas": {
+   "modelo": "codecinis:block/tumba/usurero_de_almas",
+   "placa": {
+    "x": 8.0,
+    "y": 4.25,
+    "z": 8,
+    "ancho": 12.0
+   },
+   "gema": "#D9A73A",
+   "cubierta_para_otros": true
+  },
+  "cronista_del_primer_trazo": {
+   "modelo": "codecinis:block/tumba/cronista_del_primer_trazo",
+   "placa": {
+    "x": 8.0,
+    "y": 4.25,
+    "z": 8.8,
+    "ancho": 12.0
+   },
+   "gema": "#D8C79A",
+   "cubierta_para_otros": true
+  },
+  "asesino_del_vapor": {
+   "modelo": "codecinis:block/tumba/asesino_del_vapor",
+   "placa": {
+    "x": 6.8,
+    "y": 4.25,
+    "z": 9,
+    "ancho": 10.0
+   },
+   "gema": "#C9D6DC",
+   "cubierta_para_otros": true
+  },
+  "templario_elemental": {
+   "modelo": "codecinis:block/tumba/templario_elemental",
+   "placa": {
+    "x": 8.0,
+    "y": 4.25,
+    "z": 9,
+    "ancho": 12.0
+   },
+   "gema": "#7FB7D8",
+   "cubierta_para_otros": true
+  },
+  "amo_de_la_caceria_salvaje": {
+   "modelo": "codecinis:block/tumba/amo_de_la_caceria_salvaje",
+   "placa": {
+    "x": 8.0,
+    "y": 4.25,
+    "z": 8.5,
+    "ancho": 12.0
+   },
+   "gema": "#7C9B4A",
+   "cubierta_para_otros": true
+  },
+  "monje_de_la_ceniza_calma": {
+   "modelo": "codecinis:block/tumba/monje_de_la_ceniza_calma",
+   "placa": {
+    "x": 8.0,
+    "y": 4.25,
+    "z": 9,
+    "ancho": 11.4
+   },
+   "gema": "#A8A29A",
+   "cubierta_para_otros": true
+  },
+  "ballestero_exorcista": {
+   "modelo": "codecinis:block/tumba/ballestero_exorcista",
+   "placa": {
+    "x": 8.0,
+    "y": 4.25,
+    "z": 9.2,
+    "ancho": 12.0
+   },
+   "gema": "#C98A5A",
+   "cubierta_para_otros": true
+  },
+  "custodio_de_reliquias": {
+   "modelo": "codecinis:block/tumba/custodio_de_reliquias",
+   "placa": {
+    "x": 8.0,
+    "y": 4.2,
+    "z": 8.5,
+    "ancho": 12.0
+   },
+   "gema": "#E0B84C",
+   "cubierta_para_otros": true
+  },
+  "escultor_de_serafines": {
+   "modelo": "codecinis:block/tumba/escultor_de_serafines",
+   "placa": {
+    "x": 8.0,
+    "y": 4.25,
+    "z": 9.6,
+    "ancho": 12.0
+   },
+   "gema": "#F1ECE2",
+   "cubierta_para_otros": true
+  },
+  "tejedor_de_quimeras": {
+   "modelo": "codecinis:block/tumba/tejedor_de_quimeras",
+   "placa": {
+    "x": 8.0,
+    "y": 4.25,
+    "z": 8.6,
+    "ancho": 12.0
+   },
+   "gema": "#4F9C8C",
+   "cubierta_para_otros": true
+  },
+  "arquitecto_del_golem_hueco": {
+   "modelo": "codecinis:block/tumba/arquitecto_del_golem_hueco",
+   "placa": {
+    "x": 8.0,
+    "y": 4.25,
+    "z": 10,
+    "ancho": 12.0
+   },
+   "gema": "#B58A5E",
+   "cubierta_para_otros": true
+  },
+  "fundidor_de_juramentos": {
+   "modelo": "codecinis:block/tumba/fundidor_de_juramentos",
+   "placa": {
+    "x": 8.0,
+    "y": 4.25,
+    "z": 8.2,
+    "ancho": 12.0
+   },
+   "gema": "#D9DDE2",
+   "cubierta_para_otros": true
+  },
+  "maestro_fungico": {
+   "modelo": "codecinis:block/tumba/maestro_fungico",
+   "placa": {
+    "x": 8.0,
+    "y": 3.25,
+    "z": 11.4,
+    "ancho": 12.0
+   },
+   "gema": "#2FC4BE",
+   "cubierta_para_otros": true
+  },
+  "soberano_de_la_sima": {
+   "modelo": "codecinis:block/tumba/soberano_de_la_sima",
+   "placa": {
+    "x": 8.0,
+    "y": 4.25,
+    "z": 11,
+    "ancho": 12.0
+   },
+   "gema": "#9B5DE0",
+   "cubierta_para_otros": true
+  },
+  "cubierta": {
+   "modelo": "codecinis:block/tumba/cubierta",
+   "placa": {
+    "x": 8.0,
+    "y": 4.25,
+    "z": 9.6,
+    "ancho": 12.0
+   }
+  }
+ }
+}

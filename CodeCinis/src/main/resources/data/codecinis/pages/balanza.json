@@ -1,0 +1,10 @@
+{
+  "id": "codecinis:balanza",
+  "index": 821,
+  "type": "conjuro",
+  "pillar": "sombras",
+  "margin": "lejos",
+  "cost": 10,
+  "effect": "codecinis:balanza",
+  "sources": [ { "from": "la_clase", "mark": "ceniza" } ]
+}

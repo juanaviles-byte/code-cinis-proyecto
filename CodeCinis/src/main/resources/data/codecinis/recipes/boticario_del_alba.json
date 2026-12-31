@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " K ",
+  "GFG",
+  " M "
+ ],
+ "key": {
+  "K": {
+   "item": "minecraft:chain"
+  },
+  "G": {
+   "item": "minecraft:gold_nugget"
+  },
+  "F": {
+   "item": "minecraft:glass_bottle"
+  },
+  "M": {
+   "tag": "minecraft:small_flowers"
+  }
+ },
+ "result": {
+  "item": "codecinis:boticario_del_alba"
+ }
+}

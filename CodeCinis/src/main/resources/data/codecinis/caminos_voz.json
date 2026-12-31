@@ -1,0 +1,45 @@
+{
+  "indole": {
+    "guia": "Hay un camino que te calza. Míralo con calma.",
+    "bufon": "Tengo tres ideas. Dos son malas. No diré cuáles.",
+    "erudito": "He tomado notas. Propongo tres caminos.",
+    "severo": "Hay que decidir. Yo ya hice mi parte.",
+    "tentador": "Mira lo que podrías ser. Solo mira, no cuesta nada mirar.",
+    "salvaje": "Olí tres rastros. Uno es tuyo.",
+    "melancolico": "Todos los que llevé eligieron algo. Te toca.",
+    "temeroso": "Si te ofrezco esto, ¿prometes no enojarte?"
+  },
+  "tonos": {
+    "crecer": [
+      "Lo que traes sirve. Vamos a ponerle otro nombre.",
+      "Es casi lo mismo, con otra puntería.",
+      "No partes de cero. Partes de uno, uno y medio."
+    ],
+    "dudar": [
+      "¿Seguro? Esto queda al otro lado de lo que eras.",
+      "Hace una semana te habrías reído de esta idea.",
+      "Te lo ofrezco igual. Pero contéstame algo primero."
+    ],
+    "volver": [
+      "Tu sitio sigue marcado en el polvo.",
+      "Se acuerdan de ti. De cómo te fuiste, también.",
+      "La mano no se olvidó. Tú, un poco."
+    ],
+    "traicionar": [
+      "Si haces eso, se va a notar. Te aviso una vez.",
+      "Ya está. No lo borro; lo escribí con la tinta de siempre.",
+      "Van a cerrar la puerta cuando pases. Tienen motivo."
+    ]
+  },
+  "volver_bien": [
+    "Lo dijiste frente a alguien. Es la parte difícil.",
+    "Arreglaste algo parecido a lo que rompiste.",
+    "Pasó el tiempo que tenía que pasar. Queda la cicatriz, y queda bien."
+  ],
+  "contra": [
+    "Esto no se te parece en nada. Por eso lo pongo.",
+    "De esto no has hecho nada. Hay gente que empieza así.",
+    "El tercero es para llevarte la contra. Es parte de mi trabajo.",
+    "No lo veo contigo. Me he equivocado antes. Una vez."
+  ]
+}

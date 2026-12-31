@@ -1,0 +1,20 @@
+{
+ "maderas": ["birch", "oak", "birch", "spruce"],
+ "colores": ["light_blue white", "red white", "cyan white", "yellow light_blue", "white cyan", "orange cyan", "white red"],
+ "cosas": {
+  "mesa": ["{m}_slab[type=top] ~2", "barrel[facing=up]", "{m}_trapdoor[half=top,open=false] ~2"],
+  "velador": ["barrel[facing=up] ~2", "{m}_planks"],
+  "taburete": ["{m}_slab[type=bottom]", "barrel[facing=up]"],
+  "barrica": ["barrel ~2", "barrel[facing=up] ~2", "farmersdelight:wooden_basket"],
+  "saco": ["dried_kelp_block ~3", "calcite", "farmersdelight:potato_crate"],
+  "ladrillo": ["smooth_sandstone", "cobblestone", "bricks"],
+  "luz_mesa": ["lantern ~3", "{c}_candle[candles=2,lit=true]"],
+  "maceta": ["potted_oxeye_daisy", "potted_dead_bush", "potted_azure_bluet", "potted_bamboo"],
+  "planta": ["dried_kelp_block", "$vasija*", "potted_bamboo"],
+  "comida": ["marco[facing=up]|item:cooked_cod", "marco[facing=up]|item:dried_kelp", "marco[facing=up]|item:baked_potato", "marco[facing=up]|item:cooked_salmon", "marco[facing=up]|item:glass_bottle"],
+  "colgado": ["marco|item:cod", "marco|item:salmon", "marco|item:fishing_rod", "marco|item:nautilus_shell", "marco|item:dried_kelp", "marco|item:pufferfish", "marco|item:string"],
+  "recuerdo": ["dried_kelp_block", "dead_brain_coral_block", "potted_bamboo"]
+ },
+ "puede": ["birch_*", "stripped_birch_*", "dried_kelp_block", "calcite", "*sandstone*", "dead_*_coral*", "*_stained_glass*", "scaffolding", "sea_pickle", "sand"],
+ "jamas": ["*moss*", "*ice", "snow*", "*copper*", "deepslate*", "*blackstone*", "*_mushroom*", "mushroom_stem", "shroomlight", "mud_*", "mangrove_*", "jungle_*", "melon", "honey*", "bee*", "anvil"]
+}

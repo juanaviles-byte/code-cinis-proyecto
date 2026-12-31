@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id destilador_sombrio
+nombre Destilador Sombrío
+pilares sombras alquimia
+frase Aquí adentro respiras solo tú. No te quedes mucho: a la larga, tampoco.
+artefacto Campana de niebla
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 141c22 26343c 7a3cd0 ff8a1c c8a0ff
+brasa apagada 484e52 5c6468 3a4044 50585c 666e72
+brasa mala 0a080c 181018 2a0c16 501424 7c2030

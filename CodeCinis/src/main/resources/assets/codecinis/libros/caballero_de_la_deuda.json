@@ -1,0 +1,922 @@
+{
+ "nombre": "Libro del Caballero de la Deuda",
+ "orden": 4,
+ "tapa_frente": "cuero_deuda",
+ "tapa_atras": "cuero_deuda",
+ "lomo": "cuero_deuda_oscuro",
+ "costilla": "cuero_deuda",
+ "cierre": {
+  "z": 7,
+  "largo": 5
+ },
+ "materiales": {
+  "cuero_deuda": {
+   "colores": [
+    "#8A4A28",
+    "#A0562C",
+    "#6E3A22",
+    "#B86A38"
+   ]
+  },
+  "cuero_deuda_oscuro": {
+   "colores": [
+    "#6E3A22",
+    "#5E3019",
+    "#7C4426"
+   ]
+  },
+  "cobre_deuda": {
+   "colores": [
+    "#D07850",
+    "#C46C48",
+    "#DE8C60"
+   ]
+  },
+  "deuda_roja": {
+   "colores": [
+    "#D8281E",
+    "#C02018"
+   ],
+   "patron": "ruido",
+   "encendido": [
+    "#FF4A30",
+    "#FF2A18"
+   ]
+  },
+  "pagina": {
+   "colores": [
+    "#C49A72",
+    "#BC9069",
+    "#CBA37C"
+   ]
+  },
+  "mancha": {
+   "colores": [
+    "#9E7650",
+    "#946C48"
+   ]
+  },
+  "tinta": {
+   "colores": [
+    "#3A2420",
+    "#2E1C1A"
+   ],
+   "patron": "ruido",
+   "encendido": [
+    "#FF5A2A",
+    "#FFB060"
+   ]
+  },
+  "adorno_a": {
+   "colores": [
+    "#6A6668",
+    "#5C595B",
+    "#7A7678"
+   ]
+  },
+  "adorno_b": {
+   "colores": [
+    "#39373A"
+   ],
+   "patron": "liso"
+  },
+  "adorno_c": {
+   "colores": [
+    "#8A5A3C"
+   ],
+   "patron": "liso"
+  }
+ },
+ "leyenda": {
+  "l": "cuero_deuda",
+  "c": "cobre_deuda",
+  "r": "deuda_roja",
+  "h": "hierro",
+  "x": "hueco_hierro"
+ },
+ "portada": [
+  "lllllllllllccccc",
+  "llllllllllllcccc",
+  "llllllllrllllccc",
+  "lllllllllllrllll",
+  "llllllllllllllll",
+  "llllllllllllllll",
+  "llllllllllllllll",
+  "llllllllllllllll",
+  "llllllllllllllll",
+  "lllllllrllllllll",
+  "lllllllrllllllll",
+  "llllllllllllllll",
+  "llllllllllllllll",
+  "llllllllllllllll",
+  "llllllllllllllll",
+  "llllllllllllllll",
+  "llllllllllllllrl",
+  "llllllllllllllll",
+  "llllllllllllllll",
+  "llllllllllllllll"
+ ],
+ "piezas": [
+  {
+   "nombre": "cadenas_izq",
+   "en": "frente_tapa",
+   "pivote": [
+    4,
+    0,
+    10
+   ],
+   "cajas": [
+    {
+     "de": [
+      -0.6,
+      0,
+      4.5
+     ],
+     "a": [
+      3.6,
+      0.9,
+      7.5
+     ],
+     "mat": "hierro",
+     "caras": {
+      "+y": [
+       "hhhh",
+       "hxxh",
+       "hhhh"
+      ]
+     }
+    },
+    {
+     "de": [
+      3.2,
+      0.2,
+      5.4
+     ],
+     "a": [
+      6.2,
+      1.2,
+      6.6
+     ],
+     "mat": "hierro"
+    },
+    {
+     "de": [
+      5.8,
+      0,
+      4.5
+     ],
+     "a": [
+      9.8,
+      0.9,
+      7.5
+     ],
+     "mat": "hierro",
+     "caras": {
+      "+y": [
+       "hhhh",
+       "hxxh",
+       "hhhh"
+      ]
+     }
+    },
+    {
+     "de": [
+      -0.6,
+      0,
+      12.5
+     ],
+     "a": [
+      3.6,
+      0.9,
+      15.5
+     ],
+     "mat": "hierro",
+     "caras": {
+      "+y": [
+       "hhhh",
+       "hxxh",
+       "hhhh"
+      ]
+     }
+    },
+    {
+     "de": [
+      3.2,
+      0.2,
+      13.4
+     ],
+     "a": [
+      6.2,
+      1.2,
+      14.6
+     ],
+     "mat": "hierro"
+    },
+    {
+     "de": [
+      5.8,
+      0,
+      12.5
+     ],
+     "a": [
+      9.8,
+      0.9,
+      15.5
+     ],
+     "mat": "hierro",
+     "caras": {
+      "+y": [
+       "hhhh",
+       "hxxh",
+       "hhhh"
+      ]
+     }
+    }
+   ],
+   "mov": [
+    {
+     "canal": "abrir",
+     "claves": [
+      {
+       "t": 0.1
+      },
+      {
+       "t": 0.3,
+       "pos": [
+        -1.4,
+        0,
+        0
+       ],
+       "suave": "sale"
+      }
+     ]
+    },
+    {
+     "canal": "lanzar",
+     "claves": [
+      {
+       "t": 0
+      },
+      {
+       "t": 0.15,
+       "pos": [
+        0.5,
+        0,
+        0
+       ],
+       "suave": "sale"
+      },
+      {
+       "t": 0.5,
+       "pos": [
+        -0.2,
+        0,
+        0
+       ]
+      },
+      {
+       "t": 1,
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "cadenas_der",
+   "en": "frente_tapa",
+   "pivote": [
+    13,
+    0,
+    10
+   ],
+   "cajas": [
+    {
+     "de": [
+      9.4,
+      0.2,
+      5.4
+     ],
+     "a": [
+      12.4,
+      1.2,
+      6.6
+     ],
+     "mat": "hierro"
+    },
+    {
+     "de": [
+      12,
+      -1.45,
+      4.5
+     ],
+     "a": [
+      16.6,
+      0.9,
+      7.5
+     ],
+     "mat": "hierro",
+     "caras": {
+      "+y": [
+       "hhhhh",
+       "hxxxh",
+       "hhhhh"
+      ],
+      "-y": [
+       "hhhhh",
+       "hxxxh",
+       "hhhhh"
+      ]
+     }
+    },
+    {
+     "de": [
+      9.4,
+      0.2,
+      13.4
+     ],
+     "a": [
+      12.4,
+      1.2,
+      14.6
+     ],
+     "mat": "hierro"
+    },
+    {
+     "de": [
+      12,
+      -1.45,
+      12.5
+     ],
+     "a": [
+      16.6,
+      0.9,
+      15.5
+     ],
+     "mat": "hierro",
+     "caras": {
+      "+y": [
+       "hhhhh",
+       "hxxxh",
+       "hhhhh"
+      ],
+      "-y": [
+       "hhhhh",
+       "hxxxh",
+       "hhhhh"
+      ]
+     }
+    }
+   ],
+   "mov": [
+    {
+     "canal": "abrir",
+     "claves": [
+      {
+       "t": 0.1
+      },
+      {
+       "t": 0.3,
+       "pos": [
+        1.0,
+        0,
+        0
+       ],
+       "suave": "sale"
+      },
+      {
+       "t": 0.6,
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "canal": "lanzar",
+     "claves": [
+      {
+       "t": 0
+      },
+      {
+       "t": 0.15,
+       "pos": [
+        -0.5,
+        0,
+        0
+       ],
+       "suave": "sale"
+      },
+      {
+       "t": 0.5,
+       "pos": [
+        0.2,
+        0,
+        0
+       ]
+      },
+      {
+       "t": 1,
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "eslabones_atras",
+   "en": "atras_tapa",
+   "pivote": [
+    0,
+    0,
+    0
+   ],
+   "cajas": [
+    {
+     "de": [
+      -0.6,
+      -1.45,
+      4.5
+     ],
+     "a": [
+      4,
+      0.9,
+      7.5
+     ],
+     "mat": "hierro",
+     "caras": {
+      "-y": [
+       "hhhhh",
+       "hxxxh",
+       "hhhhh"
+      ],
+      "+y": [
+       "hhhhh",
+       "hxxxh",
+       "hhhhh"
+      ]
+     }
+    },
+    {
+     "de": [
+      -0.6,
+      -1.45,
+      12.5
+     ],
+     "a": [
+      4,
+      0.9,
+      15.5
+     ],
+     "mat": "hierro",
+     "caras": {
+      "-y": [
+       "hhhhh",
+       "hxxxh",
+       "hhhhh"
+      ],
+      "+y": [
+       "hhhhh",
+       "hxxxh",
+       "hhhhh"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nombre": "candado",
+   "en": "frente_tapa",
+   "pivote": [
+    8,
+    1.5,
+    10.3
+   ],
+   "cajas": [
+    {
+     "de": [
+      5.5,
+      0.6,
+      7.6
+     ],
+     "a": [
+      10.5,
+      2.6,
+      13.4
+     ],
+     "mat": "hierro",
+     "caras": {
+      "+y": [
+       "hhhhh",
+       "hxxxh",
+       "hxxxh",
+       "hhxhh",
+       "hhxhh",
+       "hhhhh"
+      ]
+     }
+    }
+   ],
+   "mov": [
+    {
+     "canal": "abrir",
+     "claves": [
+      {
+       "t": 0.14
+      },
+      {
+       "t": 0.32,
+       "pos": [
+        0,
+        0,
+        1.4
+       ],
+       "rot": [
+        0,
+        -9,
+        0
+       ],
+       "suave": "rebote"
+      }
+     ]
+    },
+    {
+     "canal": "lanzar",
+     "claves": [
+      {
+       "t": 0
+      },
+      {
+       "t": 0.12,
+       "pos": [
+        0,
+        0.7,
+        0
+       ],
+       "suave": "sale"
+      },
+      {
+       "t": 0.4,
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "suave": "entra"
+      },
+      {
+       "t": 1
+      }
+     ]
+    }
+   ],
+   "hijos": [
+    {
+     "nombre": "arco",
+     "pivote": [
+      6.4,
+      1.4,
+      8.2
+     ],
+     "cajas": [
+      {
+       "de": [
+        6,
+        0.8,
+        4.8
+       ],
+       "a": [
+        10,
+        2.1,
+        7.8
+       ],
+       "mat": "hierro",
+       "caras": {
+        "+y": [
+         "hhhh",
+         "hxxh",
+         "hxxh"
+        ]
+       }
+      }
+     ],
+     "mov": [
+      {
+       "canal": "abrir",
+       "claves": [
+        {
+         "t": 0.02
+        },
+        {
+         "t": 0.14,
+         "rot": [
+          0,
+          26,
+          0
+         ],
+         "pos": [
+          0,
+          0.5,
+          -0.7
+         ],
+         "suave": "rebote"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "cadena_suelta",
+   "en": "atras_tapa",
+   "pivote": [
+    -1.4,
+    -0.5,
+    13.5
+   ],
+   "cuelga": [
+    0,
+    0,
+    1
+   ],
+   "vaiven": 0.07,
+   "cajas": [
+    {
+     "de": [
+      -2.8,
+      -0.9,
+      13.5
+     ],
+     "a": [
+      0,
+      -0.1,
+      16.7
+     ],
+     "mat": "hierro",
+     "caras": {
+      "+y": [
+       "hhh",
+       "h h",
+       "hhh"
+      ],
+      "-y": [
+       "hhh",
+       "h h",
+       "hhh"
+      ]
+     }
+    }
+   ],
+   "mov": [
+    {
+     "canal": "lanzar",
+     "claves": [
+      {
+       "t": 0
+      },
+      {
+       "t": 0.2,
+       "pos": [
+        0,
+        0,
+        -1.2
+       ],
+       "suave": "sale"
+      },
+      {
+       "t": 0.5,
+       "pos": [
+        0,
+        0,
+        0.4
+       ]
+      },
+      {
+       "t": 1,
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "hijos": [
+    {
+     "nombre": "cadena_suelta_2",
+     "pivote": [
+      -1.4,
+      -0.5,
+      16.2
+     ],
+     "cuelga": [
+      0,
+      0,
+      1
+     ],
+     "vaiven": 0.1,
+     "cajas": [
+      {
+       "de": [
+        -1.85,
+        -1.7,
+        16.2
+       ],
+       "a": [
+        -0.95,
+        0.7,
+        19.2
+       ],
+       "mat": "hierro",
+       "caras": {
+        "+x": [
+         "hhh",
+         "h h",
+         "hhh"
+        ],
+        "-x": [
+         "hhh",
+         "h h",
+         "hhh"
+        ]
+       }
+      }
+     ],
+     "hijos": [
+      {
+       "nombre": "cadena_suelta_3",
+       "pivote": [
+        -1.4,
+        -0.5,
+        18.7
+       ],
+       "cuelga": [
+        0,
+        0,
+        1
+       ],
+       "vaiven": 0.13,
+       "cajas": [
+        {
+         "de": [
+          -2.8,
+          -0.9,
+          18.7
+         ],
+         "a": [
+          0,
+          -0.1,
+          21.9
+         ],
+         "mat": "hierro",
+         "caras": {
+          "+y": [
+           "hhh",
+           "h h",
+           "hhh"
+          ],
+          "-y": [
+           "hhh",
+           "h h",
+           "hhh"
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sonido": {
+  "abrir": [
+   [
+    "minecraft:block.iron_trapdoor.open",
+    0.35,
+    1.5
+   ],
+   [
+    "minecraft:block.chain.break",
+    0.7,
+    0.9,
+    2
+   ],
+   [
+    "minecraft:block.chain.place",
+    0.6,
+    1.1,
+    5
+   ],
+   [
+    "minecraft:item.book.page_turn",
+    0.8,
+    0.85,
+    7
+   ],
+   [
+    "minecraft:item.book.put",
+    0.55,
+    1.0,
+    13
+   ]
+  ],
+  "cerrar": [
+   [
+    "minecraft:item.book.page_turn",
+    0.55,
+    0.7
+   ],
+   [
+    "minecraft:item.book.put",
+    0.9,
+    0.75,
+    5
+   ],
+   [
+    "minecraft:block.chain.place",
+    0.7,
+    0.85,
+    6
+   ],
+   [
+    "minecraft:block.iron_trapdoor.close",
+    0.35,
+    1.4,
+    9
+   ]
+  ],
+  "lanzar": [
+   [
+    "minecraft:block.chain.hit",
+    0.9,
+    0.8
+   ],
+   [
+    "minecraft:block.chain.step",
+    0.6,
+    1.2,
+    3
+   ]
+  ]
+ },
+ "brasa": [
+  "temple",
+  "corrupcion"
+ ],
+ "dibujos": {
+  "pagina_izq": [
+   "111..3.3.3..111",
+   "121..3.3.3..121",
+   "111.........111",
+   "..........m....",
+   "...............",
+   "...............",
+   "...............",
+   "...............",
+   "...............",
+   "...............",
+   "...............",
+   "...............",
+   "...............",
+   "...........m...",
+   "...............",
+   "111.........111",
+   "121..3.3....121",
+   "111..3.3....111"
+  ],
+  "pagina_der": [
+   "111....3.3..111",
+   "121....3.3..121",
+   "111.........111",
+   "...............",
+   "...............",
+   "...............",
+   "...............",
+   "...............",
+   "...............",
+   "...............",
+   "...............",
+   "...............",
+   "..........m....",
+   "...............",
+   "...............",
+   "111.........111",
+   "121..3.3.3..121",
+   "111..3.3.3..111"
+  ]
+ },
+ "clase": 16
+}

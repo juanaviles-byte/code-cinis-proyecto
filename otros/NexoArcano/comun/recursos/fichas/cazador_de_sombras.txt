@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id cazador_de_sombras
+nombre Cazador de Sombras
+pilares oficio sombras
+frase La bestia no se esconde. Espera. Aparta el pasto despacio. Algo pasó por aquí.
+artefacto Rastro
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 14160f 242a1a 8a3ae0 7ad84a f0ffd0
+brasa apagada 454a46 5a605b 363a37 4a4f4b 5e645f
+brasa mala 0c080e 180f1c 2a1430 4a2256 7a3a8c

@@ -1,0 +1,17 @@
+# La materia del Alquimista Errante: cuatro líquidos que chapotean al mover su frasco y sueltan un aliento de su color.
+material brebaje0 liquido color=58c832,4db42a,68d844,48a828 cresta=b8f090 densidad=10 reparte=40
+material brebaje1 liquido color=2f7ae0,2a6cc8,4a90f0,2660b4 cresta=a0c8ff densidad=10 reparte=40
+material brebaje2 liquido color=f2c230,e0b028,ffd454,d0a020 cresta=fff0a0 densidad=10 reparte=40
+material brebaje3 liquido color=e83a4a,d03040,f85a68,b82836 cresta=ffb0b8 densidad=10 reparte=40
+material aliento0 gas color=68d844,b8f090,48a82890 vida=44 lento=.45
+material aliento1 gas color=4a90f0,a0c8ff,2660b490 vida=44 lento=.45
+material aliento2 gas color=ffd454,fff0a0,d0a02090 vida=44 lento=.45
+material aliento3 gas color=f85a68,ffb0b8,b8283690 vida=44 lento=.45
+material turbio liquido color=1e1a16,2a241e,14100c cresta=4a4234 densidad=10 reparte=30
+material poso polvo color=8a7a5c,746648,9c8c6c densidad=12 resbala=.4
+reaccion poso vacio -> vacio vacio .012
+
+# El barrido: polvo del camino con brotes de los cuatro colores.
+material barrido_vivo fuego color=f4ffb0,9ae83a,48b82a,2e5a14 vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=c8a468,b08a50,58c832,f2c230 densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

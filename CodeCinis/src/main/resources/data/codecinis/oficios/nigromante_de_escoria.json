@@ -1,0 +1,298 @@
+{
+ "recetas": [
+  {
+   "nombre": "cavar",
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "#codecinis:costumbre/cavar",
+     "cuantos": 0,
+     "dice": "Acuesta la cosa vieja"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 3,
+     "ticks": 14,
+     "margen": 6,
+     "dice": "Afloja las tres junturas: R2, sin apuro"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "QUIETO",
+     "veces": 1,
+     "dice": "Quédate quieto y mira qué hace"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:string",
+     "dice": "Pon hilo"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:bone",
+     "dice": "Pon un hueso"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 30,
+     "margen": 9,
+     "dice": "Mantén R2 y suelta cuando cruja"
+    }
+   ],
+   "sale": "minecraft:string"
+  },
+  {
+   "nombre": "cortar",
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "#codecinis:costumbre/cortar",
+     "cuantos": 0,
+     "dice": "Acuesta la cosa vieja"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 3,
+     "ticks": 14,
+     "margen": 6,
+     "dice": "Afloja las tres junturas: R2, sin apuro"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "QUIETO",
+     "veces": 1,
+     "dice": "Quédate quieto y mira qué hace"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:string",
+     "dice": "Pon hilo"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:bone",
+     "dice": "Pon un hueso"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 30,
+     "margen": 9,
+     "dice": "Mantén R2 y suelta cuando cruja"
+    }
+   ],
+   "sale": "minecraft:string"
+  },
+  {
+   "nombre": "tapar",
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "#codecinis:costumbre/tapar",
+     "cuantos": 0,
+     "dice": "Acuesta la cosa vieja"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 3,
+     "ticks": 14,
+     "margen": 6,
+     "dice": "Afloja las tres junturas: R2, sin apuro"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "QUIETO",
+     "veces": 1,
+     "dice": "Quédate quieto y mira qué hace"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:string",
+     "dice": "Pon hilo"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:bone",
+     "dice": "Pon un hueso"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 30,
+     "margen": 9,
+     "dice": "Mantén R2 y suelta cuando cruja"
+    }
+   ],
+   "sale": "minecraft:string"
+  },
+  {
+   "nombre": "tirar",
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "#codecinis:costumbre/tirar",
+     "cuantos": 0,
+     "dice": "Acuesta la cosa vieja"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 3,
+     "ticks": 14,
+     "margen": 6,
+     "dice": "Afloja las tres junturas: R2, sin apuro"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "QUIETO",
+     "veces": 1,
+     "dice": "Quédate quieto y mira qué hace"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:string",
+     "dice": "Pon hilo"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:bone",
+     "dice": "Pon un hueso"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 30,
+     "margen": 9,
+     "dice": "Mantén R2 y suelta cuando cruja"
+    }
+   ],
+   "sale": "minecraft:string"
+  },
+  {
+   "nombre": "alumbrar",
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "#codecinis:costumbre/alumbrar",
+     "cuantos": 0,
+     "dice": "Acuesta la cosa vieja"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 3,
+     "ticks": 14,
+     "margen": 6,
+     "dice": "Afloja las tres junturas: R2, sin apuro"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "QUIETO",
+     "veces": 1,
+     "dice": "Quédate quieto y mira qué hace"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:string",
+     "dice": "Pon hilo"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:bone",
+     "dice": "Pon un hueso"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 30,
+     "margen": 9,
+     "dice": "Mantén R2 y suelta cuando cruja"
+    }
+   ],
+   "sale": "minecraft:string"
+  },
+  {
+   "nombre": "arar",
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "#codecinis:costumbre/arar",
+     "cuantos": 0,
+     "dice": "Acuesta la cosa vieja"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 3,
+     "ticks": 14,
+     "margen": 6,
+     "dice": "Afloja las tres junturas: R2, sin apuro"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "QUIETO",
+     "veces": 1,
+     "dice": "Quédate quieto y mira qué hace"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:string",
+     "dice": "Pon hilo"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:bone",
+     "dice": "Pon un hueso"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 30,
+     "margen": 9,
+     "dice": "Mantén R2 y suelta cuando cruja"
+    }
+   ],
+   "sale": "minecraft:string"
+  },
+  {
+   "nombre": "juntar",
+   "dura": 90,
+   "pasos": [
+    {
+     "gesto": "PON",
+     "que": "#codecinis:costumbre/juntar",
+     "cuantos": 0,
+     "dice": "Acuesta la cosa vieja"
+    },
+    {
+     "gesto": "GOLPEA",
+     "veces": 3,
+     "ticks": 14,
+     "margen": 6,
+     "dice": "Afloja las tres junturas: R2, sin apuro"
+    },
+    {
+     "gesto": "HECHO",
+     "hecho": "QUIETO",
+     "veces": 1,
+     "dice": "Quédate quieto y mira qué hace"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:string",
+     "dice": "Pon hilo"
+    },
+    {
+     "gesto": "PON",
+     "que": "minecraft:bone",
+     "dice": "Pon un hueso"
+    },
+    {
+     "gesto": "MANTEN",
+     "ticks": 30,
+     "margen": 9,
+     "dice": "Mantén R2 y suelta cuando cruja"
+    }
+   ],
+   "sale": "minecraft:string"
+  }
+ ]
+}

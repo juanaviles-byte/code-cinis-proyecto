@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id maestro_del_crisol
+nombre Maestro del Crisol
+pilares alquimia oficio
+frase Dos metales discuten hasta que el fuego los convence. El golpe no manda. Escucha y responde.
+artefacto Forja
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 201412 34221e b03408 ff8a1c c8f070
+brasa apagada 48423e 5e5854 3a3430 504a46 66605c
+brasa mala 0c0a0a 1a1414 2a100a 5a2a14 7a4a2a

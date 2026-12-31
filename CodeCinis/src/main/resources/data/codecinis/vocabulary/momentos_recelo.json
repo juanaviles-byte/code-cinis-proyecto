@@ -1,0 +1,27 @@
+{
+  "moments": {
+    "abre_el_libro_por_primera_vez": "Abre el libro por primera vez.",
+    "lanza_el_primer_hechizo": "Lanza el primer hechizo.",
+    "lanza_al_aire_varias_veces": "Lanza al aire varias veces.",
+    "cae_la_primera_noche": "Cae la primera noche.",
+    "trata_de_guardar_el_libro_en_un_cofre_y_este": "Trata de guardar el libro en un cofre y este vuelve.",
+    "queda_con_poca_vida": "Queda con poca vida.",
+    "gasta_toda_la_brasa": "Gasta toda la Brasa.",
+    "entra_bajo_tierra": "Entra bajo tierra.",
+    "vence_a_un_enemigo": "Vence a un enemigo.",
+    "mata_un_animal_sin_hambre": "Mata un animal sin hambre.",
+    "duerme_en_una_cama": "Duerme en una cama.",
+    "muere_y_vuelve": "Muere y vuelve.",
+    "pasa_un_dia_entero_sin_abrirlo": "Pasa un día entero sin abrirlo.",
+    "no_le_contesta": "No le contesta.",
+    "le_contesta": "Le contesta.",
+    "esta_a_oscuras": "Está a oscuras.",
+    "enciende_una_fogata_y_se_queda_cerca": "Enciende una fogata y se queda cerca.",
+    "rompe_una_herramienta": "Rompe una herramienta.",
+    "arranca_una_pagina": "Arranca una página.",
+    "restaura_la_pagina": "Restaura la página.",
+    "pasa_la_noche_sin_dormir": "Pasa la noche sin dormir.",
+    "restaura_una_pagina": "Restaura una página.",
+    "pasa_un_dia_sin_abrirlo_y_lo_abre_de_nuevo": "Pasa un día sin abrirlo y lo abre de nuevo."
+  }
+}

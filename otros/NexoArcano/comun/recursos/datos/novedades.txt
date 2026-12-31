@@ -1,0 +1,18 @@
+# id|titulo|una linea
+clases|Elige tu clase|En el atril de la sala puedes ser cualquiera, las veces que quieras.
+libros|Un libro por clase|Cada clase lleva el suyo, con su tapa y sus hojas. Míralo al costado o en la tableta.
+pixeles|Todo en pixeles|Los cuerpos son de cajas. Los pixeles se sueltan al armarse, al romperse y al atacar.
+cuerpos|Cuerpos por partes|Vence, corta con tijeras y arma un cuerpo en la mesa de costura.
+ingeniero|El Ingeniero|Mantén el botón del libro para cubrirte. La cuna está junto al Fogón.
+herreria|El trato de tu clase|Junto a un yunque, dale un mineral a tu arma. Cada clase lo hace a su manera.
+alquimia|Brebajes|Caldero, fuego y seis cosas. Al beberlo se nota en tu cuerpo, sea cual sea.
+hongos|Los hongos|Se les da de comer, se quedan donde les dices y tienen tres poderes nuevos.
+cartas|Cartas de criatura|Usa una carta en blanco sobre una criatura débil o tranquila.
+almacen|Cartas para llamar|Quien llama criaturas las guarda ahí. Agachado y cruceta izquierda abre el mazo en el brazo.
+mazo|El mazo|Llévalo contigo y juega un duelo contra el libro.
+arcanos|El arcano del día|Saca uno en el altar. Da una ventaja y cobra algo, hasta mañana.
+viajes|Viajar|Deja marcas y vuelve a ellas. Cada clase viaja a su manera.
+mapa|El mapa|Una página del libro con lo que ya pisaste.
+pueblos|Los pueblos|Cada uno te encarga algo al día. Y un herrero le da a tu arma el trato de tu clase.
+materia|Materia viva|Ceniza, brasa, vaho, espora y savia. Júntalas y mira qué pasa.
+interfaz|Tu clase en la pantalla|La barra, el inventario y el menú cambian con tu clase. Se apaga en Ajustes.

@@ -1,0 +1,21 @@
+{
+  "values": [
+    "minecraft:cow",
+    "minecraft:mooshroom",
+    "minecraft:sheep",
+    "minecraft:pig",
+    "minecraft:chicken",
+    "minecraft:rabbit",
+    "minecraft:horse",
+    "minecraft:donkey",
+    "minecraft:mule",
+    "minecraft:llama",
+    "minecraft:goat",
+    "minecraft:camel",
+    "minecraft:sniffer",
+    "minecraft:cat",
+    "minecraft:parrot",
+    "minecraft:turtle",
+    "minecraft:frog"
+  ]
+}

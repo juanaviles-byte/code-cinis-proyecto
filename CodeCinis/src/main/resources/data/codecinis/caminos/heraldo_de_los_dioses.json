@@ -1,0 +1,70 @@
+{
+  "clase": 0,
+  "dificultad": 5,
+  "pilares": [
+    "virtud"
+  ],
+  "habitos": [
+    "CUMPLE",
+    "PROTEGE",
+    "CONJURO"
+  ],
+  "eje": 2,
+  "oferta": "Dijiste que volvías, y volviste. Más de una vez. Hay un oficio para la gente así, y es pesado.",
+  "frase": "Lo que se dice en voz alta pesa, y alguien tiene que cargarlo hasta el final.",
+  "objeto": "Vela que Duró",
+  "lugar": "Un caldero sobre una fogata",
+  "vivencia": {
+    "hecho": "CUMPLE",
+    "veces": 3,
+    "dias": 3
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "PON",
+        "que": "minecraft:honeycomb",
+        "dice": "Panal"
+      },
+      {
+        "gesto": "PON",
+        "que": "minecraft:string",
+        "dice": "Hilo"
+      },
+      {
+        "gesto": "GOLPEA",
+        "veces": 5,
+        "ticks": 12,
+        "dice": "Baña la vela, lento"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "PROTEGE",
+    "veces": 1,
+    "cuando": [
+      "vida_baja"
+    ]
+  },
+  "otra": {
+    "hecho": "PERDONA",
+    "veces": 1,
+    "cuando": [
+      "con_encargo"
+    ]
+  },
+  "eco": {
+    "dice": "Cumplir un encargo te deja un corazón dorado.",
+    "hecho": "CUMPLE",
+    "cuando": [],
+    "efecto": "dorado",
+    "cuanto": 1,
+    "descanso": 600
+  },
+  "despide": "La vela se queda conmigo. Las promesas de antes siguen siendo tuyas.",
+  "recibe": "Aquí nadie pregunta qué rompiste. Preguntan qué vas a cumplir."
+}

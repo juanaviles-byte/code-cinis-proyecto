@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:buen_precio",
+ "index": 857,
+ "type": "conjuro",
+ "pillar": "oficio",
+ "margin": "lejos",
+ "cost": 14,
+ "effect": "codecinis:buen_precio",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

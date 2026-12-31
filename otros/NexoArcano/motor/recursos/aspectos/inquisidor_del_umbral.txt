@@ -1,0 +1,352 @@
+# Híbrida. Pieza grande: lámina 5, libro 3, con la jaula del farol que pidió la corrección. Mandan el hierro, los barrotes y la luz fría.
+gesto pruebas
+signos tubos
+papel d6d4d8 e4e2e6
+tinta 14141e 14141e
+cuero 28293c
+metal 7c88a4
+canto b0aeb8
+brasa viva roca=1c2030 calor=1
+brasa apagada roca=5e5e64 calor=0.05
+brasa mala roca=161219 calor=0.03
+chispas ffc860 9ce8ff
+flota polvo 12 9ce8ff ffd890
+pagina Lleva el farol por el tablero: la sombra se derrite y aparecen tres pruebas. | Pasa el hilo por ellas en el orden que creas.
+arbol 28293c 9ce8ff 465068 fff0c0
+senda 343a52 78d0f0 1c2030 0c0d16
+marca 4 .14 7.45 4.0
+# tapa cerrada: placas de hierro remachadas sobre cuero, con luz en las rendijas, y el farol acostado en su jaula
+tapa cuero 8 0.02 0 15.6 0.12 20.6 1a1c2a
+tapa cuero 3.55 0.12 -4.6 0.24 0.1 3.2 8adcff 0.6
+tapa cuero 12.15 0.12 -3.9 0.24 0.1 3.4 8adcff 0.6
+tapa cuero 2 0.12 0.75 2.6 0.1 0.24 8adcff 0.6
+tapa cuero 14 0.12 5.05 2.6 0.1 0.24 8adcff 0.6
+tapa cuero 9.75 0.12 7.6 0.24 0.1 3.8 8adcff 0.6
+tapa cuero 7.7 0.12 -8.7 0.24 0.1 2.2 8adcff 0.6
+tapa cuero 12.15 0.12 3 0.24 0.1 2.6 8adcff 0.45
+tapa metal 1.85 0.16 -8.6 3.1 0.2 3.2 5a6688
+tapa metal 5.55 0.16 -8.6 4 0.2 3.2 485274
+tapa metal 10 0.16 -8.6 4.3 0.2 3.2 5a6688
+tapa metal 14 0.16 -8.6 3.3 0.2 3.2 485274
+tapa metal 1.85 0.16 -3.1 3.1 0.2 7.4 485274
+tapa metal 1.85 0.16 2.95 3.1 0.2 4 5a6688
+tapa metal 14 0.16 -4.4 3.3 0.2 4.9 5a6688
+tapa metal 14 0.16 2.9 3.3 0.2 3.9 485274
+tapa metal 7.95 0.16 7.7 3.3 0.2 4.9 5a6688
+tapa metal 10.9 0.16 7.7 2 0.2 4.9 485274
+tapa metal 14 0.16 7.6 3.3 0.2 4.7 5a6688
+tapa cuero 7.85 0.1 -1.05 8.2 0.16 11.6 2c222a
+tapa metal 0.7 0.32 -6.3 0.5 0.2 0.5 a4b0cc
+tapa metal 3 0.32 -6.3 0.5 0.2 0.5 a4b0cc
+tapa metal 0.7 0.32 0.1 0.5 0.2 0.5 a4b0cc
+tapa metal 3 0.32 0.1 0.5 0.2 0.5 a4b0cc
+tapa metal 0.7 0.32 1.5 0.5 0.2 0.5 a4b0cc
+tapa metal 3 0.32 1.5 0.5 0.2 0.5 a4b0cc
+tapa metal 0.7 0.32 4.5 0.5 0.2 0.5 a4b0cc
+tapa metal 3 0.32 4.5 0.5 0.2 0.5 a4b0cc
+tapa metal 13 0.32 -6.4 0.5 0.2 0.5 a4b0cc
+tapa metal 15.2 0.32 -6.4 0.5 0.2 0.5 a4b0cc
+tapa metal 15.2 0.32 4.4 0.5 0.2 0.5 a4b0cc
+tapa metal 6.8 0.32 9.5 0.5 0.2 0.5 a4b0cc
+tapa metal 9 0.32 9.5 0.5 0.2 0.5 a4b0cc
+tapa metal 10.9 0.32 9.5 0.5 0.2 0.5 a4b0cc
+tapa metal 4.2 0.32 -9.7 0.5 0.2 0.5 a4b0cc
+tapa metal 11.4 0.32 -9.7 0.5 0.2 0.5 a4b0cc
+tapa metal 1.35 0.26 -9.1 2.6 0.4 2.3 8f9bbc
+tapa metal 14.65 0.26 -9.1 2.6 0.4 2.3 8f9bbc
+tapa metal 14.65 0.26 9.1 2.6 0.4 2.3 8f9bbc
+tapa metal 3.1 0.24 -9.65 1.2 0.36 1.2 7480a2
+tapa metal 0.75 0.24 -7.5 1.4 0.36 1.2 7480a2
+tapa metal 12.9 0.24 -9.65 1.2 0.36 1.2 7480a2
+tapa metal 15.25 0.24 -7.5 1.4 0.36 1.2 7480a2
+tapa metal 12.9 0.24 9.65 1.2 0.36 1.2 7480a2
+tapa metal 15.25 0.24 7.5 1.4 0.36 1.2 7480a2
+tapa cuero 7.85 0.95 -0.75 5.4 1.6 7.4 5cb4e8 0.5
+tapa cuero 7.85 1.3 -0.6 3.2 1.2 5.6 a8e4ff 0.6
+tapa cuero 7.85 1.5 -0.5 1.3 1.1 3.6 f0fcff 0.75
+tapa metal 4.65 1.7 -0.75 0.9 2.6 7.6 6f7a9c
+tapa metal 6.25 2.75 -0.75 0.72 0.8 7.6 2a3046
+tapa metal 7.85 2.75 -0.75 0.72 0.8 7.6 2a3046
+tapa metal 9.45 2.75 -0.75 0.72 0.8 7.6 2a3046
+tapa metal 11.05 1.7 -0.75 0.9 2.6 7.6 6f7a9c
+tapa metal 7.85 3.2 -2.6 7.4 0.6 0.6 485274
+tapa metal 7.85 3.2 1.1 7.4 0.6 0.6 485274
+tapa metal 7.85 1.7 3.4 8 3.2 1.2 6f7a9c
+tapa metal 7.85 1 4.3 8.8 1.8 0.9 9aa6c4
+tapa metal 7.85 1.7 -4.85 8.2 3.2 1.2 9aa6c4
+tapa metal 7.85 1.7 -5.9 6 2.8 1.1 6f7a9c
+tapa metal 7.85 1.6 -6.85 3.4 2.2 1 9aa6c4
+tapa metal 6.45 1.4 -8 0.7 0.8 1.6 c6d0e6
+tapa metal 9.25 1.4 -8 0.7 0.8 1.6 c6d0e6
+tapa metal 7.85 1.4 -9.05 3.5 0.8 0.7 c6d0e6
+# abierto: el farol sale de pie sobre el lomo, y las dos hojas de su jaula se abren a los lados
+grupo 1 0 .9 1.9 1.4
+pieza farol 1 0 0.35 0 1.4 0.5 1.3 8adcff 0.9
+pieza farol 1 0 0.62 0.02 0.8 0.16 0.9 ffffff 1
+pieza farol 1 -0.78 0.72 0 0.16 0.3 1.34 5d6786
+pieza farol 1 -0.4 0.72 0 0.16 0.3 1.34 2a3046
+pieza farol 1 0 0.72 0 0.16 0.3 1.34 2a3046
+pieza farol 1 0.4 0.72 0 0.16 0.3 1.34 2a3046
+pieza farol 1 0.78 0.72 0 0.16 0.3 1.34 5d6786
+pieza farol 1 0 0.84 -0.02 1.7 0.14 0.14 465070
+pieza farol 1 0 0.5 0.76 2 0.75 0.3 8f9bbc
+pieza farol 1 0 0.5 -0.78 2.1 0.75 0.32 8f9bbc
+pieza farol 1 0 0.55 -1.04 1.4 0.7 0.28 6f7a9c
+pieza farol 1 0 0.6 -1.27 0.7 0.5 0.24 8f9bbc
+pieza farol 1 -0.3 0.6 -1.52 0.14 0.24 0.32 c6d0e6
+pieza farol 1 0.3 0.6 -1.52 0.14 0.24 0.32 c6d0e6
+pieza farol 1 0 0.6 -1.7 0.74 0.24 0.14 c6d0e6
+grupo 2 -3.6 2.5 .95 2
+pieza farol 2 0 0.3 -0.55 2.1 0.24 0.18 8f9bbc
+pieza farol 2 0 0.3 0.55 2.1 0.24 0.18 8f9bbc
+pieza farol 2 -0.95 0.32 0 0.16 0.3 1.1 c6d0e6
+pieza farol 2 -0.47 0.32 0 0.16 0.3 1.1 6f7a9c
+pieza farol 2 0 0.32 0 0.16 0.3 1.1 6f7a9c
+pieza farol 2 0.47 0.32 0 0.16 0.3 1.1 6f7a9c
+pieza farol 2 0.95 0.32 0 0.16 0.3 1.1 c6d0e6
+pieza farol 2 0.95 0.5 0 0.42 0.3 0.5 d8ac50
+pieza farol 2 0.95 0.68 0 0.16 0.1 0.24 9ce8ff 0.9
+grupo 3 3.6 2.5 .95 -2
+pieza farol 3 0 0.3 -0.55 2.1 0.24 0.18 8f9bbc
+pieza farol 3 0 0.3 0.55 2.1 0.24 0.18 8f9bbc
+pieza farol 3 -0.95 0.32 0 0.16 0.3 1.1 c6d0e6
+pieza farol 3 -0.47 0.32 0 0.16 0.3 1.1 6f7a9c
+pieza farol 3 0 0.32 0 0.16 0.3 1.1 6f7a9c
+pieza farol 3 0.47 0.32 0 0.16 0.3 1.1 6f7a9c
+pieza farol 3 0.95 0.32 0 0.16 0.3 1.1 c6d0e6
+pieza farol 3 -0.95 0.5 0 0.42 0.3 0.5 d8ac50
+pieza farol 3 -0.95 0.68 0 0.16 0.1 0.24 9ce8ff 0.9
+pieza farol 0 -1.2 0.2 5.2 0.46 0.3 0.7 6f7a9c
+pieza farol 0 -1.2 0.38 5.2 0.14 0.1 0.4 9ce8ff 0.85
+pieza farol 0 1.2 0.2 8.6 0.46 0.3 0.7 6f7a9c
+pieza farol 0 1.2 0.38 8.6 0.14 0.1 0.4 9ce8ff 0.85
+pieza farol 0 -1.2 0.2 12.2 0.46 0.3 0.7 6f7a9c
+pieza farol 0 -1.2 0.38 12.2 0.14 0.1 0.4 9ce8ff 0.85
+pieza farol 0 1.2 0.2 15.6 0.46 0.3 0.7 6f7a9c
+pieza farol 0 1.2 0.38 15.6 0.14 0.1 0.4 9ce8ff 0.85
+pieza farol 0 -1.2 0.2 18.8 0.46 0.3 0.7 6f7a9c
+pieza farol 0 -1.2 0.38 18.8 0.14 0.1 0.4 9ce8ff 0.85
+# dibujo vivo: letra, color, luz, relieve y movimiento (1 se mece, 2 late). El farol se mece en su jaula y el haz enseña una llave
+color a 8f9bbc .06 .9 1
+color m 5d6786 .04 1 1
+color n 7480a2 .05 1.2 1
+color b 2a3046 0 1.4 1
+color l 7cc8ff .8 .3 1
+color w c0f0ff .95 .5 1
+color x ffffff 1 .7 1
+color h 6ab4f4 .7 0 2
+color i 9cdcff .85 .1 2
+color j d4f6ff .95 .2 2
+color k 343a50 0 .8 0
+color v 7a54c0 .3 .5 1
+dibujo
+..............aaaa..............
+.............aa..aa.............
+.............aa..aa.............
+.............aammaa......v......
+............mmmmmmmm............
+...v......nnnnnnnnnnnn..........
+........mmmmmmmmmmmmmmmm........
+.......nnnnnnnnnnnnnnnnnn.......
+........bllbwwbwwbwwbllb........
+........bllbwwbxxbwwbllb...v....
+........bllbwwbxxbwwbllb........
+........blwbwxbxxbxwbwlb........
+........aaaaaaaaaaaaaaaa........
+........blwbwxbxxbxwbwlb........
+..v.....blwbwxbxxbxwbwlb........
+........bllbwwbxxbwwbllb........
+........bllbwwbwwbwwbllb........
+.......nnnnnnnnnnnnnnnnnn...v...
+.........mmmmmmmmmmmmmm.........
+..........hhiijjjjiihh..........
+....v....hhiijjjjjjiihh.........
+.........hhiijjjjjjiihh.........
+........hhiiijjjjjjiiihh........
+.......hhiiijjjjjjjjiiihh.......
+.......hhiiijjjjjjjjiiihh.......
+......hhhiiijjjjjjjjiiihhh......
+.....hhhiiikkkkjjjjjiiiihhh.....
+....hhhiiikkjjkkjjjjjiiiihhh....
+....hhhiiikkjjkkkkkkkiiiihhh....
+...hhhiiiikkjjkkjjkjkiiiiihhh...
+..hhhiiiiijkkkkjjjkjkjiiiiihhh..
+..hhhiiiiijjjjjjjjjjjjiiiiihhh..
+.hhhiiiiiijjjjjjjjjjjjiiiiiihhh.
+fin
+# ==== objetos y tapa abierta (los escribe herramientas/vestir.py) ====
+cubierta cuero 262a3c 262a3c
+farol a8e4ff
+eje -3.2 4.4 .5 2 -.45
+# Guía: el farol enjaulado, con barrotes alrededor de la luz fría
+ficha farol 5.6 0 0.2 0
+objeto farol metal torno 8f9bbc 0 0 0 0 0 8 4.3 0 4.3 0.8 3.6 1.2 3.6 1.8 0 1.8
+objeto farol llama torno 9ce8ff 0.85 0 0 0 0 8 0 1.8 2.1 2 2.4 4.6 2.1 7.2 0 7.4
+objeto farol llama caja e8fcff 1 0 4.4 1.9 1.5 3.6 1 0.2
+objeto farol metal caja 343a50 0 -3.45 4.7 0 0.62 6 0.62 0.1 1 -90
+objeto farol metal caja 343a50 0 -2.79 4.7 2.03 0.62 6 0.62 0.1 1 -54
+objeto farol metal caja 343a50 0 -1.07 4.7 3.28 0.62 6 0.62 0.1 1 -18
+objeto farol metal caja 343a50 0 1.07 4.7 3.28 0.62 6 0.62 0.1 1 18
+objeto farol metal caja 343a50 0 2.79 4.7 2.03 0.62 6 0.62 0.1 1 54
+objeto farol metal caja 343a50 0 3.45 4.7 0 0.62 6 0.62 0.1 1 90
+objeto farol metal aro 5d6786 0 0 4.7 0 3.5 3.5 0.3 1
+objeto farol metal torno 8f9bbc 0 0 0 0 0 8 0 7.5 4.3 7.5 4.3 8.2 2.3 9.7 2.3 10.3 0 10.4
+objeto farol metal aro c6d0e6 0 0 11.6 0 1.4 1.4 0.38 0
+# Misión: una brújula tapada a medias por su persiana de hierro
+ficha brujula 0.7 0 0.23 42
+objeto brujula metal torno 8f9bbc 0 0 0 0 0 12 0 0 4.2 0 4.2 0 4.4 0.5 4.2 1.4 3.6 1.5 3.5 1
+objeto brujula luz torno 9ce8ff 0.5 0 0 0 0 24 3.55 1 0 1
+objeto brujula luz caja 343a50 0 -2.55 1.08 -1.48 0.3 0.16 0.8 0.03 1 60
+objeto brujula luz caja 343a50 0 -1.47 1.08 -2.55 0.3 0.16 0.8 0.03 1 30
+objeto brujula luz caja 343a50 0 0 1.08 -2.95 0.3 0.16 0.8 0.03 1 0
+objeto brujula luz caja 343a50 0 1.47 1.08 -2.55 0.3 0.16 0.8 0.03 1 -30
+objeto brujula luz caja 343a50 0 2.55 1.08 -1.48 0.3 0.16 0.8 0.03 1 -60
+objeto brujula metal caja 5d6786 0 0 1.25 0.75 7.2 0.5 0.74 0.08
+objeto brujula metal caja 8f9bbc 0 0 1.31 1.57 6.8 0.5 0.74 0.08
+objeto brujula metal caja 5d6786 0 0 1.37 2.39 5.9 0.5 0.74 0.08
+objeto brujula metal caja 8f9bbc 0 0 1.43 3.21 4.2 0.5 0.74 0.08
+objeto brujula metal caja c6d0e6 0 0 1.6 0.5 7.8 0.5 0.5 0.08
+objeto brujula metal caja d8ac50 0 0 1.75 2.9 1.5 0.5 0.5 0.1
+objeto brujula gira caja 343a50 0 0 2.1 0.3 1.05 0.3 0.52 0.04
+objeto brujula gira caja 343a50 0 0 2.1 -0.2 0.9 0.3 0.52 0.04
+objeto brujula gira caja 343a50 0 0 2.1 -0.7 0.75 0.3 0.52 0.04
+objeto brujula gira caja ffffff 0.5 0 2.1 -1.2 0.6 0.3 0.52 0.04
+objeto brujula gira caja ffffff 0.5 0 2.1 -1.7 0.45 0.3 0.52 0.04
+objeto brujula gira caja ffffff 0.5 0 2.1 -2.2 0.3 0.3 0.52 0.04
+objeto brujula gira torno d8ac50 0 0 0 0 0 10 0.75 1.7 0.75 2.4 0 2.55
+# Dibujar: un tintero de hierro con su punzón y un sobre cerrado con lacre violeta
+ficha tintero 5.6 0 0.2 0
+objeto tintero papel caja f0eef4 0 -1.4 4 -1.2 7.6 6.6 0.6 0.08 2 9
+objeto tintero papel caja c4c4d2 0 -3.4 5.27 -0.82 4.3 0.4 0.25 0.04 2 -23
+objeto tintero papel caja c4c4d2 0 0.1 5.83 -0.82 4.3 0.4 0.25 0.04 2 41
+objeto tintero cuero torno 8a5ce0 0 -1.6 4.5 -0.7 1 10 0 0 1.5 0 1.45 0.55 1 0.7 0.9 0.5 0 0.5
+objeto tintero metal torno 8f9bbc 0 2 0 1.6 0 6 3 0 3 0.6 2.6 0.9 2.6 3.2 1.6 3.9 1.6 4.8 0 4.8
+objeto tintero luz torno 9ce8ff 0.7 2 0 1.6 0 16 1.25 4.85 0 4.9
+objeto tintero luz caja 9ce8ff 0.75 0.9 2.1 3.85 0.45 1.7 0.5 0.06
+objeto tintero luz caja 9ce8ff 0.75 2 2.1 3.85 0.45 1.7 0.5 0.06
+objeto tintero luz caja 9ce8ff 0.75 3.1 2.1 3.85 0.45 1.7 0.5 0.06
+objeto tintero metal tubo c6d0e6 0 0.36 2.1 4.4 1.5 3 8 1 3.9 11.6 0.5
+objeto tintero cuero tubo 6a4c4a 0 0.6 3.05 8.2 0.97 3.55 10.2 0.7
+objeto tintero metal caja d8ac50 0 4 12 0.45 1 1 1 0.2 2 -14
+# Accesos: el maletín de las pruebas, con papeles que asoman y su cerradura
+ficha mochila 4.8 0 0.2 0
+objeto mochila papel caja f0eef4 0 -2.1 5.4 -0.3 3 4 0.3 0.04 2 6
+objeto mochila papel caja f0eef4 0 0.4 6 -0.3 3 4 0.3 0.04 2 -4
+objeto mochila papel caja c4c4d2 0 2.5 5.2 -0.3 3 4 0.3 0.04 2 -9
+objeto mochila cuero caja 6a4c4a 0 0 3 0 9.4 6 4 0.3
+objeto mochila cuero caja 3a2c34 0 0 4.7 1.95 9 2.4 0.5
+objeto mochila metal caja 8f9bbc 0 -4 0.8 0.2 1.8 1.6 4.4 0.14
+objeto mochila metal caja 8f9bbc 0 -4 5.3 0.2 1.8 1.6 4.4 0.14
+objeto mochila metal caja 8f9bbc 0 4 0.8 0.2 1.8 1.6 4.4 0.14
+objeto mochila metal caja 8f9bbc 0 4 5.3 0.2 1.8 1.6 4.4 0.14
+objeto mochila metal caja c6d0e6 0 0 3.4 2.4 3.2 3.6 0.7 0.2
+objeto mochila luz torno 9ce8ff 0.85 0 3.9 2.8 1 10 0 0 0.75 0 0.75 0.15 0 0.15
+objeto mochila luz caja 9ce8ff 0.85 0 2.8 2.85 0.6 1.6 0.2 0.04
+objeto mochila metal tubo 8f9bbc 0 0.42 -2.2 6 0.4 -2.2 8.6 0.4 -1.5 9.4 0.4 1.5 9.4 0.4 2.2 8.6 0.4 2.2 6 0.4
+# PC: una reja chica con su cerrojo; la barra cae y traba en el gancho
+ficha palanca 4.4 0 0.19 0
+objeto palanca luz caja 5d6786 0.1 0 0.6 0 9.4 1.2 4.6 0.2
+objeto palanca luz caja 5d6786 0.12 -1.35 5 -1.2 0.7 7.8 0.6
+objeto palanca luz caja 5d6786 0.12 0 5 -1.2 0.7 7.8 0.6
+objeto palanca luz caja 5d6786 0.12 1.35 5 -1.2 0.7 7.8 0.6
+objeto palanca luz caja 8f9bbc 0.1 0 9.2 -1.2 9 1.1 1.4 0.18
+objeto palanca luz caja 9ce8ff 0.8 0 1.25 0.9 3.6 0.3 0.6 0.05
+objeto palanca luz caja 8f9bbc 0.08 -3.2 4.9 -1 1.7 7.8 1.5 0.18
+objeto palanca luz caja 8f9bbc 0.08 3.2 4.9 -1 1.7 7.8 1.5 0.18
+objeto palanca metal caja c6d0e6 0 3.2 2.7 0.6 2 0.9 2.2 0.15
+objeto palanca metal caja c6d0e6 0 3.2 3.8 1.6 2 2.4 0.6
+objeto palanca gira caja c6d0e6 0.08 2.7 1.32 0 6.2 1.3 1.04 0.2 2 26
+objeto palanca gira caja d8ac50 0.08 6.11 2.98 0 1.6 2 1.6 0.2 2 26
+objeto palanca gira torno d8ac50 0 0 0 0 1 8 0 -0.6 1.6 -0.6 1.6 0.7 0 0.9
+objeto palanca gira caja 9ce8ff 0.8 0 0 0.95 0.9 0.9 0.3 0.08
+# Apoyar: una ficha de hierro con la llave en relieve
+ficha broche 0.8 0 0.25 42
+objeto broche metal torno 5d6786 0 0 0 0 0 8 0 0 4.2 0 4.4 0.4 4.2 1.1 3.6 1.2 3.5 0.8 0 0.8
+objeto broche luz torno 6a9cf0 0.35 0 0 0 0 8 3.4 0.88 0 0.88
+objeto broche metal torno 343a50 0 0 0 0 0 8 3 0.95 0 0.95
+objeto broche metal aro e8fcff 0 -1.08 1.4 -1.38 1.25 1.25 0.42 1
+objeto broche metal caja e8fcff 0 0.68 1.4 0.87 0.8 0.7 3.6 0.1 1 38
+objeto broche metal caja e8fcff 0 1.67 1.4 0.6 1.3 0.7 0.6 0.1 1 38
+objeto broche metal caja e8fcff 0 2.29 1.4 1.39 1.3 0.7 0.6 0.1 1 38
+# tapa abierta: barrotes con luz en la orilla; a un lado los indicios clavados y unidos por el hilo, al otro cerrojos, llaves y una cadena corta
+marco borde/2.2 * metal caja 343a50 0 0 0.07 0.28 2.2 0.14 0.5 0.04
+marco borde/2.2 * luz caja 9ce8ff 0.6 0 0.13 0.28 1.1 0.1 0.22 0.02
+marco borde/2.2 * metal caja 8f9bbc 0 -0.55 0.2 0.28 0.16 0.16 0.5 0.04
+marco borde/2.2 * metal caja 8f9bbc 0 -0.18 0.2 0.28 0.16 0.16 0.5 0.04
+marco borde/2.2 * metal caja 8f9bbc 0 0.18 0.2 0.28 0.16 0.16 0.5 0.04
+marco borde/2.2 * metal caja 8f9bbc 0 0.55 0.2 0.28 0.16 0.16 0.5 0.04
+marco columna i metal caja 5d6786 0 0 0.1 5.75 2.6 0.2 9.4
+marco columna i madera caja 6a5550 0 0 0.2 5.75 2.2 0.2 9
+marco columna i papel caja f0eef4 0.05 -0.3 0.36 2.35 1.3 0.1 1.5 0.02 1 7
+marco columna i papel caja c4c4d2 0.05 0.35 0.36 4.35 1.2 0.1 1.5 0.02 1 -9
+marco columna i papel caja f0eef4 0.05 -0.3 0.36 6.6 1.35 0.1 1.7 0.02 1 -5
+marco columna i papel caja c4c4d2 0.05 0.3 0.36 9 1.3 0.1 1.6 0.02 1 8
+marco columna i metal aro 343a50 0 -0.3 0.5 2.1 0.22 0.22 0.1 1
+marco columna i metal caja 343a50 0 -0.3 0.5 2.67 0.17 0.17 0.7 0.04
+marco columna i metal caja 343a50 0 -0.17 0.5 2.95 0.26 0.16 0.15 0.04
+marco columna i metal caja 343a50 0 -0.2 0.5 2.78 0.19 0.16 0.15 0.04
+marco columna i luz caja a070ff 0.5 0.52 0.43 4.62 0.36 0.08 0.36 0.03 1 45
+marco columna i tela caja 5d6786 0 -0.3 0.43 6.5 0.8 0.06 0.13 0.02 1 -5
+marco columna i tela caja 5d6786 0 -0.3 0.43 6.82 0.6 0.06 0.13 0.02 1 -5
+marco columna i tela caja 5d6786 0 -0.3 0.43 7.14 0.8 0.06 0.13 0.02 1 -5
+marco columna i tela aro 5d6786 0 0.3 0.42 9.15 0.34 0.34 0.1 1
+marco columna i luz tubo 9ce8ff 0.85 0.07 -0.35 0.72 1.75 0.5 0.72 3.75 -0.45 0.72 5.95 0.4 0.72 8.35
+marco columna i metal torno d8ac50 0 -0.35 0.4 1.75 0 8 0.09 0 0.09 0.25 0.25 0.25 0.25 0.42 0 0.48
+marco columna i metal torno d8ac50 0 0.5 0.4 3.75 0 8 0.09 0 0.09 0.25 0.25 0.25 0.25 0.42 0 0.48
+marco columna i metal torno d8ac50 0 -0.45 0.4 5.95 0 8 0.09 0 0.09 0.25 0.25 0.25 0.25 0.42 0 0.48
+marco columna i metal torno d8ac50 0 0.4 0.4 8.35 0 8 0.09 0 0.09 0.25 0.25 0.25 0.25 0.42 0 0.48
+marco columna d metal caja 5d6786 0 0 0.1 5.75 2.6 0.2 9.4
+marco columna d cuero caja 3a2c34 0 0 0.2 5.75 2.2 0.2 9
+marco columna d luz caja 9ce8ff 0.6 0 0.32 1.95 2 0.08 0.84 0.02
+marco columna d metal torno c6d0e6 0 0 0.56 1.95 2 8 0 -1.15 0.25 -1.15 0.25 1.05 0 1.15
+marco columna d metal caja 5d6786 0 -0.72 0.56 1.95 0.42 0.62 0.98 0.1
+marco columna d metal caja 5d6786 0 0.62 0.56 1.95 0.42 0.62 0.98 0.1
+marco columna d metal caja d8ac50 0 -0.05 0.78 2.17 0.28 0.36 0.72 0.08
+marco columna d luz caja 9ce8ff 0.6 0 0.32 5.75 2 0.08 0.84 0.02
+marco columna d metal torno c6d0e6 0 0 0.56 5.75 2 8 0 -1.15 0.25 -1.15 0.25 1.05 0 1.15
+marco columna d metal caja 5d6786 0 -0.72 0.56 5.75 0.42 0.62 0.98 0.1
+marco columna d metal caja 5d6786 0 0.62 0.56 5.75 0.42 0.62 0.98 0.1
+marco columna d metal caja d8ac50 0 -0.05 0.78 5.97 0.28 0.36 0.72 0.08
+marco columna d luz caja 9ce8ff 0.6 0 0.32 9.55 2 0.08 0.84 0.02
+marco columna d metal torno c6d0e6 0 0 0.56 9.55 2 8 0 -1.15 0.25 -1.15 0.25 1.05 0 1.15
+marco columna d metal caja 5d6786 0 -0.72 0.56 9.55 0.42 0.62 0.98 0.1
+marco columna d metal caja 5d6786 0 0.62 0.56 9.55 0.42 0.62 0.98 0.1
+marco columna d metal caja d8ac50 0 -0.05 0.78 9.77 0.28 0.36 0.72 0.08
+marco columna d metal aro 8f9bbc 0 -0.5 0.42 2.85 0.2 0.2 0.1 1
+marco columna d metal aro d8ac50 0 -0.5 0.45 3.35 0.32 0.32 0.15 1
+marco columna d metal caja d8ac50 0 -0.5 0.45 4.17 0.26 0.26 1 0.04
+marco columna d metal caja d8ac50 0 -0.7 0.45 4.57 0.39 0.24 0.22 0.04
+marco columna d metal caja d8ac50 0 -0.64 0.45 4.33 0.28 0.24 0.22 0.04
+marco columna d metal aro c6d0e6 0 0.5 0.45 3.15 0.36 0.36 0.16 1
+marco columna d metal caja c6d0e6 0 0.5 0.45 4.11 0.27 0.27 1.2 0.04
+marco columna d metal caja c6d0e6 0 0.71 0.45 4.59 0.42 0.26 0.24 0.04
+marco columna d metal caja c6d0e6 0 0.65 0.45 4.31 0.3 0.26 0.24 0.04
+marco columna d metal caja 8f9bbc 0 0.3 0.46 6.85 0.16 0.16 0.84
+marco columna d metal caja 8f9bbc 0 0.5 0.46 6.51 0.56 0.16 0.16
+marco columna d metal caja 8f9bbc 0 0.7 0.46 6.85 0.16 0.16 0.84
+marco columna d metal caja 8f9bbc 0 0.5 0.46 7.19 0.56 0.16 0.16
+marco columna d metal caja c6d0e6 0 0.5 0.5 7.4 0.16 0.42 0.78 0.05
+marco columna d metal caja 8f9bbc 0 0.3 0.46 7.95 0.16 0.16 0.84
+marco columna d metal caja 8f9bbc 0 0.5 0.46 7.61 0.56 0.16 0.16
+marco columna d metal caja 8f9bbc 0 0.7 0.46 7.95 0.16 0.16 0.84
+marco columna d metal caja 8f9bbc 0 0.5 0.46 8.29 0.56 0.16 0.16
+marco columna d metal caja c6d0e6 0 0.5 0.5 8.5 0.16 0.42 0.78 0.05
+marco columna d metal aro 8f9bbc 0 -0.5 0.45 7.05 0.34 0.34 0.16 1
+marco columna d metal caja 8f9bbc 0 -0.5 0.45 7.94 0.27 0.27 1.1 0.04
+marco columna d metal caja 8f9bbc 0 -0.71 0.45 8.38 0.42 0.26 0.24 0.04
+marco columna d metal caja 8f9bbc 0 -0.65 0.45 8.12 0.3 0.26 0.24 0.04
+marco alta * metal caja 8f9bbc 0 1.15 0.15 0.55 2.3 0.3 0.9
+marco alta * metal caja 8f9bbc 0 0.5 0.15 1.15 0.95 0.3 1.7
+marco alta * metal caja 5d6786 0 0.5 0.34 0.55 0.62 0.2 0.62
+marco alta * luz caja 9ce8ff 0.8 0.5 0.46 0.55 0.24 0.12 0.24 0.03
+marco alta * metal caja c6d0e6 0 1.75 0.34 0.55 0.34 0.22 0.34 0.08
+marco alta * metal caja c6d0e6 0 0.5 0.34 1.65 0.34 0.22 0.34 0.08
+marco entre * luz caja 9ce8ff 0.8 0 0.14 -0.35 0.5 0.16 1.05 0.04
+marco entre * metal caja 8f9bbc 0 0 0.18 -1.02 0.8 0.28 0.26 0.05
+marco entre * metal caja 8f9bbc 0 0 0.18 -1.28 0.42 0.26 0.24 0.05
+marco entre * metal caja 8f9bbc 0 0 0.18 0.32 0.8 0.28 0.26 0.05
+marco entre * metal caja 343a50 0 -0.3 0.26 -0.35 0.1 0.16 1.12 0.02
+marco entre * metal caja 343a50 0 0 0.26 -0.35 0.1 0.16 1.12 0.02
+marco entre * metal caja 343a50 0 0.3 0.26 -0.35 0.1 0.16 1.12 0.02
+marco entre * metal aro 8f9bbc 0 0 0.18 -1.56 0.16 0.16 0.08 1
+marco entre * metal caja d8ac50 0 0 0.16 0.72 0.22 0.2 0.4 0.05

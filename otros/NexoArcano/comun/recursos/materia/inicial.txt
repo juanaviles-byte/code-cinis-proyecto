@@ -1,0 +1,4 @@
+# El barrido del libro sin clase: papel que arde y deja ceniza.
+material barrido_vivo fuego color=ffe8a0,ffb040,e0600c,6a1a08 vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=8f8a86,6a6562,c8764a,5e1f1c densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

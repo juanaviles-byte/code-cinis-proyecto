@@ -1,0 +1,11 @@
+{
+  "clase": 41,
+  "nota": "Siembra esporas en la Cama de siembra.",
+  "cerrado": [
+    { "boton": "R2", "hace": "Pega y deja esporas", "cuando": "enemigo" },
+    { "boton": "L2", "hace": "Manda a tus esbirros", "cuando": "enemigo+esbirro" },
+    { "boton": "L2", "hace": "Mirando el suelo, esperan ahí", "cuando": "esbirro+mano_vacia+sin_enemigo+suelo" },
+    { "boton": "L2+", "hace": "Levanta al caído", "cuando": "esbirro_caido" },
+    { "boton": "derecha", "hace": "Elige una orden", "cuando": "esbirro" }
+  ]
+}

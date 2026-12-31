@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:tapon",
+ "index": 804,
+ "type": "conjuro",
+ "pillar": "alquimia",
+ "margin": "lejos",
+ "cost": 12,
+ "effect": "codecinis:tapon",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "codecinis:contagio",
+ "index": 808,
+ "type": "conjuro",
+ "pillar": "alquimia",
+ "margin": "lejos",
+ "cost": 12,
+ "effect": "codecinis:contagio",
+ "sources": [
+  {
+   "from": "la_clase",
+   "mark": "ceniza"
+  }
+ ]
+}

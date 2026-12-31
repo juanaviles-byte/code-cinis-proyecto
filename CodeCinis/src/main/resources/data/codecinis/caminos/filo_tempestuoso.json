@@ -1,0 +1,76 @@
+{
+  "clase": 13,
+  "dificultad": 4,
+  "pilares": [
+    "temple",
+    "alquimia"
+  ],
+  "habitos": [
+    "TORMENTA",
+    "FILO",
+    "CARRERA"
+  ],
+  "eje": 1,
+  "oferta": "Todos se entran cuando se nubla feo. Tú sales. No voy a preguntar, pero el metal también lo notó.",
+  "frase": "Todo dura un latido; el que lo piensa, ya llegó tarde.",
+  "objeto": "Punta Partida",
+  "lugar": "Un pararrayos, a cielo abierto",
+  "vivencia": {
+    "hecho": "VENCE",
+    "veces": 4,
+    "cuando": [
+      "mal_tiempo",
+      "a_cielo_abierto"
+    ]
+  },
+  "gesto": {
+    "nombre": "gesto",
+    "pasos": [
+      {
+        "gesto": "PON",
+        "que": "minecraft:copper_ingot",
+        "dice": "Cobre"
+      },
+      {
+        "gesto": "GOLPEA",
+        "veces": 3,
+        "ticks": 10,
+        "dice": "A pulso"
+      },
+      {
+        "gesto": "MANTEN",
+        "ticks": 20,
+        "dice": "Aguanta la picada"
+      }
+    ],
+    "sale": "instrumento",
+    "lejos": 12,
+    "dura": 120
+  },
+  "primerActo": {
+    "hecho": "GOLPEA",
+    "veces": 5,
+    "cuando": [
+      "seguidos"
+    ]
+  },
+  "otra": {
+    "hecho": "PROTEGE",
+    "veces": 1,
+    "cuando": [
+      "mal_tiempo"
+    ]
+  },
+  "eco": {
+    "dice": "Tres golpes seguidos te aceleran un momento.",
+    "hecho": "GOLPEA",
+    "cuando": [
+      "seguidos"
+    ],
+    "efecto": "rapidez",
+    "cuanto": 3,
+    "descanso": 160
+  },
+  "despide": "Quedó un zumbido entre las hojas. Se me va a pasar.",
+  "recibe": "Vienes con demasiada calma. Aquí se piensa después."
+}

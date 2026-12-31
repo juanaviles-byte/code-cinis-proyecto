@@ -1,0 +1,21 @@
+# La materia del Nigromante de Escoria: metal gastado que se deshace en escoria verdosa, y la ceniza que la urna respira.
+material escoria polvo color=5c6c38,6e8a44,48562c,86a850,3c4826,a4d868 densidad=11 resbala=.75
+material escoria_viva polvo color=c8f890,a4e868,86c850,e8ffc0 densidad=11 resbala=.75
+reaccion escoria_viva vacio -> escoria vacio .01
+material oxido polvo color=8a5230,a8683c,6a3c22,b8b4a8 densidad=10 resbala=.6
+reaccion oxido escoria -> escoria escoria .03
+reaccion oxido vacio -> vacio vacio .012
+material chispa_verde fuego color=f0ffd0,c8f890,8cc850,4a6a2c vida=22
+material brote gas color=e0ffb0,a4e868,6a9a40a0 vida=40
+material ceniza_verde gas color=d8f8a8e0,a8d878c0,7a9a5890,5a6a4860 vida=110 lento=.5
+
+# Lo que no alcanza se vuelve gris y se va; lo que se pudre rebalsa.
+material escoria_gris polvo color=8a8884,72706c,9c9a94,5c5a56 densidad=10 resbala=.4
+reaccion escoria_gris vacio -> vacio vacio .03
+material podre liquido color=1c0c12,2a1018,120a0c,341420 cresta=a02840 densidad=12 reparte=6 lento=.35
+reaccion podre vacio -> vacio vacio .003
+
+# El barrido: borde verde encendido que deja óxido.
+material barrido_vivo fuego color=f4ffe0,d0f898,90d050,4a6a2c vida=20 muere=barrido_resto:.35
+material barrido_resto polvo color=5c6c38,8a5230,3c4826,72706c densidad=6 resbala=.5
+reaccion barrido_resto vacio -> vacio vacio .035

@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id senor_de_los_elementos
+nombre Señor de los Elementos
+pilares alquimia
+frase Ninguno de los cuatro obedece. Todos responden. Junta dos y mira qué hacen. Después decide.
+artefacto Rueda de los cuatro
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 1a1410 2c221a b04008 ff8a1c ffe0a0
+brasa apagada 45423f 5d5a57 3a3735 4c4845 605b57
+brasa mala 0c0a0a 1a1614 1c1214 2c1e22 463238

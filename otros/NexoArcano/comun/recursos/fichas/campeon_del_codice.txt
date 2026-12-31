@@ -1,0 +1,10 @@
+# Ficha común de la clase. La leen el libro, Bloques, el simulador y las pruebas: aquí se cambia una sola vez.
+id campeon_del_codice
+nombre Campeón del Códice
+pilares temple
+frase Míralo pelear primero. Todos repiten algo sin darse cuenta. Tú también: cámbialo.
+artefacto Tres guardias
+# brasa: dos tonos hondos, el calor de abajo (en las clases de dos pilares, el color del segundo), el que manda y el más vivo
+brasa viva 1c1418 2e2228 842414 de5c2e ffd4b8
+brasa apagada 48424a 5c565c 3c363c 504a50 666066
+brasa mala 0c080a 161014 260c12 4a1a24 6a2e3a

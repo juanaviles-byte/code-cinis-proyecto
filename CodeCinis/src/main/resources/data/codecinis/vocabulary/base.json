@@ -1,0 +1,38 @@
+{
+  "facts": {
+    "mata_animal_manso": "Mató a un animal que no ataca",
+    "huye_de_combate": "Se alejó de una pelea sin terminarla",
+    "animal_advierte": "Un animal le avisó de algo",
+    "llega_al_lugar": "Llegó al lugar que seguía",
+    "quema_maleza": "Quemó la maleza",
+    "sana_maleza": "Sanó la maleza",
+    "siembra_claro": "Sembró en el claro",
+    "descubre_formula": "Descubrió una fórmula nueva"
+  },
+  "numbers": {
+    "hambre": "Comida del jugador, de 0 a 20; 20 es saciado",
+    "vida": "Vida del jugador, en porcentaje",
+    "vida_animal": "Vida del animal con el que habla, en porcentaje",
+    "deuda": "Deuda, de 0 a 100",
+    "brasa": "Brasa del libro, de 0 a 100",
+    "bestias_cerca": "Cuántas bestias suyas hay cerca",
+    "dias": "Días de juego desde el recuerdo",
+    "hora": "Hora del día, de 0 a 23"
+  },
+  "marks": {
+    "lleva_comida": "Llevaba comida encima",
+    "voto_activo": "Tenía un voto en pie",
+    "de_noche": "Era de noche",
+    "llueve": "Llovía",
+    "bestia_en_peligro": "Una bestia suya estaba en la pelea",
+    "entra_en_cueva": "Entraba a un lugar oscuro bajo tierra",
+    "cambio_de_clase": "Cambió de clase hace poco",
+    "despues.recoge_carne": "Después recogió lo que dejó el animal",
+    "despues.vuelve_por_bestia": "Después volvió por su bestia"
+  },
+  "families": {
+    "animal": "Qué animal habla: animal.lobo, animal.gato…",
+    "amenaza": "Qué amenaza hay cerca: amenaza.zarza_errante…",
+    "bioma": "En qué tipo de lugar está: bioma.bosque…"
+  }
+}
