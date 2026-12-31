@@ -39,7 +39,7 @@ public final class Mundo {
     public static final String QUE = "mundo"; private static final int CADA = 200;
     private Mundo() { }
     public static void conecta() {
-        MinecraftForge.EVENT_BUS.register(Mundo.class); Senales.LUGARES.add(Mundo::oye); Memoria.tipo("mundo_razon", Hecho.HITO); Memoria.tipo("mundo_trato", Hecho.HITO); Memoria.tipo("mundo_solo", Hecho.INTIMO); Memoria.tipo("mundo_solo_trato", Hecho.INTIMO);
+        MinecraftForge.EVENT_BUS.register(Mundo.class); Senales.LUGARES.add(Mundo::oye); Hilo.atiende(QUE, Mundo::tablero); Memoria.tipo("mundo_razon", Hecho.HITO); Memoria.tipo("mundo_trato", Hecho.HITO); Memoria.tipo("mundo_solo", Hecho.INTIMO); Memoria.tipo("mundo_solo_trato", Hecho.INTIMO);
     }
 
     public static final class Datos extends SavedData {
@@ -74,6 +74,13 @@ public final class Mundo {
         Datos d = de(p.server); CompoundTag t = new CompoundTag(); t.putString("que", "estado"); t.putInt("huella", d.c.huella); t.putInt("queda", Math.max(0, d.c.huellaHasta - d.c.dia())); Asunto x = d.c.abierto; if (x != null) { t.putInt("a", x.a); t.putInt("b", x.b); t.putInt("grado", x.grado); t.putInt("dias", Math.max(0, x.hasta - d.c.dia())); t.putString("causa", x.causa); t.putBoolean("vino", !d.oidos.isEmpty()); } Hilo.a(p, QUE, t);
     }
     @SubscribeEvent public static void entra(PlayerEvent.PlayerLoggedInEvent e) { if (e.getEntity() instanceof ServerPlayer p) cuenta(p); }
+
+    /** El Canciller ve las tensiones como piezas y, una vez al dia, mueve una: la acerca o la aparta. */
+    private static void tablero(ServerPlayer p, CompoundTag t) {
+        if (com.codecinis.viva.Vivas.de(p) == null || com.codecinis.viva.Vivas.de(p).clase.numero != 3) return; Datos d = de(p.server); CompoundTag g = Hilo.lee(p, "tablero"); int hoy = d.c.dia(); boolean puede = !g.contains("dia") || g.getInt("dia") != hoy;
+        if (t.getString("hace").equals("mueve") && puede && d.c.mueve(t.getInt("a"), t.getInt("b"), t.getBoolean("mas") ? 8 : -8)) { d.setDirty(); g.putInt("dia", hoy); Hilo.guarda(p, "tablero", g); puede = false; p.playNotifySound(net.minecraft.sounds.SoundEvents.STONE_BUTTON_CLICK_ON, net.minecraft.sounds.SoundSource.PLAYERS, 1, .6F); }
+        CompoundTag r = new CompoundTag(); r.putString("que", "tablero"); r.putBoolean("puede", puede); net.minecraft.nbt.ListTag l = new net.minecraft.nbt.ListTag(); List<Lee> hay = d.c.lee(); for (int i = 0; i < Math.min(6, hay.size()); i++) { Lee x = hay.get(i); CompoundTag q = new CompoundTag(); q.putInt("a", x.a()); q.putInt("b", x.b()); q.putInt("f", (int) Math.min(100, x.fuerza() * 100 / 30)); q.putInt("s", x.seria()); l.add(q); } r.put("l", l); Hilo.a(p, QUE, r);
+    }
 
     // ------------------------------------------------------------------ lo que se hace
 

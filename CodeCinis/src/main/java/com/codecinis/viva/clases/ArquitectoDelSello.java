@@ -3,6 +3,8 @@ package com.codecinis.viva.clases;
 import com.codecinis.canciller.Cancilleria;
 import com.codecinis.canciller.Ojo;
 import com.codecinis.canciller.Senuelo;
+import com.codecinis.core.canciller.Ajedrez;
+import com.codecinis.core.canciller.Ajedrez.Pieza;
 import com.codecinis.core.canciller.Manera;
 import com.codecinis.core.viva.Hecho;
 import com.codecinis.core.viva.Lugares;
@@ -59,7 +61,7 @@ public final class ArquitectoDelSello extends ClaseViva {
     public static final boolean ENCENDIDA = true;
     private static final int CORRIGE = 1, HUECO = 2, CORRIDO = 3;
     private static final int ARDE = 0, PESA = 1, MARCA = 2;
-    private static final int E_CIERRA = 0, E_ABRE = 1, E_LINEA = 2;
+    private static final int E_CIERRA = 0, E_ABRE = 1, E_LINEA = 2, E_ENROQUE = 3;
     private static final int G_PUNTO = 1, G_CORDEL = 2, G_CIERRA = 3, G_PLANO = 4, G_LINEA = 5;
     private static final DustParticleOptions TIZA = new DustParticleOptions(new Vector3f(.85F, .95F, 1), .9F), AZUL = new DustParticleOptions(new Vector3f(.35F, .6F, .95F), .9F);
 
@@ -104,6 +106,8 @@ public final class ArquitectoDelSello extends ClaseViva {
         final List<BlockPos> esquinas = new ArrayList<>(4);
         /** Si hay alguien a la vista para El Ojo: se mira una vez por segundo. */
         boolean alguien;
+        /** La jugada: que pieza seria el cordel ahora, cuantos peones van seguidos, a quien cuida, y hasta cuando la dama lo deja al descubierto. */
+        @Nullable Pieza pieza; int peones; @Nullable LivingEntity rey; long dama, avisoRey;
         // El cordel, mientras devuelve proyectiles.
         @Nullable Vec3 a, b;
         long lineaHasta;
@@ -245,6 +249,64 @@ public final class ArquitectoDelSello extends ClaseViva {
         j.gesto(G_PUNTO, p);
         for (Vec3 x : s.puntos) j.mundo().sendParticles(TIZA, x.x, x.y + .1, x.z, 4, .1, .02, .1, 0);
         if (s.puntos.size() > 1) raya(j, s.puntos.get(s.puntos.size() - 2), p, TIZA);
+        // Se ve la pieza antes de moverla: la que haria el cordel con este punto.
+        Vec3 de = s.puntos.size() > 1 ? s.puntos.get(s.puntos.size() - 2) : j.p.position();
+        s.pieza = pieza(s, de, p);
+        muestra(j, "punto", s.pieza, de, p);
+    }
+
+    // ---------------------------------------------------------------- las jugadas
+
+    private static Pieza pieza(Suyo s, Vec3 a, Vec3 b) { Pieza q = Ajedrez.de((int) Math.round(b.x - a.x), (int) Math.round(b.z - a.z)); return q == Pieza.PEON && s.peones >= Ajedrez.CORONA - 1 ? Pieza.DAMA : q; }
+    /** El tablero se dibuja en el suelo, en el juego de cada uno: aqui solo se dice que se movio. */
+    private static void muestra(Portador j, String que, @Nullable Pieza q, Vec3 a, Vec3 b) { net.minecraft.nbt.CompoundTag t = new net.minecraft.nbt.CompoundTag(); t.putString("que", que); t.putInt("de", j.p.getId()); t.putInt("p", q == null ? -1 : q.ordinal()); t.putDouble("x", a.x); t.putDouble("y", a.y); t.putDouble("z", a.z); t.putDouble("a", b.x); t.putDouble("b", b.y); t.putDouble("c", b.z); com.codecinis.hilo.Hilo.aTodos(j.p, "ajedrez", t); }
+
+    /** Lo que agrega cada pieza al cordel. Devuelve cuanto mas hiere. */
+    private float juega(Portador j, Suyo s, Pieza q, Vec3 a, Vec3 b) {
+        boolean corona = q == Pieza.DAMA && s.peones >= Ajedrez.CORONA - 1; s.peones = q == Pieza.PEON ? s.peones + 1 : 0; muestra(j, "mueve", q, a, b); if (corona) dice(j, "pieza.corona"); else dice(j, "pieza." + q.clave());
+        switch (q) {
+            // Avanza de a uno y sostiene la linea.
+            case PEON -> { j.p.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 60, 0, false, false)); return 1; }
+            // Cierra el paso: mientras dura el cordel, nadie lo cruza.
+            case TORRE -> { for (int i = 1; i < 10; i++) j.despues(i * 8, () -> cierraPaso(j, a, b)); return 1; }
+            // Entra por el costado: a quien no lo mira le duele mas.
+            case ALFIL -> { for (LivingEntity e : j.enemigosCerca(a.lerp(b, .5), a.distanceTo(b) / 2 + 1.5)) if (aLaRaya(a, b, e.position()) < 1.2 && e.getLookAngle().dot(j.p.position().subtract(e.position()).normalize()) < .5) j.deja(e, Estado.QUEBRADO, 100); return 1.35F; }
+            // Salta por encima de los demas: saca de un cerco.
+            case CABALLO -> { salta(j, b); return 1; }
+            // Todas las direcciones, y su cara es perderla.
+            default -> { s.dama = j.ahora() + 80; return corona ? 2 : 1.6F; }
+        }
+    }
+    private static void cierraPaso(Portador j, Vec3 a, Vec3 b) { for (LivingEntity q : j.enemigosCerca(a.lerp(b, .5), a.distanceTo(b) / 2 + 1)) { if (aLaRaya(a, b, q.position()) > 1 || Math.abs(q.getY() - a.y) > 2) continue; Vec3 n = new Vec3(-(b.z - a.z), 0, b.x - a.x).normalize(); double l = q.position().subtract(a).dot(n), yo = j.p.position().subtract(a).dot(n); /* vuelve para el lado contrario al del jugador */ double f = yo >= 0 ? -1 : 1; if (l * f > .8) continue; q.push(n.x * f * .35, .06, n.z * f * .35); q.hurtMarked = true; } }
+    private static void salta(Portador j, Vec3 b) {
+        Vec3 o = j.p.position(); if (o.distanceTo(b) > 9 || o.distanceTo(b) < 1.2 || !j.mundo().noCollision(j.p, j.p.getBoundingBox().move(b.subtract(o)).deflate(.05)) || j.mundo().getBlockState(BlockPos.containing(b.x, b.y - .5, b.z)).getCollisionShape(j.mundo(), BlockPos.containing(b.x, b.y - .5, b.z)).isEmpty()) return;
+        muestra(j, "salta", Pieza.CABALLO, o, b); j.p.teleportTo(b.x, b.y, b.z); j.p.fallDistance = 0; j.suena(SoundEvents.HORSE_JUMP, .8F, 1.2F); for (LivingEntity q : j.enemigosCerca(o, 4)) if (q instanceof net.minecraft.world.entity.Mob m) m.getNavigation().stop();
+    }
+    /** Las casillas a las que puede ir quien quedo adentro. Una linea del edicto, un muro o uno de los suyos la tapan. */
+    private static int salidas(Portador j, Sello x, LivingEntity q) {
+        Vec3 o = q.position(); List<LivingEntity> gente = j.mundo().getEntitiesOfClass(LivingEntity.class, q.getBoundingBox().inflate(3, 1, 3), e -> e != q && e.isAlive() && !j.enemigo(e));
+        return Ajedrez.salidas((dx, dz) -> {
+            double px = o.x + dx * 1.5, pz = o.z + dz * 1.5; for (int i = 0; i < x.esquinas.size(); i++) { Vec3 a = x.esquinas.get(i), b = x.esquinas.get((i + 1) % x.esquinas.size()); if (Ajedrez.cruza(o.x, o.z, px, pz, a.x, a.z, b.x, b.z)) return false; }
+            if (!j.mundo().noCollision(q, q.getBoundingBox().move(dx * 1.1, .6, dz * 1.1).deflate(.1))) return false; for (LivingEntity e : gente) if (Math.hypot(e.getX() - px, e.getZ() - pz) < 1.1) return false; return true;
+        });
+    }
+    /** Al cerrar: a quien le queda una salida, jaque; a quien no le queda ninguna, mate. */
+    private void encierra(Portador j, Sello x, List<LivingEntity> son) {
+        int mate = 0, jaque = 0; for (LivingEntity q : son) {
+            if (!q.isAlive()) continue; Ajedrez.Estado e = Ajedrez.estado(salidas(j, x, q)); if (e == Ajedrez.Estado.LIBRE) continue; muestra(j, e == Ajedrez.Estado.MATE ? "mate" : "jaque", null, q.position(), q.position().add(0, q.getBbHeight(), 0));
+            if (e == Ajedrez.Estado.MATE) { mate++; q.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 60, 5, false, false)); if (q instanceof net.minecraft.world.entity.Mob m) m.setTarget(null); entra(j, q, Math.min(j.n("mate", 14), (q.getMaxHealth() - q.getHealth()) * .5F + 4)); } else { jaque++; q.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 60, 1, false, false)); q.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 80, 0, false, false)); }
+        }
+        if (mate > 0) { j.suena(SoundEvents.BELL_BLOCK, 1, .6F); int n = mate; j.despues(12, () -> dice(j, n > 1 ? "mate.varios" : "mate", n)); } else if (jaque > 0) { j.suena(SoundEvents.NOTE_BLOCK_BELL.value(), 1, .8F); j.despues(12, () -> dice(j, "jaque")); }
+    }
+    /** Su rey es a quien cuida. Si alguien va por el, lo sabe antes. */
+    private void cuida(Portador j, Suyo s) {
+        LivingEntity k = s.rey; if (k == null) return; if (!k.isAlive() || k.isRemoved() || k.level() != j.p.level() || k.distanceToSqr(j.p) > 48 * 48) { s.rey = null; return; } if (j.ahora() < s.avisoRey) return;
+        for (LivingEntity q : j.enemigosCerca(k.position(), 7)) if (q instanceof net.minecraft.world.entity.Mob m && m.getTarget() == k) { s.avisoRey = j.ahora() + 120; muestra(j, "jaque", null, k.position(), k.position().add(0, k.getBbHeight(), 0)); j.p.playNotifySound(SoundEvents.NOTE_BLOCK_BELL.value(), net.minecraft.sounds.SoundSource.PLAYERS, 1, .7F); dice(j, "rey.jaque", k.getDisplayName()); return; }
+    }
+    /** Enroque: el rey y su torre cambian de lugar. */
+    private boolean enroca(Portador j, LivingEntity q) {
+        Vec3 a = j.p.position(), b = q.position(); if (!j.lista(E_ENROQUE, 160)) return falta(j, "enroque"); if (!j.mundo().noCollision(j.p, j.p.getBoundingBox().move(b.subtract(a)).deflate(.05)) || !j.mundo().noCollision(q, q.getBoundingBox().move(a.subtract(b)).deflate(.05))) return falta(j, "enroque.lugar");
+        q.teleportTo(a.x, a.y, a.z); j.p.teleportTo(b.x, b.y, b.z); q.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 100, 1, false, false)); j.p.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 60, 0, false, false)); s(j).rey = q; muestra(j, "enroque", Pieza.TORRE, a, b); j.suena(SoundEvents.STONE_BUTTON_CLICK_ON, 1.2F, .5F); dice(j, "enroque", q.getDisplayName()); return true;
     }
 
     // ---------------------------------------------------------------- pelea
@@ -309,7 +371,9 @@ public final class ArquitectoDelSello extends ClaseViva {
         Vec3 a = n > 1 ? s.puntos.get(n - 2) : suelo(j, j.p.position()), b = s.puntos.get(n - 1);
         j.suena(SoundEvents.CROSSBOW_LOADING_MIDDLE, 1, 1.3F);
         j.gesto(G_CORDEL, a.lerp(b, .5));
-        tensa(j, a, b, new ArrayList<>(4), 8);
+        Pieza q = pieza(s, a, b);
+        float mas = juega(j, s, q, a, b);
+        tensa(j, a, b, new ArrayList<>(4), q == Pieza.CABALLO ? 2 : 8, mas);
         // Tenso, también devuelve lo que vuela. Descansa más que el cordel: no puede estar siempre.
         if (j.lista(E_LINEA, 160)) {
             boolean corre = s.a != null;
@@ -321,17 +385,17 @@ public final class ArquitectoDelSello extends ClaseViva {
         return true;
     }
 
-    private void tensa(Portador j, Vec3 a, Vec3 b, List<LivingEntity> ya, int quedan) {
+    private void tensa(Portador j, Vec3 a, Vec3 b, List<LivingEntity> ya, int quedan, float mas) {
         raya(j, a, b, AZUL);
         for (LivingEntity q : j.enemigosCerca(a.lerp(b, .5), a.distanceTo(b) / 2 + 1)) {
             if (ya.contains(q) || aLaRaya(a, b, q.position()) > .9 || Math.abs(q.getY() - a.y) > 2) continue;
             ya.add(q);
-            entra(j, q, j.n("especial", 7));
+            entra(j, q, j.n("especial", 7) * mas);
             q.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 30, 5, false, false));
             j.deja(q, Estado.SENALADO, 120);
             j.suena(SoundEvents.TRIPWIRE_CLICK_ON, 1, .8F);
         }
-        if (quedan > 0) j.despues(8, () -> tensa(j, a, b, ya, quedan - 1));
+        if (quedan > 0) j.despues(8, () -> tensa(j, a, b, ya, quedan - 1, mas));
     }
 
     private static boolean entra(Portador j, LivingEntity q, float dano) {
@@ -375,8 +439,10 @@ public final class ArquitectoDelSello extends ClaseViva {
         if (x.otra >= 0) j.despues(8, () -> { j.gesto(G_CIERRA, x.centro.add(0, .35, 0)); j.suena(SoundEvents.STONE_BUTTON_CLICK_ON, 1, .9F); });
         j.suena(SoundEvents.STONE_BUTTON_CLICK_ON, 1.2F, .7F);
         j.suena(SoundEvents.BEACON_POWER_SELECT, .4F, 1.6F);
+        List<LivingEntity> dentro = new ArrayList<>();
         for (LivingEntity q : j.enemigosCerca(x.centro, x.radio() + 1)) {
             if (!x.rige(q.position())) continue;
+            dentro.add(q);
             Cancilleria.hace(j.p, Manera.Cual.LEY, 2);
             entra(j, q, j.n("cierra", 5));
             j.deja(q, Estado.SENALADO, 120);
@@ -388,6 +454,7 @@ public final class ArquitectoDelSello extends ClaseViva {
             }
         }
         rige(j, x);
+        if (!x.girado) j.despues(4, () -> encierra(j, x, dentro));
         if (x.otra >= 0) dice(j, "dos", net.minecraft.network.chat.Component.translatable("codecinis.viva." + nombre + ".corta." + x.ley), net.minecraft.network.chat.Component.translatable("codecinis.viva." + nombre + ".corta." + x.otra));
         else dice(j, "ley." + x.ley);
         Cancilleria.edicto(j.p, x.ley, x.centro);
@@ -436,6 +503,8 @@ public final class ArquitectoDelSello extends ClaseViva {
             Cancilleria.forma(j.p, 2, 100);
             return Cancilleria.habla(j.p, v);
         }
+        if (j.p.isShiftKeyDown()) return enroca(j, q);
+        s(j).rey = q;
         punto(j, q.position());
         q.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 60, 0, false, true));
         j.suena(SoundEvents.CALCITE_PLACE, 1, 1.3F);
@@ -543,6 +612,7 @@ public final class ArquitectoDelSello extends ClaseViva {
         Suyo s = s(j);
         long t = j.ahora();
         s.alguien = Ojo.hay(j);
+        cuida(j, s);
         if (j.p.isInWaterRainOrBubble()) {
             boolean antes = j.vivo.animo() == CORRIDO;
             j.vivo.necesita(4);
@@ -565,6 +635,8 @@ public final class ArquitectoDelSello extends ClaseViva {
     public void hecho(Portador j, Hecho h, int cuanto, @Nullable Object con) {
         Suyo s = s(j);
         if (h == Hecho.MUERE) limpia(j);
+        // Lo hirieron con la dama afuera: la pierde, y con ella lo trazado.
+        if (h == Hecho.RECIBE) { s.peones = 0; if (j.ahora() < s.dama) { s.dama = 0; s.puntos.clear(); muestra(j, "cae", Pieza.DAMA, j.p.position(), j.p.position()); j.despues(1, () -> dice(j, "pieza.perdida")); j.suena(SoundEvents.CALCITE_BREAK, 1, .7F); } }
         if (h != Hecho.RECIBE || !(con instanceof LivingEntity q) || !j.enemigo(q)) return;
         for (Sello x : new Sello[] {s.sello, s.fijo}) {
             if (x == null || !x.tiene(MARCA) || x.calma || !x.rige(q.position())) continue;

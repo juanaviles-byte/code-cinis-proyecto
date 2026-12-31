@@ -1,17 +1,16 @@
 package com.codecinis.client.tarot;
 
-import com.codecinis.client.cuerpos.Grano;
+import static com.codecinis.client.cuerpos.Cubitos.cubo;
+
+import com.codecinis.client.cuerpos.*;
 import com.codecinis.core.tarot.Cielo.*;
 import com.codecinis.grimorios.Portador;
 import com.codecinis.hilo.Hilo;
 import com.codecinis.viva.clases.Tarotista;
-import com.mojang.blaze3d.systems.RenderSystem;
-import com.mojang.blaze3d.vertex.*;
 import java.util.*;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.*;
 import net.minecraft.client.multiplayer.ClientLevel;
-import net.minecraft.client.renderer.GameRenderer;
 import net.minecraft.nbt.*;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
@@ -21,7 +20,6 @@ import net.minecraftforge.client.event.*;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
-import org.joml.Matrix4f;
 
 /** Lo que se ve del Tarotista: las cartas clavadas con su estrella, las lineas que las unen, las tres que vienen y la tirada. Todo en pixeles planos. */
 public final class VistaTarot {
@@ -62,12 +60,10 @@ public final class VistaTarot {
 
     // ---------------------------------------------------------------- en el mundo
 
-    private static BufferBuilder B; private static Matrix4f M; private static Vec3 C;
     @SubscribeEvent public static void alMundo(RenderLevelStageEvent e) {
-        if (e.getStage() != RenderLevelStageEvent.Stage.AFTER_ENTITIES || SON.isEmpty() && UNIDAS.isEmpty() && RAYAS.isEmpty() && guiaT < 0) return; Minecraft m = Minecraft.getInstance(); if (m.level == null || m.player == null) return; float pa = m.isPaused() ? 0 : e.getPartialTick(); C = e.getCamera().getPosition(); M = e.getPoseStack().last().pose(); B = Tesselator.getInstance().getBuilder(); B.begin(VertexFormat.Mode.QUADS, DefaultVertexFormat.POSITION_COLOR);
+        if (e.getStage() != RenderLevelStageEvent.Stage.AFTER_ENTITIES || SON.isEmpty() && UNIDAS.isEmpty() && RAYAS.isEmpty() && guiaT < 0) return; Minecraft m = Minecraft.getInstance(); if (m.level == null || m.player == null) return; float pa = m.isPaused() ? 0 : e.getPartialTick(); Cubitos.abre(e);
         for (Una u : SON) una(u, u.t + pa); Map<Integer, Una> antes = new HashMap<>(); /* entre las que ya cayeron se adivina la linea */ for (Una u : SON) { Una a = antes.put(u.de, u); if (a != null && u.t > vuela(u)) puntos(a.v.add(0, .5, 0), u.v.add(0, .5, 0), .55, PX * .45F, TONO[u.c.casa.ordinal()][2], 1); }
-        for (Junta j : UNIDAS) junta(j, j.t + pa); for (Raya r : RAYAS) { float f = (r.t + pa) / 12; puntos(r.a, r.b, .3, PX * 1.2F * (1 - f), TONO[r.k][r.t % 2], Math.min(1, f * 3)); } if (guiaT >= 0) guia(m, pa); var hecho = B.endOrDiscardIfEmpty(); if (hecho == null) return;
-        RenderSystem.enableDepthTest(); RenderSystem.depthMask(true); RenderSystem.disableBlend(); RenderSystem.disableCull(); RenderSystem.setShader(GameRenderer::getPositionColorShader); RenderSystem.setShaderColor(1, 1, 1, 1); PoseStack v = RenderSystem.getModelViewStack(); v.pushPose(); v.setIdentity(); RenderSystem.applyModelViewMatrix(); BufferUploader.drawWithShader(hecho); v.popPose(); RenderSystem.applyModelViewMatrix(); RenderSystem.enableCull();
+        for (Junta j : UNIDAS) junta(j, j.t + pa); for (Raya r : RAYAS) { float f = (r.t + pa) / 12; puntos(r.a, r.b, .3, PX * 1.2F * (1 - f), TONO[r.k][r.t % 2], Math.min(1, f * 3)); } if (guiaT >= 0) guia(m, pa); Cubitos.cierra();
     }
     private static void una(Una u, float t) {
         int va = vuela(u); int[] k = TONO[u.c.casa.ordinal()]; if (t < va) { Vec3 v = u.desde.lerp(u.v, t / va); for (int i = 0; i < 4; i++) { Vec3 w = u.desde.lerp(u.v, Math.max(0, t / va - i * .06)); cubo(w.x, w.y, w.z, PX * (3 - i * .6F), PX * .5F, PX * (3 - i * .6F), i == 0 ? 0xF2E2BC : k[1]); } return; }
@@ -85,12 +81,6 @@ public final class VistaTarot {
     }
     /** Doce estrellas en fila, delante de quien mira, hacia donde duerme. */
     private static void guia(Minecraft m, float pa) { Vec3 o = m.player.getPosition(pa).add(0, 2.2, 0), v = guia.subtract(o); double l = Math.max(1, v.length()); v = v.normalize(); float t = guiaT + pa, fin = Mth.clamp((160 - t) / 20, 0, 1); for (int i = 0; i < 12; i++) { double d = 2.5 + i * 1.6; if (d > l || t < i * 2) break; float la = (t * .12F - i * .5F) % 6 < 1 ? 1.4F : 1; estrella(o.x + v.x * d, o.y + v.y * d + .1 * i, o.z + v.z * d, fin * la * (1.1F - i * .05F), TONO[2]); } }
-    private static int osc(int c, float k) { return (int) ((c >> 16 & 255) * k) << 16 | (int) ((c >> 8 & 255) * k) << 8 | (int) ((c & 255) * k); }
-    private static void cubo(double px, double py, double pz, float gx, float gy, float gz, int c) {
-        float x = (float) (px - C.x), y = (float) (py - C.y), z = (float) (pz - C.z), a = x - gx / 2, b = x + gx / 2, d = y - gy / 2, e = y + gy / 2, f = z - gz / 2, g = z + gz / 2; int s = osc(c, .86F), o = osc(c, .72F);
-        cara(a, e, f, a, e, g, b, e, g, b, e, f, c); cara(a, d, f, b, d, f, b, d, g, a, d, g, o); cara(a, d, f, a, e, f, b, e, f, b, d, f, s); cara(a, d, g, b, d, g, b, e, g, a, e, g, s); cara(a, d, f, a, d, g, a, e, g, a, e, f, o); cara(b, d, f, b, e, f, b, e, g, b, d, g, o);
-    }
-    private static void cara(float a, float b, float c, float d, float e, float f, float g, float h, float i, float j, float k, float l, int t) { int r = t >> 16 & 255, v = t >> 8 & 255, z = t & 255; B.vertex(M, a, b, c).color(r, v, z, 255).endVertex(); B.vertex(M, d, e, f).color(r, v, z, 255).endVertex(); B.vertex(M, g, h, i).color(r, v, z, 255).endVertex(); B.vertex(M, j, k, l).color(r, v, z, 255).endVertex(); }
 
     // ---------------------------------------------------------------- en la pantalla
 
