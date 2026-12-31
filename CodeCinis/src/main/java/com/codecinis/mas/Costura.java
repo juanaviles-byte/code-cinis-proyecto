@@ -37,7 +37,7 @@ public final class Costura {
     /** El nombre que se eligio de los tres que ofrecio el libro. */
     public static void nombra(ServerPlayer p, int n) { CompoundTag t = lee(p); String[] s = com.codecinis.pulso.Pulso.NOMBRES; if (!t.contains("viva") || n < 0 || n >= s.length || !t.getCompound("viva").getString("nombre").isEmpty()) return; t.getCompound("viva").putString("nombre", s[n]); Hilo.guarda(p, QUE, t); Levantado v = DE.get(p.getUUID()); if (v != null) v.setCustomName(Component.literal(s[n])); di(p, "nombre", s[n]); }
     private static CompoundTag lee(ServerPlayer p) { return Hilo.lee(p, QUE); }
-    public static void suma(ServerPlayer p, String id, int n) { CompoundTag t = lee(p), h = t.getCompound("hay"); int k = Math.max(0, Math.min(99, h.getInt(id) + n)); if (k == 0) h.remove(id); else h.putInt(id, k); t.put("hay", h); Hilo.guarda(p, QUE, t); if (n > 0) cuenta(p); }
+    public static void suma(ServerPlayer p, String id, int n) { if (n > 0) com.codecinis.aprende.Aprende.hizo(p, "parte"); CompoundTag t = lee(p), h = t.getCompound("hay"); int k = Math.max(0, Math.min(99, h.getInt(id) + n)); if (k == 0) h.remove(id); else h.putInt(id, k); t.put("hay", h); Hilo.guarda(p, QUE, t); if (n > 0) cuenta(p); }
 
     /** El libro guarda hasta 99 de cada una. */ static int caben(ServerPlayer p, String id, int n) { return Math.max(0, Math.min(n, 99 - lee(p).getCompound("hay").getInt(id))); }
     /** Todas las que lleva encima, o solo esas, al libro. */

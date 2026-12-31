@@ -17,8 +17,9 @@ final class PaginaAhora {
     private PaginaAhora() { }
     static void olvida() { ya = new CompoundTag(); }
     static void suma() {
-        Hilo.escucha(Guia.QUE, t -> { ya = t.getCompound("ya"); if (t.contains("nueva") && com.codecinis.client.claro.Ajustes.pistas()) { Guia.Leccion s = sigue(0); BookLine.say(Component.translatable(s == null ? T + "listo.todo" : T + "listo", Component.translatable(T + t.getString("nueva")), s == null ? "" : Component.translatable(T + s.id()))); } });
+        Hilo.escucha(Guia.QUE, t -> { ya = t.getCompound("ya"); if (t.contains("nueva") && !com.codecinis.client.aprende.VistaAprende.hay() && com.codecinis.client.claro.Ajustes.pistas()) { Guia.Leccion s = sigue(0); BookLine.say(Component.translatable(s == null ? T + "listo.todo" : T + "listo", Component.translatable(T + t.getString("nueva")), s == null ? "" : Component.translatable(T + s.id()))); } });
         Cuaderno.suma("ahora", () -> true, PaginaAhora::hoja, PaginaAhora::pregunta);
+        Cuaderno.suma("lecciones", com.codecinis.client.aprende.VistaAprende::hay, com.codecinis.client.aprende.VistaAprende::pagina, null);
         Cuaderno.suma("guia", () -> true, PaginaAhora::pasos, () -> Hilo.pide(Guia.QUE));
         Cuaderno.suma("hoy", () -> true, PaginaAhora::hoy, null);
     }
@@ -59,7 +60,7 @@ final class PaginaAhora {
     static ItemStack icono(String c) {
         if (c.equals("personaje") || c.equals("clases")) { int n = com.codecinis.client.story.ClientStory.archetype(); if (n >= 0) return com.codecinis.manos.Manos.suyo(n); }
         return ICONO.computeIfAbsent(c, k -> { Item i = switch (k) {
-            case "guia" -> Items.WRITABLE_BOOK; case "logros" -> Items.ITEM_FRAME; case "hoy" -> Items.CLOCK; case "novedades" -> Items.BELL; case "caminos" -> Items.COMPASS; case "personaje", "clases" -> Items.LEATHER_CHESTPLATE; case "hongos" -> Items.BROWN_MUSHROOM; case "red" -> Items.STRING; case "metal" -> Items.IRON_INGOT; case "rostro" -> Items.CARVED_PUMPKIN;
+            case "guia" -> Items.WRITABLE_BOOK; case "lecciones" -> Items.LECTERN; case "logros" -> Items.ITEM_FRAME; case "hoy" -> Items.CLOCK; case "novedades" -> Items.BELL; case "caminos" -> Items.COMPASS; case "personaje", "clases" -> Items.LEATHER_CHESTPLATE; case "hongos" -> Items.BROWN_MUSHROOM; case "red" -> Items.STRING; case "metal" -> Items.IRON_INGOT; case "rostro" -> Items.CARVED_PUMPKIN;
             case "criaturas" -> Items.BONE; case "mapa" -> Items.FILLED_MAP; case "viajes" -> Items.LODESTONE; case "lugares" -> Items.OAK_SAPLING; case "pueblos" -> Items.EMERALD; case "portadores" -> Items.PLAYER_HEAD; case "cronica" -> Items.FEATHER; case "posta" -> Items.CHEST; case "herreria" -> Items.ANVIL; case "alquimia" -> Items.CAULDRON;
             case "cuerpos" -> Items.SHEARS; case "materia" -> Items.CLAY_BALL; case "cartas", "almacen" -> Items.PAPER; case "mazo" -> Items.ITEM_FRAME; case "arcano" -> Items.SPYGLASS; case "@conjuros" -> Items.BLAZE_POWDER; case "@botones" -> Items.STONE_BUTTON; default -> Items.BOOK; }; return new ItemStack(i); });
     }

@@ -51,7 +51,7 @@ public final class Cuaderno {
     @Nullable private static String abierto;
     /** Cada pestaña guarda por donde iba: su capitulo abierto y su renglon del indice. */
     private static String grupo = "ahora"; private static final Map<String, String> SEGUIA = new HashMap<>();
-    private static final Map<String, List<String>> GRUPOS = Map.of("ahora", List.of("ahora", "guia", "logros", "hoy", "novedades"), "mundo", List.of("mapa", "viajes", "lugares", "pueblos", "portadores", "cronica", "posta"), "oficios", List.of("cuerpos", "herreria", "alquimia", "materia"), "cartas", List.of("cartas", "mazo", "almacen", "arcano"));
+    private static final Map<String, List<String>> GRUPOS = Map.of("ahora", List.of("ahora", "lecciones", "guia", "logros", "hoy", "novedades"), "mundo", List.of("mapa", "viajes", "lugares", "pueblos", "portadores", "cronica", "posta"), "oficios", List.of("cuerpos", "herreria", "alquimia", "materia"), "cartas", List.of("cartas", "mazo", "almacen", "arcano"));
     /** Lo que no esta en otra pestaña es de la clase. */ private static String grupoDe(String c) { for (var e : GRUPOS.entrySet()) if (e.getValue().contains(c)) return e.getKey(); return "clase"; }
     public static String grupo() { return grupo; }
     /** Pasa a esa pestaña, donde habia quedado. */
@@ -64,6 +64,7 @@ public final class Cuaderno {
     private Cuaderno() { }
 
     public static String mueble() { return mueble; }
+    /** El capitulo que se esta leyendo, o vacio. */ public static String leyendo() { return abierto == null ? "" : abierto; }
     /** Abre ese capitulo. Si se pide desde un mueble, lo que solo se hace ahi queda disponible. */
     public static void abre(@Nullable String clave, String desde) { mueble = desde; ve(clave); }
     static void ve(@Nullable String clave) { abierto = clave != null && TODOS.containsKey(clave) && TODOS.get(clave).hay.get() ? clave : null; if (abierto != null && !grupoDe(abierto).equals(grupo)) { SEGUIA.remove(grupo); grupo = grupoDe(abierto); } vez = -1; if (abierto == null || TODOS.get(abierto).alAbrir == null) return; long ya = net.minecraft.Util.getMillis(); /* al abrir el libro se pasa dos veces por aqui: se pregunta una */ if (abierto.equals(pregunto) && ya - cuando < 250) return; pregunto = abierto; cuando = ya; TODOS.get(abierto).alAbrir.run(); }

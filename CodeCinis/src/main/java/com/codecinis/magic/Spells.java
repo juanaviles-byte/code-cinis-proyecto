@@ -193,7 +193,7 @@ public final class Spells {
             }
             if (done) {
                 data.spendEmber(Math.min(cost, usable), now);
-                com.codecinis.mas.Guia.lanzo(player); com.codecinis.logros.Logros.suma(player, "conj", 1); com.codecinis.logros.Logros.junta(player, "efectos", effect.toString()); com.codecinis.grimorios.Combate.lanzo(player, effect); com.codecinis.senales.Emisores.conjuro(player, page.pillar(), data.archetype(), missing == 0 ? 1 : .6F);
+                com.codecinis.mas.Guia.lanzo(player); com.codecinis.aprende.Aprende.hizo(player, "conjuro"); com.codecinis.logros.Logros.suma(player, "conj", 1); com.codecinis.logros.Logros.junta(player, "efectos", effect.toString()); com.codecinis.grimorios.Combate.lanzo(player, effect); com.codecinis.senales.Emisores.conjuro(player, page.pillar(), data.archetype(), missing == 0 ? 1 : .6F);
                 com.codecinis.mascara.MarcasVivas.lanza(player);
                 // Chispa suena sola al salir.
                 if (!spark) com.codecinis.sonido.Sonidos.suena(player, "conjuro." + effect.getPath());

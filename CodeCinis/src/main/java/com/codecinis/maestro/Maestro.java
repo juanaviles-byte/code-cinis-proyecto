@@ -253,6 +253,7 @@ public final class Maestro {
         LivingEntity q = apuntado(p, MANDA);
         if (q != null) {
             e.manda = q;
+            com.codecinis.aprende.Aprende.hizo(p, "manda");
             for (Esbirro c : e.cuerpos.values()) {
                 c.puesto = null;
                 c.olvidaLoInalcanzable();
@@ -402,6 +403,7 @@ public final class Maestro {
             if (m.esporas < ESPORAS) {
                 m.esporas++;
                 RedMaestro.esporas(q, m.esporas, colorDe(e));
+                com.codecinis.aprende.Aprende.hizo(p, "espora");
             }
         } else if (quien instanceof LivingEntity malo) {
             if (q instanceof ServerPlayer p && es(p) && enemigo(malo, p)) {

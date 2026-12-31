@@ -25,6 +25,8 @@ public final class JadeSecrets implements IWailaPlugin {
     public void registerClient(IWailaClientRegistration registration) {
         registered = true;
         registration.addRayTraceCallback((hit, accessor, original) -> {
+            // En una leccion, arriba va lo que hay que hacer.
+            if (com.codecinis.client.aprende.VistaAprende.hay()) return null;
             // En un duelo, arriba van las barras. Y un portador se presenta solo: sus corazones no dicen nada.
             if (com.codecinis.client.grimorios.VistaGrimorios.enDuelo() || accessor instanceof EntityAccessor e && e.getEntity() instanceof com.codecinis.grimorios.Portador) {
                 return null;

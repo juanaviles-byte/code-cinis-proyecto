@@ -39,7 +39,7 @@ public final class Cartas {
         l.sendParticles(new ItemParticleOption(ParticleTypes.ITEM, new ItemStack(Registro.CARTA.get())), q.getX(), q.getY(.6), q.getZ(), 24, q.getBbWidth() * .4, q.getBbHeight() * .3, q.getBbWidth() * .4, .02);
         l.playSound(null, q.blockPosition(), SoundEvents.BOOK_PUT, SoundSource.PLAYERS, 1, 1.3F); l.playSound(null, q.blockPosition(), SoundEvents.AMETHYST_BLOCK_CHIME, SoundSource.PLAYERS, 1, .9F);
         // La fiera entra en la carta. El animal se queda: solo deja su retrato.
-        if (fiera) q.discard(); suma(p, id); guarda(p, id);
+        com.codecinis.aprende.Aprende.hizo(p, "captura"); if (fiera) q.discard(); suma(p, id); guarda(p, id);
     }
     /** La misma carta entra al almacen de las clases que llaman o se transforman. */
     private static void guarda(ServerPlayer p, String id) { String e = "minecraft:" + id.substring(2); if (!com.codecinis.metal.core.Especie.abre(e).isEmpty()) com.codecinis.metal.cartas.Mazo.guarda(p, e, com.codecinis.metal.cartas.Mazo.Via.LEIDA); }

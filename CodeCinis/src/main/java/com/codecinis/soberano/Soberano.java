@@ -154,6 +154,7 @@ public final class Soberano {
 
     /** Con una pieza es un golpe de arma: la armadura del enemigo cuenta, y lleva sus encantamientos y su gasto. */
     private static void hiere(ServerPlayer p, Estado e, LivingEntity q, Forma f, @Nullable Hundidas.Una u) {
+        com.codecinis.aprende.Aprende.hizo(p, "hiere");
         if (u == null || u.gastada || u.objeto.isEmpty()) {
             q.hurt(p.damageSources().indirectMagic(p, p), f.dano());
             return;
@@ -197,6 +198,7 @@ public final class Soberano {
         LivingEntity q = apuntado(p, Forma.LEJOS + 4);
         if (q == null) return;
         e.blanco = q;
+        if (e.corte.cuantos() > 0) com.codecinis.aprende.Aprende.hizo(p, "fuerte");
         ServerLevel l = (ServerLevel) p.level();
         for (int id : e.corte.todos()) if (l.getEntity(id) instanceof Corrupto c) c.ordena(q);
         if (!com.codecinis.sonido.Sonidos.suena(p, "clase.soberano_de_la_sima.l2")) suena(p, SoundEvents.BELL_RESONATE, .35F, 1.6F);
@@ -223,6 +225,7 @@ public final class Soberano {
             Corrupto c = Corrupto.de(p, e.especie, e.vinculo.fuerza());
             if (c == null) break;
             if (e.gesto != 0 && Sorpresas.copiaUnaDe() > 0 && p.getRandom().nextInt(Sorpresas.copiaUnaDe()) == 0) c.copia(e.gesto);
+            com.codecinis.aprende.Aprende.hizo(p, "corrupto");
             enchufe.gastaBrasa(p, Corte.BRASA);
             e.corte.sale(c.getId(), e.especie, t, acorde);
             if (e.blanco != null) c.ordena(e.blanco);
@@ -274,6 +277,7 @@ public final class Soberano {
         }
         enchufe.gastaBrasa(p, Corte.BRASA_MAREA);
         e.corte.saleMarea(t);
+        com.codecinis.aprende.Aprende.hizo(p, "marea");
         e.conjura = t + 24;
         p.level().addFreshEntity(new Marea(p));
         if (!com.codecinis.sonido.Sonidos.suena(p, "clase.soberano_de_la_sima.especial")) suena(p, SoundEvents.WARDEN_EMERGE, .35F, 1.5F);
@@ -282,6 +286,7 @@ public final class Soberano {
     private static void recoge(ServerPlayer p, Estado e, long t) {
         int[] van = e.corte.todos();
         if (!e.corte.recoge(t)) return;
+        com.codecinis.aprende.Aprende.hizo(p, "recoge");
         ServerLevel l = (ServerLevel) p.level();
         for (int id : van) if (l.getEntity(id) instanceof Corrupto c) c.deshace(p.position());
         for (LivingEntity q : cerca(p, 3.5)) {

@@ -32,6 +32,7 @@ final class PaginaTraje {
         l.add(renglon("codecinis.personaje.armadura").titulo());
         for (int i = 0; i < 4; i++) l.add(renglon("codecinis.personaje.pieza." + i).icono(p.getItemBySlot(LUGAR[i]).isEmpty() ? BASE[i] : p.getItemBySlot(LUGAR[i])).dice("codecinis.armadura.dice", Component.translatable("codecinis.armadura.cuando." + LUGAR[i].getName()), Component.translatable("codecinis.armadura.hace." + c)));
         if (net.minecraft.client.resources.language.I18n.exists("codecinis.carga.nombre." + c)) { l.add(renglon("codecinis.personaje.carga").titulo()); Renglon r = renglon("codecinis.carga.nombre." + c).dice("codecinis.carga.abre." + c); for (String k : new String[] {"ventaja", "costo", "gana"}) if (net.minecraft.client.resources.language.I18n.exists("codecinis.carga." + k + "." + c)) r.dice("codecinis.personaje." + k, Component.translatable("codecinis.carga." + k + "." + c)); l.add(r); }
+        l.add(renglon("codecinis.aspecto").valor(Component.translatable(com.codecinis.client.aspecto.Aspecto.propio() ? "codecinis.aspecto.mod" : "codecinis.aspecto.cuenta")).dibujo((g, x, y, w, h, t) -> figura(g, x, y, w, h, t, -1, 9)).dice("codecinis.aspecto.dice").haz("codecinis.cuaderno.cambia", com.codecinis.client.aspecto.Aspecto::cambia));
         return l;
     }
 

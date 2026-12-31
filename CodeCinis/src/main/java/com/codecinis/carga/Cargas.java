@@ -90,7 +90,7 @@ public final class Cargas {
     /** Mete lo que quepa; lo resta del montón. Con sección −1 elige la que le toca. */
     static int mete(ServerPlayer p, S s, ItemStack i, int seccion, int n) {
         if (i.isEmpty() || !s.recibe) return 0; Cosa c = cosa(i); if (c.guardaOtras) { p.displayClientMessage(Component.translatable("codecinis.carga.no_entra"), true); return 0; } if (!c.entra()) { dice(p, "pesa"); return 0; } n = Math.min(n, i.getCount()); int van = 0, q = seccion >= 0 ? seccion : toca(s, i);
-        if (s.que.get(c.clave) == null) s.que.put(c.clave, ficha(p, i)); if (q >= 0) van = s.c.mete(s.c.vuelta(), q, c, n); if (seccion < 0 && van < n) van += s.c.meteDonde(c, n - van); if (van > 0) { s.que.get(c.clave).putInt("u", s.hoy); i.shrink(van); } return van;
+        if (s.que.get(c.clave) == null) s.que.put(c.clave, ficha(p, i)); if (q >= 0) van = s.c.mete(s.c.vuelta(), q, c, n); if (seccion < 0 && van < n) van += s.c.meteDonde(c, n - van); if (van > 0) { com.codecinis.aprende.Aprende.hizo(p, "mete"); s.que.get(c.clave).putInt("u", s.hoy); i.shrink(van); } return van;
     }
     private static CompoundTag ficha(ServerPlayer p, ItemStack i) { CompoundTag t = new CompoundTag(); ItemStack u = i.copyWithCount(1); t.put("i", u.save(new CompoundTag())); t.putInt("d", dia(p)); t.putString("b", p.level().getBiome(p.blockPosition()).unwrapKey().map(k -> k.location().toString()).orElse("")); return t; }
     /** En qué parte va cada cosa cuando la clase la reparte. Con una sola parte, cualquiera. */
@@ -117,7 +117,7 @@ public final class Cargas {
         if (no) dice(p, "no." + s.d().costo()); return !no;
     }
     public static void abre(ServerPlayer p) {
-        S s = de(p); if (p.containerMenu != p.inventoryMenu || !puede(p, s)) return; s.recibe = paga(p, s); if (s.d().costo().equals("hambre") && !p.isCreative()) p.causeFoodExhaustion(4); if (s.ventaja("orden")) s.c.ordena(orden(s)); if (s.ventaja("junta")) junta(p, s); if (s.ventaja("crece")) crece(p, s); s.c.acomoda(); guarda(p, s);
+        S s = de(p); if (p.containerMenu != p.inventoryMenu || !puede(p, s)) return; com.codecinis.aprende.Aprende.hizo(p, "carga"); s.recibe = paga(p, s); if (s.d().costo().equals("hambre") && !p.isCreative()) p.causeFoodExhaustion(4); if (s.ventaja("orden")) s.c.ordena(orden(s)); if (s.ventaja("junta")) junta(p, s); if (s.ventaja("crece")) crece(p, s); s.c.acomoda(); guarda(p, s);
         NetworkHooks.openScreen(p, new SimpleMenuProvider((id, i, x) -> new CargaMenu(id, i, p, s), Component.translatable("codecinis.carga.nombre." + (s.tiene() ? s.clase : -1))), b -> CargaMenu.escribe(b, s)); if (!s.ventaja("disimulo")) suena(p, s.d().suena(), 1); brilla(p, s);
         if (s.ventaja("cobertura")) p.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 60, 1, false, false));
     }

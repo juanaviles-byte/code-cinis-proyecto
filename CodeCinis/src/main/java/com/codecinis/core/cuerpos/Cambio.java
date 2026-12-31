@@ -30,6 +30,8 @@ public final class Cambio {
     public int t() { return t; }
     public int dura() { return dura; }
     public int cansado() { return cansado; }
+    /** Sin esperas, para practicar. */
+    public void descansa() { cansado = 0; }
     /** Puñados que este cuerpo ocupa ahora. */
     public int tomados() { return tomados; }
     public int usos(Cuerpo c) { return usos[c.ordinal()]; }

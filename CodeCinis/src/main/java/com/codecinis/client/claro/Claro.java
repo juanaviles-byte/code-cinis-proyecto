@@ -89,6 +89,9 @@ public final class Claro {
     /** Hace poco lanzó algo quien juega: lo que llegue ahora es suyo, y no de otro. */
     static boolean esMio() { return ticks - pedido < 70; }
 
+    /** Mientras una lección habla, las pistas esperan. */
+    public static void calla() { pista = null; pistaDe = null; }
+
     /** Va a lanzar: por el botón o al arrancar una página. */
     public static void pide() { pedido = ticks; }
 

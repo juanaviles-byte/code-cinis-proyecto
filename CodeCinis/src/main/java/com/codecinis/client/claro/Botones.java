@@ -59,6 +59,7 @@ public final class Botones {
             case "abajo" -> BookClient.ACTIVATE_BOOK;
             case "panel" -> BookClient.OPEN_BOOK;
             case "agachado" -> o.keyShift;
+            case "carga" -> com.codecinis.client.carga.VistaCarga.ABRE;
             default -> null;
         };
     }
@@ -85,6 +86,7 @@ public final class Botones {
             case "TRIANGULO", "TRIANGLE" -> new Dibujo(Tipo.FIGURA, "", 3);
             case "PANEL", "TOUCHPAD" -> new Dibujo(Tipo.PANEL, "", 0);
             case "AGACHADO" -> new Dibujo(Tipo.TAPA, "R3", 0);
+            case "CARGA" -> new Dibujo(Tipo.TAPA, "Share", 0);
             default -> new Dibujo(Tipo.TAPA, b, 0);
         };
     }

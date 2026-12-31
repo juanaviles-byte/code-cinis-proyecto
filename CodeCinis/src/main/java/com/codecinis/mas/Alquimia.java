@@ -71,7 +71,7 @@ public final class Alquimia {
 
     /** Si ese objeto hace algo en ese caldero. Lo preguntan los dos lados. */
     public static boolean sirve(BlockState s, ItemStack m) { return caldero(s) && (notas(m) != null || m.is(Items.HONEY_BOTTLE) || m.is(Items.MILK_BUCKET) || m.is(Items.GLASS_BOTTLE) || Herreria.arma(m) && !m.is(Items.STICK)); }
-    public static boolean revuelve(BlockState s, ItemStack m) { return caldero(s) && (m.isEmpty() || m.is(Items.STICK) || m.is(Items.WOODEN_SHOVEL)); }
+    public static boolean revuelve(BlockState s, ItemStack m) { return caldero(s) && (com.codecinis.manos.Manos.libre(m) || m.is(Items.STICK) || m.is(Items.WOODEN_SHOVEL)); }
     @SubscribeEvent(priority = EventPriority.HIGH) public static void alUsar(PlayerInteractEvent.RightClickBlock e) { if (e.getHand() != InteractionHand.MAIN_HAND || !(e.getEntity() instanceof ServerPlayer p) || !sirve(e.getLevel().getBlockState(e.getPos()), e.getItemStack())) return; if (usa(p, e.getPos())) { e.setCanceled(true); e.setCancellationResult(InteractionResult.SUCCESS); } }
     /** Echar, envasar o templar. Falso si ahi no pasa nada. */
     static boolean usa(ServerPlayer p, BlockPos b) {
@@ -79,7 +79,7 @@ public final class Alquimia {
         Calderos t = Calderos.de(l); long k = b.asLong(); CompoundTag c = t.son.get(k); int calor = calor(l, b);
         if (frasco || arma) { if (c == null || c.getInt("cosas") == 0) return false; ItemStack x = envasa(l, p, c, calor);
             if (arma) { CompoundTag q = x.getTag().copy(); q.putInt("usos", 60); m.getOrCreateTag().put("temple", q); l.playSound(null, b, SoundEvents.FIRE_EXTINGUISH, SoundSource.BLOCKS, 1, .8F); vapor(l, b, x.getTag().getInt("color"), 26); di(p, "templa"); t.son.remove(k); l.setBlock(b, Blocks.CAULDRON.defaultBlockState(), 3); }
-            else { if (s.is(Blocks.LAVA_CAULDRON)) x.getTag().putInt("base", 3); if (!p.getAbilities().instabuild) m.shrink(1); if (!p.getInventory().add(x)) p.drop(x, false); l.playSound(null, b, SoundEvents.BOTTLE_FILL, SoundSource.BLOCKS, 1, 1); di(p, "envasa." + punto(l, c, calor)); com.codecinis.camino.Sucesos.mezcla(p, java.util.Arrays.toString(c.getIntArray("notas"))); if (s.is(Blocks.WATER_CAULDRON)) LayeredCauldronBlock.lowerFillLevel(s, l, b); else l.setBlock(b, Blocks.CAULDRON.defaultBlockState(), 3); if (l.getBlockState(b).is(Blocks.CAULDRON)) t.son.remove(k); }
+            else { if (s.is(Blocks.LAVA_CAULDRON)) x.getTag().putInt("base", 3); if (!p.getAbilities().instabuild) m.shrink(1); if (!p.getInventory().add(x)) p.drop(x, false); l.playSound(null, b, SoundEvents.BOTTLE_FILL, SoundSource.BLOCKS, 1, 1); di(p, "envasa." + punto(l, c, calor)); com.codecinis.aprende.Aprende.hizo(p, "envasa"); com.codecinis.camino.Sucesos.mezcla(p, java.util.Arrays.toString(c.getIntArray("notas"))); if (s.is(Blocks.WATER_CAULDRON)) LayeredCauldronBlock.lowerFillLevel(s, l, b); else l.setBlock(b, Blocks.CAULDRON.defaultBlockState(), 3); if (l.getBlockState(b).is(Blocks.CAULDRON)) t.son.remove(k); }
             t.setDirty(); return true; }
         if (p.isShiftKeyDown()) return false; if (c == null) { if (t.son.size() >= 64) t.son.clear(); c = new CompoundTag(); c.putIntArray("notas", new int[8]); t.son.put(k, c); }
         if (base) { if (c.getInt("cosas") > 0) { di(p, "base"); return true; } c.putInt("base", m.is(Items.HONEY_BOTTLE) ? 1 : 2); vuelve(p, m, m.is(Items.HONEY_BOTTLE) ? Items.GLASS_BOTTLE : Items.BUCKET); di(p, "base." + c.getInt("base")); }
@@ -115,6 +115,7 @@ public final class Alquimia {
     static void muestra(LivingEntity q, CompoundTag t, int ticks) { CompoundTag g = new CompoundTag(); g.putInt("ser", q.getId()); int[] s = t.getIntArray("son"); g.putInt("a", s[0]); g.putInt("b", s[1]); g.putInt("color", t.getInt("color")); g.putInt("t", ticks); Hilo.aTodos(q, "brebaje", g); }
 
     static void bebe(ServerPlayer p, CompoundTag t) {
+        com.codecinis.aprende.Aprende.hizo(p, "bebe");
         int[] s = t.getIntArray("son"); if (s.length < 3) return; float f = t.getFloat("f"); int c = t.getInt("clase"), a = s[0], b = s[1], z = s[2], base = t.getInt("base"); boolean ve = c != 8; long ahora = p.level().getGameTime(); ServerLevel l = p.serverLevel(); E e = de(p); if (base == 1) f *= 1.3F; float paga = base == 2 ? .4F : 1; if (t.getBoolean("turbio")) { a = l.random.nextInt(8); }
         if (t.getInt("proceso") == 3 && !t.getBoolean("ya")) { CompoundTag q = t.copy(); q.putBoolean("ya", true); e.espera = q; di(p, "helado"); muestra(p, t, 600); return; }
         // Baluarte: lo aguanta y lo suelta con el proximo golpe. Segador: hace efecto a la hora escrita.

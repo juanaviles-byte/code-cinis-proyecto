@@ -113,6 +113,7 @@ public final class Fights {
         all.of(player.getUUID()).addSpellDebt(day(player), amount);
         all.setDirty();
         data.addDebt(amount);
+        com.codecinis.aprende.Aprende.hizo(player, "debe");
         return true;
     }
 }

@@ -100,6 +100,9 @@ public final class Corte {
 
     public boolean puedeMarea(int brasa, long ahora) { return brasa >= BRASA_MAREA && ahora >= marea; }
 
+    /** Sin esperas, para practicar. */
+    public void descansa() { proximo = marea = recoger = 0; }
+
     public void saleMarea(long ahora) { marea = ahora + MAREA_CADA; }
 
     /** Llama la arena de vuelta. Devuelve verdadero si alcanzó a hacerlo: quien llama deshace a la corte y aparta a los de cerca. */
