@@ -1,6 +1,6 @@
 # Code Cinis: bitácora
 
-**Número 150, 31-12-2026. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
+**Número 151, 31-12-2026. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
 
 - **Las reglas del juego y de trabajo** están en el manifiesto. Aquí no se repiten.
 - **El detalle de cada cosa** está en su documento, que se nombra entre paréntesis.
@@ -377,80 +377,9 @@ Aprobada el 29-12-2026.
 - **Un gesto para atrapar en cada clase en juego.** La regla no cambió.
 - **El Canciller, en clave de ajedrez:** barra e inventario son un tablero, con su rey y su torre; corazón, comida, puntero y captura también.
 
-**Falta:**
+- **El mundo por causas:** lo que se hace en el mundo mueve cinco cosas, y de ahí nace la probabilidad de que dos portadores choquen. Uno viene a pedir algo. Se le da la razón, se oye al otro, se reparte entre los dos o, si es crisis, se pelea a su lado. Si nadie se mete, se arreglan solos. Después de una crisis, siete días se nota quién tuvo la razón (`code-cinis-mundo-por-causas.md`).
+- **El Tarotista,** clase 45: baraja, estrellas, figuras, tirada, y el cielo que avisa con dudas. Tiene libro, camino, instrumento, oficio y tumba (`code-cinis-tarotista.md`).
+- **Las jugadas del Canciller:** la forma en que une dos puntos dice qué pieza mueve. Jaque, mate, enroque y un tablero grande con las tensiones del mundo.
+- **Vidrios y paneles unidos:** se ven como una sola pieza, con el marco solo en el borde.
 
-- **El Tarotista,** clase 45, ligado a los astros (`code-cinis-tarotista.md`). Aprobado, por construir.
-- **El mundo por causas** (`code-cinis-mundo-por-causas.md`). Aprobado, por construir.
-- **El ajedrez en los poderes del Canciller.** Aprobado, por construir. Está en el mismo documento del mundo.
-- **Al final, en las texturas:** los espejos y los vidrios se ven como una sola pieza, sin marcar cada bloque.
-
-### Después de la 16
-
-- **El equipo del segundo jugador:** falta saber qué tarjeta tiene para armar su perfil.
-- **Comercio entre pueblos y encargos entre pueblos,** sobre lo que a cada aldea le falta y le sobra.
-- **Su camino:** la oferta, la bienvenida y la despedida las escribe el chat de historias.
-- **Los tres gastos más grandes que quedan** en el dibujo: la barra de objetos, la de experiencia y la veta.
-
-### Lo que queda de la 13
-
-- **Los dibujos de las criaturas.**
-- **Vaciar las mochilas** en la carga y sacar esos dos mods.
-- **Más magia en la veta:** los poderes de cada clase, con el color de su acción.
-
-### Tableta y teléfono
-
-- **Tableta:** grimorio 0.6.7, enlace 0.3.4 y el duelo de invocadores en Nexo, con las mismas reglas. Después Code pone el enlace en el juego.
-- **Teléfono:** la 1.4. Hasta entonces sigue con el tablero viejo.
-
-### Después, ya aprobado
-
-| Tema | Qué falta |
-| --- | --- |
-| Máscara | Las siete marcas que esperan su pieza: 1, 3, 7, 9, 20, 22 y 43 |
-| Clases | El eco al cambiar |
-| Ingeniero | La rueda de armaduras y el tablero |
-| La 41 | Sello, vivero completo, mantos, los sueltos y sus sucesos, ramas y formas |
-| La 42 | Prestar armas a la corte |
-| Herrería | Taller, Fragua viva y Gran fragua; las armas que cambian |
-| Libro | Árbol de habilidades, rituales, y crear hechizos y objetos |
-| Cuerpos por partes | Que las partes sirvan de ingrediente en alquimia y herrería |
-| Nether | Trabajarlo a fondo, con pactos demoníacos que parten del Sello del Demonio |
-| Magia del pulso | Las dos criaturas, las tijeras de Hjelvra y las mañas entre partes |
-| Mundo | Las criaturas propias |
-| Historia | Druídica completa, deidades y gremios |
-| Final | Las nueve firmas y su jefe |
-| Textos | El inglés, y los nombres definitivos del chat de historias |
-
-### Propuestas que el autor sumó el 29-12-2026
-
-Van después de que la base se juegue.
-
-- **La simbiosis:** la máscara y el metal vivo como un solo mago. Es el quinto paso de la máscara cuando la clase es la 44 (documento del evaluador).
-- **Cinco pueblos de aldeanos** con otro cuerpo, y **una civilización minera** en las grietas.
-- **L2 al aire como poder propio** en ocho clases. Falta escribir qué hace cada una.
-- **Cinco criaturas únicas** para la 44, y prestar piezas a los aliados.
-- **El azogue** como sexto elemento de la materia viva.
-- **Variantes de la cuna** para las clases herreras.
-- **Un camino propio de cada clase** para conseguir cartas.
-- **Pintar con la paleta de los hongos** (`code-cinis-colores-del-micelio.md`).
-- **Más textos** para que el mundo se mueva.
-
-### La memoria del mundo
-
-La etapa 1 está en la 13. Sigue: que la usen más sistemas, la 42 y lo reservado.
-
-### El combate entre grimorios
-
-Está en la 13, contra la máquina. Falta entre dos personas, que se une con jugar de a dos (`code-cinis-de-a-dos.md`).
-
-### Al final de todo
-
-- **Jugar de a dos:** sinergias, jefes para dos y universo compartido (`code-cinis-de-a-dos.md`, `code-cinis-universo-compartido.md`).
-- **El mundo de nueve reinos.** En pausa, por decisión del autor.
-
-### Fallas conocidas
-
-- **Pruebas del servidor:** 483 de 545. Cuarenta y cinco son por los cadáveres, que duran 90 segundos a propósito. De 17 no se ha aislado la causa.
-- **Los edificios del pulso** nacen solo en terreno nuevo.
-- **La clase 43** no tiene escrita su visita en el camino de Nhoruun: recibe el texto común.
-- **En inglés,** cerca de dos tercios de los textos siguen en español.
+**Falta:** probarla en el Lenovo, con el mando y de a dos.

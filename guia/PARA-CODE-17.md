@@ -2,7 +2,7 @@
 
 31-12-2026. De la dirección. Rama **`la-17`**. Sale de la 16 publicada y ya trae tus pruebas del servidor (`2488460`).
 
-**Es una prueba, no una entrega: no se publica ni se firma.** Por eso lleva el número **16.9**. La 17.0 sale cuando estén las partes que faltan.
+**Ya está completa y lleva el número 17.0.** Reemplaza a la 16.9. **No se publica ni se firma hasta que el autor diga «publica».**
 
 ## Qué trae
 - **Clases en juego** (`core/Activas`, lista en `dos_libros/activas.txt`): 3, 11, 14, 16, 18, 19, 22, 41 y 42. Las demás quedan en suspensión: el libro no las ofrece, no aparecen portadores y sus instrumentos no salen en JEI. Quien ya lleve una la conserva.
@@ -15,15 +15,23 @@
 - **Luz:** el grimorio no enciende la noche; agua, cielo y nubes responden a la hora; lo hondo es más oscuro. `shaders/luz` usa ahora 67 números.
 - **Clima:** la lluvia llega y se va de a poco (`clima/Clima`).
 
-## Lo comprobado en la nube
-Compila. Pasan 260 de 275; las 15 que fallan son las conocidas. Se vio en el juego, con tarjeta simulada: capturas de nueve clases, corazones, puntero, vetas en terreno nuevo, agua y clima.
+### Agregado después, el mismo día
+- **El mundo por causas:** `core/mundo/Causas`, `mundo/Mundo`, `grimorios/Asuntos`, `client/grimorios/VistaAsunto`. Se guarda en `codecinis_mundo`.
+- **El Tarotista, clase 45:** `viva/clases/Tarotista`, `core/tarot/Cielo`, `client/tarot/VistaTarot`. Los datos, dibujos y textos salen de `tools/clases/tarotista.py` y `interfaz45.py`: no se editan a mano. En `viva/Lista` su número no es su lugar en la lista: se busca siempre con `Lista.de`.
+- **Las jugadas de la 3:** `core/canciller/Ajedrez`, dentro de `ArquitectoDelSello`, y `client/canciller/VistaAjedrez`.
+- **Vidrios unidos:** `client/bloques/VidrioUnido`. Envuelve los modelos de vidrios y paneles, y funciona con Embeddium.
 
-**No se corrió `runGameTestServer`.** Puede que fallen pruebas que esperen clases hoy en suspensión. Eso se corrige en la prueba, no en `activas.txt`.
+## Lo comprobado en la nube
+Compila. Sin juego pasan 274 de 289; las 15 que fallan son las conocidas. **`runGameTestServer` se corrió dos veces: 536 de 537.** Cada vez falló una distinta, `jueznopierdenada` y `copiacomeyseretira`, así que parecen pruebas que a veces fallan. Dime si allá pasa lo mismo.
+
+Se vio en el juego, con tarjeta simulada: un asunto con sus dos lados y su duelo, la 45 completa (cartas, figura de cuatro, tirada, cielo, inventario, portador y duelo), las piezas, jaque, mate y tablero grande de la 3, y las paredes de vidrio.
+
+**No se probó:** el mando, dos jugadores, el enroque, la figura de cinco, los siete días después de una crisis jugados de corrido, ni el costo en la RTX 4060.
 
 ## Qué hacer
 1. Trae `la-17`. `bash armar.sh`, `bash tools/pruebas.sh` y `./gradlew runGameTestServer`.
-2. Aparta el JAR de la 16 sin borrarlo e instala la 16.9.
-3. **Solo en un mundo nuevo o en una copia.** Un mundo abierto con la 16.9 guarda bloques nuevos, y al volver a la 16.0 se pierden.
+2. Aparta el JAR de la 16 sin borrarlo e instala la 17.0.
+3. **Solo en un mundo nuevo o en una copia.** Un mundo abierto con la 17.0 guarda bloques nuevos, y al volver a la 16.0 se pierden.
 4. Registro sin errores de `codecinis` ni de la luz en NVIDIA.
 5. **Con el mando,** revisa:
    - Chispa, de frente y en tercera persona, y el hoyo que deja.
@@ -33,14 +41,17 @@ Compila. Pasan 260 de 275; las 15 que fallan son las conocidas. Se vio en el jue
    - Agacharse y L2 con un aldeano: el globo no le tapa la cara.
    - La mesa de viaje: abre, fabrica y devuelve lo que quede al cerrar. **Nadie la ha probado.**
    - Encontrar y picar las seis vetas en terreno sin explorar.
+   - **La 45:** lanzar cartas, mantener para unir con 3, 4 y 5, L2 a un enemigo, a un amigo y al aire, y las dos crucetas. Que las tres cartas de la pantalla no tapen nada.
+   - **La 3:** unir puntos en recta, en diagonal, en L y largo. Cerrar un edicto chico sobre un enemigo: tiene que decir jaque o mate. Enroque con un animal.
+   - **Un asunto:** jugar varios días hasta que venga alguien. L2, «Lo que vino a pedir». Probar las cuatro salidas. Nadie lo ha jugado de corrido.
+   - Una pared grande de vidrio, de vidrio de color y de paneles, y quitar un bloque del medio.
    - De noche con el libro afuera, el mar desde arriba y buceando, y una lluvia entera.
 6. **Mide** en Máxima, quieto y caminando: aldea de día, hongal de noche, costa honda y una captura de cerca. Compáralo con tu tabla de la 15.
 7. Corrige lo que sea claramente un error y súbelo a `la-17`. Si es de diseño, anótalo y no lo cambies.
-8. Deja en `HECHO.md` un apartado «La 16.9»: medidas, lo que falló y lo que no probaste.
+8. Deja en `HECHO.md` un apartado «La 17»: medidas, lo que falló y lo que no probaste.
 9. **Al terminar, vuelve a poner la 16.0.** El segundo jugador tiene esa, y los dos necesitan la misma.
 
-## Lo que viene, y no se construye allá
-La dirección lo sube a esta misma rama: la clase 45, el mundo por causas, las jugadas de la 3 y los espejos y vidrios unidos. Están en `docs/code-cinis-tarotista.md` y `docs/code-cinis-mundo-por-causas.md`. **Antes de empezar a corregir, trae lo último de la rama.**
+**Antes de empezar a corregir, trae lo último de la rama.**
 
 ## Lo que no se toca
 Los mundos del autor, su configuración, AV, las llaves y el historial. El Git del proyecto sigue privado. Lo reservado no se cuenta en el informe.

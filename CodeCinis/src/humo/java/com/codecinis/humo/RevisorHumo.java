@@ -501,8 +501,8 @@ public final class RevisorHumo {
                 if (datos(p).archetype() != x[0]) g.mal(ClaseDePrueba.cambia(p, x[0]), "no entró a " + x[0]);
                 if (Vivas.de(p) != null) { for (Accion a : Accion.values()) Vivas.pide(p, a); lanza(p, 0); }
                 g.mal(ClaseDePrueba.cambia(p, x[1]) && datos(p).archetype() == x[1], "no pasó de " + x[0] + " a " + x[1]);
-                for (int n : c) if (n < 40 && n != x[1]) g.mal(!pagina(p, 800 + 2 * n), "de " + x[0] + " a " + x[1] + " quedó la página de " + n);
-                g.mal((Vivas.de(p) != null) == x[1] < 40, "de " + x[0] + " a " + x[1] + " la base se confundió");
+                for (int n : c) if (Vivas.deBase(n) && n != x[1]) g.mal(!pagina(p, 800 + 2 * n), "de " + x[0] + " a " + x[1] + " quedó la página de " + n);
+                g.mal((Vivas.de(p) != null) == Vivas.deBase(x[1]), "de " + x[0] + " a " + x[1] + " la base se confundió");
                 if (p.getHealth() < 8) p.setHealth(20);
             }
         });

@@ -65,7 +65,7 @@ public final class Tarotista extends ClaseViva {
     @Override public boolean golpe(Portador j) {
         Suyo s = x(j); HitResult h = j.mira(18); LivingEntity q = j.enemigoEnMira(18); LivingEntity amigo = q == null && h instanceof EntityHitResult e && e.getEntity() instanceof LivingEntity a && suyo(j, a) ? a : null; Vec3 v = q != null ? q.position().add(0, q.getBbHeight() * .6, 0) : amigo != null ? amigo.position().add(0, .1, 0) : h.getLocation();
         if (q == null && amigo == null && h.getType() == HitResult.Type.MISS) { BlockPos b = BlockPos.containing(v); int i = 0; while (i++ < 12 && j.mundo().getBlockState(b).getCollisionShape(j.mundo(), b).isEmpty()) b = b.below(); if (i > 12) return no(j, "suelo"); v = new Vec3(v.x, b.getY() + 1.02, v.z); }
-        boolean fuerte = s.despues == 1; if (s.despues > 0) s.despues--; Carta c = s.mano.remove(0); llena(j, s); cuenta(j, s); clava(j, s, new Estrella(v, c, j.ahora() + DURA), q == null); j.brazo(); j.suena(SoundEvents.BOOK_PAGE_TURN, .9F, 1.5F); float k = fuerza(j, c.casa) * (fuerte ? 2 : 1); Vec3 en = v;
+        boolean fuerte = s.despues == 1; if (s.despues > 0) s.despues--; Carta c = s.mano.remove(0); llena(j, s); cuenta(j, s); clava(j, s, new Estrella(v, c, j.ahora() + DURA), q == null); j.brazo(); float k = fuerza(j, c.casa) * (fuerte ? 2 : 1); Vec3 en = v;
         // Llega cuando se ve llegar.
         int tarda = 2 + (int) (j.p.position().distanceTo(v) / 5); j.despues(tarda, () -> { if (q != null && q.isAlive()) invertida(j, q, c, k); else if (q == null) { LivingEntity w = amigo != null && amigo.isAlive() ? amigo : j.p.position().distanceToSqr(en) < 16 ? j.p : null; if (w != null) derecha(j, w, c, k); else for (LivingEntity o : j.enemigosCerca(en, 1.6)) { invertida(j, o, c, k * .8F); break; } } }); return true;
     }
@@ -127,7 +127,7 @@ public final class Tarotista extends ClaseViva {
         if (mejor != null) { MobEffect al = reves(mejor.getEffect()); int d = Math.min(300, Math.max(80, mejor.getDuration())), a = Math.min(2, mejor.getAmplifier()); q.removeEffect(mejor.getEffect()); if (al == null) q.setSecondsOnFire(5); else ef(q, al, d, a); j.di(T + "invierte", mejor.getEffect().getDisplayName()); }
         else if (q instanceof Creeper c) { c.setSwellDir(-1); c.setTarget(null); ef(q, MobEffects.MOVEMENT_SLOWDOWN, 80, 1); j.di(T + "invierte.apagado"); }
         else { /* sin nada a favor, se le da vuelta lo que quiere: por un rato su enemigo es otro */ LivingEntity otro = null; for (LivingEntity o : j.enemigosCerca(q.position(), 8)) if (o != q) { otro = o; break; } ef(q, MobEffects.WEAKNESS, 100, 0); if (q instanceof Mob m && otro != null) { m.setTarget(otro); j.deja(q, Estado.DISTRAIDO, 100); j.di(T + "invierte.otro"); } else j.di(T + "invierte.fuerza"); }
-        raya(j, j.p.getEyePosition().add(0, -.4, 0), q.position().add(0, q.getBbHeight() * .6, 0), casa(j)); j.brazo(); j.suena(SoundEvents.ENCHANTMENT_TABLE_USE, .8F, .7F); return true;
+        raya(j, j.p.getEyePosition().add(0, -.4, 0), q.position().add(0, q.getBbHeight() * .6, 0), casa(j)); j.brazo(); return true;
     }
     @Nullable private static MobEffect reves(MobEffect e) { return e == MobEffects.DAMAGE_BOOST ? MobEffects.WEAKNESS : e == MobEffects.MOVEMENT_SPEED ? MobEffects.MOVEMENT_SLOWDOWN : e == MobEffects.REGENERATION ? MobEffects.POISON : e == MobEffects.INVISIBILITY ? MobEffects.GLOWING : e == MobEffects.DAMAGE_RESISTANCE ? MobEffects.WEAKNESS : e == MobEffects.FIRE_RESISTANCE ? null : MobEffects.MOVEMENT_SLOWDOWN; }
 
@@ -139,7 +139,7 @@ public final class Tarotista extends ClaseViva {
     @Override public boolean alAire(Portador j) {
         if (!j.lista(E_TIRADA, (int) j.n("tirada", 400))) return no(j, "tirada", Math.max(1, j.falta(E_TIRADA) / 20)); Suyo s = x(j); s.mano.clear(); llena(j, s); s.despues = 3; cuenta(j, s); CompoundTag t = new CompoundTag(); t.putString("que", "tirada"); t.putIntArray("c", s.mano.stream().mapToInt(Enum::ordinal).toArray()); t.putInt("p", s.r.nextInt(6)); Hilo.a(j.p, QUE, t); for (int i = 0; i < 3; i++) { int z = i; j.despues(4 + i * 10, () -> j.suena(SoundEvents.BOOK_PAGE_TURN, .9F, .9F + z * .15F)); } return true;
     }
-    @Override public boolean cambia(Portador j) { super.cambia(j); Suyo s = x(j); /* la primera se queda: cambiar de casa no deshace lo que ya se vio */ while (s.mano.size() > 1) s.mano.remove(1); llena(j, s); cuenta(j, s); Casa c = casa(j); j.di(T + "casa", Component.translatable(T + "casa." + c.name().toLowerCase(Locale.ROOT)), Component.translatable(T + "pesa." + pesa(fuerza(j, c)))); j.suena(SoundEvents.NOTE_BLOCK_CHIME.value(), .6F, .9F + c.ordinal() * .2F); return true; }
+    @Override public boolean cambia(Portador j) { super.cambia(j); Suyo s = x(j); /* la primera se queda: cambiar de casa no deshace lo que ya se vio */ while (s.mano.size() > 1) s.mano.remove(1); llena(j, s); cuenta(j, s); Casa c = casa(j); j.di(T + "casa", Component.translatable(T + "casa." + c.name().toLowerCase(Locale.ROOT)), Component.translatable(T + "pesa." + pesa(fuerza(j, c)))); return true; }
     private static int pesa(float f) { return f < .85F ? 0 : f < 1.15F ? 1 : 2; }
 
     /** Mira el cielo: que se viene entre los libros. Con dudas, y mas claro mientras mas sabe. */

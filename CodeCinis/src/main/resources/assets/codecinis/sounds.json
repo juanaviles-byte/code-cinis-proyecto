@@ -3100,5 +3100,69 @@
   "sounds": [
    "codecinis:logro/naturaleza"
   ]
+ },
+ "clase.tarotista.golpe": {
+  "subtitle": "codecinis.subtitulo.clase.tarotista.golpe",
+  "sounds": [
+   "codecinis:clase/tarotista/golpe_1",
+   "codecinis:clase/tarotista/golpe_2",
+   "codecinis:clase/tarotista/golpe_3"
+  ]
+ },
+ "clase.tarotista.especial": {
+  "subtitle": "codecinis.subtitulo.clase.tarotista.especial",
+  "sounds": [
+   "codecinis:clase/tarotista/especial_1",
+   "codecinis:clase/tarotista/especial_2",
+   "codecinis:clase/tarotista/especial_3"
+  ]
+ },
+ "clase.tarotista.l2": {
+  "subtitle": "codecinis.subtitulo.clase.tarotista.l2",
+  "sounds": [
+   "codecinis:clase/tarotista/l2_1",
+   "codecinis:clase/tarotista/l2_2",
+   "codecinis:clase/tarotista/l2_3"
+  ]
+ },
+ "clase.tarotista.oficio": {
+  "subtitle": "codecinis.subtitulo.clase.tarotista.oficio",
+  "sounds": [
+   "codecinis:clase/tarotista/oficio_1",
+   "codecinis:clase/tarotista/oficio_2",
+   "codecinis:clase/tarotista/oficio_3"
+  ]
+ },
+ "clase.tarotista.termina": {
+  "subtitle": "codecinis.subtitulo.clase.tarotista.termina",
+  "sounds": [
+   "codecinis:clase/tarotista/termina_1",
+   "codecinis:clase/tarotista/termina_2",
+   "codecinis:clase/tarotista/termina_3"
+  ]
+ },
+ "clase.tarotista.brasa": {
+  "subtitle": "codecinis.subtitulo.clase.tarotista.brasa",
+  "sounds": [
+   "codecinis:clase/tarotista/brasa_1",
+   "codecinis:clase/tarotista/brasa_2",
+   "codecinis:clase/tarotista/brasa_3"
+  ]
+ },
+ "clase.tarotista.espera": {
+  "subtitle": "codecinis.subtitulo.clase.tarotista.espera",
+  "sounds": [
+   "codecinis:clase/tarotista/espera_1",
+   "codecinis:clase/tarotista/espera_2",
+   "codecinis:clase/tarotista/espera_3"
+  ]
+ },
+ "clase.tarotista.objeto": {
+  "subtitle": "codecinis.subtitulo.clase.tarotista.objeto",
+  "sounds": [
+   "codecinis:clase/tarotista/objeto_1",
+   "codecinis:clase/tarotista/objeto_2",
+   "codecinis:clase/tarotista/objeto_3"
+  ]
  }
 }

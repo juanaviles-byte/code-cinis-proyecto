@@ -1,6 +1,6 @@
 # El Tarotista, clase 45
 
-**Aprobado, 31-12-2026.** El nombre es provisorio. No está construido, salvo sus dibujos de corazón, comida, puntero, carta y captura.
+**Aprobado, 31-12-2026.** El nombre y los textos son provisorios. **Construido** en la rama `la-17`. Falta probarlo en el Lenovo.
 
 **Cambia lo anterior:** era solo un complemento para todas las clases. Ahora también es una clase. El arcano del día sigue siendo de todos.
 
@@ -34,6 +34,21 @@ La Lunaria y la tinta de luna, ya hechas. Con la tinta salen dieciséis cartas e
 - **Nada gira alrededor de quien juega.** Las cartas van al suelo o al blanco.
 - **El azar siempre se ve antes de usarse:** el libro muestra las tres cartas.
 
+## Sus nueve cartas
+
+| Casa | Cartas | Cuándo pesa |
+| --- | --- | --- |
+| Luna | La Marea, El Velo, El Pozo | De noche, y más con luna llena |
+| Sol | El Ascua, El Mediodía, El Espejo | De día y despejado |
+| Estrellas | La Rueda, El Puente, La Semilla | De noche con luna nueva, y en tormenta |
+
+## Sus figuras
+
+- **La Lanza,** con tres estrellas: hiere a quien toca la línea.
+- **La Casa,** con cuatro: adentro cura a los suyos y hiere menos.
+- **La Corona,** con cinco: hiere más a todos los de adentro.
+- La casa que puso más estrellas decide el resto: la luna frena, el sol quema, las estrellas levantan y dejan la próxima carta al doble.
+
 ## Qué falta
 
-Su libro, su camino para llegar, su instrumento, los sonidos y los textos.
+- El nombre y los textos definitivos, del chat de historias.

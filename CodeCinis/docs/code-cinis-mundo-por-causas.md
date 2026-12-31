@@ -1,6 +1,6 @@
 # El mundo por causas
 
-**Aprobado, 31-12-2026.** Cómo se mueve el mundo entre las clases en juego. Por construir.
+**Aprobado, 31-12-2026.** Cómo se mueve el mundo entre las clases en juego. **Construido** en la rama `la-17`. Falta probarlo en el Lenovo.
 
 ## La idea
 
@@ -76,3 +76,37 @@ Simulado: 200 mundos de 90 días por cada manera de jugar.
 
 - Los textos de cada suceso, que van por el chat de historias.
 - Medir cuánto pesa. Se calcula una vez al día, así que debería ser casi nada.
+
+## Cómo quedó construido
+
+- **El motor** es `core/mundo/Causas`, sin nada del juego y con sus pruebas. Lo que cuida y pide cada clase está en `dos_libros/fuerzas.txt`.
+- **Lo que lo mueve:** plantar, talar, criar, picar vetas, fundir, fabricar armas, comerciar, ayudar o dañar aldeanos, abrir cofres que nadie abrió, los duelos, los pactos y los conjuros. Cada día cuenta hasta un tope.
+- **Quien viene** llega caminando, una vez al día mientras dure el asunto. Se le habla con L2.
+- **Los siete días de quien tuvo la razón** solo suman: ninguna regla quita algo al jugador. Cada mañana deja una pieza de su material.
+
+| Clase | Sus siete días |
+| --- | --- |
+| Canciller | A veces un trato devuelve una esmeralda |
+| Botánico | Los cultivos crecen más rápido |
+| Cazador | Los enemigos te ven desde menos lejos |
+| Caballero | Tus golpes pesan un poco más |
+| Guardia | De noche, afuera, aparecen menos enemigos |
+| Crisol | A veces una veta da una pieza de más |
+| Boticario | Te curas mejor |
+| Tarotista | Ganas un poco más de experiencia |
+
+## Las jugadas del Canciller
+
+Cada bloque es una casilla. El cordel entre dos puntos hace la jugada de la pieza que dibuja.
+
+| Pieza | Cómo se dibuja | Qué hace |
+| --- | --- | --- |
+| Peón | Un paso | Sostiene la línea. Seis seguidos, sin que lo hieran, y se corona |
+| Torre | En línea recta | Nadie cruza el cordel |
+| Alfil | En diagonal | Hiere más, y quiebra a quien no lo mira |
+| Caballo | En L | Salta hasta el punto y sale de un cerco |
+| Dama | Siete casillas o más | Pega más. Si lo hieren enseguida, la pierde |
+
+- **Jaque y mate:** al cerrar el edicto se cuentan las ocho casillas vecinas de quien quedó adentro. Con una o dos libres es jaque. Con ninguna, mate.
+- **Su rey** es a quien cuida con L2. Si alguien va por él, lo sabe antes. Agachado, enroca: cambian de lugar.
+- **El tablero grande,** en Acuerdos, muestra las tensiones entre portadores. Una vez al día puede apartar o acercar una.

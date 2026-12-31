@@ -28,3 +28,4 @@ mapa|El mapa|Una página del libro con lo que ya pisaste.
 pueblos|Los pueblos|Cada uno te encarga algo al día. Y un herrero le da a tu arma el trato de tu clase.
 materia|Materia viva|Ceniza, brasa, vaho, espora y savia. Júntalas y mira qué pasa.
 interfaz|Tu clase en la pantalla|La barra, el inventario y el menú cambian con tu clase. Se apaga en Ajustes.
+portadores|Los otros libros|Lo que haces cambia cómo se llevan entre ellos. A veces uno viene a pedirte algo.
