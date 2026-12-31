@@ -31,12 +31,18 @@ public final class Cartas {
     private static String de(LivingEntity q) { ResourceLocation k = BuiltInRegistries.ENTITY_TYPE.getKey(q.getType()); String id = "m_" + k.getPath(); return k.getNamespace().equals("minecraft") && Naipes.TODAS.containsKey(id) && !q.hasCustomName() && !(q instanceof OwnableEntity o && o.getOwnerUUID() != null) ? id : null; }
 
     /** Si con la carta de la mano se atrapa ahora. Lo pregunta tambien el puntero. */
-    public static boolean alAlcance(net.minecraft.world.entity.player.Player p, LivingEntity q) { return (p.getMainHandItem().is(Registro.CARTA.get()) || p.getOffhandItem().is(Registro.CARTA.get())) && q.isAlive() && de(q) != null && (q instanceof Enemy ? q.getHealth() <= q.getMaxHealth() / 3 : q.getLastHurtByMob() == null); }
+    public static boolean alAlcance(net.minecraft.world.entity.player.Player p, LivingEntity q) { return (p.getMainHandItem().is(Registro.CARTA.get()) || p.getOffhandItem().is(Registro.CARTA.get())) && q.isAlive() && de(q) != null && (q instanceof Enemy ? q.getHealth() <= q.getMaxHealth() / 3 : q.getLastHurtByMob() == null) && !RETRATADOS.contains(q.getUUID()) && !tiene(p, q); }
+    /** De cada animal, un retrato por persona: queda anotado en el, y no pesa mas que un numero. */ private static final String DE = "codecinis_retrato";
+    private static boolean tiene(net.minecraft.world.entity.player.Player p, LivingEntity q) { return q.getPersistentData().getList(DE, Tag.TAG_STRING).contains(StringTag.valueOf(p.getStringUUID())); }
+    /** En el juego de cada uno, los que ya retrato: lo del animal lo sabe solo el servidor. */ public static final Set<UUID> RETRATADOS = new HashSet<>();
+    /** Por que no se puede, para decirlo antes de probar; vacio si se puede. */
+    public static String falta(net.minecraft.world.entity.player.Player p, LivingEntity q) { if (de(q) == null) return "no"; if (q instanceof Enemy) return q.getHealth() > q.getMaxHealth() / 3 ? "fuerte" : ""; return RETRATADOS.contains(q.getUUID()) || tiene(p, q) ? "ya" : q.getLastHurtByMob() != null ? "asustada" : ""; }
 
     static void captura(ServerPlayer p, LivingEntity q, ItemStack s) {
         String id = de(q); if (id == null) { di(p, "no"); return; } boolean fiera = q instanceof Enemy;
         if (fiera && q.getHealth() > q.getMaxHealth() / 3) { di(p, "fuerte", (int) Math.ceil(q.getMaxHealth() / 3)); p.level().playSound(null, q.blockPosition(), SoundEvents.BOOK_PAGE_TURN, SoundSource.PLAYERS, 1, .6F); return; }
         if (!fiera && (q.getLastHurtByMob() != null || q instanceof Mob m && m.getTarget() != null)) { di(p, "asustada"); return; }
+        if (!fiera) { if (tiene(p, q)) { di(p, "ya"); return; } ListTag l = q.getPersistentData().getList(DE, Tag.TAG_STRING); l.add(StringTag.valueOf(p.getStringUUID())); q.getPersistentData().put(DE, l); }
         if (!p.getAbilities().instabuild) s.shrink(1); ServerLevel l = p.serverLevel();
         // Cada clase atrapa a su manera: el gesto se dibuja en cada pantalla, con la criatura que todavia esta ahi.
         CompoundTag g = new CompoundTag(); g.putInt("ser", q.getId()); g.putInt("de", p.getId()); g.putInt("clase", clase(p)); g.putBoolean("queda", !fiera); Hilo.aTodos(q, "atrapa", g);

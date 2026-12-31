@@ -33,7 +33,8 @@ public final class Asuntos {
     /** Una vez al dia, mientras dure, y solo si alguien esta a pie y tranquilo en la tierra. */
     @SubscribeEvent public static void pasa(TickEvent.PlayerTickEvent e) {
         if (e.phase != TickEvent.Phase.END || !(e.player instanceof ServerPlayer p) || (p.tickCount + p.getId() * 13) % 100 != 0 || p.tickCount < 600) return; Mundo.Datos d = Mundo.de(p.server); Asunto x = d.c.abierto; int dia = Memoria.dia(p.server); if (x == null || d.vino == dia || p.level().dimension() != Level.OVERWORLD || p.isSleeping() || Combate.falta(p) != null || p.getRandom().nextInt(3) != 0) return;
-        if (Encuentros.hay(p.server, x.a) || Encuentros.trae(p, p.serverLevel(), x.a, false, Math.max(dia + 1, x.hasta))) { d.vino = dia; d.setDirty(); }
+        Portador ya = Encuentros.esta(p.server, x.a); /* si ya anda por aqui, se acerca el mismo; si anda lejos, se espera a que se vaya */ if (ya != null) { if (ya.level() != p.level() || ya.distanceToSqr(p) > 48 * 48 || ya.sigue != null) return; ya.busca = p.getUUID(); ya.seVa = Math.max(ya.seVa, Math.max(dia + 1, x.hasta)); d.vino = dia; d.setDirty(); return; }
+        if (Encuentros.trae(p, p.serverLevel(), x.a, false, Math.max(dia + 1, x.hasta))) { d.vino = dia; d.setDirty(); }
     }
 
     // ------------------------------------------------------------------ que se tiene y que se da

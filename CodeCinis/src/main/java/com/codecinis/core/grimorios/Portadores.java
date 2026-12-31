@@ -32,6 +32,9 @@ public final class Portadores {
     public static int trato(int magiasA, int magiasB) {
         if (magiasA == 0 || magiasB == 0) return 0; int n = 0; if ((magiasA & magiasB) != 0) n++; for (Magia a : Magia.values()) for (Magia b : Magia.values()) if ((magiasA & a.bit()) != 0 && (magiasB & b.bit()) != 0 && a != b) n += TRATO.getOrDefault(a.ordinal() * 8 + b.ordinal(), 0); return Math.max(-2, Math.min(2, n));
     }
+    /** La cuenta de «lo estás mirando»: la pista de con qué botón se le habla sale cuando pasa por {@link #AVISA}. Sube mientras se le mira y baja si no. Con una pantalla abierta no baja, y si ya lo miraba queda pasada del aviso: al cerrar la conversación la pista no vuelve a salir, que taparía lo que el portador acaba de responder. */
+    public static final int AVISA = 8;
+    public static int mirada(int cuenta, boolean mirando, boolean pantalla) { if (pantalla) return cuenta > 0 ? Math.max(cuenta, AVISA + 1) : 0; return mirando ? cuenta + 1 : Math.max(0, cuenta - 1); }
     /** Qué sale cuando esas dos materias se encuentran, y cómo se ve; nulo si no pasa nada. */
     public static String[] cruce(String a, String b) { return CRUCES.get(a + "|" + b); }
     /** Cuánto deja pasar del golpe un cruce, y qué le hace a quien lo lanzó. */

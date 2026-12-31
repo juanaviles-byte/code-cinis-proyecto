@@ -71,10 +71,15 @@ public final class Mira {
         return usa || pelea && !l.isEmpty() && Condicion.apuntado(p, 6) != null;
     }
 
+    /** Si ese boton ya se esta explicando abajo a la derecha: lo mismo no se dice dos veces. */
+    static boolean dice(Fichas.Boton b) { if (ve <= 0) return false; for (Renglon r : son) if (r.boton.equals(b.nombre()) && r.agachado == b.agachado()) return true; return false; }
+
     // ---------------------------------------------------------------- un ser
 
     private static boolean ser(LocalPlayer p, Entity q, ItemStack s, List<Renglon> l, boolean libro) {
         String n = q.getClass().getSimpleName(); boolean vacia = s.isEmpty();
+        // Con una carta en blanco en la mano, L2 es de la carta: antes que saludar, montar o lo que sea.
+        if (s.is(com.codecinis.mas.Registro.CARTA.get()) && q instanceof LivingEntity v && !(q instanceof net.minecraft.world.entity.player.Player)) { String f = com.codecinis.mas.Cartas.falta(p, v); l.add(new Renglon("L2", false, false, t(f.isEmpty() ? "atrapa" : "atrapa." + f), true)); return true; }
         if (q instanceof com.codecinis.grimorios.Portador v) { l.add(new Renglon("L2", false, false, t(Condicion.enemigo(q) ? "rinde" : "habla"), true)); if (Condicion.enemigo(q)) { l.clear(); return false; } return true; }
         if (q instanceof com.codecinis.mas.Cadaver) { l.add(new Renglon("L2", false, false, t(s.getItem() instanceof ShearsItem ? "corta" : "tijeras"), true)); return true; }
         if (q instanceof com.codecinis.maestro.Esbirro) { l.add(new Renglon("L2", false, false, t("alimenta"), true)); return true; }
