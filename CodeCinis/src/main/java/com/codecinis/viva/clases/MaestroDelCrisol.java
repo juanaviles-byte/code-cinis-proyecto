@@ -452,6 +452,7 @@ public final class MaestroDelCrisol extends ClaseViva {
                 if (a != j.p) return;
                 j.mundo().sendParticles(net.minecraft.core.particles.ParticleTypes.EXPLOSION, a.getX(), a.getY() + 1, a.getZ(), 2, .5, .3, .5, 0);
                 j.suena(SoundEvents.GENERIC_EXPLODE, .8F, 1.2F);
+                com.codecinis.terreno.Impacto.golpea(j.mundo(), a.position(), 3, j.p, 0xFF5A2C);
                 for (LivingEntity o : j.enemigosCerca(a.position(), 4)) {
                     j.hiere(o, j.n("costado", 8));
                     Vec3 v = o.position().subtract(a.position()).multiply(1, 0, 1).normalize();

@@ -38,6 +38,7 @@ public final class ConectaBloques {
         bus.addListener((FMLClientSetupEvent e) -> e.enqueueWork(ConectaBloques::rompen));
         MinecraftForge.EVENT_BUS.register(Vida.class); MinecraftForge.EVENT_BUS.register(Venas.class); MinecraftForge.EVENT_BUS.register(Huellas.class);
         MinecraftForge.EVENT_BUS.addListener((ClientPlayerNetworkEvent.LoggingIn e) -> cuenta());
+        MinecraftForge.EVENT_BUS.register(com.codecinis.client.fx.Semilla.class); Hilo.escucha("terreno", ConectaBloques::golpe);
         Hilo.escucha("recoge", t -> { if (Minecraft.getInstance().level != null) Vida.recoge(BlockPos.of(t.getLong("p")), t.getInt("q")); });
     }
 
@@ -58,9 +59,15 @@ public final class ConectaBloques {
 
     static void cuenta() { if (Minecraft.getInstance().getConnection() == null) return; CompoundTag t = new CompoundTag(); t.putBoolean("si", Gusto.RECOGE.si()); Hilo.pide("recoge", t); }
 
+    /** Un golpe en el suelo: la onda, la tizne y los terrones salen del mismo numero que el hoyo. */
+    private static void golpe(CompoundTag t) {
+        var l = Minecraft.getInstance().level; if (l == null) return; Vec3 p = new Vec3(t.getDouble("x"), t.getDouble("y"), t.getDouble("z")); int f = t.getInt("f"), c = t.getInt("color"); Venas.pulso(p, c, com.codecinis.core.terreno.Cuenco.onda(f)); com.codecinis.client.luces.Luces.accion(p, c); if (!t.getBoolean("suelo")) return; Huellas.tizna(p, f);
+        BlockState s = Block.stateById(t.getInt("s")); int n = Math.min(60, 6 * f * f / 2); for (int i = 0; i < n; i++) { double a = l.random.nextDouble() * Math.PI * 2, d = .1 + l.random.nextDouble() * .06 * f; l.addParticle(new net.minecraft.core.particles.BlockParticleOption(net.minecraft.core.particles.ParticleTypes.BLOCK, s), p.x + Math.cos(a) * .2 * f, p.y + .1, p.z + Math.sin(a) * .2 * f, Math.cos(a) * d, .12 + l.random.nextDouble() * .09 * f, Math.sin(a) * d); }
+    }
+
     /** Los colores dicen la accion: rojo ataca, verde cura, celeste sujeta, blanco revela. */
     public static void efecto(BookFx x) {
-        int c = switch (x.kind()) { case SPARK_HIT, EMBER_BREATH -> 0xFF5A2C; case DEW, SPROUT -> 0x46E16E; case ROOT_HOLD, MIST -> 0x78D2FF; case CANDLE_LIT -> 0xFFF6DC; default -> 0; };
-        if (c != 0) { Vec3 p = new Vec3(x.x(), x.y(), x.z()); Venas.pulso(p, c); com.codecinis.client.luces.Luces.accion(p, c); }
+        int r = Math.round(switch (x.kind()) { case SPARK_HIT, DEW, ROOT_HOLD -> 3; case EMBER_BREATH -> Math.min(5, Math.abs(x.b())); case SPROUT, MIST -> Math.max(3, Math.min(8, x.a())); default -> 6; }), c = switch (x.kind()) { case SPARK_HIT, EMBER_BREATH -> 0xFF5A2C; case DEW, SPROUT -> 0x46E16E; case ROOT_HOLD, MIST -> 0x78D2FF; case CANDLE_LIT -> 0xFFF6DC; default -> 0; };
+        if (c != 0) { Vec3 p = new Vec3(x.x(), x.y(), x.z()); Venas.pulso(p, c, r); com.codecinis.client.luces.Luces.accion(p, c); }
     }
 }

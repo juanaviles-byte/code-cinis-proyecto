@@ -63,6 +63,13 @@ public final class Huellas {
             else l.addParticle(new net.minecraft.core.particles.BlockParticleOption(net.minecraft.core.particles.ParticleTypes.BLOCK, s), px, y + .05, pz, 0, nuevas ? .05 : 0, 0);
         }
     }
+    private static final String[][] QUEMA = {{"..#...", ".####.", "#####.", ".#####", ".####.", "...#.."}, {"...#.....", ".#####.#.", "..######.", "########.", ".########", ".#######.", "..######.", ".#.####..", "....#...."}, {".....#.......", "..#.#####.#..", "...########..", ".##########..", "..##########.", "#############", ".###########.", ".############", "..##########.", "..#########..", "...#######.#.", ".#...###.....", "......#......"}};
+    /** Lo que un conjuro quema: una mancha de pixeles, mas ancha mientras mas fuerte. Se borra de a poco. */
+    public static void tizna(Vec3 v, int f) {
+        var l = Minecraft.getInstance().level; if (l == null || !Gusto.BLOQUES.si()) return; BlockPos b = BlockPos.containing(v.x, v.y - .05, v.z); BlockState s = l.getBlockState(b); if (s.isAir() || !s.isFaceSturdy(l, b, Direction.UP)) return; Vec3 g = Vec3.atBottomCenterOf(b); String[] m = QUEMA[Mth.clamp(f - 1, 0, 2)]; double q = (16 - m.length) / 32.0;
+        // La mancha no cuelga fuera de su bloque.
+        una(b, s, Mth.clamp(v.x, g.x - q, g.x + q), v.y, Mth.clamp(v.z, g.z - q, g.z + q), l.random.nextBoolean() ? 1 : -1, 0, m, new Suelo(.58F, 500, 0x120A06, false), 1, l.random.nextBoolean());
+    }
     private static int tic() { return (int) (Minecraft.getInstance().level.getGameTime() & 0x3FFFFFFF); }
 
     /** De 6, recien hecha, a 0, ya borrada: se va de a escalones y no se aclara de a poco. */

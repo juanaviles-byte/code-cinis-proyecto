@@ -152,7 +152,7 @@ public final class Materia extends Block {
     static boolean cuidado(ServerLevel l, BlockPos b) { if (l.isVillage(b)) return true; for (BlockPos q : BlockPos.betweenClosed(b.offset(-5, -3, -5), b.offset(5, 3, 5))) { BlockState s = l.getBlockState(q); if (s.getBlock() instanceof BedBlock || s.hasBlockEntity() && l.getBlockEntity(q) instanceof net.minecraft.world.Container) return true; } return false; }
     /** Revienta y empuja. No rompe nada; levanta la ceniza de alrededor. */
     static void destella(ServerLevel l, BlockPos b) {
-        l.removeBlock(b, false); l.explode(null, b.getX() + .5, b.getY() + .5, b.getZ() + .5, 1.4F, Level.ExplosionInteraction.NONE); l.sendParticles(ParticleTypes.FLASH, b.getX() + .5, b.getY() + .5, b.getZ() + .5, 1, 0, 0, 0, 0);
+        l.removeBlock(b, false); l.explode(null, b.getX() + .5, b.getY() + .5, b.getZ() + .5, 1.4F, Level.ExplosionInteraction.NONE); com.codecinis.terreno.Impacto.golpea(l, Vec3.atBottomCenterOf(b), 3, null, 0xFF5A2C); l.sendParticles(ParticleTypes.FLASH, b.getX() + .5, b.getY() + .5, b.getZ() + .5, 1, 0, 0, 0, 0);
         List<BlockPos> cerca = new ArrayList<>(); for (BlockPos q : BlockPos.betweenClosed(b.offset(-2, -1, -2), b.offset(2, 2, 2))) cerca.add(q.immutable()); vuela(l, cerca, b);
     }
     private static void vuela(ServerLevel l, List<BlockPos> son, BlockPos de) {

@@ -227,6 +227,7 @@ public final class BaluarteDelTemple extends ClaseViva {
         float d = (j.n("onda", 4) + s.carga * j.n("devuelve", 1)) * (j.vivo.animo() == ABIERTO ? 1.35F : 1);
         double radio = 3 + s.golpes * .8;
         Vec3 en = j.p.position().add(llano(q.position().subtract(j.p.position())).scale(1.5));
+        com.codecinis.terreno.Impacto.golpea(j.mundo(), en, 1 + s.golpes, j.p, 0xFF5A2C);
         s.golpes = 0;
         s.carga = 0;
         pinta(j);

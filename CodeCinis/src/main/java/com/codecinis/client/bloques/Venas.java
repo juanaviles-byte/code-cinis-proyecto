@@ -26,12 +26,12 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
  * los bloques de otros mods usan sus propios pixeles mas oscuros.
  */
 public final class Venas {
-    static ShaderInstance programa; static final int RADIO = 12, DURA = 84; private static final float PASO = .26F; private static final long TOPE = 400_000L;
+    static ShaderInstance programa; static final int RADIO = 12; private static final float PASO = .26F; private static final long TOPE = 400_000L;
     /** 16 con el paquete Normal, 32 con el HD. De aqui sale tambien cuanto adorno se permite. */
     static int lado = 16;
     private static Map<String, int[]> dichas; private static final Map<TextureAtlasSprite, Integer> CELDA = new IdentityHashMap<>(); private static NativeImage lamina; private static DynamicTexture tela; private static int usadas, porFila, filas; private static Iterator<String> porCalentar;
     private static final class Anillo_ { VertexBuffer b; float d0, d1; }
-    private static final class Onda { Vec3 o; BlockPos c; int color, t, r, x; boolean lista; BufferBuilder p; final List<Anillo_> a = new ArrayList<>(); }
+    private static final class Onda { Vec3 o; BlockPos c; int color, t, r, x, radio; boolean lista; BufferBuilder p; final List<Anillo_> a = new ArrayList<>(); }
     private static final List<Onda> ONDAS = new ArrayList<>(); private static List<int[]>[] orden;
     public static long nanos, junta, peor; public static int cuadros, ticks, caras, trazos;
 
@@ -51,7 +51,7 @@ public final class Venas {
     }
     /** Los lugares de la esfera, ordenados de adentro hacia afuera y separados por anillo de un bloque. Se calcula una vez. */
     @SuppressWarnings("unchecked") private static void ordena() { if (orden != null) return; orden = new List[RADIO + 1]; for (int i = 0; i <= RADIO; i++) orden[i] = new ArrayList<>(); for (int x = -RADIO; x <= RADIO; x++) for (int y = -8; y <= 10; y++) for (int z = -RADIO; z <= RADIO; z++) { int d = Mth.floor(Mth.sqrt(x * x + y * y + z * z)); if (d <= RADIO) orden[d].add(new int[]{x, y, z}); } }
-    public static void pulso(Vec3 o, int color) { if (!Gusto.VETA.si() || programa == null) return; lee(); ordena(); while (ONDAS.size() >= com.codecinis.client.calidad.Topes.ondas()) suelta(ONDAS.remove(0)); Onda w = new Onda(); w.c = BlockPos.containing(o); w.o = new Vec3(Math.floor(o.x * 16) / 16, Math.floor(o.y * 16) / 16, Math.floor(o.z * 16) / 16); w.color = color; ONDAS.add(w); }
+    /** @param radio hasta donde corre, en bloques: lo decide cuanto le hizo al suelo */ public static void pulso(Vec3 o, int color, int radio) { if (!Gusto.VETA.si() || programa == null) return; for (Onda x : ONDAS) if (x.t < 4 && x.o.distanceToSqr(o) < 4 && x.radio >= radio) return; lee(); ordena(); while (ONDAS.size() >= com.codecinis.client.calidad.Topes.ondas()) suelta(ONDAS.remove(0)); Onda w = new Onda(); w.radio = Mth.clamp(radio, 2, RADIO); w.c = BlockPos.containing(o); w.o = new Vec3(Math.floor(o.x * 16) / 16, Math.floor(o.y * 16) / 16, Math.floor(o.z * 16) / 16); w.color = color; ONDAS.add(w); }
     private static void suelta(Onda w) { for (Anillo_ a : w.a) a.b.close(); w.a.clear(); if (w.p != null) { w.p.discard(); w.p = null; } }
 
     private static void junta(Onda w, long limite) {
@@ -65,7 +65,7 @@ public final class Venas {
                 for (Direction d : Direction.values()) { v.setWithOffset(m, d); if (hoja && l.getBlockState(v).is(BlockTags.LEAVES)) continue; if (!Block.shouldRenderFace(st, l, m, d, v)) continue; r.setSeed(st.getSeed(m)); int capa = 0; for (BakedQuad b : mo.getQuads(st, d, r)) { if (capa++ > 0) break; int k = celda(b.getSprite()); if (k >= 0) cara(w, b, k, m, d); } }
             }
             var R = w.p.end(); w.p = null; if (R.drawState().vertexCount() > 0) { Anillo_ a = new Anillo_(); a.d0 = w.r - 1.8F; a.d1 = w.r + 2.8F; a.b = new VertexBuffer(VertexBuffer.Usage.STATIC); a.b.bind(); caras += R.drawState().vertexCount() / 4; a.b.upload(R); VertexBuffer.unbind(); w.a.add(a); } else R.release();
-            w.x = 0; if (++w.r > RADIO) w.lista = true;
+            w.x = 0; if (++w.r > w.radio) w.lista = true;
         }
     }
     private static void cara(Onda w, BakedQuad b, int k, BlockPos p, Direction d) {
@@ -77,13 +77,13 @@ public final class Venas {
         // la lamina se llena de a poco al entrar al mundo, no en medio de una pelea
         if (porCalentar != null && tela != null) { var at = Minecraft.getInstance().getModelManager().getAtlas(TextureAtlas.LOCATION_BLOCKS); for (int i = 0; i < 12 && porCalentar.hasNext(); i++) { TextureAtlasSprite q = at.getSprite(ResourceLocation.parse(porCalentar.next())); if (!q.contents().name().getPath().equals("missingno")) celda(q); } if (!porCalentar.hasNext()) porCalentar = null; }
         if (ONDAS.isEmpty()) return; if (Minecraft.getInstance().level == null) { ONDAS.forEach(Venas::suelta); ONDAS.clear(); return; }
-        long t0 = System.nanoTime(); for (Onda w : ONDAS) { w.t++; if (!w.lista) junta(w, t0 + TOPE); } ONDAS.removeIf(w -> { if (w.t <= DURA) return false; suelta(w); return true; }); long q = System.nanoTime() - t0; junta += q; peor = Math.max(peor, q); ticks++;
+        long t0 = System.nanoTime(); for (Onda w : ONDAS) { w.t++; if (!w.lista) junta(w, t0 + TOPE); } ONDAS.removeIf(w -> { if (w.t <= (w.radio + 9.8F) / PASO) return false; suelta(w); return true; }); long q = System.nanoTime() - t0; junta += q; peor = Math.max(peor, q); ticks++;
     }
     @SubscribeEvent public static void alMundo(RenderLevelStageEvent e) {
         if (e.getStage() != RenderLevelStageEvent.Stage.AFTER_ENTITIES || ONDAS.isEmpty() || programa == null || tela == null) return; long t0 = System.nanoTime(); Vec3 c = e.getCamera().getPosition(); PoseStack s = e.getPoseStack();
-        RenderSystem.enableDepthTest(); RenderSystem.depthMask(false); RenderSystem.enableBlend(); RenderSystem.disableCull(); RenderSystem.enablePolygonOffset(); RenderSystem.polygonOffset(-1, -10); RenderSystem.setShaderTexture(0, tela.getId()); RenderSystem.setShader(() -> programa); programa.safeGetUniform("Radio").set((float) RADIO); programa.safeGetUniform("Lado").set((float) lado);
+        RenderSystem.enableDepthTest(); RenderSystem.depthMask(false); RenderSystem.enableBlend(); RenderSystem.disableCull(); RenderSystem.enablePolygonOffset(); RenderSystem.polygonOffset(-1, -10); RenderSystem.setShaderTexture(0, tela.getId()); RenderSystem.setShader(() -> programa); programa.safeGetUniform("Lado").set((float) lado);
         programa.setSampler("Sampler0", tela.getId()); programa.PROJECTION_MATRIX.set(e.getProjectionMatrix());
-        for (Onda w : ONDAS) { float fr = (w.t + e.getPartialTick()) * PASO; s.pushPose(); s.translate(w.o.x - c.x, w.o.y - c.y, w.o.z - c.z); programa.MODEL_VIEW_MATRIX.set(s.last().pose()); programa.COLOR_MODULATOR.set((w.color >> 16 & 255) / 255F, (w.color >> 8 & 255) / 255F, (w.color & 255) / 255F, 1F); programa.safeGetUniform("Frente").set(fr); programa.apply();
+        for (Onda w : ONDAS) { float fr = (w.t + e.getPartialTick()) * PASO; s.pushPose(); s.translate(w.o.x - c.x, w.o.y - c.y, w.o.z - c.z); programa.MODEL_VIEW_MATRIX.set(s.last().pose()); programa.COLOR_MODULATOR.set((w.color >> 16 & 255) / 255F, (w.color >> 8 & 255) / 255F, (w.color & 255) / 255F, 1F); programa.safeGetUniform("Frente").set(fr); programa.safeGetUniform("Radio").set((float) w.radio); programa.apply();
             for (Anillo_ a : w.a) { if (fr < a.d0 || fr - 7.3F > a.d1) continue; a.b.bind(); a.b.draw(); trazos++; } programa.clear(); s.popPose(); }
         VertexBuffer.unbind(); RenderSystem.setShaderColor(1, 1, 1, 1); RenderSystem.polygonOffset(0, 0); RenderSystem.disablePolygonOffset(); RenderSystem.enableCull(); RenderSystem.defaultBlendFunc(); RenderSystem.disableBlend(); RenderSystem.depthMask(true); nanos += System.nanoTime() - t0; cuadros++;
     }

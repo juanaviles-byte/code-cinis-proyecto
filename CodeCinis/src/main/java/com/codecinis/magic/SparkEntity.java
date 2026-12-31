@@ -22,15 +22,15 @@ import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.Vec3;
 
 /**
- * La línea de Chispa. Vive menos de medio segundo y nunca se guarda con el mundo. Enciende fogatas y velas; no prende fuego
+ * Chispa: una semilla de brasa. Vive cerca de medio segundo y nunca se guarda con el mundo. Enciende fogatas y velas; no prende fuego
  * a nada más, ni siquiera a lo que golpea.
  */
 public final class SparkEntity extends ThrowableProjectile {
     /**
-     * Tres bloques por tick: cruza su alcance en un quinto de segundo, como una flecha de arco cargado. El alcance, el
-     * daño y el costo no cambian. Los alcances (6, 12 y 24) son múltiplos de 3, así que nunca llega más lejos de lo debido.
+     * Un bloque y medio por tick: cruza su alcance en cuatro décimas de segundo, para que se alcance a ver volar. El
+     * alcance, el daño y el costo no cambian. Los alcances (6, 12 y 24) son múltiplos de 1,5: nunca llega más lejos.
      */
-    static final float SPEED = 3.0F;
+    static final float SPEED = 1.5F;
     /** Las sumas con decimales pueden dar 11,999999 en vez de 12: con esta holgura igual cuenta como llegado. */
     private static final double RANGE_SLACK = 0.01;
     /** Cuánto ha usado este conjuro quien la lanzó: el cliente lo dibuja espectacular si ya lo domina. */
@@ -49,6 +49,8 @@ public final class SparkEntity extends ThrowableProjectile {
     private double travelled;
     /** Es la repetición que presta Candil: suena más bajo. */
     private boolean repeat;
+    /** Salió entera, de la página arrancada: raspa el suelo donde cae. Las demás solo lo tiznan. */
+    private boolean entera;
     /** Lanzada sin Brasa en una pelea: Deuda que nace si alcanza a un enemigo. Si no, queda en nada. */
     private int owed;
 
@@ -71,6 +73,11 @@ public final class SparkEntity extends ThrowableProjectile {
         }
         owner.level().addFreshEntity(spark);
         return spark;
+    }
+
+    /** De la página arrancada. */
+    static void launchFull(LivingEntity owner, double range, float damage) {
+        launch(owner, range, damage, 0).entera = true;
     }
 
     /** Sin Brasa y sin nada en juego: una chispa pequeña. */
@@ -148,7 +155,7 @@ public final class SparkEntity extends ThrowableProjectile {
             setDeltaMovement(motion);
         }
         if (level().isClientSide) {
-            if (getDeltaMovement().lengthSqr() > 0.01 && ++flown <= 12) {
+            if (getDeltaMovement().lengthSqr() > 0.01 && ++flown <= 20) {
                 double before = travelled;
                 travelled += position().distanceTo(new Vec3(fromX, fromY, fromZ));
                 net.minecraftforge.fml.DistExecutor.unsafeRunWhenOn(net.minecraftforge.api.distmarker.Dist.CLIENT,
@@ -205,6 +212,9 @@ public final class SparkEntity extends ThrowableProjectile {
             SpellSounds.sparkHit(level(), position(), true);
         } else if (result instanceof BlockHitResult hit) {
             light(hit.getBlockPos());
+            if (entera && hit.getDirection() == net.minecraft.core.Direction.UP && level() instanceof net.minecraft.server.level.ServerLevel world) {
+                com.codecinis.terreno.Impacto.golpea(world, at, com.codecinis.core.terreno.Cuenco.RASPA, getOwner(), 0xFF5A2C);
+            }
             BookNetwork.fx(level(), new BookFx(hitKind(), at.x, at.y, at.z, hit.getDirection().getStepX(),
                     hit.getDirection().getStepY(), hit.getDirection().getStepZ(), uses()));
             SpellSounds.sparkHit(level(), at, false);

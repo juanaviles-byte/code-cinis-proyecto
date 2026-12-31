@@ -140,6 +140,7 @@ Alquimia, Vigilia, Sombras, Corrupción, Virtud, Oficio y Naturaleza, y Temple.
 - **Sin sangre,** salvo la que se ve al cortar con las tijeras, y nunca la de quien juega.
 - **La savia se gasta.** El metal vivo no corta: lee tocando.
 - **Nada quita lo del jugador:** ni construcciones, ni cofres, ni animales.
+- **Un golpe de magia puede marcar el suelo del mundo,** nunca lo construido. Mientras más le hace al suelo, más lejos corre su onda. La red del micelio cierra la herida; donde no llega, la marca queda.
 - **Lo que crece, crece solo en el aire** y lejos de lo construido. Lo que el jugador levanta es suyo.
 - **El mundo recuerda** qué pasó y quién lo vio. El libro lo cuenta en su Crónica, y conserva lo que se creía antes de cada corrección.
 

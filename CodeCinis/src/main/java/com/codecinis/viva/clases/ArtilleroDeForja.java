@@ -359,6 +359,7 @@ public final class ArtilleroDeForja extends ClaseViva {
         List<LivingEntity> l = new ArrayList<>(j.enemigosCerca(v, c == Capa.SEMILLA ? 5 : 2.5));
         if (habia && j.enemigo(q) && !l.contains(q)) l.add(q);
         j.gesto(G_IMPACTO, v.add(0, 1, 0));
+        com.codecinis.terreno.Impacto.golpea(j.mundo(), v, 4, j.p, 0xFF5A2C);
         for (LivingEntity o : l) {
             o.invulnerableTime = 0;
             switch (c) {

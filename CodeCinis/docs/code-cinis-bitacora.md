@@ -1,6 +1,6 @@
 # Code Cinis: bitácora
 
-**Número 145, 31-12-2026. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
+**Número 146, 31-12-2026. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
 
 - **Las reglas del juego y de trabajo** están en el manifiesto. Aquí no se repiten.
 - **El detalle de cada cosa** está en su documento, que se nombra entre paréntesis.
@@ -23,6 +23,8 @@
 **La 15.1** la hizo Code y quedó publicada el 31-12-2026 a las 04:22. Arregla cuatro cosas: quien entra a la partida de otro ya ve sus conjuros en el libro; el juego no se cierra al entrar con gráficos AMD; las clases se entregan en el JAR que se compila en el Lenovo; y L2 y R2 no quedan pegados.
 
 **La 16** está hecha y probada en la nube con los 34 mods. Falta unirla en el Lenovo, probarla ahí y publicarla. Fuentes: rama `tutoriales`.
+
+**La 17** está en camino, en la rama `la-17`. Listo y probado en la nube: Chispa nueva, el impacto en el terreno y el globo de diálogo.
 
 ### El equipo
 
@@ -346,6 +348,17 @@ Aprobada el 29-12-2026.
 8. **Ajustar lo que salga de jugar:** dificultad de los enemigos, largo de los caminos, qué tan seguido aparece un portador y qué tan raros son los edificios del pulso.
 
 ### La siguiente, pedida por el autor el 31-12-2026
+
+**Aprobado y ya construido en `la-17`:**
+
+- **Chispa es una semilla de brasa.** Vuela bamboleándose, y al caer prende y echa raíces cortas de luz que se secan desde la punta. Ya no es una línea. Daño, alcance y costo son los mismos; vuela a la mitad de rapidez para que se alcance a ver.
+- **El impacto en el terreno decide la onda.** Cinco grados: tizna, raspa, hoyo chico, hoyo de tres bloques y cráter; la onda corre 3, 4, 6, 9 o 12 bloques. Chispa solo tizna. Arrancada de su página, raspa.
+- **El hoyo se cierra solo donde llega la red del micelio.** Tiene que haber un camino de tierra, raíces, madera u hongos entre el hoyo y el Abuelo; la piedra, la arena, el agua y lo construido lo cortan. La red parte en 24 bloques y crece 6 por día, hasta 96. También vale en los lugares a los que el Abuelo ya mandó algo. Se cierra al minuto, de a un bloque. Sin red, la marca queda, y se cierra si la red llega después.
+- **Solo en terreno natural.** Nunca en construcciones, aldeas, caminos, junto al agua ni sobre una cueva. No suelta bloques.
+- **Conversar abre un globo chico sobre la cabeza** de quien habla, sin oscurecer la pantalla. Muy cerca, va al lado de la cara.
+
+**Falta:**
+
 
 - **El grimorio afuera no ilumina todo.** De noche y con la luz del mundo encendida, al sacarlo se aclara la escena entera. Tiene fotos.
 - **Agua, cielos y nubes que respondan a la luz.** Hoy el agua se ve de un azul parejo y se le nota la trama; bajo el agua, el azul tapa todo.

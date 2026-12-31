@@ -225,6 +225,7 @@ public final class Cuerpos {
                     aparta(p, q, .6, .4);
                 }
                 suena(p, SoundEvents.GENERIC_EXPLODE, .5F, 1.5F);
+                com.codecinis.terreno.Impacto.golpea(p.serverLevel(), k, 3, p, 0xFF5A2C);
             }
             case MAREA -> {
                 p.clearFire();

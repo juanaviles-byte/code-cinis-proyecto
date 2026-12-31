@@ -241,23 +241,14 @@ public final class Fx {
         double dx = x1 - x0;
         double dy = y1 - y0;
         double dz = z1 - z0;
-        float half = (float) Math.sqrt(dx * dx + dy * dy + dz * dz) / 2;
-        if (half < 0.05F) {
+        // En el viaje pierde materia, y esa materia cae: un grano de ceniza por tramo, y dos si ya la domina.
+        if (Math.abs(dx) + Math.abs(dy) + Math.abs(dz) < 0.05 || Minecraft.getInstance().options.particles().get() == ParticleStatus.MINIMAL) {
             return;
         }
-        add(level, (x0 + x1) / 2, (y0 + y1) / 2, (z0 + z1) / 2, AFTER).frames(4, 0).life(weak ? 4 : 5 + style * 2, 0).size(half, half)
-                .alpha(0.95F, 0.45F).along(dx, dy, dz, weak ? 0.02F : 0.026F + 0.008F * style);
-        if (style >= 1 && !weak && Minecraft.getInstance().options.particles().get() != ParticleStatus.MINIMAL) {
-            // En el viaje pierde materia, y esa materia cae: un grano de ceniza por tramo.
+        for (int i = weak ? RANDOM.nextInt(2) : 1 + style / 2; i > 0; i--) {
             double lost = RANDOM.nextFloat();
             add(level, x0 + dx * lost, y0 + dy * lost, z0 + dz * lost, ASH[RANDOM.nextInt(ASH.length)]).life(16 + RANDOM.nextInt(8), 2)
                     .size(0.06F, 0.04F).alpha(0.9F, 0).move(spread(0.01F), -0.01, spread(0.01F), 0.35F, 0.95F).spin(spread(0.12F));
-        }
-        if (style == 2 && !weak && flown < SHARD_REACH && Minecraft.getInstance().options.particles().get() == ParticleStatus.ALL) {
-            // Espectacular: del rastro se suelta una astilla que cae. Solo en los primeros tramos.
-            double at = RANDOM.nextFloat();
-            shard(level, x0 + dx * at, y0 + dy * at, z0 + dz * at, dx * 0.02 + spread(0.03F), 0.02 + spread(0.02F), dz * 0.02 + spread(0.03F),
-                    7 + RANDOM.nextInt(4), 1, 0.12F);
         }
     }
 
@@ -287,9 +278,8 @@ public final class Fx {
     }
 
     /**
-     * Golpea: seco. Saltan astillas rojas, y queda una marca agrietada que se enfría del rojo al gris; en una criatura, un
-     * tajo. Nada redondo, ni luz ni resplandor: eso es de Candil. Todo termina antes de dos segundos, también la marca. Contenida: tres astillas y la marca. Intensa: seis, ceniza
-     * y un hilo de humo. Espectacular: dos tandas de astillas y la grieta se abre una segunda vez, más grande.
+     * Cae: la semilla prende. En un bloque echa raíces cortas de luz que se secan desde la punta y deja el suelo tiznado; en una
+     * criatura solo se deshace en ceniza. Nada de líneas ni de resplandores. Todo termina antes de tres segundos, menos la tizne.
      */
     public static void sparkHit(ClientLevel level, double x, double y, double z, float nx, float ny, float nz, boolean weak) {
         boolean block = nx != 0 || ny != 0 || nz != 0;
@@ -298,35 +288,16 @@ public final class Fx {
         double oz = z + nz * 0.06;
         // La partícula de Chispa en Minecraft: una o dos gotas de lava que saltan del golpe. Duran menos de un segundo.
         lava(level, ox, oy, oz, weak || style == 0 ? 1 : 2);
-        if (weak) {
-            shards(level, ox, oy, oz, nx, ny, nz, 2, 0.14F, 0);
-            if (block) {
-                add(level, x + nx * 0.012, y + ny * 0.012, z + nz * 0.012, CRACKS).frames(4, 0).life(24, 0).size(0.2F, 0.2F).alpha(1, 0.3F)
-                        .onFace(nx, ny, nz);
-            } else {
-                add(level, ox, oy, oz, SLASH).frames(3, 0).life(4, 0).size(0.2F, 0.26F);
+        ash(level, ox, oy, oz, nx, nz, weak ? 1 : 3 + style, 1);
+        if (block) {
+            Semilla.prende(level, x, y, z, nx, ny, nz, weak ? 4 : 6 + style, weak ? 5 : 9 + 2 * style);
+            if (ny > 0) {
+                com.codecinis.client.bloques.Huellas.tizna(new net.minecraft.world.phys.Vec3(x, y, z), 1);
             }
+        }
+        if (weak) {
             return;
         }
-        shards(level, ox, oy, oz, nx, ny, nz, style == 0 ? 3 : style == 1 ? 6 : 8, 0.22F + 0.05F * style, 0);
-        if (style == 2) {
-            shards(level, ox, oy, oz, nx, ny, nz, 4, 0.13F, 3);
-        }
-        if (block) {
-            float mark = 0.32F + 0.1F * style;
-            add(level, x + nx * 0.012, y + ny * 0.012, z + nz * 0.012, CRACKS).frames(4, 0).life(30 + 5 * style, 0).size(mark, mark)
-                    .alpha(1, 0.3F).onFace(nx, ny, nz);
-            if (style == 2) {
-                add(level, x + nx * 0.014, y + ny * 0.014, z + nz * 0.014, CRACKS).frames(4, 0).life(36, 2).size(0.3F, 0.74F).alpha(0.7F, 0)
-                        .onFace(nx, ny, nz);
-            }
-        } else {
-            add(level, ox, oy, oz, SLASH).frames(3, 0).life(5 + style, 0).size(0.3F + 0.07F * style, 0.42F + 0.1F * style);
-            if (style == 2) {
-                add(level, ox, oy, oz, SLASH).frames(3, 0).life(7, 2).size(0.4F, 0.7F).alpha(0.7F, 0);
-            }
-        }
-        ash(level, ox, oy, oz, nx, nz, 1 + style, 2);
         for (int i = 0; i < style; i++) {
             add(level, ox, oy, oz, SMOKE[i % 2]).life(20, 5 + i * 4).size(0.08F, 0.18F).alpha(0.55F, 0)
                     .move(spread(0.012F), 0.026, spread(0.012F), 0, 0.95F);

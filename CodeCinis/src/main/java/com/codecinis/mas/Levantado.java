@@ -123,7 +123,7 @@ public final class Levantado extends PathfinderMob implements OwnableEntity {
         return si;
     }
     @Override public void die(DamageSource s) {
-        ServerPlayer p = suyo(); if (level() instanceof ServerLevel l) { pixeles(60); if (Partes.rasgo(r, Partes.TORSO).equals("creeper")) { l.explode(this, getX(), getY() + .5, getZ(), 2, Level.ExplosionInteraction.NONE); } if (p != null) { if (prestado) com.codecinis.metal.cartas.Baraja.cae(p, this); else Costura.cae(p, this); } }
+        ServerPlayer p = suyo(); if (level() instanceof ServerLevel l) { pixeles(60); if (Partes.rasgo(r, Partes.TORSO).equals("creeper")) { l.explode(this, getX(), getY() + .5, getZ(), 2, Level.ExplosionInteraction.NONE); com.codecinis.terreno.Impacto.golpea(l, position(), 4, p, 0xFF5A2C); } if (p != null) { if (prestado) com.codecinis.metal.cartas.Baraja.cae(p, this); else Costura.cae(p, this); } }
         super.die(s);
     }
     @Override public boolean isAlliedTo(Entity e) { ServerPlayer p = suyo(); return e.getUUID().equals(dueno) || e instanceof OwnableEntity o && dueno != null && dueno.equals(o.getOwnerUUID()) || super.isAlliedTo(e) || p != null && p.isAlliedTo(e); }

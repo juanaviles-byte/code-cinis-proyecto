@@ -17,6 +17,8 @@ public final class AbueloEntidad extends BlockEntity {
     public AbueloEntidad(BlockPos b, BlockState s) { super(RegistroMaestro.ABUELO_DATOS.get(), b, s); }
     void pone(UUID u, CompoundTag f, int dia, float hacia) { mira = hacia; de = u; ficha = f; nacio = dia; setChanged(); level.sendBlockUpdated(worldPosition, getBlockState(), getBlockState(), 3); }
     boolean es(UUID u) { return u.equals(de); }
+    @Override public void onLoad() { super.onLoad(); if (level instanceof ServerLevel l) RedDelSuelo.esta(l, worldPosition); }
+    @Override public void setRemoved() { super.setRemoved(); if (level instanceof ServerLevel l) RedDelSuelo.falta(l, worldPosition); }
     void suelta(ServerLevel l) { if (de != null && !ficha.isEmpty()) { CompoundTag f = ficha; ficha = new CompoundTag(); Red.suelta(l, de, f); } }
     void respira(RandomSource r) { aire.accept(this, r); }
     public int hongo() { return ficha.getByte("hg"); } public int nacio() { return nacio; } /** Hacia donde quedo mirando, en grados. */ public float mira() { return mira; }

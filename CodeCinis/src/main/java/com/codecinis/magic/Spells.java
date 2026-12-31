@@ -335,7 +335,11 @@ public final class Spells {
         }
         boolean fullForce = force == Force.FULL;
         double range = SPARK_RANGE * (fullForce || margin.filter(Margin.LEJOS::equals).isPresent() ? 2 : 1);
-        SparkEntity.launch(player, range, fullForce ? SPARK_DAMAGE * 2 : SPARK_DAMAGE, 0);
+        if (fullForce) {
+            SparkEntity.launchFull(player, range, SPARK_DAMAGE * 2);
+        } else {
+            SparkEntity.launch(player, range, SPARK_DAMAGE, 0);
+        }
         if (margin.filter(Margin.DOBLE::equals).isPresent()) {
             SparkEntity.launch(player, range, SPARK_REPEAT_DAMAGE, REPEAT_DELAY);
         }

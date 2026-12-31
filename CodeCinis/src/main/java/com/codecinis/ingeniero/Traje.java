@@ -112,7 +112,7 @@ public final class Traje {
         e.ocupado = 16; q.invulnerableTime = 0; q.hurt(p.damageSources().playerAttack(p), 11); empuja(p, q, 1.7, .42);
         p.serverLevel().sendParticles(ParticleTypes.LAVA, q.getX(), q.getY(.6), q.getZ(), 10, .2, .2, .2, 0);
         suena(p, SoundEvents.ANVIL_LAND, .9F, .8F); suena(p, SoundEvents.GENERIC_EXPLODE, .35F, 1.7F);
-        RedIngeniero.trajeHace(p, Accion.GOLPE, q.getId(), q.position());
+        RedIngeniero.trajeHace(p, Accion.GOLPE, q.getId(), q.position()); com.codecinis.terreno.Impacto.golpea(p.serverLevel(), q.position(), 3, p, 0xFF9632);
         return Respuesta.SI;
     }
 
