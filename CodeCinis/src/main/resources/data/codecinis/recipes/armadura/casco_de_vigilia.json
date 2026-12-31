@@ -1,1 +1,19 @@
-{"type": "minecraft:crafting_shaped", "category": "equipment", "pattern": ["XPX", "X X"], "key": {"X": {"item": "minecraft:iron_ingot"}, "P": {"item": "minecraft:amethyst_shard"}}, "result": {"item": "codecinis:casco_de_vigilia"}}
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "XPX",
+  "X X"
+ ],
+ "key": {
+  "X": {
+   "tag": "codecinis:chapa"
+  },
+  "P": {
+   "tag": "codecinis:sena_de_vigilia"
+  }
+ },
+ "result": {
+  "item": "codecinis:casco_de_vigilia"
+ }
+}

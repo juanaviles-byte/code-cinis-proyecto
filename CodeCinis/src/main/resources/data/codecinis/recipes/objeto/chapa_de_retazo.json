@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "NN",
+  "NC"
+ ],
+ "key": {
+  "N": {
+   "tag": "codecinis:pepita"
+  },
+  "C": {
+   "item": "minecraft:copper_ingot"
+  }
+ },
+ "result": {
+  "item": "codecinis:chapa_de_retazo",
+  "count": 2
+ }
+}

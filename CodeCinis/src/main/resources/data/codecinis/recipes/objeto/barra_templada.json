@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "codecinis:cinisita"
+  },
+  {
+   "item": "codecinis:cinisita"
+  },
+  {
+   "item": "minecraft:copper_ingot"
+  }
+ ],
+ "result": {
+  "item": "codecinis:barra_templada",
+  "count": 2
+ }
+}

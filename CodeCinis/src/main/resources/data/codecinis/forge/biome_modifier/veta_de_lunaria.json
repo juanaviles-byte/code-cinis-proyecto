@@ -1,0 +1,6 @@
+{
+ "type": "forge:add_features",
+ "biomes": "#codecinis:cielo_abierto",
+ "features": "codecinis:veta_de_lunaria",
+ "step": "underground_ores"
+}

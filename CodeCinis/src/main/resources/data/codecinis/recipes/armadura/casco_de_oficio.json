@@ -1,1 +1,19 @@
-{"type": "minecraft:crafting_shaped", "category": "equipment", "pattern": ["XPX", "X X"], "key": {"X": {"item": "minecraft:leather"}, "P": {"tag": "minecraft:saplings"}}, "result": {"item": "codecinis:casco_de_oficio"}}
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "XPX",
+  "X X"
+ ],
+ "key": {
+  "X": {
+   "tag": "codecinis:pano"
+  },
+  "P": {
+   "tag": "codecinis:sena_de_oficio"
+  }
+ },
+ "result": {
+  "item": "codecinis:casco_de_oficio"
+ }
+}

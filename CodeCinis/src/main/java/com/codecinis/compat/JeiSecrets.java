@@ -32,9 +32,10 @@ public final class JeiSecrets implements IModPlugin {
     /** Una hoja de explicacion por cosa: para que sirve y, en los instrumentos, como se llega a su clase. */
     @Override
     public void registerRecipes(mezz.jei.api.registration.IRecipeRegistration r) {
-        for (String n : new String[] {"code_cinis", "pedestal_de_resonancia", "sintonizador_de_resonancia", "altar_de_arcanos", "mesa_de_costura", "mortero", "pulso", "carta_en_blanco", "mazo", "matraz_de_presion"}) hoja(r, n, net.minecraft.network.chat.Component.translatable("codecinis.jei." + n));
+        for (String n : new String[] {"code_cinis", "pedestal_de_resonancia", "sintonizador_de_resonancia", "altar_de_arcanos", "mesa_de_costura", "mortero", "pulso", "carta_en_blanco", "mazo", "matraz_de_presion", "mesa_de_viaje"}) hoja(r, n, net.minecraft.network.chat.Component.translatable("codecinis.jei." + n));
+        for (List<String> k : List.of(com.codecinis.objetos.Minas.MINERALES, com.codecinis.objetos.Minas.PIEZAS)) for (String n : k) hoja(r, n, net.minecraft.network.chat.Component.translatable("codecinis.jei." + n));
         for (com.codecinis.viva.Lista l : com.codecinis.viva.Lista.values()) {
-            String n = l.name().toLowerCase(java.util.Locale.ROOT); if (com.codecinis.viva.Lista.cerrada(l.numero) || l.numero == 2) continue;
+            String n = l.name().toLowerCase(java.util.Locale.ROOT); if (com.codecinis.viva.Lista.cerrada(l.numero) || l.numero == 2 || !com.codecinis.core.Activas.es(l.numero)) continue;
             hoja(r, n, net.minecraft.network.chat.Component.translatable("codecinis.jei.instrumento", l.titulo, net.minecraft.network.chat.Component.translatable("codecinis.camino.nota." + l.numero)));
         }
     }
@@ -56,19 +57,24 @@ public final class JeiSecrets implements IModPlugin {
         REMOVED.clear();
     }
 
+    /** Los instrumentos de las clases en suspension: existen, pero no salen en la lista. */
+    private static final java.util.Set<ResourceLocation> ESPERAN = java.util.Arrays.stream(com.codecinis.viva.Lista.values()).filter(l -> !com.codecinis.viva.Lista.cerrada(l.numero) && !com.codecinis.core.Activas.es(l.numero)).map(l -> ResourceLocation.fromNamespaceAndPath(CodeCinis.ID, l.name().toLowerCase(java.util.Locale.ROOT))).collect(java.util.stream.Collectors.toSet());
+    private static boolean esconde(ResourceLocation id) { return ClientSecrets.hidesItem(id) || ESPERAN.contains(id); }
+
     /** Devuelve a la lista lo que ya no es secreto y quita lo que lo es. */
     private static void apply() {
         if (runtime == null) {
             return;
         }
         List<ItemStack> back = REMOVED.stream()
-                .filter(stack -> !ClientSecrets.hidesItem(ForgeRegistries.ITEMS.getKey(stack.getItem()))).toList();
+                .filter(stack -> !esconde(ForgeRegistries.ITEMS.getKey(stack.getItem()))).toList();
         if (!back.isEmpty()) {
             runtime.getIngredientManager().addIngredientsAtRuntime(VanillaTypes.ITEM_STACK, back);
             REMOVED.removeAll(back);
         }
         List<ItemStack> out = new ArrayList<>();
-        for (ResourceLocation id : ClientSecrets.items()) {
+        java.util.Set<ResourceLocation> fuera = new java.util.HashSet<>(ClientSecrets.items()); fuera.addAll(ESPERAN);
+        for (ResourceLocation id : fuera) {
             Item item = ForgeRegistries.ITEMS.getValue(id);
             if (item != null && item != Items.AIR && REMOVED.stream().noneMatch(stack -> stack.is(item))) {
                 out.add(new ItemStack(item));

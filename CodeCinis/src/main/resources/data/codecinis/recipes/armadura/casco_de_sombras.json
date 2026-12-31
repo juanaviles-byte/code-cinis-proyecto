@@ -1,1 +1,19 @@
-{"type": "minecraft:crafting_shaped", "category": "equipment", "pattern": ["XPX", "X X"], "key": {"X": {"item": "minecraft:leather"}, "P": {"item": "minecraft:ink_sac"}}, "result": {"item": "codecinis:casco_de_sombras"}}
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "XPX",
+  "X X"
+ ],
+ "key": {
+  "X": {
+   "tag": "codecinis:pano"
+  },
+  "P": {
+   "tag": "codecinis:sena_de_sombras"
+  }
+ },
+ "result": {
+  "item": "codecinis:casco_de_sombras"
+ }
+}

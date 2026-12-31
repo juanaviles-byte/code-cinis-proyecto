@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  "minecraft:vine",
+  "minecraft:sugar_cane",
+  "minecraft:bamboo",
+  "minecraft:wheat",
+  "minecraft:kelp",
+  "minecraft:hanging_roots",
+  "minecraft:weeping_vines",
+  "minecraft:twisting_vines"
+ ]
+}

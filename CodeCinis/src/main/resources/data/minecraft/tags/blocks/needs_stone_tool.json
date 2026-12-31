@@ -1,0 +1,9 @@
+{
+ "replace": false,
+ "values": [
+  "codecinis:veta_de_cinisita",
+  "codecinis:veta_de_vigilita",
+  "codecinis:veta_de_glosita",
+  "codecinis:veta_de_lunaria"
+ ]
+}

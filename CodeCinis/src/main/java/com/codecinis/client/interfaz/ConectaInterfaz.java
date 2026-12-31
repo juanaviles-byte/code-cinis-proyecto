@@ -16,7 +16,7 @@ public final class ConectaInterfaz {
 
     @SubscribeEvent
     public static void alLeer(RegisterClientReloadListenersEvent e) {
-        if (Gustos.ENCENDIDA) e.registerReloadListener((ResourceManagerReloadListener) Hoja::recarga);
+        if (Gustos.ENCENDIDA) e.registerReloadListener((ResourceManagerReloadListener) r -> { Hoja.recarga(r); Vida.recarga(); Puntero.recarga(); });
     }
 
     @SubscribeEvent

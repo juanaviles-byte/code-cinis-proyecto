@@ -1,1 +1,19 @@
-{"type": "minecraft:crafting_shaped", "category": "equipment", "pattern": ["X X", "XPX"], "key": {"X": {"item": "minecraft:iron_ingot"}, "P": {"tag": "minecraft:candles"}}, "result": {"item": "codecinis:botas_de_virtud"}}
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "X X",
+  "XPX"
+ ],
+ "key": {
+  "X": {
+   "tag": "codecinis:chapa"
+  },
+  "P": {
+   "tag": "codecinis:sena_de_virtud"
+  }
+ },
+ "result": {
+  "item": "codecinis:botas_de_virtud"
+ }
+}

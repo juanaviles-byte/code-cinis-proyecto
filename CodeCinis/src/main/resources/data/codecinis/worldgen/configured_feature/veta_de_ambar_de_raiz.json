@@ -1,0 +1,36 @@
+{
+ "type": "minecraft:ore",
+ "config": {
+  "size": 7,
+  "discard_chance_on_air_exposure": 0.0,
+  "targets": [
+   {
+    "target": {
+     "predicate_type": "minecraft:block_match",
+     "block": "minecraft:dirt"
+    },
+    "state": {
+     "Name": "codecinis:veta_de_ambar_de_raiz"
+    }
+   },
+   {
+    "target": {
+     "predicate_type": "minecraft:block_match",
+     "block": "minecraft:rooted_dirt"
+    },
+    "state": {
+     "Name": "codecinis:veta_de_ambar_de_raiz"
+    }
+   },
+   {
+    "target": {
+     "predicate_type": "minecraft:block_match",
+     "block": "minecraft:coarse_dirt"
+    },
+    "state": {
+     "Name": "codecinis:veta_de_ambar_de_raiz"
+    }
+   }
+  ]
+ }
+}

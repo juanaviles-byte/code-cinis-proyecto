@@ -1,6 +1,6 @@
 # Code Cinis: bitácora
 
-**Número 148, 31-12-2026. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
+**Número 149, 31-12-2026. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
 
 - **Las reglas del juego y de trabajo** están en el manifiesto. Aquí no se repiten.
 - **El detalle de cada cosa** está en su documento, que se nombra entre paréntesis.
@@ -194,6 +194,9 @@ Contiene a la 12.3 y a la 12.4. Informe en `entrega-12.5\code\HECHO.md`.
 - **Dos mundos base,** supervivencia individual: «Prueba» y «Para comenzar». Van los dos en el mismo ZIP. En el equipo del autor dan la 42; en el del segundo jugador, la 41.
 - **Para aprender, dos mundos por equipo** (31-12-2026): uno de la clase de cada uno, guiado, y otro con todas las mecánicas, con puertas. Todo explicado claro, con ejemplos.
 - **Las cartas y los arcanos también son para el segundo jugador** (31-12-2026).
+- **Unas pocas clases en juego, las demás en suspensión** (31-12-2026). Es a mediano plazo. El autor decide cuáles entran después; la dirección no las reparte en fases.
+- **El Tarotista también es una clase** (31-12-2026). Cambia lo anterior, donde era solo un complemento. Los arcanos siguen siendo de todos.
+- **La ambición se mide contra el Lenovo** (31-12-2026). Reemplaza la regla de los objetos mínimos.
 - **Un aspecto propio para cada jugador** (31-12-2026).
 - **La Deuda se paga con actos y con Brasa** (31-12-2026). Los actos, sin tope: ayudar a la gente, cuidar un lugar, cumplir un encargo o un trato, reparar una falta. La Brasa, junto al fuego y con tope de 20 al día. Dormir no la baja.
 - **En el duelo de cartas, la vida manda y unir es opcional** (31-12-2026). Cada jugador decide si une o si pone más cartas.
@@ -363,8 +366,20 @@ Aprobada el 29-12-2026.
 - **Cielo y nubes responden a la hora y a la lluvia:** resplandor alrededor del sol y la luna, nubes entibiadas por donde les da el sol, y atardecer y amanecer con su color.
 - **La lluvia llega en cerca de un minuto y se va en algo más,** con su cielo, su luz y su sonido. Las gotas son gris frío, no azules.
 
+- **Clases en juego:** Canciller del Velo, Botánico de Ceniza, Cazador de Sombras, Caballero de la Deuda, Guardia del Sello Vivo, Maestro del Crisol y Boticario del Alba, más la 41 y la 42. Las otras quedan en suspensión. Falta sumar al Tarotista, la 45.
+- **Seis minerales con su veta:** Cinisita, Vigilita, Umbrío, Ámbar de Raíz, Glosita y Lunaria. Solo salen en terreno que nadie ha pisado. Lo que hacen en un arma ya estaba en la herrería.
+- **Diez objetos para fabricar:** barra templada, vidrio de vigilia, paño umbrío, resina cocida, peón de glosita, tinta de luna, cordel de fibra, fieltro, chapa de retazo y mesa de viaje.
+- **Recetas repartidas:** los instrumentos de las clases en juego piden su propio material, y las armaduras aceptan varios.
+- **Corazones y comida por clase,** con el cambio de a poco: lo que se pierde vuelve con la forma nueva, y el resto cambia en un día.
+- **Puntero por clase:** se cierra sobre un enemigo, se pone verde sobre lo que se usa y se vuelve carta sobre lo que se puede atrapar.
+- **Un gesto para atrapar en cada clase en juego.** La regla no cambió.
+- **El Canciller, en clave de ajedrez:** barra e inventario son un tablero, con su rey y su torre; corazón, comida, puntero y captura también.
+
 **Falta:**
 
+- **El Tarotista,** clase 45, ligado a los astros (`code-cinis-tarotista.md`). Propuesto.
+- **El mundo por causas** (`code-cinis-mundo-por-causas.md`). Propuesto.
+- **El ajedrez en los poderes del Canciller.** Propuesto, en el mismo documento del mundo.
 - **Al final, en las texturas:** los espejos y los vidrios se ven como una sola pieza, sin marcar cada bloque.
 
 ### Después de la 16
@@ -390,7 +405,7 @@ Aprobada el 29-12-2026.
 | Tema | Qué falta |
 | --- | --- |
 | Máscara | Las siete marcas que esperan su pieza: 1, 3, 7, 9, 20, 22 y 43 |
-| Clases | Corazones y comida por clase, y el eco al cambiar |
+| Clases | El eco al cambiar |
 | Ingeniero | La rueda de armaduras y el tablero |
 | La 41 | Sello, vivero completo, mantos, los sueltos y sus sucesos, ramas y formas |
 | La 42 | Prestar armas a la corte |

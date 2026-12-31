@@ -1,0 +1,6 @@
+{
+ "type": "forge:add_features",
+ "biomes": "#codecinis:con_raices",
+ "features": "codecinis:veta_de_ambar_de_raiz",
+ "step": "underground_ores"
+}

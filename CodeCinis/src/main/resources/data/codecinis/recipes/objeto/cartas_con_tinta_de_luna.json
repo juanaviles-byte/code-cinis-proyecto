@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "PPP",
+  "PIP",
+  "PPP"
+ ],
+ "key": {
+  "P": {
+   "item": "minecraft:paper"
+  },
+  "I": {
+   "item": "codecinis:tinta_de_luna"
+  }
+ },
+ "result": {
+  "item": "codecinis:carta_en_blanco",
+  "count": 16
+ }
+}

@@ -77,13 +77,13 @@ public final class Condicion {
         return null;
     }
 
-    static boolean enemigo(Entity q) {
+    public static boolean enemigo(Entity q) {
         return com.codecinis.client.grimorios.VistaGrimorios.rival(q) || q instanceof Enemy && q instanceof LivingEntity v && v.isAlive() && !(q instanceof Corrupto) && !(q instanceof OwnableEntity o && o.getOwnerUUID() != null);
     }
 
     /** A quién se apunta: el que está en la mira o, si no hay, el más cercano a ella dentro del cono y a la vista. */
     @Nullable
-    static LivingEntity apuntado(LocalPlayer p, double alcance) {
+    public static LivingEntity apuntado(LocalPlayer p, double alcance) {
         if (mira(p, alcance, Condicion::enemigo) instanceof LivingEntity justo) return justo;
         Vec3 a = p.getEyePosition(), v = p.getViewVector(1);
         LivingEntity mejor = null;

@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "codecinis:umbrio"
+  },
+  {
+   "tag": "codecinis:pano"
+  },
+  {
+   "tag": "codecinis:pano"
+  }
+ ],
+ "result": {
+  "item": "codecinis:pano_umbrio",
+  "count": 3
+ }
+}

@@ -1,6 +1,5 @@
 {
  "type": "minecraft:crafting_shaped",
- "category": "equipment",
  "pattern": [
   "IK ",
   "CK ",
@@ -8,13 +7,13 @@
  ],
  "key": {
   "I": {
-   "item": "minecraft:iron_ingot"
+   "tag": "codecinis:chapa"
   },
   "K": {
    "item": "minecraft:chain"
   },
   "C": {
-   "item": "minecraft:leather"
+   "item": "codecinis:pano_umbrio"
   }
  },
  "result": {

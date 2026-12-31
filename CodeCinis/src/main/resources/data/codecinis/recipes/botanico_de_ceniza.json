@@ -1,6 +1,5 @@
 {
  "type": "minecraft:crafting_shaped",
- "category": "equipment",
  "pattern": [
   "HBH",
   "CKC",
@@ -8,16 +7,16 @@
  ],
  "key": {
   "H": {
-   "item": "minecraft:string"
+   "tag": "codecinis:cuerda"
   },
   "B": {
    "tag": "minecraft:saplings"
   },
   "C": {
-   "item": "minecraft:leather"
+   "tag": "codecinis:pano"
   },
   "K": {
-   "item": "minecraft:charcoal"
+   "item": "codecinis:resina_cocida"
   }
  },
  "result": {

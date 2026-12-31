@@ -121,6 +121,14 @@ Alquimia, Vigilia, Sombras, Corrupción, Virtud, Oficio y Naturaleza, y Temple.
 | **Libro y barras** | Con la forma y los colores de la clase |
 | **Conjuros** | Al menos dos propios, además de los comunes |
 
+### Las clases en juego
+
+- **Se juega con unas pocas a la vez.** La lista está en `assets/codecinis/dos_libros/activas.txt`. Las demás esperan: no se borran, no se ofrecen y no aparecen, y quien ya lleve una la conserva.
+- **Todo lo nuevo se trabaja solo para las clases en juego.** El autor decide cuál entra y cuándo.
+- **La pantalla es de la clase:** barra, inventario, experiencia, corazones, comida y puntero. Solo cambia cómo se ve, nunca cuánta vida o hambre hay.
+- **Atrapar es igual para todas y se ve distinto en cada una.** La regla de las cartas es una sola; el gesto es de la clase.
+- **El Canciller del Velo se inspira en el ajedrez:** tablero, piezas, jugadas y jaque, en lo que se ve y en cómo piensa.
+
 **La máscara va aparte** y convive con cualquier clase. Se encuentra, se pone y crece una relación con ella. No se saca: se abre como un libro para mostrar la cara. Al final se elige: a la par, o que mande. El ojo de la máscara y del libro nunca mira a un jugador.
 
 ---
@@ -134,7 +142,9 @@ Alquimia, Vigilia, Sombras, Corrupción, Virtud, Oficio y Naturaleza, y Temple.
 - **Cada persona es alguien.** Entre doce y dieciocho por aldea, con rol, rutina, casa, familia, historia, penas y alegrías. Recuerda si la ayudaron, la golpearon o la rechazaron, y puede perdonar. Una persona decide por la aldea.
 - **Cada casa es de quien vive ahí.** No hay dos iguales por dentro, y cambian con lo que le pasa a su dueño, cuando nadie mira.
 - **El mundo contesta.** Todo bioma está vivo: respira, avisa, se cansa, se corrompe y sana. Lo que pasa viaja como señal por la raíz, la piedra, el agua, el aire o la gente, y cada uno responde a su manera. El micelio es un ejemplo, no la excepción.
-- **Objetos base, los mínimos.** Sobre ellos trabajan después las partículas. No se llena el juego de cosas.
+- **Objetos con sentido, los que hagan falta.** Hay minerales, piezas y objetos propios. Cada uno sale de un lugar, sirve para algo y tiene más de un uso. Lo que no cumple eso no entra.
+- **Ninguna receta depende de un solo material.** Las etiquetas dejan elegir: cuero, fieltro o paño; hierro, chapa o barra.
+- **Los sucesos nacen de causas.** Nada pasa por calendario: alguien provocó una tensión, y de esa tensión sale la probabilidad (`docs/code-cinis-mundo-por-causas.md`).
 - **El fuego no actúa** en aldeas ni junto a cofres y camas.
 - **No se cortan partes** a gente, animales ni jefes. No se posee a aldeanos, animales ni jugadores.
 - **Sin sangre,** salvo la que se ve al cortar con las tijeras, y nunca la de quien juega.
@@ -226,6 +236,7 @@ Todo se puede hacer con el DualShock 4. **Sin luz, sin vibración y sin gestos e
 
 ## 10. Límites técnicos
 
+- **La ambición se mide contra el Lenovo, no contra el equipo anterior.** Una idea no se achica por costumbre: se mide, y se achica solo si el número lo pide. La dirección empuja la idea hasta donde el equipo aguante y dice cuál es el límite.
 - **El equipo de referencia es el Lenovo LOQ 15IRH8:** i7 de 13ª generación, RTX 4060 y 16 GB. Se juega en Alto o Máximo, con 4 GB para el juego.
 - **En ese equipo caben un Minecraft y una compilación a la vez.** Dos Minecraft, no. Mientras se mide, nada más abierto.
 - **Ligero y Normal se conservan** para quien tenga una tarjeta más chica y para comparar.

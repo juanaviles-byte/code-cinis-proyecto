@@ -36,7 +36,7 @@ final class Callados {
 
     /** Si ya le corresponde: hay caminos que salen de una clase que se tuvo, o de haberse entendido con lo que lleva. */
     private static boolean puede(ServerPlayer p, Camino c) {
-        if (EN_ESPERA.contains(c.clase)) return false;
+        if (EN_ESPERA.contains(c.clase) || !Activas.es(c.clase)) return false;
         int suya = Caminos.clase(p); if (suya == c.clase || c.clase == com.codecinis.maestro.Maestro.NUMERO && !com.codecinis.maestro.Maestro.encendida()) return false;
         for (Camino.Antes a : c.antes) {
             if (a.clase.equals("mascara")) { if (com.codecinis.mascara.Mascara.paso(p) < com.codecinis.mascara.Mascara.PAR) return false; }

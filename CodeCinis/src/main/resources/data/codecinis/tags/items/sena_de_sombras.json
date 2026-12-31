@@ -1,0 +1,8 @@
+{
+ "replace": false,
+ "values": [
+  "minecraft:ink_sac",
+  "codecinis:umbrio",
+  "codecinis:tinta_de_luna"
+ ]
+}

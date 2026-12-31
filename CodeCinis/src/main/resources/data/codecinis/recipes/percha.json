@@ -7,7 +7,7 @@
  ],
  "key": {
   "I": {
-   "item": "minecraft:iron_ingot"
+   "tag": "codecinis:chapa"
   },
   "C": {
    "item": "minecraft:chain"

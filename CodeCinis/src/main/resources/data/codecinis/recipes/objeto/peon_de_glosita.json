@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "G",
+  "P"
+ ],
+ "key": {
+  "G": {
+   "item": "codecinis:glosita"
+  },
+  "P": {
+   "tag": "minecraft:stone_crafting_materials"
+  }
+ },
+ "result": {
+  "item": "codecinis:peon_de_glosita",
+  "count": 2
+ }
+}

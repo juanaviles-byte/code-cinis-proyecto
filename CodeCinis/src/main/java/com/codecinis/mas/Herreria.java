@@ -53,7 +53,9 @@ public final class Herreria {
     /** Que mineral es ese objeto, o -1. */
     public static int mineral(ItemStack s) {
         if (DE.isEmpty()) { String[] n = {"iron_ingot", "copper_ingot", "gold_ingot", "netherite_scrap", "diamond", "quartz", "amethyst_shard", "bone", "", "leather", "blaze_powder", "glowstone_dust", "sculk", "codecinis:ambar", "redstone", "lapis_lazuli", "obsidian", "slime_ball", "emerald", "phantom_membrane", "ender_pearl", "magma_cream", "glass", "packed_ice", "prismarine_crystals", "honeycomb", "moss_block", "clay_ball", "ghast_tear", "bell", "sandstone", "pointed_dripstone", "", "book", "candle", "nether_wart", "string", "coal", "echo_shard", "deepslate", "spider_eye", "chorus_fruit", "flint", "gold_nugget", "brick", "sunflower", "nautilus_shell", "fermented_spider_eye", "cactus", "feather"};
-            for (int i = 0; i < n.length; i++) if (!n[i].isEmpty()) DE.put(BuiltInRegistries.ITEM.get(new ResourceLocation(n[i])), i); DE.put(BuiltInRegistries.ITEM.get(new ResourceLocation("codecinis:brasa_viva")), 10); DE.put(BuiltInRegistries.ITEM.get(new ResourceLocation("codecinis:costra_fraguada")), 39); }
+            for (int i = 0; i < n.length; i++) if (!n[i].isEmpty()) DE.put(BuiltInRegistries.ITEM.get(new ResourceLocation(n[i])), i); DE.put(BuiltInRegistries.ITEM.get(new ResourceLocation("codecinis:brasa_viva")), 10); DE.put(BuiltInRegistries.ITEM.get(new ResourceLocation("codecinis:costra_fraguada")), 39);
+            // Los nuestros, con su propio nombre.
+            for (String x : com.codecinis.objetos.Minas.MINERALES) for (int i = 0; i < Mineral.CUANTOS; i++) if (Mineral.clave(i).equals(x)) DE.put(BuiltInRegistries.ITEM.get(new ResourceLocation("codecinis:" + x)), i); }
         if (s.isEmpty()) return -1; if (s.is(ItemTags.PLANKS)) return 8; if (s.is(ItemTags.WOOL)) return 32; return DE.getOrDefault(s.getItem(), -1);
     }
     public static int cuesta(int mineral) { return RAROS.contains(mineral) ? 1 : CUESTA; }

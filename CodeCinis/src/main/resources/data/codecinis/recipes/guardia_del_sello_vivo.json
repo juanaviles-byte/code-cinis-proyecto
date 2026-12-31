@@ -1,6 +1,5 @@
 {
  "type": "minecraft:crafting_shaped",
- "category": "equipment",
  "pattern": [
   " P ",
   "PIP",
@@ -8,10 +7,10 @@
  ],
  "key": {
   "P": {
-   "item": "minecraft:prismarine_shard"
+   "item": "codecinis:vidrio_de_vigilia"
   },
   "I": {
-   "item": "minecraft:iron_ingot"
+   "tag": "codecinis:chapa"
   },
   "S": {
    "item": "minecraft:stick"

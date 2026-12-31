@@ -1,0 +1,11 @@
+# Las clases que estan en juego, por numero. Las demas esperan: siguen guardadas y quien ya lleve una la conserva, pero el libro no
+# las ofrece, no aparecen portadores de ellas y sus instrumentos no salen en las listas. Para sumar una, se agrega su linea.
+3
+11
+14
+16
+18
+19
+22
+41
+42

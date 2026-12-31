@@ -1,0 +1,223 @@
+"""Las vetas, los minerales y lo que se fabrica con ellos: dibujos de 16x16. Los lee hornea.py."""
+import os
+from PIL import Image
+AQUI=os.path.dirname(os.path.abspath(__file__)); R=AQUI+'/../../src/main/resources/'
+h=lambda s:tuple(int(s[i:i+2],16) for i in(0,2,4)); mez=lambda a,b,k:tuple(round(x+(y-x)*k) for x,y in zip(a,b))
+T={};M={}
+for l in open(R+'assets/codecinis/herreria/materia.txt',encoding='utf-8'):
+    p=l.split()
+    if p and p[0]=='talla': T[p[1]]=p[2]
+    if p and p[0]=='mineral': M[p[1]]=(p[2],[h(c) for c in p[3:7]],p[7])
+def bruto(n):
+    t,c,g=M[n]; im=Image.new('RGBA',(16,16))
+    for i in range(256):
+        k=T[t][i]
+        if k!='0':
+            q=c[int(g[i])]; q=mez(q,c[0],.4) if k=='1' else mez(q,(8,8,10),.42) if k=='3' else q; im.putpixel((i%16,i//16),q+(255,))
+    return im
+# cada veta con su forma: brasas sueltas, astillas, manchas y gotas de raiz
+V={'cinisita':('deepslate',["....a...........","...abc......a...","...bcd.....abd..","....d.......d...","................",".......ab.......","......abcd......","..a...bccd......",".abd...dd...a...","..d........abc..","...........bcd..","....ab......d...","...abcd.........","....cd...a......","........abd.....",".........d......"]),
+'vigilita':('stone',["................","..a.........a...","..ab.......ab...","..bc......abd...","...cd....abd....","....d....bd.....",".........d......","......a.........",".a....ab.....a..",".ab...bc....ab..","..bc...cd...bd..","...d....d..bd...","...........d....","....a...........","....abc....a....",".....cd....bd..."]),
+'umbrio':('deepslate',["................",".aab............",".bddc.....ab....","..ddc....addc...","...c.....bddc...","..........cc....","....aab.........","...addddb.......","...bddddc....a..","....cddc....bdc.","......c.....cdc.",".............c..","..ab............",".addc....aab....",".bdc....bdddc...","..c......ccc...."]),
+'ambar_de_raiz':('dirt',["r....r.......r..","rr...rr.....rr..",".r..ar.....rr...",".rrabbr....r....","..rbccd...ra....","...rdd.r.rabd...","....r..rr.bcd...",".r..rr..r..d....",".rr..r..rr......","..rab....rr..a..","..abcd....rrab..","..bccd..r..rbcd.","...dd..rr...dd..","..r...rr.....r..",".rr..ab.r....rr.",".r...bd.rr....r."])}
+V['glosita']=('stone',["................","..aaabbb........","..ccccccd.......","................",".......aabbbb...",".......cccccc...","........bbab....","................","aabb............","cccc....aaabb...","bab.....ccccc...","................","....abbb........","....cccc...aab..","....babb...cccd.","................"])
+V['lunaria']=('stone',["................","...aa.......a...","..ab.......ab...","..ab.......b....","...bb.......b...",".....c..........","................",".......aaa......","......ab........","......ab........","......abb..a....",".......bbcab....","..a......cc..aa.",".ab.........ab..",".bb..........bc.","..c............."])
+def veta(n,T_='normal'):
+    b,L=V[n]; im=Image.open(R+f'dibujos/{T_}/assets/minecraft/textures/block/{b}.png').convert('RGBA').crop((0,0,16,16)); c=M[n][1]
+    P=dict(zip('abcd',c)); P['r']=(92,62,40)
+    if n=='umbrio': P['a']=c[0]; P['b']=mez(c[0],c[1],.5); P['c']=c[2]; P['d']=c[3]
+    for y,l in enumerate(L):
+        assert len(l)==16,(n,y,len(l))
+        for x,k in enumerate(l):
+            if k!='.': im.putpixel((x,y),P[k]+(255,))
+    return im
+Q={'barra_templada':({'o':(38,34,34),'a':(196,190,184),'b':(142,134,130),'c':(98,92,90),'d':(66,60,60),'e':(255,176,84),'f':(236,112,40),'g':(168,62,26)},"""
+................
+................
+................
+......oooooooo..
+.....oaaaaaabbo.
+....oabeebabbco.
+...oabeffebbcdo.
+..oaabbeffeecdo.
+..obbbbbbfffcdo.
+..occcgffccgddo.
+..ocgfffgccddo..
+..occgggcccdo...
+..odddddddoo....
+...ooooooo......
+................
+................"""),
+'vidrio_de_vigilia':({'o':(58,64,78),'a':(255,255,255),'b':(224,234,244),'c':(188,204,222),'d':(150,168,192),'k':(150,96,58),'l':(206,146,92),'m':(104,62,38)},"""
+................
+.ollkkkkkkkkkmo.
+.lookoooooooookm
+.koaabbbbcccdoko
+.koaabbbccccdoko
+.kobabbccccddoko
+.kobbaccccaddoko
+.kobbcaccaaddoko
+.kobcccaaacddoko
+.kobcccaacccdoko
+.koccccaaccddoko
+.kocccaccadddoko
+.kocdaddddaddoko
+.koddddddddddomo
+.mkooooooooookmo
+.oommmmmmmmmmoo.""".replace('okm','oko')),
+'pano_umbrio':({'o':(12,16,22),'a':(112,126,142),'b':(74,88,104),'c':(48,60,74),'d':(32,42,54),'e':(150,166,182)},"""
+................
+................
+....oooooooo....
+..oobeaabbbcoo..
+.obeaabbbbccccdo
+.oabbbbbccccdddo
+.occccccccddddoo
+.ooddddddddooodo
+.obeaaabbbbccddo
+.oabbbbbbccccddo
+.occcccccccddddo
+.oodddddddddoodo
+.obaabebbbbccddo
+.occcccccccddddo
+..oooddddddddoo.
+.....oooooooo..."""),
+'resina_cocida':({'o':(58,34,20),'k':(168,118,72),'l':(208,160,104),'m':(116,76,44),'a':(255,236,160),'b':(246,190,76),'c':(222,140,40),'d':(164,92,26)},"""
+................
+......oooo......
+.....oabbco.....
+.....obbcco.....
+......obco......
+.......oo.......
+...oooo..oooo...
+..oaabbbbbbccdo.
+..oldbbbbcccdmo.
+..olloooooooomo.
+..okllllkkkkmmo.
+...okkkkkkkkmo..
+...okkkkkkkmmo..
+....okkkkkmmo...
+.....omoommo....
+......o..oo.....""")}
+Q['peon_de_glosita']=({'o':(40,28,22),'a':(255,248,226),'b':(236,218,176),'c':(196,164,112),'d':(140,102,68),'k':(201,55,46)},"""
+................
+......oooo......
+.....oaabbo.....
+.....oabbco.....
+.....obbcco.....
+......obco......
+....oooccooo....
+....oabbbcco....
+.....oobcoo.....
+......oabo......
+......oabco.....
+.....oabbco.....
+....oabbbcco....
+...okkkkkkkko...
+...oabbbbccdo...
+...oooooooooo...""")
+Q['tinta_de_luna']=({'o':(26,30,52),'g':(150,176,214),'l':(214,232,255),'k':(150,104,62),'m':(98,64,38),'a':(244,247,255),'b':(138,164,232),'c':(62,82,164),'d':(34,44,104)},"""
+................
+......okko......
+......okmo......
+.....oogmoo.....
+......ogmo......
+......olgo......
+.....olggo......
+....olccccoo....
+...olcaaccdgo...
+...olabccddgo...
+...ocabccddco...
+...ocabcccdco...
+...occaaccddo...
+....occcdddo....
+.....oooooo.....
+................""")
+def pieza(n):
+    P,t=Q[n]; im=Image.new('RGBA',(16,16)); L=t.strip('\n').split('\n'); assert len(L)==16,n
+    for y,l in enumerate(L):
+        for x,k in enumerate(l[:16]):
+            if k!='.': im.putpixel((x,y),P[k]+(255,))
+    return im
+
+PC={'.':None,
+'a':(58,70,32),'b':(104,122,52),'c':(148,164,78),'d':(196,204,122),          # fibra
+'e':(70,52,46),'f':(134,108,92),'g':(176,150,128),'h':(212,190,164),'i':(236,222,200), # fieltro
+'j':(52,58,72),'k':(116,126,146),'l':(164,174,192),'m':(214,222,232),'n':(112,196,226), # hierro y veta
+'o':(120,58,40),'p':(184,98,66),'q':(222,140,100),'r':(92,188,160),             # cobre
+'s':(48,30,20),'t':(98,64,38),'u':(140,96,56),'v':(178,130,80),'w':(212,168,112),'x':(150,36,46),'y':(206,60,66)}
+COMUNES={'cordel_de_fibra':"""
+................
+.....aaaaa......
+...aabccdcaa....
+..abcdbbbccba...
+..acbbaaabbca...
+.abcbaa.aabcba..
+.accaa...aacca..
+.abcba...abdba..
+.aacbbaaabbcaa..
+..abcccccdcba...
+..aabbdcbbbcca..
+...aaaaaaaabca..
+...........acba.
+..........abca..
+..........aca...
+...........a....""",
+'fieltro':"""
+................
+................
+...eeeeeeeeee...
+..eiihhihhhhge..
+.eihhhhhhhhhgge.
+.ehhhhhhhhhggfe.
+.egggggggggffee.
+.eefffffffffeee.
+.eihhihhhihhgge.
+.ehxhxhxhxhggfe.
+.egggggggggffee.
+.eefffffffffeee.
+.eihhhihhhhhgge.
+.ehhhhhhhhggffe.
+..efffffffffee..
+...eeeeeeeeee...""",
+'chapa_de_retazo':"""
+................
+................
+....jjjjjjjj....
+..jjmmmmlllkjj..
+.jmmllllnllqpoj.
+.jmlkjlnnlqqpoj.
+.jllllnnlqqrppj.
+.jllllnlqqpppoj.
+.jlllnnpqpprpoj.
+.jkllnlppppppoj.
+.jklnlqpppppooj.
+.jkkllqpppojooj.
+.jjkkppppoooojj.
+..jjjjoooooojj..
+....jjjjjjjj....
+................""",
+'mesa_de_viaje':"""
+................
+................
+..ssssssssssss..
+.swwvvswvvswvvs.
+.swvuuswuuswuus.
+.sssssxysssssss.
+.swvvsxyvvswvvs.
+.swuusxyuuswuus.
+.sssssxysssssss.
+.swvvsxywvvswvs.
+.stuusyyuuustus.
+.ssssssxsssssss.
+..stts..x.stts..
+..stts..y.stts..
+...ss......ss...
+................"""}
+
+def comun(n):
+    im=Image.new('RGBA',(16,16))
+    for y,l in enumerate(COMUNES[n].strip('\n').split('\n')):
+        for x,c in enumerate(l[:16]):
+            if PC[c]: im.putpixel((x,y),PC[c]+(255,))
+    return im

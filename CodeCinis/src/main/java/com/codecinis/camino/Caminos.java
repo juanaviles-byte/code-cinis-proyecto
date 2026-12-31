@@ -173,14 +173,17 @@ public final class Caminos {
 
     private static int[] ejes(ServerPlayer p) { CodeCinisColecciones.Entry e = CodeCinisColecciones.get(p.server).of(p.getUUID()); int[] a = new int[Axis.values().length]; for (Axis x : Axis.values()) a[x.ordinal()] = e.axis(x); return a; }
 
+    /** Los que el libro puede ofrecer hoy: los de las clases en juego. */
+    private static List<Camino> enJuego() { return TODOS.values().stream().filter(c -> Activas.es(c.clase)).toList(); }
+
     private static void ofrece(ServerPlayer p, Suyo s, int hoy) {
-        List<Camino> l = new ArrayList<>(Oferta.elige(TODOS.values(), s.habitos, ejes(p), s.noHasta, -1, hoy - s.primero + 1, p.getUUID().getLeastSignificantBits() ^ hoy * 31L));
+        List<Camino> l = new ArrayList<>(Oferta.elige(enJuego(), s.habitos, ejes(p), s.noHasta, -1, hoy - s.primero + 1, p.getUUID().getLeastSignificantBits() ^ hoy * 31L));
         // El rastro que sigues sale en cuanto se te parece la mitad de lo que pide.
         Camino r = TODOS.get(s.rastro);
-        if (r != null && !l.contains(r) && s.noHasta.getOrDefault(r.clase, 0) <= hoy && r.puntaje(s.habitos, ejes(p)) * 2 >= r.pide()) { l.add(0, r); if (l.size() > 3) l.remove(2); }
+        if (r != null && Activas.es(r.clase) && !l.contains(r) && s.noHasta.getOrDefault(r.clase, 0) <= hoy && r.puntaje(s.habitos, ejes(p)) * 2 >= r.pide()) { l.add(0, r); if (l.size() > 3) l.remove(2); }
         if (l.isEmpty()) return;
         // Siempre son tres para elegir: si faltan, entran los que mas se le parecen.
-        TODOS.values().stream().filter(c -> c.seOfrece() && !l.contains(c) && s.noHasta.getOrDefault(c.clase, 0) <= hoy).sorted(Comparator.<Camino>comparingInt(c -> -c.puntaje(s.habitos, ejes(p))).thenComparingInt(c -> c.clase)).limit(3 - l.size()).toList().forEach(l::add);
+        enJuego().stream().filter(c -> c.seOfrece() && !l.contains(c) && s.noHasta.getOrDefault(c.clase, 0) <= hoy).sorted(Comparator.<Camino>comparingInt(c -> -c.puntaje(s.habitos, ejes(p))).thenComparingInt(c -> c.clase)).limit(3 - l.size()).toList().forEach(l::add);
         s.ofrece = l.stream().mapToInt(c -> c.clase).toArray(); s.sucio = true;
         p.displayClientMessage(Component.translatable("codecinis.caminos.ofrece").withStyle(net.minecraft.ChatFormatting.GOLD), false);
         suena(p, SoundEvents.BOOK_PAGE_TURN, 1, .7F); suena(p, SoundEvents.AMETHYST_BLOCK_CHIME, 1, 1.2F);

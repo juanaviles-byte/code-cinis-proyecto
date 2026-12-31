@@ -1,1 +1,20 @@
-{"type": "minecraft:crafting_shaped", "category": "equipment", "pattern": ["X X", "XPX", "XXX"], "key": {"X": {"item": "minecraft:iron_ingot"}, "P": {"item": "minecraft:polished_deepslate"}}, "result": {"item": "codecinis:peto_de_temple"}}
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "X X",
+  "XPX",
+  "XXX"
+ ],
+ "key": {
+  "X": {
+   "tag": "codecinis:chapa"
+  },
+  "P": {
+   "tag": "codecinis:sena_de_temple"
+  }
+ },
+ "result": {
+  "item": "codecinis:peto_de_temple"
+ }
+}

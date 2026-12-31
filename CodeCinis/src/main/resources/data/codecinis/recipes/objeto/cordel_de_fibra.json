@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "codecinis:fibra"
+  },
+  {
+   "tag": "codecinis:fibra"
+  },
+  {
+   "tag": "codecinis:fibra"
+  }
+ ],
+ "result": {
+  "item": "codecinis:cordel_de_fibra",
+  "count": 3
+ }
+}

@@ -4,7 +4,6 @@ import com.codecinis.core.*;
 import com.codecinis.core.duelo.Naipes;
 import com.codecinis.hilo.Hilo;
 import java.util.*;
-import net.minecraft.core.particles.*;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.nbt.*;
 import net.minecraft.network.chat.Component;
@@ -31,13 +30,16 @@ public final class Cartas {
     /** Lo que se puede atrapar: que haya carta de ella. Ni jefes, ni gente, ni criaturas con nombre o con dueño. */
     private static String de(LivingEntity q) { ResourceLocation k = BuiltInRegistries.ENTITY_TYPE.getKey(q.getType()); String id = "m_" + k.getPath(); return k.getNamespace().equals("minecraft") && Naipes.TODAS.containsKey(id) && !q.hasCustomName() && !(q instanceof OwnableEntity o && o.getOwnerUUID() != null) ? id : null; }
 
+    /** Si con la carta de la mano se atrapa ahora. Lo pregunta tambien el puntero. */
+    public static boolean alAlcance(net.minecraft.world.entity.player.Player p, LivingEntity q) { return (p.getMainHandItem().is(Registro.CARTA.get()) || p.getOffhandItem().is(Registro.CARTA.get())) && q.isAlive() && de(q) != null && (q instanceof Enemy ? q.getHealth() <= q.getMaxHealth() / 3 : q.getLastHurtByMob() == null); }
+
     static void captura(ServerPlayer p, LivingEntity q, ItemStack s) {
         String id = de(q); if (id == null) { di(p, "no"); return; } boolean fiera = q instanceof Enemy;
         if (fiera && q.getHealth() > q.getMaxHealth() / 3) { di(p, "fuerte", (int) Math.ceil(q.getMaxHealth() / 3)); p.level().playSound(null, q.blockPosition(), SoundEvents.BOOK_PAGE_TURN, SoundSource.PLAYERS, 1, .6F); return; }
         if (!fiera && (q.getLastHurtByMob() != null || q instanceof Mob m && m.getTarget() != null)) { di(p, "asustada"); return; }
         if (!p.getAbilities().instabuild) s.shrink(1); ServerLevel l = p.serverLevel();
-        l.sendParticles(new ItemParticleOption(ParticleTypes.ITEM, new ItemStack(Registro.CARTA.get())), q.getX(), q.getY(.6), q.getZ(), 24, q.getBbWidth() * .4, q.getBbHeight() * .3, q.getBbWidth() * .4, .02);
-        l.playSound(null, q.blockPosition(), SoundEvents.BOOK_PUT, SoundSource.PLAYERS, 1, 1.3F); l.playSound(null, q.blockPosition(), SoundEvents.AMETHYST_BLOCK_CHIME, SoundSource.PLAYERS, 1, .9F);
+        // Cada clase atrapa a su manera: el gesto se dibuja en cada pantalla, con la criatura que todavia esta ahi.
+        CompoundTag g = new CompoundTag(); g.putInt("ser", q.getId()); g.putInt("de", p.getId()); g.putInt("clase", clase(p)); g.putBoolean("queda", !fiera); Hilo.aTodos(q, "atrapa", g);
         // La fiera entra en la carta. El animal se queda: solo deja su retrato.
         com.codecinis.aprende.Aprende.hizo(p, "captura"); if (fiera) q.discard(); suma(p, id); guarda(p, id);
     }

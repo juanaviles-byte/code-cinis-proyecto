@@ -65,7 +65,7 @@ public final class Encuentros {
 
     /** Las clases que calzan con este lugar y esta hora, y una al azar. −1 si ninguna. */
     private static int cual(ServerPlayer p, ServerLevel l, int techo) {
-        Set<String> aqui = aqui(l, p.blockPosition()); int n = 0, r = -1; for (Portadores.Ficha f : Portadores.TODOS.values()) { if (f.desde() > techo) continue; int peso = 0; for (List<String> x : f.lugares()) if (aqui.containsAll(x)) peso = Math.max(peso, x.contains("donde_sea") ? 1 : 4); if (peso == 0) continue; if (!lee(p).getCompound("c").contains("" + f.clase())) peso *= 2; n += peso; if (p.getRandom().nextInt(n) < peso) r = f.clase(); } return r;
+        Set<String> aqui = aqui(l, p.blockPosition()); int n = 0, r = -1; for (Portadores.Ficha f : Portadores.TODOS.values()) { if (f.desde() > techo || !com.codecinis.core.Activas.es(f.clase())) continue; int peso = 0; for (List<String> x : f.lugares()) if (aqui.containsAll(x)) peso = Math.max(peso, x.contains("donde_sea") ? 1 : 4); if (peso == 0) continue; if (!lee(p).getCompound("c").contains("" + f.clase())) peso *= 2; n += peso; if (p.getRandom().nextInt(n) < peso) r = f.clase(); } return r;
     }
     private static TagKey<Biome> forge(String s) { return TagKey.create(Registries.BIOME, new ResourceLocation("forge", s)); }
     /** Las palabras de este lugar, las mismas que usa portadores.txt. */
@@ -121,7 +121,7 @@ public final class Encuentros {
     }
     /** El rival llama a alguien que se lleve bien con el, de una clase que ya pueda salir. Llega para el duelo y despues se va. */
     @Nullable private static Portador llama(ServerPlayer p, Portador s) {
-        ServerLevel l = p.serverLevel(); int techo = Math.max(1, Fuerza.techo(Combate.rango(p), vencidos(p))), n = 0, c = -1; for (Portadores.Ficha f : Portadores.TODOS.values()) { if (f.desde() > techo || f.clase() == s.clase() || hay(p.server, f.clase())) continue; int w = 2 + Portadores.trato(Portador.magias(f.clase()), Portador.magias(s.clase())); if (w <= 1) continue; n += w; if (p.getRandom().nextInt(n) < w) c = f.clase(); } if (c < 0) return null;
+        ServerLevel l = p.serverLevel(); int techo = Math.max(1, Fuerza.techo(Combate.rango(p), vencidos(p))), n = 0, c = -1; for (Portadores.Ficha f : Portadores.TODOS.values()) { if (f.desde() > techo || !com.codecinis.core.Activas.es(f.clase()) || f.clase() == s.clase() || hay(p.server, f.clase())) continue; int w = 2 + Portadores.trato(Portador.magias(f.clase()), Portador.magias(s.clase())); if (w <= 1) continue; n += w; if (p.getRandom().nextInt(n) < w) c = f.clase(); } if (c < 0) return null;
         Vec3 v = s.position().subtract(p.position()).multiply(1, 0, 1).normalize(); for (int i = 0; i < 16; i++) { double a = Math.PI / 2 * (i % 2 == 0 ? 1 : -1) + (i / 2) * .25, d = 3 + i % 4; double x = s.getX() + (v.x * Math.cos(a) - v.z * Math.sin(a)) * d, z = s.getZ() + (v.x * Math.sin(a) + v.z * Math.cos(a)) * d; for (int y = 2; y >= -2; y--) if (cabe(l, x, s.getBlockY() + y, z)) { Portador q = Portador.de(l, c, s.nivel()); q.moveTo(x, s.getBlockY() + y, z, s.getYRot(), 0); q.seVa = Memoria.dia(p.server); if (!l.addFreshEntity(q)) return null; pixeles(l, q.position().add(0, 1, 0), 40, c); CompoundTag t = lee(p), cs = t.getCompound("c"), u = cs.getCompound("" + c); u.putInt("veces", Math.min(99, u.getInt("veces") + 1)); u.putInt("trato", trato(p, q)); u.putInt("nivel", q.nivel()); cs.put("" + c, u); t.put("c", cs); Hilo.guarda(p, GUARDA, t); return q; } } return null;
     }
 

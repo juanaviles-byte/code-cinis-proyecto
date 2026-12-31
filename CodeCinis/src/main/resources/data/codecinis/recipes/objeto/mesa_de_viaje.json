@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "PCP"
+ ],
+ "key": {
+  "P": {
+   "tag": "minecraft:planks"
+  },
+  "C": {
+   "tag": "codecinis:cuerda"
+  }
+ },
+ "result": {
+  "item": "codecinis:mesa_de_viaje"
+ }
+}
