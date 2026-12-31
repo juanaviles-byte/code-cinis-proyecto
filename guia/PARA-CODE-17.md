@@ -24,9 +24,9 @@
 ## Lo comprobado en la nube
 Compila. Sin juego pasan 274 de 289; las 15 que fallan son las conocidas. **`runGameTestServer` se corrió dos veces: 536 de 537.** Cada vez falló una distinta, `jueznopierdenada` y `copiacomeyseretira`, así que parecen pruebas que a veces fallan. Dime si allá pasa lo mismo.
 
-Se vio en el juego, con tarjeta simulada: un asunto con sus dos lados y su duelo, la 45 completa (cartas, figura de cuatro, tirada, cielo, inventario, portador y duelo), las piezas, jaque, mate y tablero grande de la 3, y las paredes de vidrio.
+Se vio en el juego, con tarjeta simulada: un asunto con sus dos lados y su duelo, la 45 completa (cartas, figuras de cuatro y cinco, tirada, cielo, inventario, portador y duelo), las piezas, jaque, mate y tablero grande de la 3, y las paredes de vidrio.
 
-**No se probó:** el mando, dos jugadores, el enroque, la figura de cinco, los siete días después de una crisis jugados de corrido, ni el costo en la RTX 4060.
+**No se probó:** el mando, dos jugadores, el enroque, los siete días después de una crisis jugados de corrido, ni el costo en la RTX 4060.
 
 ## Qué hacer
 1. Trae `la-17`. `bash armar.sh`, `bash tools/pruebas.sh` y `./gradlew runGameTestServer`.
