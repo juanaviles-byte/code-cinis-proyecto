@@ -4,7 +4,7 @@ license="Todos los derechos reservados"
 
 [[mods]]
 modId="codecinis"
-version="16.0"
+version="${mod_version}"
 displayName="Code Cinis"
 authors="juanaviles-byte"
 description='''Un libro vivo que nace entre cenizas y se escribe con lo que haces.'''

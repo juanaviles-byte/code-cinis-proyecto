@@ -20,6 +20,8 @@
 
 **La 15** se hizo el 30-12-2026 con cinco especialistas y está probada en la nube con los 34 mods. **Instalada en el Lenovo, firmada y publicada el 31-12-2026.** En Máxima: aldea 246 cuadros, hongal 228, cueva 446, Nether 371, con el jugador quieto.
 
+**La 15.1** la hizo Code y quedó publicada el 31-12-2026 a las 04:22. Arregla cuatro cosas: quien entra a la partida de otro ya ve sus conjuros en el libro; el juego no se cierra al entrar con gráficos AMD; las clases se entregan en el JAR que se compila en el Lenovo; y L2 y R2 no quedan pegados.
+
 **La 16** está hecha y probada en la nube con los 34 mods. Falta unirla en el Lenovo, probarla ahí y publicarla. Fuentes: rama `tutoriales`.
 
 ### El equipo
@@ -45,7 +47,8 @@
   - Unir dos es siempre una elección: se ve cómo quedaría y se confirma.
   - Quien parte ya no lleva ventaja: 54 de cada 100 en 3.000 partidas simuladas.
 - **El duelo de grimorios entre dos personas** ya funciona. Estaba apagado.
-- **Tres arreglos:** el JAR que se compila en el Lenovo ya entrega las clases (antes solo lo hacía el que traía la pantalla de pruebas); a los honguitos de la 41 ya se les puede dar de comer, que antes no respondían al apuntarles; y el caldero también se revuelve con el instrumento de la clase en la mano.
+- **La Deuda se paga:** con actos, sin tope, y con Brasa junto al fuego, hasta 20 al día.
+- **Dos arreglos:** a los honguitos de la 41 ya se les puede dar de comer, que antes no respondían al apuntarles; y el caldero también se revuelve con el instrumento de la clase en la mano.
 
 ### Lo que trae la 15
 
@@ -155,7 +158,7 @@ Contiene a la 12.3 y a la 12.4. Informe en `entrega-12.5\code\HECHO.md`.
 
 ### Fuera del juego
 
-- **Mando:** Arcane Controller 0.3.1, adentro del JAR. Calza con la 12.2.
+- **Mando:** Arcane Controller 0.3.2, adentro del JAR. Calza con la 12.2.
 - **Tableta:** grimorio 0.6.6 instalado. Escritos y sin armar: grimorio 0.6.7, enlace 0.3.4 y teléfono 1.4.
 - **Actualizar desde el juego:** vuelve con la llave nueva.
 - **Para quien tiene la 7.1:** un instalador chico en GitHub, solo con lo nuestro (`instalar/CodeCinis-12.6-desde-7.1.zip`).
@@ -334,7 +337,7 @@ Aprobada el 29-12-2026.
 
 ### Ahora
 
-1. **Unir la 16 en el Lenovo,** con los arreglos que Code tenga de la 15, probarla y publicarla.
+1. **Probar la 16 en el Lenovo y publicarla.** Ya trae adentro la 15.1.
 2. **El evaluador la revisa.** Después, el paquete completo para el segundo jugador.
 3. **El autor hace sus dos mundos para aprender** y dice qué no se entiende.
 5. **La tableta, al final,** todo de una vez. Se firma de nuevo y se instala desde cero, después de la 15.
@@ -344,7 +347,6 @@ Aprobada el 29-12-2026.
 
 ### La siguiente, pedida por el autor el 31-12-2026
 
-- **Pagar la Deuda,** con actos y con Brasa. Hecho en la nube, rama `la-17`.
 - **El grimorio afuera no ilumina todo.** De noche y con la luz del mundo encendida, al sacarlo se aclara la escena entera. Tiene fotos.
 - **Agua, cielos y nubes que respondan a la luz.** Hoy el agua se ve de un azul parejo y se le nota la trama; bajo el agua, el azul tapa todo.
 - **El clima cambia de a poco:** la lluvia empieza y termina gradual, con su cielo y su luz.

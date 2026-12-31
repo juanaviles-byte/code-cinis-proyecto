@@ -103,6 +103,8 @@ public final class CodeCinis {
         MinecraftForge.EVENT_BUS.register(com.codecinis.mind.Percepcion.class);
         com.codecinis.magic.Spells.listen();
         MinecraftForge.EVENT_BUS.addListener(Definitions::onReload);
+        MinecraftForge.EVENT_BUS.addListener(com.codecinis.core.data.PaginasDelAnfitrion::alSincronizar);
+        com.codecinis.core.data.PaginasDelAnfitrion.conecta();
         com.codecinis.story.StoryNetwork.register();
         MinecraftForge.EVENT_BUS.register(com.codecinis.story.StoryEvents.class);
         MinecraftForge.EVENT_BUS.register(com.codecinis.alchemy.PressureFlaskItem.class);

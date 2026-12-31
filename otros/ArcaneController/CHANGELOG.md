@@ -5,6 +5,11 @@ Se actualiza al cerrar cada etapa.
 
 ## [Sin publicar]
 
+### 0.3.2. L2 y R2 ya no quedan pegados
+
+- Si el clic del ratón se soltaba con una pantalla abierta, Minecraft lo daba por apretado y el mando no soltaba usar (L2) o
+  atacar (R2). Ahora se mira el botón real con GLFW. El JAR es el 0.3.1 con solo ese método cambiado.
+
 ### 0.3.0. Code Cinis de fábrica, gatillo con aviso y freno de la cámara (TD-014)
 
 #### Añadido

@@ -13,8 +13,8 @@ import net.minecraft.server.level.ServerPlayer;
 
 /**
  * Entrar y salir de la clase nueva desde el Muestrario, solo para probarla. Al entrar se guarda una copia de lo que el
- * jugador era; al salir se le devuelve tal cual, sin dejar rastro de la prueba. De aquí salen también las clases de verdad:
- * las de los caminos, la sala y los mundos que parten con una. Lo único que depende del Muestrario es pedirla desde él.
+ * jugador era; al salir se le devuelve tal cual, sin dejar rastro de la prueba. Sin el Muestrario en el JAR, {@link #prueba} no hace nada.
+ * Lo demás SÍ funciona siempre: por aquí pasan también las clases de verdad (el mundo que ya trae una, la sala y los caminos).
  */
 public final class ClaseDePrueba {
     /** El número fijo de la clase. */
@@ -195,9 +195,9 @@ public final class ClaseDePrueba {
         BookSync.send(jugador);
     }
 
-    /** Pedida desde el Muestrario: sin él en el JAR no hace nada. */
-    public static void prueba(ServerPlayer jugador, int numero) {
-        if (CON_MUESTRARIO) cambia(jugador, numero);
+    /** Lo que pide el Muestrario por la red. Es la única puerta que se cierra en un JAR sin él: ahí nadie puede pedirse una clase. */
+    public static boolean prueba(ServerPlayer jugador, int numero) {
+        return CON_MUESTRARIO && cambia(jugador, numero);
     }
 
     /** Si no la lleva, entra; si la lleva, vuelve a lo que era. Falso si no hizo nada. */

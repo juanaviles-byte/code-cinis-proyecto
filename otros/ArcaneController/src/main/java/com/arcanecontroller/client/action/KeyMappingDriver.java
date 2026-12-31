@@ -11,6 +11,7 @@ import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.Options;
 import net.minecraft.client.ToggleKeyMapping;
+import org.lwjgl.glfw.GLFW;
 
 import java.util.HashMap;
 import java.util.HashSet;
@@ -138,11 +139,10 @@ public final class KeyMappingDriver {
             return InputConstants.isKeyDown(minecraft.getWindow().getWindow(), key.getValue());
         }
         if (type == InputConstants.Type.MOUSE) {
-            // En el juego el mando nunca emite botones del ratón (TD-009), así que estos estados son del ratón real.
+            // Se pregunta a GLFW y no a MouseHandler: si el botón se suelta con una pantalla abierta (un cofre), Minecraft
+            // no se entera y lo da por apretado; el gatillo quedaba pegado al soltarlo (TD-009).
             return switch (key.getValue()) {
-                case 0 -> minecraft.mouseHandler.isLeftPressed();
-                case 1 -> minecraft.mouseHandler.isRightPressed();
-                case 2 -> minecraft.mouseHandler.isMiddlePressed();
+                case 0, 1, 2 -> GLFW.glfwGetMouseButton(minecraft.getWindow().getWindow(), key.getValue()) == GLFW.GLFW_PRESS;
                 default -> false;
             };
         }

@@ -116,7 +116,7 @@ dependencies { compileOnly fg.deobf('local:gravestone-forge-1.20.1:1.0.35') }
 // Arcane Controller, solo al ejecutar las pruebas y solo con -PconArcane: comprueba el enlace entre los dos mods.
 if (project.hasProperty('conArcane')) {
     repositories { flatDir { dirs 'libs/nuestros' } }
-    dependencies { runtimeOnly fg.deobf('local:arcanecontroller:0.3.1') }
+    dependencies { runtimeOnly fg.deobf('local:arcanecontroller:0.3.2') }
 }
 
 dependencies {

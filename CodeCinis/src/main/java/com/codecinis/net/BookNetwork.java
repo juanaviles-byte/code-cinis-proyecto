@@ -36,7 +36,7 @@ public final class BookNetwork {
          * página más 1.024 veces la de enfrente. Sin el muestrario en el JAR, el servidor no hace nada.
          */
         TRY_PAGE,
-        /** Solo para pruebas, desde el muestrario: entra a una clase de prueba o vuelve a lo que era. Valor 1: el Ingeniero. */
+        /** Solo para pruebas, desde el muestrario: entra a una clase de prueba o vuelve a lo que era. Valor 1: el Ingeniero. Sin él, no hace nada. */
         TRY_CLASS
     }
 

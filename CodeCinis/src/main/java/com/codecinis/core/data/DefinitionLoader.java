@@ -84,6 +84,13 @@ public final class DefinitionLoader<T> {
         }
     }
 
+    /** Reemplaza lo leído por lo que mandó el anfitrión, que ya lo revisó. */
+    void recibe(Collection<T> defs) {
+        generation++;
+        loaded.clear();
+        defs.forEach(def -> loaded.put(idOf.apply(def), def));
+    }
+
     void reject(ResourceLocation id) {
         generation++;
         loaded.remove(id);
