@@ -480,3 +480,15 @@ El autor dijo «publica», para todos. Se siguió `guia/PUBLICAR-17.4.md` desde 
 | Comprobado | El JAR, el parche y el índice bajados de GitHub tienen la misma huella que los firmados |
 
 No se borró ninguna versión. Los mundos no se tocaron.
+
+## La 17.5, casas donde caben dos: 01-01-2027
+Rama `casas` (`c783f3d`). Encargo corto: sin suite, sin revisar el código y sin agentes. Se abrió una vez en la copia `C:\dev\prueba-16`, con los 34 mods y en Máxima, sobre un duplicado del mundo de prueba («Prueba 17 - copia para la 17.5»).
+
+- **Compila:** `armar.sh` termina en LISTO. `codecinis-17.5.jar`, sha256 `0bce86618187d46c5a15d8a6fdefb3dc3bb33553bc7ffea28ecc2fc89ecd5c9b`. El registro no trae errores de Code Cinis ni dice que la luz no anda.
+- **Puertas dobles:** bien. En la aldea del socavón, ya visitada, conté los bloques de puerta de dos casas (`casa_a` y `casa_c`) antes de alejarme: 4, o sea dos puertas simples. Me fui a unos 125 bloques, esperé un minuto y volví: 8, dos puertas dobles. Se ve en `screenshots/2027-01-01_15.40.18.png` de la copia: abajo las de antes, arriba las de después. En otra casa (`casa_b`) el número no cambió, 8 antes y 8 después; no miré si ya eran dobles. Los muebles no los miré.
+- **Pan:** bien. Tres trigos en la fila del medio de la mesa de trabajo dan pan.
+- **Neblina y agua:** al atardecer, mirando al sol desde (27, 78, −24), el cerro del frente se ve entre la neblina. El agua lejana refleja el cielo sin manchas. **Para mirar:** cerca de la cámara el agua se ve azul oscuro con un borde escalonado, y abajo a la derecha hay dos formas oscuras de borde recto; no sé si son el fondo, un reflejo o lo que quedaba de las manchas de la 17.3 (`screenshots/2027-01-01_15.38.58.png`). No es un río entre cerros: es la laguna donde anoté las manchas.
+- **Medida ahí, una vez:** en Máxima, 324 cuadros por segundo (3,09 ms; 6,75 el más lento de cada cien). La luz cuesta 0,92 ms (`mundo` 0,70). No baja de 144.
+- **Junta:** `casas` quedó en `main` del Git privado, sin borrar ramas.
+- La captura de pantalla de Code llegó congelada en esta sesión; se trabajó con las capturas del juego (F2) y con el registro.
+- En la copia quedó la 17.5; la 17.4 publicada está en `apartado/mods-17.4-publicada`. El duplicado del mundo se puede borrar; no lo borré. Ahí quedaron una mesa de trabajo en el aire (−46, 90, 352) y puertas copiadas al aire sobre la aldea (y 150 y 170).
