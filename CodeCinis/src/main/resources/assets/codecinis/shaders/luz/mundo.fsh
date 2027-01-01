@@ -6,18 +6,18 @@ float mancha(vec2 p) { vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 *
 uniform sampler2D Sombra; uniform sampler2D Rayos;
 
 // Lo de media resolucion se toma del vecino que esta a la misma distancia: sin halos en los bordes.
-vec2 sombra(ivec2 p, float yo) {
-    ivec2 b = (p - 1) / 2, m = ivec2(PANTALLA.xy) / 2 - 1; vec2 f = fract((vec2(p) - .5) * .5), t = vec2(0); float s = 1e-4;
-    for (int i = 0; i < 4; i++) { ivec2 o = ivec2(i & 1, i >> 1), q = clamp(b + o, ivec2(0), m); float z = length(punto(q * 2)); vec2 g = mix(1.0 - f, f, vec2(o)); float w = (g.x * g.y + .02) / (.001 + abs(z - yo) / yo * 40.0); t += texelFetch(Sombra, q, 0).rg * w; s += w; }
-    return t / s;
+// La sombra y los faroles salen de los mismos cuatro vecinos: se pesan una sola vez por pixel, en una sola vuelta.
+uniform sampler2D Farol;
+void medias(ivec2 p, float yo, bool hayFarol, out vec2 so, out vec4 fa) {
+    ivec2 b = (p - 1) / 2, m = ivec2(PANTALLA.xy) / 2 - 1; vec2 f = fract((vec2(p) - .5) * .5); so = vec2(0); fa = vec4(0); float s = 1e-4;
+    for (int i = 0; i < 4; i++) { ivec2 o = ivec2(i & 1, i >> 1), q = clamp(b + o, ivec2(0), m); float z = length(punto(q * 2)); vec2 g = mix(1.0 - f, f, vec2(o)); float w = (g.x * g.y + .02) / (.001 + abs(z - yo) / yo * 40.0); so += texelFetch(Sombra, q, 0).rg * w; if (hayFarol) fa += texelFetch(Farol, q, 0) * w; s += w; }
+    so /= s; fa = hayFarol ? fa / s : vec4(0, 0, 0, 1);
 }
 vec3 refleja(vec3 S, vec3 R, vec3 cielo) {
     mat4 D = DIRECTA; float a = .35, t = .3;
     for (int i = 0; i < 12; i++) { vec3 q = S + R * t; vec4 h = D * vec4(q, 1.0); if (h.w <= .05) break; vec2 s = h.xy / h.w * .5 + .5; if (s.x <= .001 || s.y <= .001 || s.x >= .999 || s.y >= .999) break; float d = textureLod(Hondo, s, 0.0).r; if (d < 1.0) { float ve = length(desde(s, d)), yo = length(q); if (yo > ve && yo - ve < a * 1.6 + .3) { vec3 c = textureLod(Color, s, 0.0).rgb; vec2 b = smoothstep(vec2(0), vec2(.1), s) * smoothstep(vec2(0), vec2(.1), 1.0 - s); return mix(cielo, c * c, b.x * b.y); } } t += a; a *= 1.45; }
     return cielo;
 }
-uniform sampler2D Farol;
-vec4 farol(ivec2 p, float yo) { ivec2 b = (p - 1) / 2, m = ivec2(PANTALLA.xy) / 2 - 1; vec2 f = fract((vec2(p) - .5) * .5); vec4 t = vec4(0); float s = 1e-4; for (int i = 0; i < 4; i++) { ivec2 o = ivec2(i & 1, i >> 1), q = clamp(b + o, ivec2(0), m); float z = length(punto(q * 2)); vec2 g = mix(1.0 - f, f, vec2(o)); float w = (g.x * g.y + .02) / (.001 + abs(z - yo) / yo * 40.0); t += texelFetch(Farol, q, 0) * w; s += w; } return t / s; }
 // Lo que rebota alrededor de un punto, parejo entre casillas; y hacia donde viene mas.
 vec3 rebote(vec3 P, out vec3 hacia) {
     vec3 w = P + CAMARA - .5, f = fract(w); ivec3 c = ivec3(floor(w)); vec3 t = vec3(0); float s = 1e-4; hacia = vec3(0);
@@ -61,9 +61,9 @@ void main() {
         if (fino > 0.0 && que > 0) { float hondo2 = que == 1 ? .85 : que == 2 ? .30 : que == 3 ? .55 : que == 4 ? .75 : que == 6 ? .45 : que == 7 ? .35 : que == 8 ? .20 : 0.0; N2 = relieve(P, N, hondo2 * fino, hoyo, detalle); detalle = mix(1.0, detalle, fino); hoyo *= fino * hondo2; }
     }
     else if (cubo > 0.0) { ivec2 h = hoja(celda(S + V * .07)); vec4 m = texelFetch(Materia, h, 0); if (m.a > .2) { que = int(texelFetch(Clase, h, 0).a * 255.0 + .5); pinta = m.rgb; } }
-    if (cubo > 0.0) fa = farol(p, lejos);
+    vec2 so = vec2(0); if (!cielo) medias(p, lejos, cubo > 0.0, so, fa);
     if (!cielo) {
-        vec2 s = sombra(p, lejos); vec3 W = S + CAMARA; float e = enMapa(S), aire = 1.0 - hondo;
+        vec2 s = so; vec3 W = S + CAMARA; float e = enMapa(S), aire = 1.0 - hondo;
         // Rincones: mas fuertes donde no hay sol, y nunca a negro.
         c *= mix(vec3(.34, .36, .42), vec3(1), s.r);
         // Sol y luna: lo que alumbran entibia, lo que tapan se enfria.
@@ -129,7 +129,7 @@ void main() {
         float esp = que == 2 ? 1.0 : que == 8 ? .75 : que == 5 ? .8 : que == 1 ? .10 : que == 3 ? .12 : 0.0; esp = max(esp, mojado * .55) * step(.001, cubo) * (1.0 - smoothstep(20.0, 34.0, lejos));
         if (esp > 0.0) {
             bool metal = que == 2; float filo = metal || que == 8 || que == 5 ? 46.0 : 14.0, fr = pow(1.0 - clamp(dot(-V, N2), 0.0, 1.0), 4.0); vec3 tin = metal ? pinta * pinta / max(.05, max(pinta.r, max(pinta.g, pinta.b))) * 1.15 : vec3(1), Hs = normalize(ASTRO - V), Hd = normalize(D - V); float al = 1.0 - hondo;
-            vec2 so = sombra(p, lejos); c += COLOR_ASTRO * tin * pow(max(dot(N2, Hs), 0.0), filo) * SOMBRA * so.g * al * esp * .55; c += x * tin * pow(max(dot(N2, Hd), 0.0), filo) * esp * .35 * (.25 + .75 * fa.a);
+            c += COLOR_ASTRO * tin * pow(max(dot(N2, Hs), 0.0), filo) * SOMBRA * so.g * al * esp * .55; c += x * tin * pow(max(dot(N2, Hd), 0.0), filo) * esp * .35 * (.25 + .75 * fa.a);
             if (esp > .5 && lejos < 26.0) { vec3 Z = normalize(N + (N2 - N) * .35), Rr = reflect(V, Z); vec3 env = mix(x * .10 + .001, aire(Rr, 0.0) * step(0.0, Rr.y), al * clamp(float(columna(S + CAMARA).r < S.y + CAMARA.y + 1.2), 0.0, 1.0)); vec3 rf = que == 5 ? env : refleja(S + N * .03, Rr, env); c = mix(c, rf * tin, clamp((metal ? .26 : que == 5 ? .02 : .05) + (que == 5 ? .25 : .60) * fr, 0.0, .8) * esp * (1.0 - smoothstep(18.0, 26.0, lejos))); }
         }
     }
@@ -137,9 +137,12 @@ void main() {
     // Focos: la forja, el altar, la Brasa del libro, un conjuro. Escalones de un pixel, con trama, y nunca por la espalda de una cara.
     if (!cielo) {
         vec3 suma = vec3(0); float esc = azar(grano); int n = int(PRESENCIA.w + .5);
+#ifdef MAXIMO
+        vec3 sale0 = S + N * .05, tiembla = (vec3(esc, azar(grano + 7.1), azar(grano + 13.7)) - .5) * .25;
+#endif
         for (int i = 0; i < n; i++) { vec4 f = FOCO(i); vec3 L = f.xyz - S; float q = dot(L, L) * f.w; if (q >= 1.0) continue; float a = 1.0 - q; a *= a; a = floor(a * 16.0 + esc) / 16.0; float g = deBloque(N) ? clamp(dot(N, L) / sqrt(dot(L, L) + .02) * 1.2 + .12, 0.0, 1.0) : .7; 
 #ifdef MAXIMO
-            vec3 h = vec3(1); if (cubo > 0.0 && FCOLOR(i).a < .5) { h = camina(S + N * .05, f.xyz + (vec3(azar(grano), azar(grano + 7.1), azar(grano + 13.7)) - .5) * .25) * bultos(S + N * .05, f.xyz); h = mix(vec3(1), h, cubo); } suma += FCOLOR(i).rgb * a * g * h; }
+            vec4 fc = FCOLOR(i); if (a * g <= 0.0 || fc.r + fc.g + fc.b <= 0.0) continue; /* a oscuras o de espalda: no hay sombra que buscar */ vec3 h = vec3(1); if (cubo > 0.0 && fc.a < .5) { h = camina(sale0, f.xyz + tiembla); if (h.r + h.g + h.b > 0.0) h *= bultos(sale0, f.xyz); h = mix(vec3(1), h, cubo); } suma += fc.rgb * a * g * h; }
 #else
             suma += FCOLOR(i).rgb * a * g; }
 #endif

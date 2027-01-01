@@ -51,7 +51,7 @@ final class PantallaLibro extends Screen implements ArcaneBridge.RoleScreen {
     @Override public void render(GuiGraphics g, int mx, int my, float parcial) {
         renderBackground(g); papel(g); float yy = y + 14; if (hoja >= hojas.size()) return;
         for (Linea n : hojas.get(hoja)) { g.pose().pushPose(); g.pose().translate(n.centro ? x + w / 2F : x + 18, yy, 0); g.pose().scale(e, e, 1); g.drawString(font, n.t, n.centro ? -font.width(n.t) / 2 : 0, 0, n.color, false); g.pose().popPose(); yy += 10 * e; }
-        if (hojas.size() > 1) { String c = hoja + 1 + " / " + hojas.size(); g.drawString(font, c, x + w / 2 - font.width(c) / 2, y + h - 14, GRIS, false); }
+        if (hojas.size() > 1) { String c = hoja + 1 + " / " + hojas.size(); g.drawString(font, c, x + w / 2 - font.width(c) / 2, y + h - (clase >= 2 ? 18 : 14), GRIS, false); } // en tratados y tomos, sobre la linea del marco y no encima
         boolean fin = hoja == hojas.size() - 1; Component a = Component.literal(mando ? "✕ " : "R ").append(Component.translatable(fin ? "codecinis.libro.cierra" : "codecinis.libro.pasa")); g.drawString(font, a, width / 2 - font.width(a) / 2, y + h + 7, 0xE8DCC0, true);
     }
     /** El papel: planito y cuadrado, con el borde gastado de a pixeles. */
