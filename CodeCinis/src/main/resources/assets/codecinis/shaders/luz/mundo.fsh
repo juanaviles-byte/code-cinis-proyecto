@@ -71,8 +71,10 @@ void main() {
             // Mientras mas agua hay debajo, menos luz vuelve: primero se va lo rojo, despues lo verde. Nunca a negro.
             float hay = honda(z) / max(-V.y, .45), va = 1.0 - exp(-hay * .055); c = mix(c, mix(c * vec3(.35, .48, .58), CIELO * vec3(.09, .19, .25) + vec3(.001, .003, .006), .55), va * e);
             c = mix(c, arriba, (.07 + .68 * f) * e);
-            // El brillo del sol o de la luna, en cuadritos sueltos que titilan.
-            vec3 Q = reflect(V, ola(z, .55)); float b = pow(max(dot(Q, DISCO), 0.0), 40.0), t = floor(TIEMPO * mix(5.0, 1.0, ESTADO.w)); b = step(.62, b * (.12 + 1.0 * azar(vec3(floor(z * 8.0), t)))); c += COLOR_ASTRO * b * mix(.75, .22, DE_NOCHE) * (1.0 - LLUEVE) * step(.01, SOMBRA) * e;
+            // El brillo del sol o de la luna: granitos finos sobre el lomo de la ola, de varias fuerzas, que nacen y se van de a poco.
+            vec2 z2 = (floor(W.xz * 16.0) + .5) / 16.0; float g = max(dot(reflect(V, ola(z2, .42)), DISCO), 0.0), t = TIEMPO * mix(2.2, .6, ESTADO.w) + azar2(floor(z2 * 16.0)) * 7.0, u = fract(t); u = u * u * (3.0 - 2.0 * u);
+            float chispa = mix(azar(vec3(floor(z2 * 16.0), floor(t))), azar(vec3(floor(z2 * 16.0), floor(t) + 1.0)), u), b = pow(g, 28.0) * .16 + pow(g, 90.0) * smoothstep(.35, .95, chispa) * .62; b = floor(b * 10.0 + tr) / 10.0;
+            c += COLOR_ASTRO * b * (1.0 - .45 * clamp(c, 0.0, 1.0)) * mix(.80, .24, DE_NOCHE) * (1.0 - LLUEVE) * step(.01, SOMBRA) * e;
             // Donde cae una gota.
             c += (CIELO + .02) * step(.985, azar(vec3(floor(W.xz * 8.0), floor(TIEMPO * 7.0) + 3.0))) * LLUEVE * .5 * cerca * e;
         }

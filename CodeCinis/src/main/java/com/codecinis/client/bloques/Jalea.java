@@ -39,7 +39,7 @@ public final class Jalea {
     private static final float REDONDO = .085F; private static final int[][] VECINO = {{1, 0, 0}, {-1, 0, 0}, {0, 1, 0}, {0, -1, 0}, {0, 0, 1}, {0, 0, -1}};
     /** Los que ahora se dibujan aqui. Se cambia entero: lo leen los hilos que arman el mundo. */ private static volatile LongOpenHashSet vivos = new LongOpenHashSet();
     /** Un peso: donde descansa, cuanto se corrio, con que velocidad. {@code firme}: apoyado en algo que no es jalea. */
-    private static final class Peso { float x, y, z, a, b, c, pa, pb, pc, va, vb, vc; boolean firme; final Peso[] con = new Peso[6]; }
+    private static final class Peso { float x, y, z, a, b, c, pa, pb, pc, va, vb, vc; boolean firme; final Peso[] con = new Peso[6]; /* lo de este cuadro */ int visto; float X, Y, Z, nx, ny, nz, honda; }
     private static final Long2ObjectOpenHashMap<Peso> PESOS = new Long2ObjectOpenHashMap<>(); private static final List<Cara> CARAS = new ArrayList<>();
     private record Cara(BlockPos p, Direction d, Peso[] q, boolean miel) { }
     private static TextureAtlasSprite verde, miel; private static int quieto; static long nanos; static int cuadros;
@@ -116,24 +116,31 @@ public final class Jalea {
 
     // ------------------------------------------------------------------ como se ve
 
+    private static int vuelta; private static final List<Cara> ORDEN = new ArrayList<>();
     @SubscribeEvent public static void alDibujar(RenderLevelStageEvent e) {
-        if (e.getStage() != RenderLevelStageEvent.Stage.AFTER_TRIPWIRE_BLOCKS || CARAS.isEmpty() || verde == null) return; long t0 = System.nanoTime(); Minecraft m = Minecraft.getInstance(); ClientLevel l = m.level; if (l == null) return; Vec3 o = e.getCamera().getPosition(); float t = m.isPaused() ? 1 : e.getPartialTick(); PoseStack s = e.getPoseStack(); s.pushPose(); s.translate(-o.x, -o.y, -o.z); Matrix4f w = s.last().pose(); var b = m.renderBuffers().bufferSource(); VertexConsumer v = b.getBuffer(RenderType.translucent()); Long2IntOpenHashMap luz = new Long2IntOpenHashMap(); BlockPos.MutableBlockPos q = new BlockPos.MutableBlockPos();
-        // El centro, mas denso, primero; despues la piel, desde la cara de atras hacia la de adelante.
-        for (int capa = 0; capa < 2; capa++) for (Cara c : CARAS) { if (!e.getFrustum().isVisible(new AABB(c.p).inflate(.5))) continue; q.setWithOffset(c.p, c.d); int z = luz.computeIfAbsent(q.asLong(), k -> LevelRenderer.getLightColor(l, q)); cara(v, w, c, capa == 0 ? .2F : 0, t, z, o); }
+        if (e.getStage() != RenderLevelStageEvent.Stage.AFTER_TRIPWIRE_BLOCKS || CARAS.isEmpty() || verde == null) return; long t0 = System.nanoTime(); Minecraft m = Minecraft.getInstance(); ClientLevel l = m.level; if (l == null) return; Vec3 o = e.getCamera().getPosition(); float t = m.isPaused() ? 1 : e.getPartialTick(); PoseStack s = e.getPoseStack(); s.pushPose(); Matrix4f w = s.last().pose(); var b = m.renderBuffers().bufferSource(); VertexConsumer v = b.getBuffer(RenderType.translucent()); Long2IntOpenHashMap luz = new Long2IntOpenHashMap(); BlockPos.MutableBlockPos q = new BlockPos.MutableBlockPos();
+        // Solo la piel que mira al ojo, de la mas lejana a la mas cercana. Lo de adentro no se dibuja: se cuenta cuanta masa hay detras de cada punto.
+        ORDEN.clear(); vuelta++; for (Cara c : CARAS) if (e.getFrustum().isVisible(new AABB(c.p).inflate(.5))) { ORDEN.add(c); for (Peso z : c.q) if (z.visto != vuelta) { z.visto = vuelta; z.X = (float) (z.x + Mth.lerp(t, z.pa, z.a) - o.x); z.Y = (float) (z.y + Mth.lerp(t, z.pb, z.b) - o.y); z.Z = (float) (z.z + Mth.lerp(t, z.pc, z.c) - o.z); z.nx = z.ny = z.nz = 0; z.honda = -1; } }
+        for (Cara c : ORDEN) { int nx = c.d.getStepX(), ny = c.d.getStepY(), nz = c.d.getStepZ(); for (int i = 0; i < 4; i++) { int a = i / 2 * 3 + i % 2; Peso A = c.q[a], B = c.q[a + 1], D = c.q[a + 4], F = c.q[a + 3]; float ux = D.X - A.X, uy = D.Y - A.Y, uz = D.Z - A.Z, wx = F.X - B.X, wy = F.Y - B.Y, wz = F.Z - B.Z, px = uy * wz - uz * wy, py = uz * wx - ux * wz, pz = ux * wy - uy * wx, k = px * nx + py * ny + pz * nz < 0 ? -1 : 1; for (Peso z : new Peso[] {A, B, D, F}) { z.nx += px * k; z.ny += py * k; z.nz += pz * k; } } }
+        ORDEN.sort((a, d) -> Float.compare(lejosDe(d), lejosDe(a))); for (Cara c : ORDEN) { q.setWithOffset(c.p, c.d); cara(v, w, c, luz.computeIfAbsent(q.asLong(), k -> LevelRenderer.getLightColor(l, q)), o); }
         b.endBatch(RenderType.translucent()); s.popPose(); nanos += System.nanoTime() - t0; cuadros++;
     }
-    private static void cara(VertexConsumer v, Matrix4f m, Cara c, float dentro, float t, int luz, Vec3 ojo) {
-        float[] x = new float[9], y = new float[9], z = new float[9]; int nx = c.d.getStepX(), ny = c.d.getStepY(), nz = c.d.getStepZ(); float cx = c.p.getX() + .5F, cy = c.p.getY() + .5F, cz = c.p.getZ() + .5F;
-        for (int i = 0; i < 9; i++) { Peso w = c.q[i]; x[i] = w.x + Mth.lerp(t, w.pa, w.a); y[i] = w.y + Mth.lerp(t, w.pb, w.b); z[i] = w.z + Mth.lerp(t, w.pc, w.c); if (dentro > 0) { x[i] -= nx * dentro; y[i] -= ny * dentro; z[i] -= nz * dentro; /* en los cantos tambien se mete de lado */ float ex = w.x - cx, ey = w.y - cy, ez = w.z - cz; if (borde(w, 0) && nx == 0) x[i] -= Math.signum(ex) * dentro; if (borde(w, 1) && ny == 0) y[i] -= Math.signum(ey) * dentro; if (borde(w, 2) && nz == 0) z[i] -= Math.signum(ez) * dentro; } }
-        TextureAtlasSprite s = c.miel ? miel : verde; boolean vuelta = (nx + ny + nz > 0) ^ (c.d.getAxis() == Direction.Axis.X) ^ (c.d.getAxis() == Direction.Axis.Y);
-        for (int i = 0; i < 2; i++) for (int j = 0; j < 2; j++) {
-            int a = j * 3 + i, b = a + 1, d = a + 4, f = a + 3; float ux = x[b] - x[a], uy = y[b] - y[a], uz = z[b] - z[a], wx = x[f] - x[a], wy = y[f] - y[a], wz = z[f] - z[a], px = uy * wz - uz * wy, py = uz * wx - ux * wz, pz = ux * wy - uy * wx, n = Mth.sqrt(px * px + py * py + pz * pz) + 1e-5F; if (px * nx + py * ny + pz * nz < 0) n = -n; px /= n; py /= n; pz /= n;
-            // Luz de arriba, y un brillo humedo donde la piel mira entre el ojo y el cielo.
-            float vx = (float) (ojo.x - x[a]), vy = (float) (ojo.y - y[a]), vz = (float) (ojo.z - z[a]), vn = Mth.sqrt(vx * vx + vy * vy + vz * vz) + 1e-4F; vx /= vn; vy /= vn; vz /= vn; float mira = Math.abs(px * vx + py * vy + pz * vz), hx = vx + .35F, hy = vy + .85F, hz = vz + .25F, hn = Mth.sqrt(hx * hx + hy * hy + hz * hz), br = Math.max(0, (px * hx + py * hy + pz * hz) / hn); br = br * br; br = br * br; br = br * br; br *= br;
-            float claro = .66F + .30F * (py * .5F + .5F), alfa = dentro > 0 ? .62F : Mth.clamp(.40F + .42F * (1 - mira), .3F, .86F), suma = dentro > 0 ? 0 : br * .55F; if (dentro > 0) claro *= .78F; int R = tono(claro, suma), G = tono(claro, suma), B = tono(claro, suma), A = (int) ((alfa + suma * .4F > 1 ? 1 : alfa + suma * .4F) * 255); int[] k = vuelta ? new int[] {a, b, d, f} : new int[] {a, f, d, b};
-            for (int g : k) v.vertex(m, x[g], y[g], z[g]).color(R, G, B, A).uv(s.getU((g % 3) * 8), s.getV(16 - (g / 3) * 8)).uv2(luz).normal(px, py, pz).endVertex();
+    private static float lejosDe(Cara c) { Peso p = c.q[4]; return p.X * p.X + p.Y * p.Y + p.Z * p.Z; }
+    /** Cuanta masa atraviesa la mirada desde ese punto hacia adentro, hasta tres bloques. Se corta donde la masa se acaba. */
+    private static float honda(Peso p, Vec3 o, boolean miel) {
+        if (p.honda >= 0) return p.honda; float n = Mth.sqrt(p.X * p.X + p.Y * p.Y + p.Z * p.Z) + 1e-4F, dx = p.X / n, dy = p.Y / n, dz = p.Z / n, h = 0; for (float a = .12F; a < 3; a += .24F) { if (!vivos.contains(BlockPos.asLong(Mth.floor(o.x + p.X + dx * a), Mth.floor(o.y + p.Y + dy * a), Mth.floor(o.z + p.Z + dz * a)))) { if (a > .3F) break; continue; } h += .24F; } return p.honda = h;
+    }
+    private static void cara(VertexConsumer v, Matrix4f m, Cara c, int luz, Vec3 o) {
+        int nx = c.d.getStepX(), ny = c.d.getStepY(), nz = c.d.getStepZ(), ax = c.d.getAxis().ordinal(), h0 = ax == 0 ? c.p.getZ() : c.p.getX(), h1 = ax == 1 ? c.p.getZ() : c.p.getY(); TextureAtlasSprite s = c.miel ? miel : verde; boolean gira = (nx + ny + nz > 0) ^ (ax == 0) ^ (ax == 1);
+        for (int i = 0; i < 4; i++) {
+            int a = i / 2 * 3 + i % 2, b = a + 1, d = a + 4, f = a + 3; Peso A = c.q[a], B = c.q[b], D = c.q[d], F = c.q[f]; float ux = D.X - A.X, uy = D.Y - A.Y, uz = D.Z - A.Z, wx = F.X - B.X, wy = F.Y - B.Y, wz = F.Z - B.Z, px = uy * wz - uz * wy, py = uz * wx - ux * wz, pz = ux * wy - uy * wx; if (px * nx + py * ny + pz * nz < 0) { px = -px; py = -py; pz = -pz; } if (px * (A.X + D.X) + py * (A.Y + D.Y) + pz * (A.Z + D.Z) > 0) continue;
+            for (int g : gira ? new int[] {a, b, d, f} : new int[] {a, f, d, b}) {
+                Peso w = c.q[g]; float n = Mth.sqrt(w.nx * w.nx + w.ny * w.ny + w.nz * w.nz) + 1e-6F, qx = w.nx / n, qy = w.ny / n, qz = w.nz / n, e = Mth.sqrt(w.X * w.X + w.Y * w.Y + w.Z * w.Z) + 1e-4F, vx = -w.X / e, vy = -w.Y / e, vz = -w.Z / e, hx = vx + .35F, hy = vy + .85F, hz = vz + .25F, hn = Mth.sqrt(hx * hx + hy * hy + hz * hz);
+                // Luz de arriba, un brillo humedo donde la piel mira entre el ojo y el cielo, y el filo claro de lo que se ve de lado.
+                float br = Math.max(0, (qx * hx + qy * hy + qz * hz) / hn); br *= br; br *= br; br *= br; br *= br; br *= br; float filo = 1 - Math.abs(qx * vx + qy * vy + qz * vz); filo *= filo * filo; float masa = 1 - (float) Math.exp(-honda(w, o, c.miel) * (c.miel ? 1.5F : .95F)), claro = .80F + .22F * qy - .26F * masa + .16F * filo, suma = br * .45F, alfa = Mth.clamp(.26F + .64F * masa + .22F * filo + suma * .5F, 0, .95F); int k = tono(claro, suma);
+                int tu = g % 3 * 8, tv = g / 3 * 8; if ((h0 & 1) != 0) tu = 16 - tu; if ((h1 & 1) != 0) tv = 16 - tv; v.vertex(m, w.X, w.Y, w.Z).color(k, k, k, (int) (alfa * 255)).uv(s.getU(tu), s.getV(16 - tv)).uv2(luz).normal(qx, qy, qz).endVertex();
+            }
         }
     }
     private static int tono(float claro, float suma) { return Mth.clamp((int) ((claro + suma) * 255), 0, 255); }
-    /** Si en ese eje la masa termina en este peso. */ private static boolean borde(Peso w, int eje) { return w.con[eje * 2] == null ^ w.con[eje * 2 + 1] == null; }
 }
