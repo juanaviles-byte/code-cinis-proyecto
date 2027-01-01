@@ -19,7 +19,7 @@ public enum Gusto {
     // Hasta la 12.7 se guardaba todo al tocar cualquier cosa: ahí un «no» de la veta era casi siempre el de fábrica, y no cuenta.
     Gusto(boolean si) { this.si = si; }
     public boolean si() { lee(); return si; }
-    public void cambia() { lee(); si = !si; elegido = true; guarda(); if (this == RECOGE) ConectaBloques.cuenta(); }
+    public void cambia() { lee(); si = !si; elegido = true; guarda(); if (this == RECOGE) ConectaBloques.cuenta(); if (this == BLOQUES) SueloUnido.mira(); }
 
     private static Path archivo() { return FMLPaths.CONFIGDIR.get().resolve("codecinis-bloques.properties"); }
     private static void lee() {

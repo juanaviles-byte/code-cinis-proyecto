@@ -32,7 +32,7 @@ import net.minecraftforge.resource.PathPackResources;
 public final class ConectaBloques {
     private ConectaBloques() { }
     public static void conecta(IEventBus bus) {
-        bus.addListener(ConectaBloques::dibujos);
+        bus.addListener(ConectaBloques::dibujos); SueloUnido.conecta(bus); Jalea.conecta(bus); MinecraftForge.EVENT_BUS.register(Jalea.class);
         bus.addListener((RegisterShadersEvent e) -> { try { e.registerShader(new ShaderInstance(e.getResourceProvider(), ResourceLocation.fromNamespaceAndPath(CodeCinis.ID, "veta"), com.mojang.blaze3d.vertex.DefaultVertexFormat.POSITION_TEX_COLOR), p -> Venas.programa = p); } catch (java.io.IOException x) { com.mojang.logging.LogUtils.getLogger().error("Code Cinis: sin la veta del mundo", x); } });
         bus.addListener((RegisterClientReloadListenersEvent e) -> e.registerReloadListener((ResourceManagerReloadListener) m -> { Venas.olvida(); Vida.olvida(); }));
         bus.addListener((FMLClientSetupEvent e) -> e.enqueueWork(ConectaBloques::rompen));
