@@ -41,6 +41,7 @@ final class PaginaAhora {
         if (mas.isEmpty()) mas.add(va(renglon(T + "libre").dice(T + "libre.dice").chico(icono("mapa")), "mapa"));
         l.add(renglon(T + "sigue").titulo()); l.add(mas.remove(0).color(EMBER)); if (!mas.isEmpty()) { l.add(renglon(T + "tambien").titulo()); l.addAll(mas.subList(0, Math.min(4, mas.size()))); }
         l.add(renglon(T + "libro").titulo()); int van = (int) Guia.TODAS.stream().filter(x -> ya.contains(x.id())).count(), son = Guia.TODAS.size();
+        if (com.codecinis.client.aprende.VistaAprende.hay()) l.add(abreme("lecciones")); /* en el mundo del curso: repetir o saltar, como dice la bitacora */
         l.add(abreme("guia").valor(van + "/" + son).barra((g, x, y, w, h, t) -> barra(g, x, y, w, 100 * van / son))); l.add(com.codecinis.client.logros.PaginaLogros.van(abreme("logros"))); l.add(abreme("hoy")); l.add(abreme("novedades")); return l;
     }
     private static Renglon abreme(String c) { return renglon("codecinis.cuaderno." + c).chico(icono(c)).dice("codecinis.cuaderno." + c + ".dice").haz("codecinis.cuaderno.abre", () -> ve(c)); }
