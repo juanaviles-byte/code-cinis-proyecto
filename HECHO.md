@@ -457,3 +457,12 @@ Al publicar, `datos` sube a 5, como dice el encargo.
 - `C:\dev\prueba-una` quedó con la **17.3 final**, en Ligera, con su archivo de una sola clase y sus ajustes de antes (60 cuadros, sincronía vertical). La 17.2 y la 17.1 están en su `apartado`.
 - En el Git local hay un guardado aparte (`git stash`) en la rama `libros` con lo mismo que ya va en este commit. No estorba y no lo borré. La rama `code-arreglos-17.1` sigue en el remoto: ya está toda adentro de `luz-4060`.
 - El juego de verdad y sus mundos no se tocaron. No se instaló nada.
+
+## La 17.4, cada criatura de su tierra: 01-01-2027
+Rama `animales` (`a6425d6`), que ya trae la 17.3 optimizada. Encargo corto: sin suite, sin medir y sin revisar el código.
+
+- **Compila:** `armar.sh` termina en LISTO. `codecinis-17.4.jar`, sha256 `ccd982a052651d27e282368c53ee70f1b1f5e19620762cb6f37b8b8cee6021d7`.
+- **Abre:** en la copia `C:\dev\prueba-16`, con los 34 mods y en Máxima, entra al mundo «Prueba 17». El registro no trae errores de Code Cinis ni dice que la luz no anda.
+- **La vaca:** una vaca puesta en la sabana se ve oscura y con pasto seco en el lomo, no como la de siempre. No se miró ninguna otra criatura.
+- **Junta:** `animales` quedó en `main` del Git privado, sin borrar ramas. No se publicó ni se firmó nada.
+- La copia `prueba-16` quedó con la 17.4; la 17.0 publicada está en su `apartado`. En «Prueba 17» quedó una vaca quieta en (−48, 70, 250).
