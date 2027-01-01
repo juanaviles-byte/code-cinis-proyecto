@@ -23,6 +23,7 @@ public final class ConectaVacio {
     private ConectaVacio() { }
     public static void conecta(IEventBus bus) {
         BLOQUES.register(bus); OBJETOS.register(bus); CON_MEMORIA.register(bus); com.codecinis.magic.ConjurosDelReves.conecta();
+        if (com.codecinis.core.Edicion.hay()) return;
         MinecraftForge.EVENT_BUS.register(Sucesos.class); MinecraftForge.EVENT_BUS.register(Reversos.class); Hilo.atiende("vacio", Queda::atiende);
     }
 }

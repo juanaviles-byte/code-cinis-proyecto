@@ -27,6 +27,7 @@ import net.minecraftforge.registries.RegistryObject;
 
 @Mod(CodeCinis.ID)
 public final class CodeCinis {
+    /* antes que nada: de esto depende que se conecta */ static { com.codecinis.core.Edicion.lee(net.minecraftforge.fml.loading.FMLPaths.CONFIGDIR.get()); }
     public static final String ID = "codecinis";
 
     private static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, ID);
@@ -122,6 +123,7 @@ public final class CodeCinis {
         com.codecinis.nexo.RedPedidos.registra();
         com.codecinis.mas.Registro.conecta(modBus);
         com.codecinis.objetos.Minas.conecta(modBus);
+        com.codecinis.mas.EdicionDelMundo.conecta(modBus);
         MinecraftForge.EVENT_BUS.register(com.codecinis.ingeniero.Ingeniero.class);
         MinecraftForge.EVENT_BUS.register(com.codecinis.ingeniero.Traje.class);
         MinecraftForge.EVENT_BUS.register(com.codecinis.ingeniero.Marcas.class);

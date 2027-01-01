@@ -41,7 +41,7 @@ public final class Guia {
         l(2, "portador", "portadores", p -> !Hilo.lee(p, "portador").getCompound("c").isEmpty());
         l(3, "carta", "cartas", p -> !Hilo.lee(p, "cartas").getCompound("hay").isEmpty());
         l(3, "arcano", "arcano", p -> Hilo.lee(p, "arcano").getIntArray("vistos").length > 0);
-        l(3, "parte", "cuerpos", p -> !Hilo.lee(p, "partes").getCompound("hay").isEmpty() || !ParteItem.lleva(p).isEmpty());
+        if (!com.codecinis.core.Edicion.hay()) l(3, "parte", "cuerpos", p -> !Hilo.lee(p, "partes").getCompound("hay").isEmpty() || !ParteItem.lleva(p).isEmpty());
         l(3, "brebaje", "alquimia", p -> tiene(p, "brebaje"));
         l(3, "llama", "caminos", p -> rango(p) >= 1);
         l(4, "duelo", "portadores", p -> Hilo.lee(p, "portador").getInt("v") > 0);

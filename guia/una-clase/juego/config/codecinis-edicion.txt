@@ -1,0 +1,2 @@
+# Code Cinis: partida de una sola clase. Sin este archivo, el juego vuelve a ser el completo.
+clase=3

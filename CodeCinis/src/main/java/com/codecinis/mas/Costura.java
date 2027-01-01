@@ -105,7 +105,7 @@ public final class Costura {
 
     /** El cuerpo vencido queda en el suelo, o su sombra pasa a quien vencio, segun con que trabaje. */
     @SubscribeEvent(priority = EventPriority.LOW) public static void alMorir(LivingDeathEvent e) {
-        LivingEntity q = e.getEntity(); if (q instanceof ServerPlayer p) { suelta(p, "caes"); return; } if (q.level().isClientSide || !(e.getSource().getEntity() instanceof ServerPlayer p)) return;
+        LivingEntity q = e.getEntity(); if (q instanceof ServerPlayer p) { suelta(p, "caes"); return; } if (com.codecinis.core.Edicion.hay()) return; if (q.level().isClientSide || !(e.getSource().getEntity() instanceof ServerPlayer p)) return;
         ResourceLocation k = BuiltInRegistries.ENTITY_TYPE.getKey(q.getType()); if (!k.getNamespace().equals("minecraft") || !(q instanceof net.minecraft.world.entity.monster.Enemy) || !Partes.hay(k.getPath()) || q.isBaby()) return;
         if (!Partes.corta(clase(p))) { Hecho h = Partes.trabaja(clase(p)); if (h != Hecho.SOMBRA && h != Hecho.LUZ || q.getRandom().nextInt(5) > 2) return; List<String> l = new ArrayList<>(); for (String s : Partes.entera(k.getPath())) if (!s.isEmpty()) l.add(s); String id = l.get(q.getRandom().nextInt(l.size())); suma(p, id, 1); di(p, h == Hecho.SOMBRA ? "sombra" : "marca", Partes.de(id).nombre()); suena(p, h == Hecho.SOMBRA ? SoundEvents.SOUL_ESCAPE : SoundEvents.AMETHYST_BLOCK_CHIME, 1); return; }
         List<Cadaver> hay = q.level().getEntitiesOfClass(Cadaver.class, q.getBoundingBox().inflate(48)); if (hay.size() >= 8) hay.stream().max(Comparator.comparingInt(c -> c.tickCount)).ifPresent(Entity::discard);

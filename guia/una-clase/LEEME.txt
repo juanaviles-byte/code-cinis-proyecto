@@ -1,0 +1,27 @@
+﻿CODE CINIS: LA PARTIDA DEL CANCILLER
+
+Un mod de Minecraft sin fines de lucro y sin publicidad. Aquí se juega con una sola clase: el Canciller, que pelea poniendo puntos en el suelo, hace tratos con la gente y manda a los suyos desde un tablero, como en el ajedrez.
+
+QUÉ HACE FALTA
+- Windows, Minecraft Java Edition con su cuenta, versión 1.20.1, y Forge 47.4.28.
+- Unos 2 GB libres en el disco.
+
+CÓMO SE PONE
+1. En tu lanzador crea un juego llamado CodeCinis, con Minecraft 1.20.1 y Forge 47.4.28. Ábrelo una vez y ciérralo.
+2. Descomprime esta carpeta completa. No la abras desde adentro del zip.
+3. Haz doble clic en INSTALAR.cmd y espera a que diga TODO BIEN.
+4. En el lanzador, en la memoria de ese juego, pon 3072 MB. Cierra el navegador antes de jugar.
+
+POR DÓNDE EMPEZAR
+Abre «Code Cinis - Tu clase». Es un jardín con seis puertas: cada una enseña una cosa y nadie muere ahí. Después crea un mundo nuevo.
+
+QUÉ TRAE Y QUÉ NO
+- Hay monstruos de Minecraft, sin sangre.
+- El mod no agrega chat, compras ni cuentas. Está pensado para jugar en un mundo propio.
+- Al abrirse, mira si hay una versión nueva del mod y la baja de la página del autor en GitHub. No envía datos de quien juega.
+
+SI ANDA LENTO
+En el libro, en Ajustes, la calidad va en Ligera. En Opciones, Video, baja la distancia de dibujado a 5.
+
+PARA SACARLO
+Borra ese juego en el lanzador. Lo que había en la carpeta mods quedó apartado al lado, sin borrar.

@@ -62,7 +62,7 @@ public final class Mando extends SavedData {
 
     // ------------------------------------------------------------------ una vez por segundo, por cada Canciller
 
-    static void segundo(ServerPlayer p) {
+    static void segundo(ServerPlayer p) { if (com.codecinis.aprende.Aprende.es(p.server)) return;
         Mando m = de(p.server); int hoy = Memoria.dia(p.server); Campo c = m.reales.get(p.getUUID());
         // Llego el dia y nadie mando: la aldea se arregla sola, bien o mal.
         if (c != null) { if (hoy > c.dia) solos(p, m, c); return; } if (!Cancilleria.suya(p) || p.tickCount < 1200) return; CompoundTag t = suyo(p); if (t.contains("dia") && t.getInt("dia") == hoy) return; long h = p.serverLevel().getDayTime() % 24000; if (h > 9000) return; BlockPos b = Cancilleria.campana(p.serverLevel(), p.blockPosition()); if (b == null) return;
@@ -97,7 +97,7 @@ public final class Mando extends SavedData {
     }
     /** En la mesa, con el lugar donde esta parado y sin nadie de verdad. */
     private static void practica(ServerPlayer p) {
-        Campo c = new Campo(); c.quien = p.getUUID(); c.mundo = p.level().dimension().location().toString(); c.centro = p.blockPosition(); c.hacia = p.getDirection(); Random r = new Random(p.getRandom().nextLong()); int n = Math.min(4, suyo(p).getInt("practicas") / 2); arma(p, c, p.serverLevel(), Estratega.leva(Math.max(Cancilleria.rango(p), n), Math.min(4, n), 1, List.of()), 1, r); c.empezo = true; PRACTICA.put(p.getUUID(), c); abre(p, c);
+        Campo c = new Campo(); c.quien = p.getUUID(); c.mundo = p.level().dimension().location().toString(); c.centro = com.codecinis.aprende.Aprende.medio(p); c.hacia = p.getDirection(); Random r = new Random(p.getRandom().nextLong()); int n = Math.min(4, suyo(p).getInt("practicas") / 2); arma(p, c, p.serverLevel(), Estratega.leva(Math.max(Cancilleria.rango(p), n), Math.min(4, n), 1, List.of()), 1, r); c.empezo = true; PRACTICA.put(p.getUUID(), c); com.codecinis.aprende.Aprende.hizo(p, "maniobra"); abre(p, c);
     }
     private static void abre(ServerPlayer p, Campo c) { c.visto = true; CompoundTag t = pinta(c, List.of()); t.putString("que", "abre"); t.putByteArray("mapa", c.mapa); t.putInt("hacia", c.hacia.get2DDataValue()); t.putInt("rango", Cancilleria.rango(p)); Hilo.a(p, QUE, t); }
     private static void manda(ServerPlayer p, Campo c, List<Suceso> l) { CompoundTag t = pinta(c, l); t.putString("que", "pasa"); Hilo.a(p, QUE, t); }
@@ -107,11 +107,11 @@ public final class Mando extends SavedData {
         ListTag o = new ListTag(); if (c.b.gano < 0) for (Sospecha x : c.b.sospecha(Batalla.MIO)) { CompoundTag q = new CompoundTag(); q.putString("q", x.que()); q.putInt("a", x.a()); q.putInt("b", x.b()); q.putBoolean("c", x.clara()); o.add(q); } t.put("o", o); return t;
     }
     private static void orden(ServerPlayer p, Campo c, CompoundTag t) {
-        long ya = p.server.getTickCount(); if (c.b.gano >= 0 || t.getInt("j") != c.b.jornada || ya - c.desde < 12) return; c.desde = ya; Batalla b = c.b; int[] v = t.getIntArray("o"); int cede = Cancilleria.rango(p) >= 1 ? 2 : 1; for (Pieza q : b.son) if (q.lado == Batalla.MIO) { q.ax = q.x; q.ay = q.y; }
+        long ya = p.server.getTickCount(); if (c.b.gano >= 0 || t.getInt("j") != c.b.jornada || ya - c.desde < 12) return; c.desde = ya; com.codecinis.aprende.Aprende.hizo(p, "orden"); Batalla b = c.b; int[] v = t.getIntArray("o"); int cede = Cancilleria.rango(p) >= 1 ? 2 : 1; for (Pieza q : b.son) if (q.lado == Batalla.MIO) { q.ax = q.x; q.ay = q.y; }
         // Una puede entrar donde otra se va: se intenta hasta que ninguna mas pueda.
         boolean[] dada = new boolean[v.length / 4]; for (int vez = 0; vez < 9; vez++) { boolean alguna = false; for (int i = 0; i < dada.length; i++) if (!dada[i]) { Pieza q = b.de(v[i * 4]); if (q == null || q.lado != Batalla.MIO) { dada[i] = true; continue; } Postura w = Postura.values()[Math.max(0, Math.min(cede, v[i * 4 + 3]))]; q.postura = w; if (b.ordena(q, v[i * 4 + 1], v[i * 4 + 2], w)) dada[i] = alguna = true; } if (!alguna) break; }
         Random r = new Random(p.getRandom().nextLong()); c.empezo = true; Estratega.ordena(b, Batalla.SUYO, b.manera, b.torpe, r); List<Suceso> l = b.pasa(r); manda(p, c, l); muestra(p.server, c, l); p.playNotifySound(SoundEvents.STONE_BUTTON_CLICK_ON, SoundSource.PLAYERS, 1, .6F);
-        if (!c.real) { if (b.gano >= 0) { CompoundTag s = suyo(p); s.putInt("practicas", s.getInt("practicas") + 1); Hilo.guarda(p, QUE, s); PRACTICA.remove(p.getUUID()); cuenta(p); } return; } de(p.server).setDirty(); if (b.gano >= 0) termina(p, de(p.server), c, false);
+        if (!c.real) { if (b.gano >= 0) { com.codecinis.aprende.Aprende.hizo(p, "batalla"); CompoundTag s = suyo(p); s.putInt("practicas", s.getInt("practicas") + 1); Hilo.guarda(p, QUE, s); PRACTICA.remove(p.getUUID()); cuenta(p); } return; } de(p.server).setDirty(); if (b.gano >= 0) termina(p, de(p.server), c, false);
     }
 
     // ------------------------------------------------------------------ como queda

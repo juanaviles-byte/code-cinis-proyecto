@@ -37,7 +37,7 @@ final class Capitulos {
     static void suma() {
         Hilo.escucha("clases", t -> clases = t); Hilo.escucha("partes", t -> partes = t); Hilo.escucha("cartas", t -> cartas = t); Hilo.escucha("arcano", t -> arcano = t); Hilo.escucha("viajes", t -> viajes = t);
         PaginaAhora.suma(); PaginaCaminos.suma(); PaginaTraje.suma(); PaginaMascara.suma();
-        Cuaderno.suma("novedades", () -> true, () -> java.util.stream.Stream.concat(NUEVO.stream().filter(p -> !p[0].equals("hongos") || com.codecinis.client.story.ClientStory.archetype() == 41), com.codecinis.client.story.ClientStory.archetype() == 42 ? NUEVO_SUYO.stream() : java.util.stream.Stream.empty()).map(p -> tal(p[1]).dice(Component.literal(p[2]))).toList(), null);
+        Cuaderno.suma("novedades", () -> true, () -> java.util.stream.Stream.concat(NUEVO.stream().filter(p -> com.codecinis.core.Edicion.nota(p[0])).filter(p -> !p[0].equals("hongos") || com.codecinis.client.story.ClientStory.archetype() == 41), com.codecinis.client.story.ClientStory.archetype() == 42 ? NUEVO_SUYO.stream() : java.util.stream.Stream.empty()).map(p -> tal(p[1]).dice(Component.literal(p[2]))).toList(), null);
         Cuaderno.suma("clases", () -> clases.getBoolean("hay"), Capitulos::clases, () -> Hilo.pide("clases"));
         Cuaderno.suma("cuerpos", () -> true, Capitulos::cuerpos, () -> Hilo.pide("partes"));
         Cuaderno.suma("criaturas", com.codecinis.client.soberano.ConectaSoberano::mia, Capitulos::criaturas, null);

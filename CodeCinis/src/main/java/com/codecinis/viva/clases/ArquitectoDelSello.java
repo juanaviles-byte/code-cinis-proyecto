@@ -245,7 +245,7 @@ public final class ArquitectoDelSello extends ClaseViva {
         s.puntos.removeIf(x -> x.distanceTo(p) < 1);
         if (s.puntos.size() >= 4) s.puntos.remove(0);
         s.puntos.add(p);
-        s.puntoHasta = j.ahora() + 300;
+        s.puntoHasta = j.ahora() + 300; com.codecinis.aprende.Aprende.hizo(j.p, "punto");
         j.gesto(G_PUNTO, p);
         for (Vec3 x : s.puntos) j.mundo().sendParticles(TIZA, x.x, x.y + .1, x.z, 4, .1, .02, .1, 0);
         if (s.puntos.size() > 1) raya(j, s.puntos.get(s.puntos.size() - 2), p, TIZA);
@@ -263,7 +263,7 @@ public final class ArquitectoDelSello extends ClaseViva {
 
     /** Lo que agrega cada pieza al cordel. Devuelve cuanto mas hiere. */
     private float juega(Portador j, Suyo s, Pieza q, Vec3 a, Vec3 b) {
-        boolean corona = q == Pieza.DAMA && s.peones >= Ajedrez.CORONA - 1; s.peones = q == Pieza.PEON ? s.peones + 1 : 0; muestra(j, "mueve", q, a, b); if (corona) dice(j, "pieza.corona"); else dice(j, "pieza." + q.clave());
+        boolean corona = q == Pieza.DAMA && s.peones >= Ajedrez.CORONA - 1; s.peones = q == Pieza.PEON ? s.peones + 1 : 0; muestra(j, "mueve", q, a, b); com.codecinis.aprende.Aprende.hizo(j.p, "pieza:" + q.clave()); if (corona) dice(j, "pieza.corona"); else dice(j, "pieza." + q.clave());
         switch (q) {
             // Avanza de a uno y sostiene la linea.
             case PEON -> { j.p.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 60, 0, false, false)); return 1; }
@@ -432,7 +432,7 @@ public final class ArquitectoDelSello extends ClaseViva {
     }
 
     private void cierra(Portador j, Sello x) {
-        s(j).sello = x;
+        s(j).sello = x; com.codecinis.aprende.Aprende.hizo(j.p, "edicto");
         if (es(j, Manera.Cual.LEY) && leyes(j.vivo.rango()) > 1) x.otra = (x.ley + 1) % leyes(j.vivo.rango());
         dibuja(j, x, AZUL);
         j.gesto(G_CIERRA, x.centro);

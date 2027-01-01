@@ -63,7 +63,7 @@ public final class DesdeCero extends SavedData {
     private static List<Integer> todas() { List<Integer> l = new ArrayList<>(); List<Integer> cerradas = new ArrayList<>(); Vivas.elegibles().forEach(c -> (com.codecinis.viva.Lista.cerrada(c.numero) ? cerradas : l).add(c.numero)); l.add(ClaseDePrueba.INGENIERO); if (com.codecinis.maestro.Maestro.encendida()) l.add(com.codecinis.maestro.Maestro.NUMERO); l.add(ClaseDePrueba.NUMERO); l.add(ClaseDePrueba.METAL); l.addAll(cerradas); return l; }
 
     /** Las de este mundo: con una sola nombrada, esa primero y despues las que ve todo el mundo. Sin ninguna nombrada, solo es cero, que tambien es el numero de una clase: esa no se salva por eso. */
-    private List<Integer> son() { int solo = solo(); List<Integer> l = new ArrayList<>(todas()); l.removeIf(n -> (solo == 0 || n != solo) && !com.codecinis.core.Activas.es(n)); if (solo == 0) return l; l.removeIf(n -> n == solo || n == ClaseDePrueba.NUMERO || n == ClaseDePrueba.METAL || n == com.codecinis.maestro.Maestro.NUMERO || com.codecinis.viva.Lista.cerrada(n)); l.add(0, solo); return l; }
+    private List<Integer> son() { int solo = solo(); List<Integer> l = new ArrayList<>(todas()); l.removeIf(n -> !com.codecinis.core.Edicion.ofrece(n) || (solo == 0 || n != solo) && !com.codecinis.core.Activas.es(n)); if (solo == 0) return l; l.removeIf(n -> n == solo || n == ClaseDePrueba.NUMERO || n == ClaseDePrueba.METAL || n == com.codecinis.maestro.Maestro.NUMERO || com.codecinis.viva.Lista.cerrada(n)); l.add(0, solo); return l; }
 
     private static void elige(ServerPlayer p, int n) {
         CodeCinisPlayerData d = p.getCapability(PlayerDataEvents.DATA).orElse(null); if (d == null || d.archetype() == n || !todas().contains(n)) return;

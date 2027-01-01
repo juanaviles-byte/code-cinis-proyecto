@@ -4,7 +4,7 @@ Rama `mesa`, que ya trae la 17.0 publicada. **No se publica hasta que el autor d
 
 ## Qué hacer
 
-1. Compila con `armar.sh` y corre todas las pruebas. En la nube: 301 sin juego, con las 15 conocidas.
+1. Compila con `armar.sh` y corre todas las pruebas. En la nube: 306 sin juego, con las 15 conocidas.
 2. **`datos` sube a 5** al publicar: se guarda `data/codecinis_guerra.dat`, que es nuevo.
 3. Prueba solo en la copia, con la clase 3.
 
@@ -25,5 +25,19 @@ Rama `mesa`, que ya trae la 17.0 publicada. **No se publica hasta que el autor d
 ## Qué medir
 
 En la misma aldea, quieto: sin batalla y con una batalla de 13 grupos o más, en Máxima y en Ligera. Anota los cuadros y lo más lento. **Interesa sobre todo Ligera:** la clase la va a usar también un equipo con Intel N150, gráfica integrada y 8 GB.
+
+## La edición de una sola clase
+
+Está explicada en `CodeCinis/docs/code-cinis-una-clase.md`. Se prueba en **otra copia del juego**, no en la del autor.
+
+1. En esa copia, deja en `mods` solo los de `guia/una-clase/mods.txt` más el mod, y copia encima `guia/una-clase/juego`.
+2. Abre «Code Cinis - Tu clase» y pasa las seis puertas **con el mando**. En la nube las hizo un jugador automático con teclado.
+3. Crea un mundo nuevo: se empieza con la clase 3 y el Sello en la barra. Busca en el libro, en el creativo y en las recetas algo que no debería estar. Dime si aparece.
+4. Mide cuadros y memoria con 3072 MB.
+5. Quita `config/codecinis-edicion.txt`: todo vuelve a estar.
+
+**El paquete se arma después de publicar:** `bash tools/publicar/paquete-una.sh CARPETA-DE-MODS SALIDA.zip`. Pruébalo en una carpeta vacía con `INSTALAR.cmd`: en la nube no hay Windows y ese instalador no se ha corrido. **El zip lleva mods de otros autores: no se sube a ninguna parte.** Se lo dejas al autor en su carpeta.
+
+El enlace de la tableta pasa a 0.3.4: no busca en la red si está ese archivo.
 
 Si aparece un error claro, arréglalo. Lo de diseño, anótalo.

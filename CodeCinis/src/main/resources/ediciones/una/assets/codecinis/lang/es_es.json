@@ -1,0 +1,6 @@
+{
+ "codecinis.page.cuatro_esquinas": "Sello de las Cuatro Esquinas",
+ "codecinis.canciller.trato.sello": "Dale la mano, o séllalo: libro activo en el Sello de las Cuatro Esquinas, y usar mirándole",
+ "codecinis.canciller.h.c_sella.dice": "Con el trato aceptado, activa el libro, cambia de par con R1 hasta que el Sello de las Cuatro Esquinas vaya primero, y L2 mirándole. Cuesta 15 de Brasa. Protege a quien cumple; si lo dejas tú sin avisar, se repara igual.",
+ "codecinis.canciller.estado.aceptado.dice": "Aceptó. Falta tu mano o el Sello de las Cuatro Esquinas."
+}

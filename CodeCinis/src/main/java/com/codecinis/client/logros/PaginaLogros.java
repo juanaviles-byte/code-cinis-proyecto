@@ -40,7 +40,7 @@ public final class PaginaLogros {
     private static List<Renglon> hoja() {
         List<String> caps = caps(); cap = Math.floorMod(cap, caps.size()); String c = caps.get(cap); List<Renglon> l = new ArrayList<>(); boolean otros = c.equals("otros"); List<Logros.Logro> de = Logros.TODOS.stream().filter(x -> x.cap().equals(c) && (!otros || hay(x))).toList(); long n = de.stream().filter(PaginaLogros::hay).count();
         Renglon r = pasa(Cuaderno.renglon("codecinis.logros.cap." + c)).color(EMBER).chico(Aviso.cosa(Logros.ICONOS.get(Logros.CAPS.indexOf(c)))).valor("◀ " + (otros ? "" + n : n + "/" + de.size()) + " ▶"); if (!otros) r.barra((g, x, y, w, h, t) -> barra(g, x, y, w, (int) (100 * n / Math.max(1, de.size()))));
-        r.dice("codecinis.logros.van", tiene(), son()).dice("codecinis.cuaderno.logros.dice"); if (!otros) r.dice("codecinis.logros.callados"); l.add(r.haz("codecinis.logros.capitulo", () -> cap++));
+        r.dice("codecinis.logros.van", tiene(), son()).dice("codecinis.cuaderno.logros.dice"); if (!otros && !com.codecinis.core.Edicion.hay()) r.dice("codecinis.logros.callados"); l.add(r.haz("codecinis.logros.capitulo", () -> cap++));
         // Primero lo que falta y ya va andando; despues lo que falta; al final lo que ya esta.
         List<Logros.Logro> orden = new ArrayList<>(de); orden.sort(Comparator.comparingInt(x -> hay(x) ? 2 : va.contains(x.id()) ? 0 : 1)); for (Logros.Logro x : orden) l.add(uno(x)); return l;
     }

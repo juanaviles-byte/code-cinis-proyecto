@@ -10,7 +10,7 @@ public final class Activas {
     private Activas() { }
 
     /** Si el juego la ofrece hoy. */
-    public static boolean es(int clase) { return SON.contains(clase); }
+    public static boolean es(int clase) { return SON.contains(clase) && Edicion.existe(clase); }
 
     private static Set<Integer> lee() {
         try (InputStream en = Activas.class.getResourceAsStream("/assets/codecinis/dos_libros/activas.txt"); BufferedReader r = new BufferedReader(new InputStreamReader(en, StandardCharsets.UTF_8))) {

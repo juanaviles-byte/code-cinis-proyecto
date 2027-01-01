@@ -35,7 +35,7 @@ public final class Aspecto {
         Hilo.escucha(Aspectos.QUE, t -> { UUID u = t.getUUID("quien"); int antes = DE.getOrDefault(u, 0), n = t.getInt("n"); DE.put(u, n); if (antes > 0 && n == 0) vuelve(u); pone(); });
         MinecraftForge.EVENT_BUS.register(Aspecto.class);
     }
-    /** El que toca en este equipo. */ private static int suyo() { return Files.exists(Path.of(System.getProperty("user.home", "."), ".nexoarcano", "edicion-del-autor")) ? 1 : 2; }
+    /** El que toca en este equipo. */ private static int suyo() { return com.codecinis.core.Edicion.hay() ? 0 : Files.exists(Path.of(System.getProperty("user.home", "."), ".nexoarcano", "edicion-del-autor")) ? 1 : 2; }
 
     @SubscribeEvent public static void alEntrar(ClientPlayerNetworkEvent.LoggingIn e) { manda(); }
     @SubscribeEvent public static void alSalir(ClientPlayerNetworkEvent.LoggingOut e) { DE.clear(); }

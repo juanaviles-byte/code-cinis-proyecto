@@ -29,10 +29,16 @@ public final class Comienza extends SavedData {
     /** La edicion del autor se reconoce por un archivo de su equipo, el mismo que mira la tableta. */
     static boolean delAutor() { if (autor == null) autor = Files.exists(Path.of(System.getProperty("user.home", "."), ".nexoarcano", "edicion-del-autor")); return autor; }
 
+    /** En una partida de una sola clase se empieza con ella, en su primer rango. */
+    private static void deUna(ServerPlayer p) {
+        if (!Edicion.hay() || p.server.isDedicatedServer()) return; CodeCinisPlayerData d = p.getCapability(PlayerDataEvents.DATA).orElse(null); if (d == null || d.archetype() >= 0 || !ClaseDePrueba.cambia(p, Edicion.clase())) return; com.codecinis.manos.Manos.da(p); com.codecinis.camino.Caminos.cuenta(p);
+    }
+
     /** Antes que la sala, para que ella ya lo encuentre con su clase. */
     @SubscribeEvent(priority = EventPriority.LOW)
     public static void alEntrar(PlayerEvent.PlayerLoggedInEvent e) {
         if (!(e.getEntity() instanceof ServerPlayer p)) return;
+        if (Edicion.hay()) { deUna(p); return; }
         Comienza x = en(p.server); if (x == null) return;
         CompoundTag suyo = Hilo.lee(p, "comienza"); if (suyo.getBoolean("ya")) return;
         CodeCinisPlayerData d = p.getCapability(PlayerDataEvents.DATA).orElse(null); if (d == null) return;

@@ -1,6 +1,6 @@
 # Code Cinis: bitácora
 
-**Número 153, 31-12-2026. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
+**Número 154, 31-12-2026. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
 
 - **Las reglas del juego y de trabajo** están en el manifiesto. Aquí no se repiten.
 - **El detalle de cada cosa** está en su documento, que se nombra entre paréntesis.
@@ -26,7 +26,7 @@
 
 **La 17** quedó revisada por Code en el Lenovo, firmada y publicada el 31-12-2026 a las 18:14. Fuentes: rama `la-17`, confirmación `d1080ab`.
 
-**La 17.1** trae la mesa de mando del Canciller. Está construida y probada en la nube, sin publicar. Fuentes: rama `mesa`.
+**La 17.1** trae la mesa de mando del Canciller, su curso de seis lecciones y la edición de una sola clase. Está construida y probada en la nube, sin publicar. Fuentes: rama `mesa`.
 
 ### El equipo
 
@@ -348,7 +348,7 @@ Aprobada el 29-12-2026.
 
 ### Ahora
 
-1. **Probar la 17.1 en el Lenovo,** con la mesa de mando.
+1. **Probar la 17.1 en el Lenovo,** con la mesa de mando y la edición de una sola clase (`code-cinis-una-clase.md`). Después, el evaluador la revisa antes de entregarla.
 2. **El evaluador la revisa.** Después, el paquete completo para el segundo jugador.
 3. **El autor hace sus dos mundos para aprender** y dice qué no se entiende.
 5. **La tableta, al final,** todo de una vez. Se firma de nuevo y se instala desde cero, después de la 15.
@@ -398,4 +398,5 @@ Code la revisó en el Lenovo, y lo que anotó ya está corregido. **La 17.0 est�
 Orden que dio el autor el 31-12-2026.
 
 1. **El Canciller que comanda desde el tablero.** Construido, sin publicar: va en la 17.1 (`code-cinis-mesa-de-mando.md`). Se manda en la mesa y, si hay alguien cerca, la gente se mueve de verdad. La gente sale de la aldea, nadie muere, y las bandas vienen por causas. **Falta:** el mando, medir en un equipo chico y ajustar la dificultad jugando.
+   **La edición de una sola clase** ya está construida: se juega solo con el Canciller, sin lo reservado, en un equipo chico. **Falta:** medirla en un equipo así y correr su instalador en Windows.
 2. **Los gremios,** con comercio y guerras entre ellos.

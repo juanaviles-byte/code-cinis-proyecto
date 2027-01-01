@@ -21,7 +21,7 @@ public final class Pestana {
     public static java.util.function.Predicate<ItemStack> esconde = s -> false;
     private static final class Suya extends CreativeModeTab {
         Suya(Builder b) { super(b); }
-        private static Collection<ItemStack> ve(Collection<ItemStack> l) { return l.stream().filter(s -> !esconde.test(s)).toList(); }
+        private static Collection<ItemStack> ve(Collection<ItemStack> l) { return l.stream().filter(s -> !esconde.test(s) && !com.codecinis.mas.EdicionDelMundo.esconde(BuiltInRegistries.ITEM.getKey(s.getItem()).getPath())).toList(); }
         @Override public Collection<ItemStack> getDisplayItems() { return ve(super.getDisplayItems()); }
     }
     private Pestana() { }

@@ -36,6 +36,7 @@ public final class Cancilleria {
     static Cuentas de(ServerPlayer p) { if (DE.containsKey(p.getUUID())) return DE.get(p.getUUID()); Cuentas c = Cuentas.lee(Hilo.lee(p, QUE).getByteArray("b")); DE.put(p.getUUID(), c); if (c != null) PuenteYPosta.adopta(p, c); return c; }
     /** Va en el jugador, igual que su inventario: lo pagado y su marca se guardan en el mismo instante. */
     static void guarda(ServerPlayer p, Cuentas c) { if (c == null || !c.toma()) return; CompoundTag t = Hilo.lee(p, QUE); t.putByteArray("b", c.escribe()); Hilo.guarda(p, QUE, t); }
+    /** Solo para las lecciones: el trato de practica no queda debiendose. */ public static void olvida(ServerPlayer p) { Cuentas c = de(p); if (c == null || !com.codecinis.aprende.Aprende.es(p.server) || c.acuerdos.isEmpty()) return; c.acuerdos.clear(); c.cambio(); guarda(p, c); cuenta(p); }
     static boolean suya(ServerPlayer p) { Portador j = Vivas.de(p); return j != null && j.clase.numero == CLASE; }
     /** Como lleva la clase, o ninguna si ahora lleva otra. */
     public static Manera.Cual manera(ServerPlayer p) { Cuentas c = suya(p) ? de(p) : null; return c == null ? Manera.Cual.NINGUNA : c.manera.es; }
@@ -73,7 +74,7 @@ public final class Cancilleria {
 
     /** Lo mira y dice que se puede hacer con el. Conversar no pide Brasa. */
     public static boolean habla(ServerPlayer p, Villager v) {
-        Cuentas c = de(p); if (c == null) return false; if (v.isBaby() || v.isSleeping()) { di(p, v.isBaby() ? "chico" : "duerme"); return true; } v.getLookControl().setLookAt(p);
+        Cuentas c = de(p); if (c == null) return false; if (v.isBaby() || v.isSleeping()) { di(p, v.isBaby() ? "chico" : "duerme"); return true; } com.codecinis.aprende.Aprende.hizo(p, "conversa"); v.getLookControl().setLookAt(p);
         ListTag l = new ListTag(); Acuerdo a = trato(p, c, v); boolean alcalde = Aldea.alcalde(p, v); String al = aldea(p, v.blockPosition()); if (alcalde && suya(p)) forma(p, 4, 120); Acuerdo debe = c.debe(al); PuenteYPosta.opciones(p, c, v, l);
         if (debe != null) l.add(StringTag.valueOf("repara")); if (a != null && a.estado == Estado.ACTIVO && a.trae >= 0 && !a.hecho()) l.add(StringTag.valueOf("entrega")); if (a != null && a.estado == Estado.ACTIVO && !a.episodio()) l.add(StringTag.valueOf("deja")); if (a != null && a.estado == Estado.EN_REVISION) { l.add(StringTag.valueOf("reanuda")); l.add(StringTag.valueOf("suelta")); }
         if (a != null && a.estado == Estado.ACEPTADO) l.add(StringTag.valueOf("firma")); if ((a == null || !a.corre()) && suya(p)) l.add(StringTag.valueOf(alcalde ? "pacto" : "propone")); if (!suya(p) || !PuenteYPosta.rol(p, v.getUUID()).isEmpty() || alcalde) l.add(StringTag.valueOf("otras")); if (suya(p) || c.parteSi(al) != null && c.parteSi(al).sabe != 0 || !c.acuerdos.isEmpty()) l.add(StringTag.valueOf("cuaderno"));
@@ -101,7 +102,7 @@ public final class Cancilleria {
 
     private static void propone(ServerPlayer p, Cuentas c, Villager v, String parte, String pide, String da, boolean insiste) {
         if (!Terminos.cabe(parte, pide, da)) return; Terminos.Da x = Terminos.da(da); String al = aldea(p, v.blockPosition()); if (al.isEmpty()) { di(p, "sin_aldea"); return; } Acuerdo ya = c.con(v.getUUID()); if (ya != null && ya.corre()) { di(p, "ya"); return; } int hoy = Memoria.dia(p.server), r = recelo(v, p); Cuentas.Dice d = c.valora(pide, da, al, r, confia(v, p), r >= Cuentas.CORROBORA && responde(p, v), insiste && c.respaldo(al) >= Cuentas.INSISTE, rango(p));
-        if (d == Cuentas.Dice.LLENO) { di(p, "lleno", c.caben(rango(p))); return; } int prenda = c.es(Manera.Cual.SENUELO) ? Terminos.numero("garantia") : 0; if (d == Cuentas.Dice.SI && x.hace().equals("paga") && lleva(p, x) < x.cuantos()) d = Cuentas.Dice.SIN_PAGO;
+        if (d == Cuentas.Dice.LLENO) { di(p, "lleno", c.caben(rango(p))); return; } /* donde se aprende, el vecino dice que si: lo que se practica es el gesto */ if (com.codecinis.aprende.Aprende.es(p.server)) d = Cuentas.Dice.SI; int prenda = c.es(Manera.Cual.SENUELO) ? Terminos.numero("garantia") : 0; if (d == Cuentas.Dice.SI && x.hace().equals("paga") && lleva(p, x) < x.cuantos()) d = Cuentas.Dice.SIN_PAGO;
         Acuerdo a = c.propone(parte, v.getUUID(), nombre(v), al, p.blockPosition().asLong(), pide, da, hoy, hoy + Terminos.pide(pide).plazo()); if (a == null) return; a.garantia = prenda; a.responde(d == Cuentas.Dice.SI, d.name().toLowerCase(Locale.ROOT));
         if (d != Cuentas.Dice.SI) { di(p, "no." + d.name().toLowerCase(Locale.ROOT), a.nombre, x.cuantos()); suena(v, SoundEvents.VILLAGER_NO, v.getVoicePitch()); if (d == Cuentas.Dice.POCO && c.respaldo(al) >= Cuentas.INSISTE && !insiste) insiste(p, v, pide, da); return; }
         // El respaldo se gasta solo si hizo falta: sin insistir habria dicho que no.
@@ -122,7 +123,7 @@ public final class Cancilleria {
         if (paga && a.toma(Acuerdo.COBRO) && !p.getAbilities().instabuild) p.getInventory().clearOrCountMatchingItems(s -> s.is(objeto(x.objeto())), pago, p.inventoryMenu.getCraftSlots());
         if (a.garantia > 0 && a.toma(Acuerdo.GARANTIA) && !p.getAbilities().instabuild) p.getInventory().clearOrCountMatchingItems(s -> s.is(Items.EMERALD), a.garantia, p.inventoryMenu.getCraftSlots());
         if (a.pueblo()) Aldea.firma(p, a); else if (!episodio) a.lugar = p.blockPosition().asLong(); if (a.pideHace().equals("precio") && a.toma(Acuerdo.PRECIO)) v.getGossips().add(p.getUUID(), GossipType.MINOR_POSITIVE, 25);
-        c.cambio(); guarda(p, c); di(p, sello ? "sellado" : "mano", a.nombre); v.swing(net.minecraft.world.InteractionHand.MAIN_HAND, true); suena(v, SoundEvents.VILLAGER_YES, 1); if (episodio) PuenteYPosta.parte(p, c, a); return true;
+        c.cambio(); guarda(p, c); di(p, sello ? "sellado" : "mano", a.nombre); com.codecinis.aprende.Aprende.hizo(p, "trato"); v.swing(net.minecraft.world.InteractionHand.MAIN_HAND, true); suena(v, SoundEvents.VILLAGER_YES, 1); if (episodio) PuenteYPosta.parte(p, c, a); return true;
     }
 
     // ------------------------------------------------------------------ El Sello

@@ -174,7 +174,7 @@ public final class Caminos {
     private static int[] ejes(ServerPlayer p) { CodeCinisColecciones.Entry e = CodeCinisColecciones.get(p.server).of(p.getUUID()); int[] a = new int[Axis.values().length]; for (Axis x : Axis.values()) a[x.ordinal()] = e.axis(x); return a; }
 
     /** Los que el libro puede ofrecer hoy: los de las clases en juego. */
-    private static List<Camino> enJuego() { return TODOS.values().stream().filter(c -> Activas.es(c.clase)).toList(); }
+    private static List<Camino> enJuego() { return TODOS.values().stream().filter(c -> Activas.es(c.clase) && Edicion.ofrece(c.clase)).toList(); }
 
     private static void ofrece(ServerPlayer p, Suyo s, int hoy) {
         List<Camino> l = new ArrayList<>(Oferta.elige(enJuego(), s.habitos, ejes(p), s.noHasta, -1, hoy - s.primero + 1, p.getUUID().getLeastSignificantBits() ^ hoy * 31L));

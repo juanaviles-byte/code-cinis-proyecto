@@ -1,0 +1,14 @@
+# Los mods que acompañan en un equipo chico: el comienzo de su nombre. Lo lee tools/publicar/paquete-una.sh
+Jade-1.20.1-Forge-
+MouseTweaks-forge-
+ImmediatelyFast-
+embeddium-
+ferritecore-
+modernfix-forge-
+curios-forge-
+gravestone-forge-
+jei-1.20.1-
+mezz_config-1.20.1-
+mezz_config_gui-
+xaerominimap-forge-
+villagersreborn-

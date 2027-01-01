@@ -25,7 +25,7 @@ final class Aldea {
     static BlockPos campana(String aldea) { String[] s = aldea.split("\\|"); return new BlockPos(Integer.parseInt(s[1]), Integer.parseInt(s[2]), Integer.parseInt(s[3])); }
     private static boolean aqui(ServerPlayer p, String aldea, int r) { return aldea.startsWith(p.level().dimension().location() + "|") && campana(aldea).closerThan(p.blockPosition(), r); }
     static Consejo consejo(ServerPlayer p, String aldea) { if (aldea.isEmpty() || !aldea.startsWith(p.level().dimension().location() + "|")) return null; return Consejo.de(p.serverLevel(), campana(aldea)); }
-    static boolean alcalde(ServerPlayer p, Villager v) { Consejo q = Consejo.de(p.serverLevel(), v.blockPosition()); return q != null && q.alcalde(p.serverLevel()) == v; }
+    static boolean alcalde(ServerPlayer p, Villager v) { if (com.codecinis.aprende.Aprende.es(p.server)) return false; Consejo q = Consejo.de(p.serverLevel(), v.blockPosition()); return q != null && q.alcalde(p.serverLevel()) == v; }
 
     /** @param d lo que puede traer, si trae */
     static void propone(ServerPlayer p, Cuentas c, Villager v, String al, String pide, String da, boolean insiste) {

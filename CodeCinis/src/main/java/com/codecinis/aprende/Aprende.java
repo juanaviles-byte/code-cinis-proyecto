@@ -31,14 +31,16 @@ public final class Aprende extends SavedData {
     static final String ARCHIVO = "codecinis_aprende", QUE = "aprende"; private static final int PISTA = 500, SIGUE = 14, FESTEJA = 34;
     private static final Map<UUID, Ses> DE = new HashMap<>();
     /** «clase», el recorrido de la clase, o «mecanicas», la sala con puertas. */
-    final String cual; boolean armado; BlockPos origen = BlockPos.ZERO;
+    final String cual; boolean armado, claustro; BlockPos origen = BlockPos.ZERO;
 
     private Aprende(String cual) { this.cual = cual; }
-    private static Aprende lee(CompoundTag t) { Aprende a = new Aprende(t.getString("cual")); a.armado = t.getBoolean("armado"); a.origen = BlockPos.of(t.getLong("origen")); return a; }
-    @Override public CompoundTag save(CompoundTag t) { t.putString("cual", cual); t.putBoolean("armado", armado); t.putLong("origen", origen.asLong()); return t; }
+    private static Aprende lee(CompoundTag t) { Aprende a = new Aprende(t.getString("cual")); a.armado = t.getBoolean("armado"); a.claustro = t.getBoolean("claustro"); a.origen = BlockPos.of(t.getLong("origen")); return a; }
+    @Override public CompoundTag save(CompoundTag t) { t.putString("cual", cual); t.putBoolean("armado", armado); t.putBoolean("claustro", claustro); t.putLong("origen", origen.asLong()); return t; }
     @Nullable static Aprende en(MinecraftServer s) { return s.overworld().getDataStorage().get(Aprende::lee, ARCHIVO); }
     /** Este mundo es para aprender. */
     public static boolean es(MinecraftServer s) { return en(s) != null; }
+
+    /** El medio del lugar donde se aprende; en cualquier otro mundo, donde esta parado. */ public static BlockPos medio(ServerPlayer p) { Aprende a = en(p.server); return a == null ? p.blockPosition() : a.origen; }
 
     public static void conecta() {
         MinecraftForge.EVENT_BUS.register(Aprende.class);
@@ -57,14 +59,14 @@ public final class Aprende extends SavedData {
 
     // ------------------------------------------------------------------ las lecciones de este mundo
 
-    List<Leccion> son(Ses s) { return cual.equals("mecanicas") ? Lecciones.MECANICAS : Lecciones.deClase(s.clase()); }
+    List<Leccion> son(Ses s) { return cual.equals("mecanicas") ? Lecciones.mecanicas() : Lecciones.deClase(s.clase()); }
     @Nullable private Leccion busca(Ses s, String id) { for (Leccion l : son(s)) if (l.id.equals(id)) return l; return null; }
     private static Set<String> hechas(Ses s) { Set<String> h = new LinkedHashSet<>(); for (Tag x : Hilo.lee(s.p, QUE).getList("ya", Tag.TAG_STRING)) h.add(x.getAsString()); return h; }
     private static void marca(Ses s, Leccion l) {
         Set<String> h = hechas(s); if (!h.add(l.id)) return; ListTag t = new ListTag(); h.forEach(x -> t.add(StringTag.valueOf(x))); CompoundTag g = Hilo.lee(s.p, QUE); g.put("ya", t); Hilo.guarda(s.p, QUE, g);
         int i = s.m.son(s).indexOf(l); if (i >= 0) s.m.lugar().enciende(s.l(), s.m.origen, i, s.m.son(s).size());
     }
-    private Lugar lugar() { return cual.equals("mecanicas") ? Lugar.CLAUSTRO : Lugar.CAMINO; }
+    private Lugar lugar() { return claustro || cual.equals("mecanicas") ? Lugar.CLAUSTRO : Lugar.CAMINO; }
     /** La que toca: la primera sin hacer. */
     @Nullable private static Leccion toca(Ses s) { Set<String> h = hechas(s); for (Leccion l : s.m.son(s)) if (!h.contains(l.id)) return l; return null; }
 
@@ -73,10 +75,10 @@ public final class Aprende extends SavedData {
     @SubscribeEvent(priority = EventPriority.LOWEST) public static void alEntrar(PlayerEvent.PlayerLoggedInEvent e) {
         if (!(e.getEntity() instanceof ServerPlayer p)) return; Aprende m = en(p.server); if (m == null) return; ServerLevel l = p.server.overworld(); Ses s = new Ses(p, m); DE.put(p.getUUID(), s);
         if (!m.armado) {
-            m.origen = new BlockPos(0, 64, 0); GameRules r = p.server.getGameRules();
+            m.claustro = s.clase() == 3; m.origen = new BlockPos(0, 64, 0); GameRules r = p.server.getGameRules();
             for (var k : List.of(GameRules.RULE_DAYLIGHT, GameRules.RULE_WEATHER_CYCLE, GameRules.RULE_DOMOBSPAWNING, GameRules.RULE_MOBGRIEFING, GameRules.RULE_DOINSOMNIA, GameRules.RULE_DO_PATROL_SPAWNING, GameRules.RULE_DO_TRADER_SPAWNING, GameRules.RULE_DOFIRETICK, GameRules.RULE_ANNOUNCE_ADVANCEMENTS)) r.getRule(k).set(false, p.server);
-            r.getRule(GameRules.RULE_KEEPINVENTORY).set(true, p.server); l.setDayTime(m.cual.equals("mecanicas") ? 5000 : s.clase() == 42 ? 12950 : 12750);
-            m.lugar().levanta(l, m.origen, m.son(s).size(), s.clase()); m.armado = true; m.setDirty(); l.setDefaultSpawnPos(BlockPos.containing(m.lugar().llegada(m.origen)), m.lugar().miraAlLlegar());
+            r.getRule(GameRules.RULE_KEEPINVENTORY).set(true, p.server); l.setDayTime(m.lugar() == Lugar.CLAUSTRO ? 5000 : s.clase() == 42 ? 12950 : 12750);
+            m.lugar().levanta(l, m.origen, m.son(s), s.clase()); m.armado = true; m.setDirty(); l.setDefaultSpawnPos(BlockPos.containing(m.lugar().llegada(m.origen)), m.lugar().miraAlLlegar());
         }
         // Lo que quedo de otra vez no pelea.
         for (Entity q : l.getAllEntities()) if (q.getPersistentData().getBoolean(Ses.DE_PRACTICA)) q.discard();

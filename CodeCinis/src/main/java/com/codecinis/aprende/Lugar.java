@@ -13,7 +13,7 @@ enum Lugar {
         @Override Vec3 llegada(BlockPos o) { return new Vec3(o.getX() - 6.5, o.getY(), o.getZ() + curva(0) + 2.5); }
         @Override float miraAlLlegar() { return -90; }
         @Override double llega() { return 4.5; }
-        @Override void levanta(ServerLevel l, BlockPos o, int cuantas, int clase) { new Camino(l, o, cuantas, clase == 42).arma(); }
+        @Override void levanta(ServerLevel l, BlockPos o, java.util.List<Leccion> son, int clase) { new Camino(l, o, son.size(), clase == 42).arma(); }
         @Override void enciende(ServerLevel l, BlockPos o, int i, int de) { Camino.enciende(l, o, i); }
     },
     CLAUSTRO {
@@ -22,7 +22,7 @@ enum Lugar {
         @Override Vec3 llegada(BlockPos o) { return new Vec3(o.getX() + .5, o.getY(), o.getZ() + 6.5); }
         @Override float miraAlLlegar() { return 180; }
         @Override double llega() { return 5; }
-        @Override void levanta(ServerLevel l, BlockPos o, int cuantas, int clase) { new Claustro(l, o, cuantas).arma(); }
+        @Override void levanta(ServerLevel l, BlockPos o, java.util.List<Leccion> son, int clase) { new Claustro(l, o, son, clase == 3).arma(); }
         @Override void enciende(ServerLevel l, BlockPos o, int i, int de) { Claustro.enciende(l, o, i, de); }
     };
     static final int PASO = 27; static final double RADIO = 34;
@@ -31,5 +31,5 @@ enum Lugar {
     /** La primera puerta queda al frente al llegar, y siguen como las horas. */
     static double angulo(int i, int de) { return Math.PI + i * Mth.TWO_PI / de; }
     abstract Vec3 centro(BlockPos o, int i, int de); abstract float yaw(int i, int de); abstract Vec3 llegada(BlockPos o); abstract float miraAlLlegar(); abstract double llega();
-    abstract void levanta(ServerLevel l, BlockPos o, int cuantas, int clase); abstract void enciende(ServerLevel l, BlockPos o, int i, int de);
+    abstract void levanta(ServerLevel l, BlockPos o, java.util.List<Leccion> son, int clase); abstract void enciende(ServerLevel l, BlockPos o, int i, int de);
 }

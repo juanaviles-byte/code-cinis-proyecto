@@ -27,6 +27,8 @@ public final class NexoEnlace {
         private static Mensajero mensajero; private static volatile String codigo; private static int cuenta;
         /** Si Code Cinis no trae su clase, el mod se queda quieto: ni red ni avisos. */
         static void empezar() {
+            // En una partida de una sola clase no hay tableta que buscar: no se pregunta nada a la red.
+            if (Files.exists(net.minecraftforge.fml.loading.FMLPaths.CONFIGDIR.get().resolve("codecinis-edicion.txt"))) return;
             LectorCodeCinis lector = LectorCodeCinis.busca(NexoEnlace.class.getClassLoader(), LectorCodeCinis.CLASE); if (lector == null) { LogUtils.getLogger().info("Nexo Arcano: Code Cinis no ofrece sus datos; no hay nada que enviar."); return; }
             File casa = new File(System.getProperty("user.home"), ".nexoarcano"), entrega = new File(casa, "entrega"); Thread t = new Thread(() -> saca(entrega), "nexo-entrega"); t.setDaemon(true); t.start();
             try { ClavesArchivo c = new ClavesArchivo(new File(System.getProperty("user.home"), ".nexoarcano/juego.properties")); mensajero = new Mensajero(Entrega.con(lector, Entrega.nombres(casa)), PedidosCodeCinis.busca(NexoEnlace.class.getClassLoader(), PedidosCodeCinis.CLASE), new Reparto(entrega), new Mensajero.Pantalla() { public void codigo(String n) { codigo = n; } public void registro(String t) { LogUtils.getLogger().info("Nexo Arcano: {}", t); } }, c.id(), c, Integer.getInteger("nexo.udp", Tipos.PUERTO_UDP)).deAutor(Entrega.delAutor(casa)); }

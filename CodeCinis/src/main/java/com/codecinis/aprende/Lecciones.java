@@ -114,7 +114,32 @@ final class Lecciones {
     private static void conCorrupto(Ses s) { if (s.t() % 40 == 20 && Leccion42.corte(s.p) == 0) { Leccion42.descansa(s.p); Leccion42.llama(s.p); } }
     private static void herido(Ses s, EntityType<? extends Mob> t) { LivingEntity q = s.enemigo(t, 4, 0, true); q.setHealth(q.getMaxHealth() * .3F); }
 
-    static List<Leccion> deClase(int clase) { return clase == 42 ? SIMA : HONGOS; }
+    static List<Leccion> deClase(int clase) { return clase == 42 ? SIMA : clase == 3 ? SELLO : HONGOS; }
+
+    // ------------------------------------------------------------------ la 3
+
+    private static int piezas(Ses s) { int n = 0; for (String q : new String[] {"peon", "torre", "alfil", "caballo", "dama"}) n += paso(s.va("pieza:" + q) > 0); return n; }
+    private static final List<Leccion> SELLO = List.of(
+        libro(),
+        new Leccion("edicto").que()
+            .haz(2, s -> s.manoLibre(), s -> s.va("punto"))
+            .haz(1, s -> { s.manoLibre(); blanco(s, ZOMBI, 4, 0); }, s -> queHaya(s, ZOMBI, 4, 0), s -> s.va("edicto"))
+            .usa(2, s -> s.limpia(), s -> { conBrasa(s); oleada(s, 2, ZOMBI); }, s -> s.va("vence")),
+        new Leccion("piezas").que()
+            .haz(1, s -> s.manoLibre(), Lecciones::conBrasa, s -> Math.min(1, piezas(s)))
+            .haz(3, s -> { }, Lecciones::conBrasa, Lecciones::piezas)
+            .usa(3, s -> s.limpia(), s -> { conBrasa(s); oleada(s, 3, ZOMBI); }, s -> s.va("vence")),
+        new Leccion("trato").que(s -> { com.codecinis.canciller.Cancilleria.olvida(s.p); s.pone(s.bloque(4, 3, 0), Blocks.BELL.defaultBlockState()); vecino(s, VillagerProfession.FARMER, 3, 0); }, Lecciones::enCasa)
+            .haz(1, s -> s.manoLibre(), Lecciones::enCasa, s -> s.va("conversa"))
+            .haz(1, s -> { s.ten(new ItemStack(Items.EMERALD, 16)); s.ten(new ItemStack(Items.BREAD, 16)); s.manoLibre(); }, Lecciones::enCasa, s -> s.va("trato"))
+            .que().alFinal(s -> com.codecinis.canciller.Cancilleria.olvida(s.p)),
+        new Leccion("mesa").que()
+            .haz(1, s -> { }, s -> s.ve("pagina:canciller"))
+            .haz(3, s -> { }, s -> s.va("orden"))
+            .usa(1, s -> { }, s -> s.va("batalla")),
+        new Leccion("defensa").que()
+            .usa(6, s -> { }, s -> { conBrasa(s); oleada(s, 6, ZOMBI, EntityType.SPIDER, ZOMBI, EntityType.SKELETON); }, s -> s.va("vence"))
+    );
 
     // ------------------------------------------------------------------ las mecanicas
 
@@ -132,7 +157,8 @@ final class Lecciones {
     private static BlockPos caldero(Ses s) { return s.bloque(3, 0, 1); }
     private static ItemStack espada() { ItemStack e = new ItemStack(Items.IRON_SWORD); e.setDamageValue(120); return e; }
 
-    static final List<Leccion> MECANICAS = List.of(
+    static List<Leccion> mecanicas() { return com.codecinis.core.Edicion.hay() ? MECANICAS.stream().filter(l -> !l.id.equals("partes")).toList() : MECANICAS; }
+    private static final List<Leccion> MECANICAS = List.of(
         libro(),
         new Leccion("brasa").que()
             .mira(90, s -> { long t = s.t(); if (t == 1) { s.brasa(40); s.chispa(); blanco(s, ZOMBI, 7, 0); } apunta(s); if (t == 30 || t == 50 || t == 70) com.codecinis.magic.Spells.cast(s.p); })

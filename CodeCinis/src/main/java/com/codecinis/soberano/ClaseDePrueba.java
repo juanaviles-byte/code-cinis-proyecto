@@ -38,7 +38,7 @@ public final class ClaseDePrueba {
     }
 
     /** Su primera clase, de verdad: no queda nada anterior a lo que volver. */
-    public static boolean primera(ServerPlayer jugador, int numero) {
+    public static boolean primera(ServerPlayer jugador, int numero) { if (!com.codecinis.core.Edicion.ofrece(numero)) return false;
         CodeCinisPlayerData datos = jugador.getCapability(PlayerDataEvents.DATA).orElse(null);
         if (datos == null || datos.archetype() >= 0) return false;
         if (numero == com.codecinis.alchemy.GrandAlchemist.number() ? !com.codecinis.alchemy.GrandAlchemist.become(jugador) : !entraODeja(jugador, numero)) return false;
@@ -53,7 +53,7 @@ public final class ClaseDePrueba {
     }
 
     /** Cambia de clase para siempre, venga de donde venga: no queda prueba a la que volver. */
-    public static boolean deVerdad(ServerPlayer jugador, int numero) {
+    public static boolean deVerdad(ServerPlayer jugador, int numero) { if (!com.codecinis.core.Edicion.ofrece(numero)) return false;
         CodeCinisPlayerData datos = jugador.getCapability(PlayerDataEvents.DATA).orElse(null);
         if (datos == null || datos.archetype() == numero) return false;
         if (datos.archetype() < 0) return primera(jugador, numero);
@@ -196,7 +196,7 @@ public final class ClaseDePrueba {
     }
 
     /** Lo que pide el Muestrario por la red. Es la única puerta que se cierra en un JAR sin él: ahí nadie puede pedirse una clase. */
-    public static boolean prueba(ServerPlayer jugador, int numero) {
+    public static boolean prueba(ServerPlayer jugador, int numero) { if (!com.codecinis.core.Edicion.ofrece(numero)) return false;
         return CON_MUESTRARIO && cambia(jugador, numero);
     }
 
@@ -206,7 +206,7 @@ public final class ClaseDePrueba {
     }
 
     /** Lo mismo, para una de las dos clases de prueba. Si lleva la otra, primero la deja. */
-    public static boolean cambia(ServerPlayer jugador, int numero) {
+    public static boolean cambia(ServerPlayer jugador, int numero) { if (!com.codecinis.core.Edicion.ofrece(numero)) return false;
         CodeCinisPlayerData antes = jugador.getCapability(PlayerDataEvents.DATA).orElse(null);
         if (antes != null && numero != antes.archetype() && (antes.archetype() == NUMERO || antes.archetype() == INGENIERO || antes.archetype() == METAL
                 || antes.archetype() == Maestro.NUMERO || deBase(jugador, antes))) {

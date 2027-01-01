@@ -45,7 +45,7 @@ public final class Logros {
     static {
         try (Reader r = new InputStreamReader(Objects.requireNonNull(Logros.class.getResourceAsStream("/data/codecinis/logros.json")), StandardCharsets.UTF_8)) {
             JsonObject j = JsonParser.parseReader(r).getAsJsonObject(); j.getAsJsonArray("caps").forEach(x -> CAPS.add(x.getAsString())); j.getAsJsonArray("iconos").forEach(x -> ICONOS.add(x.getAsString()));
-            for (JsonElement x : j.getAsJsonArray("logros")) { Logro l = new Gson().fromJson(x, Logro.class); TODOS.add(l); POR.put(l.id, l); if (l.mide.equals("set")) CONJUNTOS.add(l.de); }
+            for (JsonElement x : j.getAsJsonArray("logros")) { Logro l = new Gson().fromJson(x, Logro.class); if (com.codecinis.core.Edicion.hay() && (l.callado() || l.mide.equals("cuerpo") || l.mide.equals("clases") || l.mide.equals("rango") && !l.de.equals("" + com.codecinis.core.Edicion.clase()))) continue; TODOS.add(l); POR.put(l.id, l); if (l.mide.equals("set")) CONJUNTOS.add(l.de); }
         } catch (Exception e) { LogUtils.getLogger().error("Code Cinis: no se pudo leer la lista de logros; se juega sin ellos.", e); }
     }
     private Logros() { }

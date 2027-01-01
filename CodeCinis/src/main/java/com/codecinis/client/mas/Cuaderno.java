@@ -44,7 +44,7 @@ public final class Cuaderno {
     private record Capitulo(String clave, Supplier<Boolean> hay, Supplier<List<Renglon>> renglones, @Nullable Runnable alAbrir) { }
     private static final Map<String, Capitulo> TODOS = new LinkedHashMap<>();
     /** El orden del indice es el orden en que se suman. */
-    public static void suma(String clave, Supplier<Boolean> hay, Supplier<List<Renglon>> renglones, @Nullable Runnable alAbrir) { TODOS.put(clave, new Capitulo(clave, hay, renglones, alAbrir)); }
+    public static void suma(String clave, Supplier<Boolean> hay, Supplier<List<Renglon>> renglones, @Nullable Runnable alAbrir) { if (!com.codecinis.core.Edicion.capitulo(clave)) return; TODOS.put(clave, new Capitulo(clave, hay, renglones, alAbrir)); }
 
     public static final int INK = 0x3A2418, FADED = 0x9A8260, EMBER = 0xB5480F, ALTO = 12, CABEN = 11;
     private static final Map<String, Integer> FILA = new HashMap<>();
