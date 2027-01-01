@@ -243,3 +243,62 @@ El autor dijo «publica».
 | Publicado | `versiones/` de `juanaviles-byte/code-cinis`, en dos envíos: primero el JAR y el parche (`3afdfa3`), después el índice (`c3a0ecd`). El JAR y el parche bajados de GitHub tienen la misma huella que los firmados |
 
 `main` de este Git privado sigue en la 16: la 17 está en `la-17`.
+
+## La 17.1: la mesa de mando, 31-12-2026, noche
+Rama `mesa`, `9d6c2ba`. Se siguió `guia/PARA-CODE-17.1.md`. **No se publicó ni se firmó.** Probada solo en la copia (`C:\dev\prueba-16`, mundo «Prueba 17»), con la clase 3, teclado y ratón.
+
+| Qué | Resultado |
+| --- | --- |
+| `bash armar.sh` | LISTO. `codecinis-17.1.jar`, huella `c8383b3a…b10a2a9` |
+| Pruebas sin juego | 301. Fallan las 15 conocidas y ninguna más: igual que en la nube |
+| Pruebas del servidor | Pasaron las 538 |
+| Registro del juego | Ningún error de Code Cinis en las dos sesiones |
+
+Al publicar, `datos` sube a 5: el mundo guarda `data/codecinis_guerra.dat`, que es nuevo. Se vio el archivo en el mundo de prueba.
+
+### Lo que se miró
+| Qué | Resultado |
+| --- | --- |
+| Maniobras | Bien. Libro, Tu clase, Acuerdos, «Maniobras»: abre el tablero con el terreno de donde uno está, con sus casas, árboles, agua y los tres puestos. Al volver ofrece «Seguir la que dejaste» o «Empezar otra» |
+| Ordenar con teclado | Bien. Intro toma y suelta, F cambia la postura, Q pasa a otra, E da la voz. Todos se mueven a la vez y «Mira» muestra quién le pegó a quién |
+| Con ratón | Bien. Clic, arrastrar, clic derecho para la postura y el botón rojo |
+| Una banda de verdad | Bien. La primera llegó el primer día. Después vinieron dos más, cada una al tercer día de la anterior. Con los subtítulos puestos se leyó el cuerno («Bramido siniestro») junto con el aviso: «Viene una banda a la aldea, por el sur. Abre el libro en Acuerdos: la mesa de mando» |
+| La gente en el terreno | Bien. Al abrir la mesa y cerrarla aparecieron los 13 grupos. Caminan a su casilla, se ponen de frente y se golpean: el golpeado se pone rojo. Se leyó dónde estaba cada uno dos veces, al empezar y en la jornada 4: todos a ras de suelo (entre 62 y 70 de altura), ninguno sobre un techo de escalones ni de losas |
+| Ayudar a pie | Bien. A mano limpia no pasa nada: hace falta sumar 14 de daño y el grupo devuelve el golpe. Con una espada de hierro, a los pocos golpes: «Les quitaste fuerza. Lo demás lo decide el tablero». Los golpes siguientes en la misma jornada: «Ya ayudaste en esta jornada» |
+| Al terminar, perdiendo | Bien. «Hubo que ceder. Tu gente ya no daba más» y en el mundo «Hubo que ceder. Nadie murió. Heridos: 2». La gente se va del terreno. En el libro: «Nadie viene», «Quiénes saldrían hoy 3» con dos figuras apagadas y «2 grupos se están curando y vuelven en unos días», «Ganadas y perdidas 0 / 1». A los tres días volvió a decir 5 |
+| Si nadie manda | Bien, los dos finales. Una vez: «Nadie mandó, y la aldea lo pasó mal. Heridos: 0». Otra: «La aldea se defendió sola. Heridos: 0» |
+| Guardar | Bien. Se salió en la jornada 2 y al volver la mesa seguía en «Jornada 2 de 16», con todo en su casilla y la gente otra vez en el terreno |
+
+### Medidas
+En la aldea, quieto en el mismo punto, mirando la calle. Ventana de 1920x1009, vista 20, sin tope de cuadros. Cada cifra es de `/codecinis_luz mide`: cuadros por segundo, y entre paréntesis lo que tarda el cuadro y el más lento de cada cien.
+
+| Calidad | Sin batalla | Con batalla de 13 grupos | Lo que cuesta la batalla |
+| --- | --- | --- | --- |
+| Máxima | 279 (3,59 ms; 8,25 ms) | 215 (4,66 ms; 9,70 ms) | 1,1 ms por cuadro |
+| Ligera | 327 (3,06 ms; 6,51 ms) | 286 (3,49 ms; 7,58 ms) | 0,4 ms por cuadro |
+
+- Lo más lento es dibujar a la gente. En Máxima cada grupo son hasta tres personas, y cada persona lleva cuerpo, ropa y lo que tiene en la mano. En Ligera es una persona por grupo, y se nota: cuesta menos de la mitad.
+- El servidor casi no lo siente: el mundo tardó 10,8 ms por tick con batalla y 10,3 sin ella, siempre a 20 por segundo.
+- En Ligera, la luz se midió en su nivel más bajo que deja la orden de medir. Es la medida más cercana a Ligera que se puede tomar hoy.
+- **Esto es el Lenovo, con RTX 4060.** No dice cuánto dará el equipo con Intel N150: ahí no se midió.
+
+### Para mirar: no se cambió
+- **Un renglón del libro sale cortado.** Con la batalla empezada, en Acuerdos dice «Hay una bata  jornada.». El nombre («Hay una batalla andando») y el valor («jornada 2») no caben juntos con el dibujo de la espada, y el libro recorta los dos. Se arregla acortando los textos en `tools/guerra/textos.py`; por ejemplo «Batalla» y «jornada 2». No se cambió porque es elegir palabras, y porque no vino otra banda para verlo en pantalla.
+- **La calidad Normal dibuja tres personas por grupo, igual que Máxima.** Solo Ligera dibuja una. Normal es la que tiene quien no eligió nada: un equipo chico que no pase a Ligera paga la batalla completa.
+- **Se puede perder yendo 6 a 1.** Pasó: con dos puestos y seis puntos, la batalla terminó por retirada («Tu gente ya no daba más»). La regla está bien, pero la mesa no muestra cuánta fuerza queda antes de tener que ceder.
+- **«Nadie mandó, y la aldea lo pasó mal. Heridos: 0».** Perdió sin un solo herido. Se lee raro.
+- **El aviso de la banda se encima con las ayudas de la derecha.** La segunda línea («libro en Acuerdos: la mesa de mando») queda sobre «Abre el plano: busca huecos ocultos».
+- **El aviso no se ve si llega con el libro abierto.** La primera banda llegó así y solo se supo al entrar a Acuerdos.
+- **El libro dice «Quiénes saldrían hoy 5» y en la mesa hay 6:** no cuenta a quien se cuida.
+- **Salir de la mesa con Esc deja en el mundo**, no en el libro.
+- **La página «Ahora» no nombra la banda** en «Lo siguiente».
+
+### Sin probar
+- **Ganar una batalla de verdad.** La única que se mandó se perdió. Después se adelantaron 19 días esperando otra y no vino. Quedan sin ver el aviso de victoria, lo que entrega la aldea y los heridos a dos días.
+- El equipo chico (Intel N150, 8 GB), el mando físico y dos jugadores.
+- El cuerno no se oyó: desde Code no hay sonido. Se leyó por los subtítulos.
+
+### Lo que quedó en el Lenovo
+- En `C:\dev\prueba-16\apartado`: los registros `registro-17.1-maxima.log` y `registro-17.1-ligera.log`, y la 17.1 probada en `mods-17.1-9d6c2ba`.
+- En «Prueba 17», el personaje de prueba quedó con una espada de hierro y el mundo con unos 27 días más.
+- El juego de verdad y sus mundos no se tocaron.
