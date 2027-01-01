@@ -466,3 +466,17 @@ Rama `animales` (`a6425d6`), que ya trae la 17.3 optimizada. Encargo corto: sin 
 - **La vaca:** una vaca puesta en la sabana se ve oscura y con pasto seco en el lomo, no como la de siempre. No se miró ninguna otra criatura.
 - **Junta:** `animales` quedó en `main` del Git privado, sin borrar ramas. No se publicó ni se firmó nada.
 - La copia `prueba-16` quedó con la 17.4; la 17.0 publicada está en su `apartado`. En «Prueba 17» quedó una vaca quieta en (−48, 70, 250).
+
+## Publicada: la 17.4, 01-01-2027
+El autor dijo «publica», para todos. Se siguió `guia/PUBLICAR-17.4.md` desde `main` (`9d54766`).
+
+| Qué | Cómo |
+| --- | --- |
+| JAR | `codecinis-17.4.jar`, de `armar.sh`: 23,5 MB, huella `63ac8ba05f70b1045e829c3104bc737d4d741e68914b756fd7173176f4c9ae59` |
+| Pruebas | `runGameTestServer`, una pasada: «All 551 required tests passed» |
+| Firma | `publica.sh` con ese `pruebas.log`, `tools/publicar/notas.txt` y `DATOS=5`. La 17.0 llevaba 4. Las tres notas se acortaron con el sí del autor: el publicador no deja pasar de 60 letras |
+| Parche | Desde la 17.0: 2,1 MB (`codecinis-17.0-a-17.4.parche`, huella `eac295701bdb0f2f8f05dbdf8e7c047629e712ec7900803bf9c0e91f77419200`) |
+| Publicado | `versiones/` de `juanaviles-byte/code-cinis`, en dos envíos: primero el JAR y el parche (`d3f38b2`), después el índice (`fecbd99`). Solo eso: ni el ZIP de instalar, ni mods de otros, ni la llave |
+| Comprobado | El JAR, el parche y el índice bajados de GitHub tienen la misma huella que los firmados |
+
+No se borró ninguna versión. Los mundos no se tocaron.
