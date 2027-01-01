@@ -1,6 +1,6 @@
 # Code Cinis: bitácora
 
-**Número 162, 01-01-2027. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
+**Número 163, 01-01-2027. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
 
 - **Las reglas del juego y de trabajo** están en el manifiesto. Aquí no se repiten.
 - **El detalle de cada cosa** está en su documento, que se nombra entre paréntesis.
@@ -26,9 +26,9 @@
 
 **La 17** quedó revisada por Code en el Lenovo, firmada y publicada el 31-12-2026 a las 18:14. Fuentes: rama `la-17`, confirmación `d1080ab`.
 
-**La 17.1** trae la mesa de mando del Canciller, su curso de seis lecciones y la edición de una sola clase. Está construida y probada en la nube, sin publicar. Fuentes: rama `mesa`.
+**La 17.1** trae la mesa de mando del Canciller, su curso de seis lecciones y la edición de una sola clase. Publicada dentro de la 17.4. Fuentes: rama `mesa`.
 
-**La 17.2** trae los libros del mundo, los suelos que se mezclan y la jalea. Lleva la 17.1 adentro: se prueban juntas. Está construida y probada en la nube, sin publicar. Fuentes: rama `libros`.
+**La 17.2** trae los libros del mundo, los suelos que se mezclan y la jalea. Lleva la 17.1 adentro: se prueban juntas. Publicada dentro de la 17.4. Fuentes: rama `libros`.
 
 - **89 textos que se encuentran y se leen:** los 41 libros nuevos, 30 de los antiguos y 18 cortos. Salen en cofres según el lugar, también en mundos ya creados. Lo leído queda en Mundo, «Libros leídos». Se ponen en un atril o en una estantería.
 - **Dos animales que llevan a un mineral:** el zorro escarba sobre el umbrío y la abeja pasa de largo sobre el ámbar de raíz.
@@ -36,14 +36,14 @@
 - **La mucosa y la miel son una masa:** se ven como una sola, más espesas donde hay más, y se hunden y tiemblan con quien las pisa. Cuánto rebotan no cambia.
 - **El sol en el agua** brilla en granos finos que aparecen y se van de a poco.
 
-**La 17.3** le saca provecho a la tarjeta del Lenovo. La pidió el autor el 01-01-2027. Solo en Máxima. Lleva adentro la 17.1 y la 17.2. Está construida y probada en la nube, sin publicar. Fuentes: rama `luz-4060`.
+**La 17.3** le saca provecho a la tarjeta del Lenovo. La pidió el autor el 01-01-2027. Solo en Máxima. Lleva adentro la 17.1 y la 17.2. Code la probó y la optimizó en el Lenovo. Publicada dentro de la 17.4. Fuentes: rama `luz-4060`.
 
 - **La luz rebota:** la lava tiñe la cueva, una pared roja tiñe lo de al lado y un vitral pinta el piso con el sol.
 - **Los faroles hacen sombra,** también con la gente y los animales.
 - **La materia tiene relieve,** con los mismos dibujos de siempre. El metal refleja con su color; lo pulido y el vidrio brillan; lo mojado brilla y se seca.
 - **El grimorio alumbra con el color de su clase,** igual de poco que antes.
 
-**La 17.4, cada criatura de su tierra.** La pidió el autor el 01-01-2027. Lleva adentro la 17.1, la 17.2 y la 17.3. Está construida y probada en la nube, sin publicar. Fuentes: rama `animales`.
+**La 17.4, cada criatura de su tierra.** La pidió el autor el 01-01-2027. Lleva adentro la 17.1, la 17.2 y la 17.3. **Publicada para todos el 01-01-2027,** en lugar de la 17.0. Fuentes: rama `animales`.
 
 - **29 tierras,** con sus tonos, su trazo y lo que les crece encima: pasto, flores, hielo, piedra, setas, brasas. Vale para todos los animales base y para 28 monstruos. La gente solo se embarra, se moja y se nieva. El Wither, el dragón y el Warden no cambian.
 - **Cada uno nace con el pelo de su lugar.** Una cría saca el de la madre (45 %), el del padre (45 %) o el del lugar (10 %). Si vive unos tres días en otra parte, lo muda. Uno de cada 64 sale muy claro o muy oscuro.
@@ -52,6 +52,17 @@
 - **Tienen costumbres:** el cerdo se revuelca en el barro, la gallina se baña en polvo, la vaca se rasca en un tronco. Cuentan el calor y la lluvia. No rompen ni ponen bloques.
 - **Los ítems tirados** se acuestan, se cubren de lo que haya, flotan y se ensucian. El objeto no cambia: se junta y se guarda igual.
 - **Las pieles se pintan en cada equipo** sobre el dibujo que esté puesto. Se apaga con «Mundo vivo».
+
+**La 17.5, casas donde caben dos y gente que habla.** La pidió el autor el 01-01-2027. Está construida y probada en la nube, sin publicar. Fuentes: rama `casas`.
+
+- **Puertas dobles:** de 310 puertas de las casas de aldea, ninguna era doble. Ahora lo son 308. El peldaño de la entrada también se hizo de dos.
+- **Pasos de adentro:** los huecos de un bloque entre cuartos se abrieron donde solo había muro.
+- **Escaleras de dos,** donde cabían. Doce casas parecidas siguen con una de uno: la segunda tapaba el paso a las camas.
+- **Camas a las que nadie llegaba:** en 24 edificios solo se subía por escala de mano, y los aldeanos no las suben. Ahora tienen escalera de verdad. En las dos torres del hongal se corrieron las camas.
+- **Los muebles dejan un pasillo de dos.** Cada casa conserva casi todo lo que tenía.
+- **Los mundos ya empezados también se arreglan,** cuando nadie mira ni duerme ahí. Cada arreglo va entero o no va: si alguien cambió uno de esos bloques, se respeta. **Cambia lo anterior:** antes, en esos mundos no se sacaba nada de lo que había.
+- **La gente habla en primera persona.** El libro narra; un vecino cuenta lo que vio o quién se lo contó, a su manera, según su carácter, su edad y lo que le tocó vivir. Vale también para lo que siente por el jugador y para las noticias de su aldea.
+- **Tres trigos en fila vuelven a ser pan, y tres cañas, papel.** El cordel de fibra los tapaba: ahora se hace en columna.
 
 ### El equipo
 
@@ -84,7 +95,7 @@
 - **Catorce tipos de aldea,** cada uno sacado de su lugar: caleta, cascada, cerro, copas, desierto, herreros, hongal, islas del viento, llanura, nieve, palafitos, sabana, socavón y taiga. Se entiende de dónde sale el agua, qué comen, qué les da el lugar, qué les falta y qué les preocupa. Nacen solo en terreno nuevo. Las aldeas de Minecraft quedan solo como respaldo, en terreno parejo donde la nuestra no cabe: cerca de una de cada doce. Las islas del viento son un hallazgo.
 - **Personas,** de doce a dieciocho por aldea: rol, rutina, familia, carácter, historia, penas y alegrías. Recuerdan lo que se les hizo y lo cuentan a su manera; se perdona con el tiempo o con gestos. Una persona decide por la aldea y vive en la alcaldía.
 - **Se puede ayudar:** subir agua, sembrar, pescar, tocar en la plaza, hacer la ronda de noche, jugar con los niños, acompañar a alguien triste y levantar algo.
-- **Cada casa es de quien vive ahí,** y cambia con lo que le pasa. En los mundos ya empezados no se saca nada de lo que hay.
+- **Cada casa es de quien vive ahí,** y cambia con lo que le pasa. En los mundos ya empezados solo se ensancha lo que nadie tocó.
 - **El mundo vivo,** en todos los biomas: los hongos se abren de noche y sueltan esporas de colores, el pasto se mece, y cada lugar se ve cuidado, cansado, corrupto o sanando. Cada bioma contesta distinto a cada tipo de magia. Se apaga en Ajustes.
 - **Señales:** lo que pasa viaja por la raíz, la piedra, el agua, el aire y la gente.
 - **El Canciller, con sus tres variantes:** Ley, Acuerdo y Señuelo. Se llega jugando. También hace tratos con la aldea entera, por medio de quien decide. El puente que se deja pasar no vuelve a ocurrir en esa aldea.
@@ -375,7 +386,7 @@ Aprobada el 29-12-2026.
 
 ### Ahora
 
-1. **Terminar la 17.3 en el Lenovo** y juntarle la 17.4, desde la rama `animales` (`guia/PARA-CODE-17.4.md`). Después, el evaluador la revisa antes de entregarla.
+1. **Poner la 17.5 en el Lenovo** (`guia/PARA-CODE-17.5.md`). No se publica hasta que el autor diga «publica».
 2. **El evaluador la revisa.** Después, el paquete completo para el segundo jugador.
 3. **El autor hace sus dos mundos para aprender** y dice qué no se entiende.
 5. **La tableta, al final,** todo de una vez. Se firma de nuevo y se instala desde cero, después de la 15.

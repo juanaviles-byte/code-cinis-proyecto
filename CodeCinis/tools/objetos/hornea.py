@@ -45,7 +45,8 @@ def sale(x,n): return {'item':x if ':' in x else 'codecinis:'+x,'count':n} if n>
 def forma(f,pat,key,que,n=1): pon(C+f'recipes/{f}.json',{'type':'minecraft:crafting_shaped','pattern':pat,'key':{k:ing(v) for k,v in key.items()},'result':sale(que,n)})
 def suelta(f,L,que,n=1): pon(C+f'recipes/{f}.json',{'type':'minecraft:crafting_shapeless','ingredients':[ing(x) for x in L],'result':sale(que,n)})
 q='codecinis:'
-suelta('objeto/cordel_de_fibra',['#codecinis:fibra']*3,'cordel_de_fibra',3); suelta('objeto/fieltro',['#minecraft:wool','#minecraft:wool','#codecinis:cuerda'],'fieltro',3)
+forma('objeto/cordel_de_fibra',['#','#','#'],{'#':'#codecinis:fibra'},'cordel_de_fibra',3); # en columna: en fila taparia el pan y el papel
+ suelta('objeto/fieltro',['#minecraft:wool','#minecraft:wool','#codecinis:cuerda'],'fieltro',3)
 forma('objeto/chapa_de_retazo',['NN','NC'],{'N':'#codecinis:pepita','C':'copper_ingot'},'chapa_de_retazo',2); forma('objeto/mesa_de_viaje',['PCP'],{'P':'crafting_table','C':'#codecinis:cuerda'} if False else {'P':'#minecraft:planks','C':'#codecinis:cuerda'},'mesa_de_viaje')
 suelta('objeto/barra_templada',[q+'cinisita',q+'cinisita','#codecinis:chapa_clara' if False else 'copper_ingot'],'barra_templada',2); suelta('objeto/barra_templada_hierro',[q+'cinisita',q+'cinisita','iron_ingot'],'barra_templada',3)
 forma('objeto/vidrio_de_vigilia',[' G ','GVG',' G '],{'G':'glass','V':q+'vigilita'},'vidrio_de_vigilia',4); suelta('objeto/pano_umbrio',[q+'umbrio','#codecinis:pano','#codecinis:pano'],'pano_umbrio',3)

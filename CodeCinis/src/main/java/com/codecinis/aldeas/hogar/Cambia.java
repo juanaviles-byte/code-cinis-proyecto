@@ -29,6 +29,8 @@ final class Cambia {
     /** Cada cinco segundos: una casa que espera, si no la mira nadie. Una cosa por dia y por casa. */
     static void revisa(ServerLevel l) {
         if (Hogares.van() > 0) return; Guarda g = Guarda.de(l); int hoy = Memoria.dia(l.getServer());
+        // Las que ya estaban amuebladas: si les falta ensancharse, se hace y se acomodan sus muebles en lo que queda libre. Una por vez.
+        for (Casita c : Hogares.casitas()) { Hogar h = g.casas.get(c.clave()); if (h == null || h.ancha || h.estado == Hogar.NADA || !Hogares.cargada(l, c)) continue; if (!Ensancha.falta(l, c)) { h.ancha = true; g.setDirty(); continue; } if (!nadieMira(l, c) || Hogares.duermen(l, c)) continue; if (h.estado != Hogar.HECHA) { Ensancha.hace(l, c); h.ancha = true; g.setDirty(); } else Hogares.empieza(new Faena(l, g, c, h, Faena.Que.OTRA_VEZ, "", null)); return; }
         for (Casita c : Hogares.casitas()) { Hogar h = g.casas.get(c.clave()); if (h == null || h.espera.isEmpty() || !Hogares.cargada(l, c) || !nadieMira(l, c)) continue; String k = h.espera.get(0);
             if (k.equals("casa")) { h.espera.remove(0); g.setDirty(); Hogares.empieza(new Faena(l, g, c, h, Faena.Que.OTRA_VEZ, "", null)); return; } if (h.dia == hoy) continue; h.espera.remove(0); h.dia = hoy; g.setDirty(); if (h.veces >= TOPE) continue; String[] q = k.split(":");
             for (Libro.Cambio x : Datos.libro.cambios) if (x.que().equals(q[0]) && (x.si().isEmpty() || q.length > 1 && x.si().equals(q[1]))) { Hogares.empieza(new Faena(l, g, c, h, Faena.Que.SUMA, x.grupo(), x.hace())); return; } }

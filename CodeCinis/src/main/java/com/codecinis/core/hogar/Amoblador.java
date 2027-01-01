@@ -12,6 +12,7 @@ public final class Amoblador {
     private static final int[] DX = {0, 1, 0, -1}, DZ = {-1, 0, 1, 0};
     private final Casa c; private final Quien q; private final Libro l; private final Tipo t; private final Estilo e; private final Map<String, Integer> vistos; private final Random r; private final Plan plan = new Plan();
     /** 0 libre, 1 choca, 2 se puede pisar. */ private final byte[] ocupa; private final boolean[] guarda, sabido; private final int[] marca; private int vuelta; private final int[] cola; private final Map<String, Integer> puestos = new HashMap<>(); private final Set<Integer> tomadas = new HashSet<>();
+    /** Delante de puertas, huecos y escaleras, y cuanto lugar para dos habia al empezar, por cuarto. */ private boolean[] guarda0; private Map<Cuarto, Integer> anchos0; /** Para comparar en las pruebas. */ public static boolean deADos = true;
     private final List<int[]> entradas = new ArrayList<>(), debe = new ArrayList<>(); private int marcos;
     private static final int MARCOS = 4;
 
@@ -59,14 +60,27 @@ public final class Amoblador {
             for (int s = -1; s <= 1; s += 2) if (c.dentro(x, y + s, z)) { int j = c.i(x, y + s, z); if (marca[j] != vuelta && (p || c.que(x, y + s, z) == Casa.PASO) && libre(x, y + s, z)) { marca[j] = vuelta; cola[n++] = j; } } }
         return n;
     }
+    /** Cuanto queda por donde caben dos: cuadrados de dos por dos a los que se llega, tambien de a dos, desde una puerta o una escalera. Uno por cuarto. */
+    private Map<Cuarto, Integer> anchos() {
+        Map<Cuarto, Integer> n = new HashMap<>(); boolean[] ya = new boolean[c.celdas()]; int[] q = new int[c.celdas()]; int k = 0, m = 0; for (int i = 0; i < c.celdas(); i++) { int x = i % c.X, z = i / c.X % c.Z, y = i / (c.X * c.Z); if (par(x, y, z) && (guarda0[i] || guarda0[c.i(x + 1, y, z)] || guarda0[c.i(x, y, z + 1)] || guarda0[c.i(x + 1, y, z + 1)])) { ya[i] = true; q[m++] = i; } }
+        while (k < m) { int i = q[k++], x = i % c.X, z = i / c.X % c.Z, y = i / (c.X * c.Z); for (Cuarto u : c.cuartos) if (y == u.y1() && x >= u.x1() && x < u.x2() && z >= u.z1() && z < u.z2()) n.merge(u, 1, Integer::sum); for (int d = 0; d < 4; d++) { int a = x + DX[d], b = z + DZ[d]; if (!par(a, y, b) || ya[c.i(a, y, b)]) continue; ya[c.i(a, y, b)] = true; q[m++] = c.i(a, y, b); } } return n;
+    }
+    private boolean par(int x, int y, int z) { return c.dentro(x, y, z) && c.dentro(x + 1, y, z + 1) && pisa(x, y, z) && pisa(x + 1, y, z) && pisa(x, y, z + 1) && pisa(x + 1, y, z + 1); }
+    /** Si en cada cuarto sigue quedando un lugar donde caben dos y por donde llegar de a dos. Donde nunca lo hubo, no se pide. */
+    private boolean holgado() { if (anchos0 == null || !deADos) return true; Map<Cuarto, Integer> n = anchos(); for (Cuarto u : c.cuartos) if (n.getOrDefault(u, 0) < Math.min(anchos0.getOrDefault(u, 0), 2)) return false; return true; }
     private boolean llega(int[] p) { return marca[c.i(p[0], p[1], p[2])] == vuelta; }
 
     private void prepara() {
         // Se entra por las puertas. Si no hay ninguna (una seta abierta, una cueva), por el rincon mas grande.
         for (int y = 0; y < c.Y; y++) for (int z = 0; z < c.Z; z++) for (int x = 0; x < c.X; x++) { byte b = c.que(x, y, z); if (b != Casa.PUERTA && b != Casa.PASO) continue; if (b == Casa.PUERTA && c.que(x, y - 1, z) != Casa.PUERTA) entradas.add(new int[]{x, y, z});
             // Delante de una puerta y junto a una escalera no va nada.
-            for (int d = 0; d < 4; d++) for (int s = 0; s < 2; s++) { int a = x + DX[d], f = z + DZ[d]; if (c.dentro(a, y + s, f) && c.que(a, y + s, f) == Casa.AIRE && c.cuarto(a, y + s, f) != null) guarda[c.i(a, y + s, f)] = true; } if (b == Casa.PASO) for (int s = 1; s < 3; s++) if (c.dentro(x, y + s, z)) guarda[c.i(x, y + s, z)] = true; }
+            for (int d = 0; d < 4; d++) for (int s = 0; s < 2; s++) { int a = x + DX[d], f = z + DZ[d]; if (c.dentro(a, y + s, f) && c.que(a, y + s, f) == Casa.AIRE && c.cuarto(a, y + s, f) != null) guarda[c.i(a, y + s, f)] = true; } if (b == Casa.PASO) for (int s = 1; s < 3; s++) if (c.dentro(x, y + s, z)) guarda[c.i(x, y + s, z)] = true;
+            // Detras de una puerta, dos pasos libres: uno entra mientras otro sale.
+            if (b == Casa.PUERTA) for (int d = 0; d < 4; d++) for (int s = 0; s < 2; s++) { int a = x + DX[d] * 2, f = z + DZ[d] * 2; if (c.dentro(a, y + s, f) && c.que(a, y + s, f) == Casa.AIRE && c.cuarto(a, y + s, f) != null && c.que(x + DX[d], y + s, z + DZ[d]) == Casa.AIRE) guarda[c.i(a, y + s, f)] = true; } }
+        // Un hueco en un muro de adentro es un paso: delante no va nada.
+        for (Cuarto k : c.cuartos) for (int z = k.z1() - 1; z <= k.z2() + 1; z++) for (int x = k.x1() - 1; x <= k.x2() + 1; x++) { int y = k.y1(); if (!c.dentro(x, y, z) || c.que(x, y, z) != Casa.AIRE || c.cuarto(x, y, z) != null || !pisa(x, y, z)) continue; for (int d = 0; d < 4; d++) for (int s = 0; s < 2; s++) { int a = x + DX[d], f = z + DZ[d]; if (c.dentro(a, y + s, f) && c.que(a, y + s, f) == Casa.AIRE && c.cuarto(a, y + s, f) != null) guarda[c.i(a, y + s, f)] = true; } }
         if (entradas.isEmpty()) { int mejor = 0; int[] de = null; for (Cuarto k : c.cuartos) for (int z = k.z1(); z <= k.z2(); z++) for (int x = k.x1(); x <= k.x2(); x++) if (pisa(x, k.y1(), z) && marca[c.i(x, k.y1(), z)] == 0) { entradas.clear(); entradas.add(new int[]{x, k.y1(), z}); int n = camina(); if (n > mejor) { mejor = n; de = entradas.get(0); } } entradas.clear(); if (de != null) entradas.add(de); }
+        guarda0 = guarda.clone(); anchos0 = anchos();
         camina(); for (int[] p : c.puntos) if (c.dentro(p[0], p[1], p[2]) && llega(p)) { debe.add(p); guarda[c.i(p[0], p[1], p[2])] = true; } for (int[] p : List.copyOf(entradas)) if (llega(p)) debe.add(p);
         for (int i = 0; i < c.celdas(); i++) { sabido[i] = marca[i] == vuelta; int x = i % c.X, z = i / c.X % c.Z, y = i / (c.X * c.Z); if (sabido[i] && c.que(x, y, z) == Casa.PASO) debe.add(new int[]{x, y, z}); }
         for (Cuarto k : c.cuartos) for (int z = k.z1(); z <= k.z2(); z++) for (int x = k.x1(); x <= k.x2(); x++) if (pisa(x, k.y1(), z)) plan.suelo++;
@@ -165,7 +179,7 @@ public final class Amoblador {
             boolean su = Bloque.suave(w); ocupa[i] = (byte) (su ? 2 : 1); toco.add(i); if (!su && h == v.k.y1() && !(ancla && w.contains("part="))) choca++; ps.add(new Plan.Puesto(x, h, z, w, ex, n)); }
         if (!suelo) { camina(); boolean mal = false; for (int[] p : debe) if (!llega(p)) { mal = true; break; } for (int[] p : ac) if (sabido[c.i(p[0], p[1], p[2])] && !llega(p)) { mal = true; break; }
             // Tampoco se encierra un pedazo de casa detras de un mueble.
-            int perdidas = 0; if (!mal) for (int z = v.k.z1(); z <= v.k.z2(); z++) for (int x = v.k.x1(); x <= v.k.x2(); x++) if (sabido[c.i(x, v.k.y1(), z)] && pisa(x, v.k.y1(), z) && marca[c.i(x, v.k.y1(), z)] != vuelta) perdidas++; if (mal || perdidas > 1) { for (int i : toco) ocupa[i] = 0; return false; } }
+            int perdidas = 0; if (!mal) for (int z = v.k.z1(); z <= v.k.z2(); z++) for (int x = v.k.x1(); x <= v.k.x2(); x++) if (sabido[c.i(x, v.k.y1(), z)] && pisa(x, v.k.y1(), z) && marca[c.i(x, v.k.y1(), z)] != vuelta) perdidas++; if (!mal && choca > 0 && !holgado()) mal = true; if (mal || perdidas > 1) { for (int i : toco) ocupa[i] = 0; return false; } }
         for (int[] p : ac) { /* a donde ya no se llegaba, no se le pide */ if (sabido[c.i(p[0], p[1], p[2])]) debe.add(p); guarda[c.i(p[0], p[1], p[2])] = true; if (p[1] + 1 < c.Y) guarda[c.i(p[0], p[1] + 1, p[2])] = true; }
         for (Plan.Puesto p : ps) { plan.puestos.add(p); if (p.bloque().startsWith(Bloque.MARCO)) marcos++; int f = Bloque.luz(p.bloque()); if (f > 0) c.luces.add(new int[]{p.x(), p.y(), p.z(), f}); } plan.conjuntos.add(s.id); puestos.merge(s.id, 1, Integer::sum); plan.ocupado += choca; if (s.cama && !ancla) plan.camas.addAll(cabezas); return true;
     }

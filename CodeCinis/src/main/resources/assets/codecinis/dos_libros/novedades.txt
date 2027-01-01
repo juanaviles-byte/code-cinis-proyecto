@@ -31,6 +31,8 @@ interfaz|Tu clase en la pantalla|La barra, el inventario y el menú cambian con 
 portadores|Los otros libros|Lo que haces cambia cómo se llevan entre ellos. A veces uno viene a pedirte algo.
 libros|Libros por el mundo|Alguien los dejó en casas, tabernas, barcos y minas. Lo que lees queda aquí, en Mundo. No todos cuentan lo mismo.
 rastros|Síguelos|Un zorro que escarba y una abeja que pasa de largo saben algo que tú no. Al zorro, de lejos o agachado.
+casas_anchas|Casas donde caben dos|Las casas de aldea tienen puertas dobles, pasos más anchos y escaleras hasta cada cama. Las de tu mundo se arreglan solas.
+voces|La gente habla de lo suyo|Un vecino cuenta lo que vio, o quién se lo contó, a su manera y según lo que ha vivido. Háblale agachado.
 pelajes|Cada uno de su tierra|Animales y monstruos llevan el pelo de donde nacieron. Se embarran, se nievan y se sacuden. Lo que queda tirado también se ensucia.
 rebota|La luz toca las cosas|En Máxima, un farol hace sombra, la lava tiñe la cueva y un vitral pinta el piso. Cada materia brilla a su manera.
 orillas|Suelos que se mezclan|La arena entra en el pasto y la nieve en la piedra, con el borde deshecho. La mucosa y la miel se hunden y tiemblan.

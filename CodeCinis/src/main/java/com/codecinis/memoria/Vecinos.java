@@ -1,6 +1,6 @@
 package com.codecinis.memoria;
 
-import com.codecinis.aldeas.Tratos;
+import com.codecinis.aldeas.*;
 import com.codecinis.core.memoria.*;
 import com.codecinis.hilo.Hilo;
 import com.codecinis.lugares.Lugares;
@@ -40,13 +40,21 @@ final class Vecinos {
     private static Villager cerca(ServerPlayer p, int ser) { return p.serverLevel().getEntity(ser) instanceof Villager v && v.isAlive() && v.distanceToSqr(p) < 36 ? v : null; }
     private static void dice(ServerPlayer p, String clave, String... con) { CompoundTag t = new CompoundTag(); t.putString("que", "dice"); t.putString("c", clave); if (con.length > 0) { ListTag l = new ListTag(); for (String s : con) l.add(StringTag.valueOf(s)); t.put("a", l); } Hilo.a(p, "memoria", t); }
     private static void dice(ServerPlayer p, Cronica c, Pagina.Nota n) { CompoundTag t = Vista.nota(c, n); t.putString("que", "dice"); Hilo.a(p, "memoria", t); }
+    /** Lo dice esa persona, con su nombre. */ private static void dice(ServerPlayer p, Villager v, String clave) { habla(p, v, List.of(new Voz.Frase("codecinis.vecino." + clave, List.of()))); }
+    private static void habla(ServerPlayer p, Villager v, List<Voz.Frase> son) { Tratos.dicen(p, v, son.stream().map(x -> { CompoundTag t = new CompoundTag(); t.putString("c", x.clave()); if (!x.con().isEmpty()) { ListTag l = new ListTag(); for (String s : x.con()) l.add(StringTag.valueOf(s)); t.put("a", l); } return t; }).toList()); }
+    static Voz.Boca boca(Villager v) { Persona x = Persona.de(v); return new Voz.Boca(x.rol(), x.como(), x.pasado()); }
+    /** Un hecho, contado por quien lo vio o lo supo. El libro lo anota a su manera; aqui habla la persona. */
+    private static void cuenta(ServerPlayer p, Villager v, Cronica c, Hecho h, int hoy) {
+        UUID u = v.getUUID(), yo = p.getUUID(); Saber s = c.sabe(u, h.n); List<String> con = List.of(h.dato, h.sujetos.isEmpty() ? "" : c.nombre(h.sujetos.get(0)), c.nombre(h.quien)); String k = Memoria.clave(h, "o"), de = s == null || s.visto || s.fuente == null || s.fuente.equals(u) ? "" : c.nombre(s.fuente); boolean tuyo = h.sujetos.contains(yo);
+        List<Voz.Frase> l = Voz.cuenta(boca(v), k.substring("codecinis.cronica.o.".length()), s != null && s.visto, h.sujetos.contains(u), tuyo, de, con, (int) (h.n + hoy)); if (l.isEmpty()) dice(p, c, new Pagina.Nota(hoy, Memoria.clave(h, tuyo ? "s" : "o"), con, u)); else habla(p, v, l);
+    }
     private static void suena(Villager v, SoundEvent s) { v.level().playSound(null, v.blockPosition(), s, SoundSource.NEUTRAL, .9F, v.getVoicePitch()); }
     private static Escena cercana(ServerLevel l, Cronica c, BlockPos b) { for (Escena e : c.escenas) if (e.mundo.equals(l.dimension().location().toString()) && BlockPos.of(e.puerta).closerThan(b, LEJOS)) return e; return null; }
 
     /** Lo mira, y dice que se puede hacer con el. La rueda la dibuja el juego de quien pregunta. */
     static void habla(ServerPlayer p, int ser) { Villager v = cerca(p, ser); if (v != null && !v.isSleeping() && !v.isBaby() && com.codecinis.canciller.Posta.habla(p, v)) return; conversa(p, ser); }
     static void conversa(ServerPlayer p, int ser) {
-        Villager v = cerca(p, ser); if (v == null) return; com.codecinis.aprende.Aprende.hizo(p, "habla"); Cronica c = Memoria.de(p.server); UUID u = v.getUUID(), yo = p.getUUID(); Memoria.llama(c, v); if (v.isSleeping()) { dice(p, "codecinis.vecino.duerme"); return; } v.getLookControl().setLookAt(p); Escena e = c.escena(u), aqui = e != null ? e : cercana(p.serverLevel(), c, v.blockPosition()); int fe = c.lazo(u, yo, Lazo.CONFIANZA);
+        Villager v = cerca(p, ser); if (v == null) return; com.codecinis.aprende.Aprende.hizo(p, "habla"); Cronica c = Memoria.de(p.server); UUID u = v.getUUID(), yo = p.getUUID(); Memoria.llama(c, v); if (v.isSleeping()) { dice(p, v, "duerme"); return; } v.getLookControl().setLookAt(p); Escena e = c.escena(u), aqui = e != null ? e : cercana(p.serverLevel(), c, v.blockPosition()); int fe = c.lazo(u, yo, Lazo.CONFIANZA);
         ListTag l = new ListTag(); List<String> suyas = Tratos.suma(p, v); for (String s : suyas) l.add(StringTag.valueOf(s)); if (v.isBaby()) { if (l.isEmpty()) return; } else { if (!Tratos.aparta(p, v)) l.add(StringTag.valueOf("pregunta")); l.add(StringTag.valueOf("trato")); if (PUERTA && suyas.size() < 5 && !Tratos.aparta(p, v) && (aqui == null || e == null && aqui.sinAprendiz)) l.add(StringTag.valueOf("ensena")); if (e != null && u.equals(e.aprendiz) && e.puedePedir(c, yo)) { if (e.orden != Escena.PUERTA) l.add(StringTag.valueOf("puerta")); if (e.orden != Escena.GENTE) l.add(StringTag.valueOf("gente")); } if (e != null && u.equals(e.guardia) && e.ocurrio() && c.sabe(yo, e.salva) != null && c.sabe(u, e.salva) == null) l.add(StringTag.valueOf("cuenta")); for (String s : com.codecinis.canciller.Posta.suma(p, v)) l.add(StringTag.valueOf(s)); if (l.size() < 8) l.add(StringTag.valueOf("cronica")); } int siente = suyas.isEmpty() ? fe : Tratos.siente(p, v);
         CompoundTag t = new CompoundTag(); t.putString("que", "rueda"); t.putInt("ser", ser); t.putString("nombre", c.nombre(u)); t.putString("rol", e == null ? Tratos.rol(v) : e.rol(u)); t.putString("cara", siente <= -25 ? "mal" : siente < 0 ? "lejos" : siente >= 20 ? "bien" : "nada"); t.put("hay", l); Hilo.a(p, "memoria", t); suena(v, siente < 0 ? SoundEvents.VILLAGER_NO : SoundEvents.VILLAGER_AMBIENT);
     }
@@ -58,29 +66,29 @@ final class Vecinos {
             case "trato" -> trato(p, v, c);
             case "reten", "repara", "pacto" -> { com.codecinis.canciller.Posta.pide(p, v, cual); return; }
             case "ensena" -> { if (!PUERTA) return; if (fe <= -30) { no(p, v, "nohabla"); return; } ensena(p, v, c, hoy); }
-            case "puerta", "gente" -> { if (e == null || !u.equals(e.aprendiz)) return; if (e.pide(c, yo, cual.equals("puerta") ? Escena.PUERTA : Escena.GENTE, hoy)) { dice(p, "codecinis.vecino.pedido." + cual); suena(v, SoundEvents.VILLAGER_YES); } }
-            case "cuenta" -> { if (e == null || !u.equals(e.guardia) || c.sabe(yo, e.salva) == null || c.sabe(u, e.salva) != null) return; if (c.cuenta(yo, u, e.salva, hoy)) { c.siente(u, yo, Lazo.RESPETO, 8, e.salva, hoy); dice(p, "codecinis.vecino.contado"); suena(v, SoundEvents.VILLAGER_YES); } else no(p, v, "nocree"); }
+            case "puerta", "gente" -> { if (e == null || !u.equals(e.aprendiz)) return; if (e.pide(c, yo, cual.equals("puerta") ? Escena.PUERTA : Escena.GENTE, hoy)) { dice(p, v, "pedido." + cual); suena(v, SoundEvents.VILLAGER_YES); } }
+            case "cuenta" -> { if (e == null || !u.equals(e.guardia) || c.sabe(yo, e.salva) == null || c.sabe(u, e.salva) != null) return; if (c.cuenta(yo, u, e.salva, hoy)) { c.siente(u, yo, Lazo.RESPETO, 8, e.salva, hoy); dice(p, v, "contado"); suena(v, SoundEvents.VILLAGER_YES); } else no(p, v, "nocree"); }
             // Lo demas es de la vida de cada quien: su oficio, su historia y su aldea.
             default -> { Tratos.di(p, v, cual); return; }
         }
         Vista.manda(p);
     }
-    private static void no(ServerPlayer p, Villager v, String c) { dice(p, "codecinis.vecino." + c); suena(v, SoundEvents.VILLAGER_NO); }
+    private static void no(ServerPlayer p, Villager v, String c) { dice(p, v, c); suena(v, SoundEvents.VILLAGER_NO); }
     /** Una cosa por vez: primero lo de la puerta, despues lo mas nuevo que quien pregunta no sepa. */
     private static void pregunta(ServerPlayer p, Villager v, Cronica c, int hoy) {
-        UUID u = v.getUUID(), yo = p.getUUID(); for (Escena e : c.escenas) { long n = e.cuenta(c, u, yo); if (n == 0) { if (e.calla(c, u, yo)) { dice(p, "codecinis.vecino.losotros"); suena(v, SoundEvents.VILLAGER_AMBIENT); return; } continue; } String k = e.oye(c, u, yo, n, hoy); if (k.isEmpty()) continue; dice(p, c, new Pagina.Nota(hoy, k, List.of(), u)); suena(v, SoundEvents.VILLAGER_YES); return; }
-        for (Hecho h : c.sabidos(u)) { if (c.sabe(yo, h.n) != null || deEscena(c, h) || !Memoria.cuenta(v, p, h.n)) continue; dice(p, c, new Pagina.Nota(hoy, Memoria.clave(h, h.sujetos.contains(yo) ? "s" : "o"), List.of(h.dato, h.sujetos.isEmpty() ? "" : c.nombre(h.sujetos.get(0)), c.nombre(h.quien)), u)); suena(v, SoundEvents.VILLAGER_YES); return; }
-        dice(p, "codecinis.vecino.nada"); suena(v, SoundEvents.VILLAGER_AMBIENT);
+        UUID u = v.getUUID(), yo = p.getUUID(); for (Escena e : c.escenas) { long n = e.cuenta(c, u, yo); if (n == 0) { if (e.calla(c, u, yo)) { dice(p, v, "losotros"); suena(v, SoundEvents.VILLAGER_AMBIENT); return; } continue; } String k = e.oye(c, u, yo, n, hoy); if (k.isEmpty()) continue; habla(p, v, List.of(Voz.puerta(k, c.escena(u) == null ? "" : e.rol(u)))); suena(v, SoundEvents.VILLAGER_YES); return; }
+        for (Hecho h : c.sabidos(u)) { if (c.sabe(yo, h.n) != null || deEscena(c, h) || !Memoria.cuenta(v, p, h.n)) continue; cuenta(p, v, c, h, hoy); suena(v, SoundEvents.VILLAGER_YES); return; }
+        dice(p, v, "nada"); suena(v, SoundEvents.VILLAGER_AMBIENT);
     }
     /** El hecho de mas peso que ocurrio por aqui y que ese jugador no sabe. Quien es mayor lo sabe aunque nadie se lo haya contado a el. */
     static boolean relata(ServerPlayer p, Villager v) {
         Cronica c = Memoria.de(p.server); int hoy = Memoria.dia(p.server); String z = Lugares.clave(v.level(), v.blockPosition()); Hecho m = null; int gana = -1; for (Hecho h : c.hechos()) if (h.zona.equals(z) && !h.es(Hecho.INTIMO) && !deEscena(c, h) && c.sabe(p.getUUID(), h.n) == null) { int k = (h.es(Hecho.HITO) ? 100000 : 0) + h.dia; if (k > gana) { gana = k; m = h; } }
-        if (m == null) return false; c.oye(v.getUUID(), m.n, hoy); if (!Memoria.cuenta(v, p, m.n)) return false; dice(p, c, new Pagina.Nota(hoy, Memoria.clave(m, m.sujetos.contains(p.getUUID()) ? "s" : "o"), List.of(m.dato, m.sujetos.isEmpty() ? "" : c.nombre(m.sujetos.get(0)), c.nombre(m.quien)), v.getUUID())); Vista.manda(p); return true;
+        if (m == null) return false; c.oye(v.getUUID(), m.n, hoy); if (!Memoria.cuenta(v, p, m.n)) return false; cuenta(p, v, c, m, hoy); Vista.manda(p); return true;
     }
     private static boolean deEscena(Cronica c, Hecho h) { return Set.of("ensena_puerta", "deja_puesto", "salva_viajera", "avisa_y_sale", "se_queda", "ordena_puerta", "ordena_gente").contains(h.tipo); }
     /** Lo que mas pesa entre los dos, y por que. */
     private static void trato(ServerPlayer p, Villager v, Cronica c) {
-        Lazo l = c.lazo(v.getUUID(), p.getUUID()); int f = -1; if (l != null) for (int i = 0; i < Lazo.FACETAS; i++) if (l.valor[i] != 0 && (f < 0 || Math.abs(l.valor[i]) > Math.abs(l.valor[f]))) f = i; if (f < 0) { dice(p, "codecinis.vecino.trato.nada"); return; } String k = Memoria.Faceta.values()[f].name().toLowerCase(Locale.ROOT); dice(p, "codecinis.vecino.trato." + k + (l.valor[f] > 0 ? ".mas" : ".menos"), l.porque[f].isEmpty() ? "" : "@codecinis.vecino.porque." + l.porque[f]); suena(v, l.valor[f] > 0 == (f != Lazo.TEMOR) ? SoundEvents.VILLAGER_YES : SoundEvents.VILLAGER_NO);
+        Lazo l = c.lazo(v.getUUID(), p.getUUID()); int f = -1; if (l != null) for (int i = 0; i < Lazo.FACETAS; i++) if (l.valor[i] != 0 && (f < 0 || Math.abs(l.valor[i]) > Math.abs(l.valor[f]))) f = i; Voz.Boca b = boca(v); if (f < 0) { habla(p, v, List.of(Voz.siente(b, "", true))); return; } List<Voz.Frase> q = new ArrayList<>(List.of(Voz.siente(b, Memoria.Faceta.values()[f].name().toLowerCase(Locale.ROOT), l.valor[f] > 0))); if (!l.porque[f].isEmpty()) q.add(new Voz.Frase("codecinis.vecino.porque." + l.porque[f], List.of())); habla(p, v, q); suena(v, l.valor[f] > 0 == (f != Lazo.TEMOR) ? SoundEvents.VILLAGER_YES : SoundEvents.VILLAGER_NO);
     }
     /** Charlaron entre ellos: uno le cuenta al otro lo ultimo que el otro no sabe. Una vez al dia por pareja. */
     static void charlan(Villager a, Villager b) {
@@ -98,7 +106,7 @@ final class Vecinos {
         otros.sort(Comparator.comparingDouble((Villager q) -> q.distanceToSqr(Vec3.atCenterOf(puerta)) - (es(q, true) ? 100 : 0))); Villager g = otros.remove(0); otros.sort(Comparator.comparingDouble((Villager q) -> -q.distanceToSqr(Vec3.atCenterOf(puerta)) - (es(q, false) ? 1600 : 0) - (q.getVillagerData().getProfession() == VillagerProfession.NONE ? 100 : 0))); Villager w = otros.get(0);
         Escena e = Escena.ensena(c, new Escena(Lugares.clave(l, b), l.dimension().location().toString(), b.asLong(), v.getUUID(), g.getUUID(), w.getUUID(), p.getUUID(), hoy), hoy); if (e == null) return;
         for (Villager q : List.of(v, g, w)) { Memoria.llama(c, q); CompoundTag t = new CompoundTag(); t.putString("rol", e.rol(q.getUUID())); t.putLong("puerta", e.puerta); q.getPersistentData().put(SENA, t); }
-        Va va = new Va(); va.e = e; va.a = lugares(l, e)[0]; va.mira = Vec3.atCenterOf(b); va.hasta = l.getGameTime() + 240; manda(v, va); dice(p, "codecinis.vecino.ensenado"); suena(v, SoundEvents.VILLAGER_YES);
+        Va va = new Va(); va.e = e; va.a = lugares(l, e)[0]; va.mira = Vec3.atCenterOf(b); va.hasta = l.getGameTime() + 240; manda(v, va); dice(p, v, "ensenado"); suena(v, SoundEvents.VILLAGER_YES);
     }
     /** Hay gente de otro mod con cuerpo de hombre o de mujer. Si se sabe, el guardia y la viajera calzan con su nombre. */
     private static boolean es(Villager v, boolean guardia) { String k = EntityType.getKey(v.getType()).getPath(); return k.contains("female") ? !guardia : k.contains("male") && guardia; }

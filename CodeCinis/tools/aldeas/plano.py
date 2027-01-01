@@ -1,7 +1,7 @@
 """El mapa de una aldea visto desde arriba. Aqui se dibujan calles, plazas, solares, canales y campos; Java lo lleva al terreno.
 Una ZONA tiene una sola altura (plaza, solar, campo, tramo de canal). Una CALLE va por pasos: cada paso sube o baja medio bloque, o uno si es escalera."""
 import json,os,math,random,heapq,itertools
-AQUI=os.path.dirname(os.path.abspath(__file__)); DATOS=os.path.join(AQUI,'../src/main/resources/data/codecinis/')
+AQUI=os.path.dirname(os.path.abspath(__file__)); DATOS=os.path.join(AQUI,'../../src/main/resources/data/codecinis/')
 class Plano:
     def __init__(s,id,tipo,W,D,semilla=1,**k):
         s.id,s.tipo,s.W,s.D=id,tipo,W,D; from guarda import CAJAS; s.cajas=CAJAS; s.s=[[' ']*W for _ in range(D)]; s.n=[[-1]*W for _ in range(D)]; s.letras={' ':dict(tipo='nada')}; s.zonas=[]; s.pasos=[]; s.solares=[]; s.cosas=[]; s.motivos={}; s.gente=[]; s.grupos={}; s.extra=k; s.R=random.Random(semilla); s.temblor=0; s.fijo_='fijo' in k; s.red=None; s.sueltas=set(); s.orden=[]; s.cerro={}; s.ocupa={}; s.duras=[]

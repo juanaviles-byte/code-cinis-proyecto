@@ -10,6 +10,8 @@ def pieza(tipo,nombre,o,es=None):
     elif pu: fr=(pu[0][0],pu[0][1]-1,pu[0][2]+1)
     else: fr=(max(k[0] for k in v)//2,0,max(k[2] for k in v))
     cu=m.get('cuartos') or [c[:6]+['estar'] for c in A.cuartos(v)]
+    if cu:   # puertas dobles, pasos y escaleras de dos: lo mismo que se hizo con las que ya estaban
+        import ensancha; c=ensancha.Casa(v,cu); c.todo(); v.clear(); v.update({k:b for k,b in c.v.items() if b is not None}); o.une(); pu=A.puertas(v); cam=A.camas(v)
     if 'punto' in m: pt=m['punto']
     elif cu:
         c=max(cu,key=lambda c:((c[6]!='dormir'),-c[1],(c[3]-c[0])*(c[5]-c[2]))); L=[(x,c[1],z) for x in range(c[0],c[3]+1) for z in range(c[2],c[5]+1) if v.get((x,c[1],z)) in(None,'air') and v.get((x,c[1]-1,z)) not in(None,'air')]; pt=min(L,key=lambda k:abs(k[0]-(c[0]+c[3])/2)+abs(k[2]-(c[2]+c[5])/2)) if L else (c[0],c[1],c[2])
