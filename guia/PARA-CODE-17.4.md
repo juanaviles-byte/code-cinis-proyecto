@@ -7,7 +7,9 @@ Rama `animales`. **Ya trae adentro tu 17.3 optimizada** (`5fab709`), la 17.2 y l
 1. Si tienes algo sin subir, guárdalo y júntalo con esta rama. Si no, basta con bajarla.
 2. Compila con `armar.sh`.
 3. Abre el juego una vez, en la copia: que entre al mundo y que una vaca cerca no se vea como la de siempre.
-4. Corre `/codecinis_luz mide` en la aldea de noche, una vez, con animales a la vista. Si baja de 144 cuadros, dilo. Nada más.
+4. Junta `animales` en `main` del Git privado y súbelo. No borres ramas.
+
+Gasta lo mínimo: no corras la suite, no midas, no revises el código y no uses agentes. En la nube: 551 pruebas de servidor, 550 bien. La otra (`elZorroEscarbaSobreElUmbrio`) pasa sola: en la suite el zorro eligió una veta que dejó otra sala.
 
 De tu informe se corrigió una cosa: la luna en cuevas de más de 28 bloques. Es una línea de `mundo.fsh`, en la parte del sol por las ventanas.
 
