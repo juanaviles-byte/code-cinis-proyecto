@@ -124,7 +124,7 @@ void main() {
         float gd = clamp(dot(N3, D), -.6, .6); vec3 x = R * (1.0 + gd * 1.3) + fa.rgb * fa.a * 3.2 * (1.0 + gd * 1.5); /* varias luces juntas no queman */ float xl = dot(x, LUMA); x /= 1.0 + xl * .9; xl /= 1.0 + xl * .9; c *= mix(vec3(1), clamp(x / max(xl, 1e-4), .3, 2.0), .45 * noche * step(float(que == 5), .5) * xl / (xl + .25));
         c += base * x * mix(.80, .07, dia) / (1.0 + t * 2.5);
         // El sol o la luna que entra por una ventana. Si paso por un vitral, pinta el piso.
-        float cae = deBloque(N) ? dot(N2, ASTRO) : .5; if (dentro > .5 && SOMBRA > .02 && cae > .02) { vec3 v = S + N * .05, sv = camina(v, v + ASTRO * 44.0); if (sv.r + sv.g + sv.b > .02) c += base * sv * bultos(v, v + ASTRO * 8.0) * COLOR_ASTRO * cae * SOMBRA * mix(1.5, .30, step(.5, DE_NOCHE)) * cubo; }
+        float cae = deBloque(N) ? dot(N2, ASTRO) : .5; if (dentro > .5 && SOMBRA > .02 && cae > .02) { vec3 v = S + N * .05, sv = camina(v, v + ASTRO * 44.0), lj = W2 + ASTRO * 22.0; /* camina mira 28 casillas: si mas alla sigue habiendo techo, es una cueva grande y no llega nada */ sv *= step(columna(lj).r, lj.y + 1.0); if (sv.r + sv.g + sv.b > .02) c += base * sv * bultos(v, v + ASTRO * 8.0) * COLOR_ASTRO * cae * SOMBRA * mix(1.5, .30, step(.5, DE_NOCHE)) * cubo; }
         // Cada materia devuelve la luz a su manera: el metal con su propio color, lo pulido y el vidrio como espejo, lo demas apenas.
         float esp = que == 2 ? 1.0 : que == 8 ? .75 : que == 5 ? .8 : que == 1 ? .10 : que == 3 ? .12 : 0.0; esp = max(esp, mojado * .55) * step(.001, cubo) * (1.0 - smoothstep(20.0, 34.0, lejos));
         if (esp > 0.0) {

@@ -1,13 +1,15 @@
 # Para Code: la 17.4, cada criatura de su tierra
 
-Rama `animales`. Sale de `luz-4060` (`d7c9395`) y trae todo lo anterior. **Solo hay que integrarla.** Ya se probó en la nube: no repitas esas pruebas.
+Rama `animales`. **Ya trae adentro tu 17.3 optimizada** (`5fab709`), la 17.2 y la 17.1. **Solo hay que implementarla.** Ya se probó en la nube: no repitas esas pruebas.
 
 ## Qué hacer
 
-1. Guarda lo que tengas a medias y junta: `git merge origin/animales`. Casi todo son archivos nuevos, en `core/animales`, `animales` y `client/animales`. Toca además, en pocas líneas: `CodeCinis.java`, `client/vivo/Estados.java`, `client/monstruos/VistaMonstruos.java`, `novedades.txt`, `gradle.properties` y la bitácora. No toca `luces` ni los sombreadores. Si chocan `gradle.properties` o la bitácora, vale lo de esta rama.
+1. Si tienes algo sin subir, guárdalo y júntalo con esta rama. Si no, basta con bajarla.
 2. Compila con `armar.sh`.
-3. Abre el juego una vez, en la copia: que entre al mundo y que una vaca cerca no se vea como la de siempre. Nada más.
-4. Sigue con lo tuyo. Tus medidas de la luz conviene sacarlas **con esto ya puesto**.
+3. Abre el juego una vez, en la copia: que entre al mundo y que una vaca cerca no se vea como la de siempre.
+4. Corre `/codecinis_luz mide` en la aldea de noche, una vez, con animales a la vista. Si baja de 144 cuadros, dilo. Nada más.
+
+De tu informe se corrigió una cosa: la luna en cuevas de más de 28 bloques. Es una línea de `mundo.fsh`, en la parte del sol por las ventanas.
 
 ## Qué es, por si algo sale raro
 
