@@ -1,6 +1,6 @@
 # Code Cinis: bitácora
 
-**Número 159, 01-01-2027. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
+**Número 160, 01-01-2027. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
 
 - **Las reglas del juego y de trabajo** están en el manifiesto. Aquí no se repiten.
 - **El detalle de cada cosa** está en su documento, que se nombra entre paréntesis.
@@ -27,6 +27,14 @@
 **La 17** quedó revisada por Code en el Lenovo, firmada y publicada el 31-12-2026 a las 18:14. Fuentes: rama `la-17`, confirmación `d1080ab`.
 
 **La 17.1** trae la mesa de mando del Canciller, su curso de seis lecciones y la edición de una sola clase. Está construida y probada en la nube, sin publicar. Fuentes: rama `mesa`.
+
+**La 17.2** trae los libros del mundo, los suelos que se mezclan y la jalea. Lleva la 17.1 adentro: se prueban juntas. Está construida y probada en la nube, sin publicar. Fuentes: rama `libros`.
+
+- **89 textos que se encuentran y se leen:** los 41 libros nuevos, 30 de los antiguos y 18 cortos. Salen en cofres según el lugar, también en mundos ya creados. Lo leído queda en Mundo, «Libros leídos». Se ponen en un atril o en una estantería.
+- **Dos animales que llevan a un mineral:** el zorro escarba sobre el umbrío y la abeja pasa de largo sobre el ámbar de raíz.
+- **Los suelos se mezclan:** arena, grava, nieve, musgo, tierra y piedra entran unos en otros con el borde deshecho. No cambia ningún bloque.
+- **La mucosa y la miel son una masa:** se ven como una sola, más espesas donde hay más, y se hunden y tiemblan con quien las pisa. Cuánto rebotan no cambia.
+- **El sol en el agua** brilla en granos finos que aparecen y se van de a poco.
 
 ### El equipo
 
@@ -350,7 +358,7 @@ Aprobada el 29-12-2026.
 
 ### Ahora
 
-1. **Probar la 17.1 en el Lenovo,** con la mesa de mando y la edición de una sola clase (`code-cinis-una-clase.md`). Después, el evaluador la revisa antes de entregarla.
+1. **Probar la 17.1 y la 17.2 juntas en el Lenovo** (`guia/PARA-CODE-17.1.md` y `guia/PARA-CODE-17.2.md`). Después, el evaluador la revisa antes de entregarla.
 2. **El evaluador la revisa.** Después, el paquete completo para el segundo jugador.
 3. **El autor hace sus dos mundos para aprender** y dice qué no se entiende.
 5. **La tableta, al final,** todo de una vez. Se firma de nuevo y se instala desde cero, después de la 15.
@@ -369,7 +377,7 @@ Aprobada el 29-12-2026.
 - **Conversar abre un globo chico sobre la cabeza** de quien habla, sin oscurecer la pantalla. Muy cerca, va al lado de la cara.
 
 - **El grimorio afuera solo entibia lo que está al lado.** Antes su luz llegaba a 8 bloques y de noche parecía encender todo.
-- **El agua refleja el cielo,** las orillas y el sol o la luna, con olas y brillo en cuadritos. Se ve el fondo de cerca. Su color ya no es azul eléctrico y el dibujo perdió la trama. Adentro se distingue el fondo, con luz que baila de día, y oscurece con la hondura y de noche.
+- **El agua refleja el cielo,** las orillas y el sol o la luna, con olas y brillo fino. Se ve el fondo de cerca. Su color ya no es azul eléctrico y el dibujo perdió la trama. Adentro se distingue el fondo, con luz que baila de día, y oscurece con la hondura y de noche.
 - **El agua se apaga hacia lo hondo:** arriba clara, abajo más oscura, nunca negra. Antes el fondo del mar se aclaraba porque la luz lo tomaba por una cueva.
 - **Cielo y nubes responden a la hora y a la lluvia:** resplandor alrededor del sol y la luna, nubes entibiadas por donde les da el sol, y atardecer y amanecer con su color.
 - **La lluvia llega en cerca de un minuto y se va en algo más,** con su cielo, su luz y su sonido. Las gotas son gris frío, no azules.
@@ -403,3 +411,5 @@ Orden que dio el autor el 31-12-2026.
    **La edición de una sola clase** ya está construida: se juega solo con el Canciller, sin lo reservado, en un equipo chico. **Falta:** medirla en un equipo así y correr su instalador en Windows.
 2. **Los gremios,** con comercio y guerras entre ellos.
 3. **Más libros y más lectura en el mundo,** a la par de los gremios, pedido el 01-01-2027. Son libros que se encuentran, al modo de los grandes juegos de rol. Cómo funciona es propuesta (`code-cinis-libros-del-mundo.md`). El orden del mundo ya está aprobado. **Los 41 libros nuevos, del 35 al 75, y los 13 papeles del mundo están aprobados** (01-01-2027) (`code-cinis-estanteria-y-papeles.md`). Los misterios se escriben después.
+   **Los libros ya están construidos** en la 17.2. Faltan los 13 papeles, que van con los gremios, las preguntas nuevas de tres libros y revisar el inglés de 46.
+4. **Texturas mucho más realistas, todas,** pedido el 01-01-2027: que se disuelvan en el ambiente y que cada material se porte como lo que es. Reemplaza la regla de los píxeles planos y cuadrados en los bloques. **Falta elegir** qué tan realista.
