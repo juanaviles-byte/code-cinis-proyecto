@@ -1,6 +1,6 @@
 # Code Cinis: la primera estantería y los papeles del mundo
 
-**Entregas 2 y 3, 1 de enero de 2027. Los libros 35 al 75 están aprobados por el autor. Los trece papeles esperan su aprobación.** Es solo escritura: no autoriza programar. Parte del orden del mundo, ya aprobado.
+**Entregas 2 y 3, 1 de enero de 2027. Aprobados por el autor los libros 35 al 75 y los trece papeles.** Es solo escritura: no autoriza programar. Parte del orden del mundo, ya aprobado.
 
 | Parte | Qué trae |
 | --- | --- |
