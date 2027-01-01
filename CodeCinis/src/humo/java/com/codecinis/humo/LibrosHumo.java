@@ -57,8 +57,10 @@ public final class LibrosHumo {
     }
     private static void animal(GameTestHelper h, EntityType<? extends Animal> que, String veta, int hondo) {
         ServerLevel l = h.getLevel(); BlockPos v = h.absolutePos(new BlockPos(9, hondo, 9)); var antes = l.getBlockState(v); l.setBlockAndUpdate(v, ForgeRegistries.BLOCKS.getValue(new ResourceLocation("codecinis", veta)).defaultBlockState()); Animal a = h.spawn(que, new BlockPos(3, 2, 3)); a.setPersistenceRequired();
-        // La sala de pruebas puede quedar bajo otra: solo importa que haya elegido esa veta.
-        boolean va = Rastros.empieza(l, a); BlockPos d = Rastros.va(a); System.out.println("DICE rastro: " + veta + " va=" + va + " veta=" + v + " hacia=" + d + " animal=" + a.blockPosition()); h.assertTrue(va && v.equals(d), "no lo encontro");
+        // Otra prueba puede haber dejado una veta igual en una sala vecina: se aparta mientras elige y vuelve a su lugar.
+        var suya = l.getBlockState(v); java.util.Map<BlockPos, net.minecraft.world.level.block.state.BlockState> ajenas = new java.util.HashMap<>(); l.setBlock(v, Blocks.STONE.defaultBlockState(), 2);
+        for (BlockPos o; ajenas.size() < 500 && (o = Rastros.veta(l, a.blockPosition(), suya.getBlock(), 10, l.getMinBuildHeight(), l.getMaxBuildHeight())) != null; ) { ajenas.put(o, l.getBlockState(o)); l.setBlock(o, Blocks.STONE.defaultBlockState(), 2); } l.setBlock(v, suya, 2);
+        boolean va = Rastros.empieza(l, a); ajenas.forEach((o, b) -> l.setBlock(o, b, 2)); BlockPos d = Rastros.va(a); System.out.println("DICE rastro: " + veta + " va=" + va + " veta=" + v + " hacia=" + d + " animal=" + a.blockPosition()); h.assertTrue(va && v.equals(d), "no lo encontro");
         h.runAfterDelay(140, () -> { double x = a.getX() - v.getX() - .5, z = a.getZ() - v.getZ() - .5; l.setBlockAndUpdate(v, antes); h.assertTrue(x * x + z * z < 9, "no llego: quedo a " + Math.sqrt(x * x + z * z)); a.discard(); h.succeed(); });
     }
     @GameTest(template = SALA, batch = "libros_d", timeoutTicks = 220) public static void elZorroEscarbaSobreElUmbrio(GameTestHelper h) { animal(h, EntityType.FOX, "veta_de_umbrio", 0); }
