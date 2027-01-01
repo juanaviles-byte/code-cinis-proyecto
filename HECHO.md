@@ -302,3 +302,158 @@ En la aldea, quieto en el mismo punto, mirando la calle. Ventana de 1920x1009, v
 - En `C:\dev\prueba-16\apartado`: los registros `registro-17.1-maxima.log` y `registro-17.1-ligera.log`, y la 17.1 probada en `mods-17.1-9d6c2ba`.
 - En «Prueba 17», el personaje de prueba quedó con una espada de hierro y el mundo con unos 27 días más.
 - El juego de verdad y sus mundos no se tocaron.
+
+## La 17.3, con la 17.1 y la 17.2 adentro: 01-01-2027
+
+Rama `luz-4060`, desde `d7c9395`. Se siguió primero «el paso extra» de `guia/PARA-CODE-17.3.md`: implementar, prueba básica y optimizar para la NVIDIA. **No se publicó ni se firmó nada.** Todo se probó en las copias (`C:\dev\prueba-16` y `C:\dev\prueba-una`); el juego de verdad y sus mundos no se tocaron.
+
+### Resumen
+| Qué | Resultado |
+| --- | --- |
+| Sin subir al empezar | Dos arreglos míos de la 17.2 (atril y número de hoja). Van en este mismo commit, sobre `luz-4060`. No se pisó nada |
+| `bash armar.sh` | LISTO. `codecinis-17.3.jar`, sha256 `e6348a6d36ad9fcdc82a0098b10fffc20027f0e65fb133caec94f54841c868ca` |
+| Pruebas sin juego | 313, fallan 15: las mismas 15 conocidas de la 17.2 (`build/la173-fallan.txt`) |
+| Pruebas en el servidor | 543 de 543, a la primera (`build/la173-servidor.txt`) |
+| Tarjeta que dibuja | **NVIDIA GeForce RTX 4060 Laptop GPU** (OpenGL 4.6.0 NVIDIA 621.47). Lo dicen `/codecinis_luz mide` y F3. No es la del procesador |
+| Prueba básica, en Máxima | Bien: entra al mundo, el registro **no** dice «la luz del mundo no anda en este equipo» en ninguna de las sesiones, un farol hace sombra de noche y cambiar de nivel y volver queda bien |
+| Meta: 144 cuadros en la aldea | **Se cumple antes de tocar nada:** 266 quieto y 242 caminando. Después, 294 quieto y 286 caminando |
+| Meta: la luz entera bajo 3 ms | **Se cumple:** lo más caro que se encontró fue 2,41 ms (una sala de lava hecha a propósito). Después, 2,13 ms |
+| Optimización | Dos cambios quedan (B y C), uno se descartó (A) porque salió peor. Se ve igual: fotos en `guia/fotos-17.3` |
+
+### 1. Implementar
+La rama ya traía los tres arreglos de `code-arreglos-17.1`. Encima van dos arreglos de la 17.2 que estaban sin subir, los dos comprobados en el juego con este JAR:
+- **El libro no salía del atril.** Agachado y con la mano vacía, la clase tomaba el clic (con la clase 3 respondía «Los puntos van en el suelo») y el atril nunca lo recibía. Ahora, si se mira un atril con libro, ese gesto es del atril (`client/viva/EntradaViva.java`). Comprobado: el libro sale y el rótulo queda en «Atril». Si la clase ya está a medio trazar algo, el gesto sigue siendo de la clase: eso no se cambió.
+- **El número de hoja de tratados y tomos quedaba encima de la línea del marco.** Ahora va sobre ella (`client/libros/PantallaLibro.java`). Comprobado en «La Boda que No Arreglamos»: «1 / 2» queda dentro del marco.
+
+### 2. Prueba básica
+- Compila y entra al mundo «Prueba 17» con los 34 mods, en Máxima.
+- El registro no trae el aviso de la luz apagada. Están guardados en `C:\dev\prueba-16\apartado`: `registro-17.3-medidas-antes.log`, `registro-17.3-optimizar.log` y `registro-17.3-final.log`.
+- **Farol de noche:** un farol en una plataforma de pasto, con un pilar de dos bloques y una oveja al lado. Alumbra un charco de luz corto y deja una cuña más oscura detrás del pilar y detrás de la oveja. La sombra es suave: se nota mejor desde arriba. Fotos `farol-de-noche.jpg` y `farol-de-noche-desde-arriba.jpg`.
+- **Cambiar de nivel y volver:** la orden de medir pasa por Normal, Alta y Máxima y vuelve. Se corrió unas veinte veces y la luz siempre volvió bien. No se hizo desde «Ajustes» del libro.
+- **Foto de noche y foto de día:** `aldea-noche-despues.jpg` y `de-dia-despues.jpg`.
+
+### 3. Medidas antes de tocar
+La 17.3 tal como llegó. Máxima, pantalla completa de 1920x1080, vista 20, sin tope de cuadros, nada más abierto. Cada fila es una pasada de `/codecinis_luz mide`. Los puntos se fijan con `/tp`, así que se pueden repetir.
+
+| Lugar | Cómo | Cuadros (ms; el más lento de cada cien) | Luz entera | `onda` | `farol` | `mundo` | Lo más lento |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Sabana abierta, de noche, sin faroles (−45,5 70 250,5) | quieto | 280 (3,57; 7,68) | 1,36 ms | 0,029 | 0,013 | 0,984 | `mundo` |
+| Aldea del socavón, de noche, llena de faroles (`/tp @s -45.5 42 250.5 180 10`) | quieto | 266 (3,76; 7,35) | 1,75 ms | 0,026 | 0,096 | 1,414 | `mundo` |
+| La misma | caminando, adelante y atrás | 242 (4,13; 8,10) | 1,82 ms | 0,024 | 0,105 | 1,479 | `mundo` |
+| Cueva con lava (`/tp @s -55.5 -43 283.5 0 15`) | quieto | 276 (3,62; 7,92) | 2,41 ms | 0,025 | 0,018 | 2,146 | `mundo` |
+| Nether (`/tp @s 6.5 97 -4.5 0 20`) | quieto | 628 (1,59; 3,06) | 0,32 ms | 0,016 | 0,013 | 0,160 | `mundo` |
+
+- La cueva con lava es una sala de 31 por 10 por 31 con el piso entero de lava que hice yo bajo tierra, para tener el caso más pesado. No es una cueva natural.
+- `onda` y `farol` casi no pesan. Todo el costo está en `mundo`, el paso final a pantalla completa.
+- El procesador gasta 0,12 ms por cuadro y 0,20 ms por tick en Máxima (0,09 y 0,08 en Alta).
+- Caminando en la cueva y en el Nether se midió al final, con el JAR definitivo: está en la tabla del punto 4.
+
+### 4. Optimizar
+Para probar cada cambio sin recompilar se puso el sombreador en un paquete de recursos de la copia: la orden de medir lo vuelve a cargar. Al final se quitó el paquete, se armó el JAR y se midió otra vez con el JAR.
+
+Primero se midió dónde se va el tiempo de `mundo` en la sala de lava, apagando una parte a la vez (solo para saber; no se dejó nada apagado):
+
+| Parte de `mundo` | Cuánto pesa en la sala de lava |
+| --- | --- |
+| El relieve que sale del dibujo (13 lecturas por píxel cercano) | 0,46 ms |
+| La sombra de cada foco (lava, forja, altar): un rayo por foco y por píxel | 0,46 ms |
+| El sol o la luna que entra por las ventanas: un rayo por píxel bajo techo | 0,33 ms |
+| Todo lo demás | 0,7 ms |
+
+Los cambios, de a uno, en la sala de lava y quieto (mismo punto, parado sobre una piedra):
+
+| Cambio | Cuadros | Luz entera | `mundo` | Queda |
+| --- | --- | --- | --- | --- |
+| Como llegó | 292 | 2,34 ms | 2,022 | |
+| A. Guardar en una lista los cuatro vecinos de media resolución y usarlos para la sombra y los faroles | 252 | 2,88 ms | 2,596 | **No: salió peor.** Creo que es porque la tarjeta maneja mal las listas que salen de una función; no lo comprobé |
+| B. En los focos, no buscar sombra donde la luz no llega o la cara mira para otro lado; los cuerpos se miran solo si la luz pasó | 300 | 2,23 ms | 1,934 | Sí |
+| B + C. Pesar esos cuatro vecinos una sola vez, en una sola vuelta, para la sombra y los faroles | 311 | 2,13 ms | 1,813 | Sí |
+
+En la aldea de noche, mismo punto, mismo día, como espectador (no se cae y no se mueve):
+
+| | Cuadros (ms; el más lento de cada cien) | Luz entera | `mundo` |
+| --- | --- | --- | --- |
+| Como llegó, quieto | 291 (3,43; 6,69) | 1,70 ms | 1,279 |
+| Con B y C, quieto | 298 (3,35; 5,89) | 1,50 ms | 1,156 |
+| Con B y C, caminando | 286 (3,50; 7,08) | 1,71 ms | 1,295 |
+| **JAR final**, quieto | 294 (3,40; 7,02) | 1,54 ms | 1,167 |
+| **JAR final**, Nether quieto | 635 (1,58; 3,44) | 0,35 ms | 0,174 |
+| **JAR final**, sala de lava caminando | 317 (3,15; 7,52) | 2,06 ms | 1,762 |
+| **JAR final**, Nether caminando | 629 (1,59; 3,28) | 0,33 ms | 0,174 |
+
+**Contra la 17.0 publicada, en los mismos puntos.** Misma copia, Máxima, quieto, como espectador. La 17.0 se abrió sobre un duplicado del mundo de prueba, para no bajarle la versión al original.
+
+| Lugar | 17.0: cuadros y luz | 17.3 final: cuadros y luz | Lo que suma la 17.3 |
+| --- | --- | --- | --- |
+| Aldea del socavón, de noche | 373 (2,68 ms; 5,37) y 0,64 ms | 294 (3,40 ms; 7,02) y 1,54 ms | 0,9 ms |
+| Sala de lava | 512 (1,95 ms; 4,81) y 0,76 ms | 311 (3,22 ms; 6,72) y 2,13 ms | 1,4 ms |
+| Nether | 674 (1,48 ms; 2,96) y 0,25 ms | 635 (1,58 ms; 3,44) y 0,35 ms | 0,1 ms |
+
+La guía esperaba entre 1 y 2 ms en total: quedó entre 0,35 y 2,13 ms. Son entre 40 y 200 cuadros menos que la 17.0, y sigue muy por encima de 144.
+
+- La luz baja cerca de un 10 % en la aldea y en la sala de lava. En el Nether no cambia: ahí casi no hay nada que calcular.
+- **Se ve igual.** B y C no cambian ninguna cuenta: solo dejan de hacer trabajo que daba cero o que se hacía dos veces. Se comprobó con capturas del juego (F2) en el mismo punto y a la misma hora, comparadas punto por punto con un guion: en la aldea, antes contra después difiere en 0,34 de 255 en promedio, y dos capturas seguidas sin cambiar nada difieren en 0,31 (son las llamas y las partículas). En la sala de lava y de día la diferencia es mayor (1,6) porque se mueven la lava y las nubes; la misma secuencia repetida sin cambiar nada da 1,4 y 1,3. Las fotos van en `guia/fotos-17.3`; las doce capturas completas, en `C:\dev\prueba-16\apartado\fotos-17.3`.
+- Sigue en OpenGL 3.2 (`#version 150`) y la salida segura no se tocó: si un sombreador no compila, la luz se apaga sola.
+- No se instaló ni se cambió nada de controladores, de Windows ni del panel de NVIDIA.
+
+**Lo que no se hizo, y por qué.** Las otras ideas cambian lo que se ve o el diseño, y las metas ya se cumplen con holgura:
+- *El sol por las ventanas a media resolución* ahorraría hasta 0,3 ms bajo techo, pero necesita otro lienzo y el borde de la luz quedaría menos fino.
+- *El relieve* es lo más parejo de todo (pesa en cualquier lugar, cerca de 0,4 ms): bajar sus 13 lecturas a 5 se notaría en el detalle.
+- *Repartir `onda` entre cuadros* no vale la pena: `onda` cuesta 0,03 ms.
+- *Subir solo los cubos que cambiaron:* el procesador ya gasta 0,2 ms por tick; no es lo que frena.
+Si el autor quiere más, lo primero sería el sol por las ventanas.
+
+### La 17.2 (libros), probada desde esta rama
+Primero se compiló y probó sola (`6f432b4`): 313 pruebas sin juego con las mismas 15 conocidas, y 542 de 543 en el servidor (falló `tirarmasadelantamas`, de las que dependen del ritmo). Con la 17.3 final, 543 de 543.
+
+| Qué | Resultado |
+| --- | --- |
+| Encontrar libros | Bien. Un cofre de iglú sin abrir dio un cuaderno. Con 18 botines de prueba (iglú, barco, mina, aldea), los cinco ejemplares del iglú salieron una vez cada uno antes de repetirse |
+| Leer, con teclado | Bien. Pasa la hoja, muestra la nota al margen, vuelve atrás y cierra. El tomo muestra la parte que se tiene y, desde el libro, se leen en orden las partes reunidas |
+| Leer, con el mando | **Sin probar** |
+| Lo leído | Bien. Libro, Mundo, «Libros leídos»: cuadernos, tratados y tomos con autor, resumen, «No cuenta lo mismo que…», «Te falta una parte» y «Leerlo otra vez» |
+| Atril | Bien con el arreglo: se deja, se lee y se saca agachado con la mano vacía |
+| Estantería tallada | Bien. Guarda el libro y el rótulo dice cuál es |
+| Zorro y abeja | A medias: parten y llegan a la veta, pero no se vio el escarbado ni el goteo de cerca |
+| Agua con el sol de frente, en Máxima | Vista al atardecer. Anotada más abajo para que el autor la mire |
+| Suelos, mucosa y miel, agua de noche, «Ajustes, los bloques» | **Sin probar** |
+| Medir contra la 17.0 | Hecho con la 17.3, que trae la 17.2 adentro: está en el punto 4 |
+
+### La 17.1 (mesa de mando y edición de una sola clase), segunda pasada
+Compilada y probada sola (`755a62b`): 306 pruebas sin juego con las 15 conocidas; en el servidor 537, 537 y 538 de 538 en tres pasadas (fallaron por azar `botanicorenuevoysitios` y `campeontresguardiasyeltajo`).
+
+| Qué | Resultado |
+| --- | --- |
+| Las siete correcciones | Vistas la 3, la 5 (el aviso de la banda en una línea), la 6 y la 7. La 4 solo cubre el caso perdido y no se vio en el juego. La 1 y la 2 **no se vieron**: no vino otra banda |
+| Edición de una sola clase | Bien. Abre con 14 JAR, el claustro tiene seis puertas, un mundo nuevo parte con la clase 3 y su instrumento en la barra, y el libro solo trae lo de esa clase |
+| Mis tres arreglos, con la 17.3 | Comprobados. «Lecciones» aparece en el libro dentro del mundo del curso. Con la edición puesta, buscar «costura» no da nada ni en el creativo ni en las recetas; antes salía la Mesa de costura |
+| Quitar `config/codecinis-edicion.txt` | Bien: todo vuelve. La Mesa de costura aparece otra vez en el buscador. El archivo se devolvió a su lugar |
+| Cuadros, con 3072 MB y vista 7 | En Ligera, F3 marca 620 por segundo. La orden de medir da 781 en su nivel más bajo (1,28 ms; 2,99 el más lento de cada cien), 643 en Alta y 423 en Máxima (luz 1,32 ms) |
+| Memoria, con 3072 MB | El juego ocupa 2068 MB en uso y 3919 MB reservados; F3 dice 509 de 3072 MB. Con la 17.1 eran 2397 y 4579 |
+| El curso con el mando | **Sin probar.** La primera puerta quedó a medias: los combates no se pueden jugar desde Code |
+
+Al publicar, `datos` sube a 5, como dice el encargo.
+
+### Para mirar: no se cambió
+- **De noche, en una cueva grande, el rayo de la luna no encuentra techo.** `camina` da a lo más 28 pasos; si en 28 pasos no choca con nada, cuenta como que la luz llega. En una sala de más de 28 bloques el piso recibiría un poco de luna estando bajo tierra. No se vio a simple vista; sale de leer el código.
+- **El farol alumbra poco sobre pasto.** El charco de luz es corto y la sombra del pilar es suave. Puede ser lo que el autor quiere («que no se encienda todo»); se anota con las dos fotos.
+- **El agua con el sol de frente** (atardecer, Máxima): se ve el reflejo claro del cielo y, donde es hondo, manchas azul oscuro de borde recto. Se anota para que el autor la mire; no se sacó foto al Git.
+- **El aviso «Sobra un archivo»** sale cada vez que se vuelve al menú en la copia, porque ahí el JAR va en `mods` a propósito. En el juego de verdad no debería salir.
+- **De la 17.2, el zorro y la abeja:** los dos partieron hacia una veta (quedaron marcados con el día) y el zorro se paró justo en el centro de una columna unos 12 segundos, dos días seguidos. El escarbado y el goteo no se vieron de cerca: era de noche y estaban lejos.
+- **De la 17.1:** al ganar sin mandar sigue diciendo «La aldea se defendió sola. Heridos: 0». Las ayudas de la derecha muestran botones de mando aunque el mando esté apagado. Al crear un mundo sale antes una pantalla de otro mod (la ropa de los aldeanos) con una línea en inglés.
+
+### Sin probar
+- **La tabla larga de la 17.3** («Qué mirar, en Máxima»): la guía la deja para después. De ella solo se vio el farol, el cambio de nivel y la aldea de noche y de día.
+- **De la 17.2:** los suelos (borde deshecho, y recto en Ligera), la mucosa y la miel, el agua de noche, apagar los bloques en «Ajustes», la masa de 100 bloques de mucosa, y leer **con el mando** (desde Code no se puede apretar).
+- **De la 17.1:** el renglón «Batalla / jornada N» y las dos personas por grupo en Normal: no vino otra banda. El curso con el mando.
+- **La foto del autor** (260, 62, 97 de uno de sus mundos): hace falta su permiso y se haría sobre una copia de ese mundo. No se tocó.
+- El equipo chico (Intel N150), dos jugadores y el paquete con los mods de otros autores.
+- El inglés de los libros no se revisó: la guía dice que es provisorio.
+
+### Lo que quedó en el Lenovo
+- `C:\dev\prueba-16` volvió a la **17.0 publicada** y a Máxima, como estaba. En `apartado` quedan: la 17.3 final (`mods-17.3-final-e6348a6d`), la 17.3 como llegó (`mods-17.3-d7c9395-sin-optimizar`), la 17.2 y las 17.1, los registros de hoy, las doce capturas (`fotos-17.3`) y el paquete de recursos de prueba (`paquete-luz-prueba`), ya desactivado.
+- En esa copia hay un mundo nuevo, «Prueba 17 - copia para la 17.0»: es el duplicado que se usó para medir la 17.0. Se puede borrar; no lo borré.
+- En «Prueba 17» quedaron cosas mías: una sala de lava bajo tierra (−70 a −40, −46 a −36, 280 a 310), una plataforma de pasto en el aire con un farol, un pilar y una oveja (12, 100, 65), un cofre, un atril y una estantería (−48, 67, 3 a 7), un zorro y una abeja. El mundo quedó en pacífico y con varios días más.
+- `C:\dev\prueba-una` quedó con la **17.3 final**, en Ligera, con su archivo de una sola clase y sus ajustes de antes (60 cuadros, sincronía vertical). La 17.2 y la 17.1 están en su `apartado`.
+- En el Git local hay un guardado aparte (`git stash`) en la rama `libros` con lo mismo que ya va en este commit. No estorba y no lo borré. La rama `code-arreglos-17.1` sigue en el remoto: ya está toda adentro de `luz-4060`.
+- El juego de verdad y sus mundos no se tocaron. No se instaló nada.

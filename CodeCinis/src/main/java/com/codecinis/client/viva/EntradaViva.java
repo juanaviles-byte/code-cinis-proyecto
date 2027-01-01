@@ -76,11 +76,19 @@ public final class EntradaViva {
             if (e.getHand() != InteractionHand.MAIN_HAND) return;
             // Con una antorcha u otra cosa en la otra mano, mirando un bloque, es para ponerla.
             boolean pone = bloque && !escudo && !p.getOffhandItem().isEmpty();
+            // Un atril con libro: agachado y con la mano vacía se saca. Ese gesto es del atril, aunque la clase también lo use.
+            if (!taller && p.isShiftKeyDown() && p.getMainHandItem().isEmpty() && atrilConLibro(m)) return;
             if (!taller && (!suya || !p.isShiftKeyDown() && (pone || seUsa(m)))) return;
             usa = true;
             if (!escudo) corta(e);
             RedViva.usa();
         }
+    }
+
+    private static boolean atrilConLibro(Minecraft m) {
+        if (!(m.hitResult instanceof BlockHitResult b) || b.getType() != HitResult.Type.BLOCK) return false;
+        BlockState s = m.level.getBlockState(b.getBlockPos());
+        return s.getBlock() instanceof net.minecraft.world.level.block.LecternBlock && s.getValue(net.minecraft.world.level.block.LecternBlock.HAS_BOOK);
     }
 
     private static boolean pacifico(Minecraft m) { return m.hitResult instanceof EntityHitResult h && !(h.getEntity() instanceof Enemy) && !com.codecinis.client.grimorios.VistaGrimorios.rival(h.getEntity()); }
