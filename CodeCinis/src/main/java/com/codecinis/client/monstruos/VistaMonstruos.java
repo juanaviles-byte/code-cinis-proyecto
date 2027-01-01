@@ -100,6 +100,7 @@ public final class VistaMonstruos {
     /** Cómo le quedó esa parte del cuerpo; nulo si se ve como en el juego. */
     static Quien.Hueso hueso(LivingEntity m, char parte) { Uno u = SON.get(m.getId()); return u.q.hueso(parte, semilla(m, u.e)); }
     /** Si este cuadro se dibuja con su propia forma. */
+    /** Ya lleva encima lo de su lugar. */ public static boolean vestido(LivingEntity m) { return seForma(m); }
     static boolean seForma(LivingEntity m) { Uno u = SON.get(m.getId()); return u != null && u.vestido != null && u.q != null && u.vestido.cabe() && !m.isBaby() && !m.isInvisible() && ver() && !conArmadura(m); }
 
     // ---- cada tick: a dónde van las señales ----

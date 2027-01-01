@@ -40,5 +40,6 @@ public final class Estados {
 
     /** Para la luz del mundo: por lugar, x, z, radio y altura; antes, ahora, frente y peso. Devuelve cuantos. */
     public static int paraLaLuz(FloatBuffer u, Vec3 camara, int caben) { int n = 0; for (Lugar q : cerca) { if (n >= caben) break; u.put((float) (q.x - camara.x)).put((float) (q.z - camara.z)).put(q.radio).put((float) (q.y - camara.y)).put(q.antes).put(q.ahora).put(q.cambia() ? q.sana ? Math.max(.01F, q.frente) : -Math.max(.01F, q.frente) : 0).put(q.peso); n++; } return n; }
+    /** Si ese punto esta dentro de algo corrupto. */ public static boolean corrupto(double x, double y, double z) { for (Lugar q : SON.values()) if (q.ahora == CORRUPTO && Math.abs(q.y - y) < 10 && Math.hypot(q.x - x, q.z - z) < q.radio) return true; return false; }
     static String dice() { StringBuilder b = new StringBuilder(); for (Lugar q : SON.values()) b.append(String.format(" [%d>%d r%.0f f%.1f en %.0f,%.0f]", q.antes, q.ahora, q.radio, q.frente, q.x, q.z)); return SON.size() + " lugares" + b; }
 }

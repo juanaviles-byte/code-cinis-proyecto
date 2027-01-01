@@ -123,6 +123,7 @@ public final class CodeCinis {
         com.codecinis.nexo.RedPedidos.registra();
         com.codecinis.mas.Registro.conecta(modBus);
         com.codecinis.objetos.Minas.conecta(modBus);
+        com.codecinis.animales.Animales.conecta(modBus);
         com.codecinis.mas.EdicionDelMundo.conecta(modBus);
         MinecraftForge.EVENT_BUS.register(com.codecinis.ingeniero.Ingeniero.class);
         MinecraftForge.EVENT_BUS.register(com.codecinis.ingeniero.Traje.class);

@@ -1,6 +1,6 @@
 # Code Cinis: bitácora
 
-**Número 161, 01-01-2027. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
+**Número 162, 01-01-2027. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
 
 - **Las reglas del juego y de trabajo** están en el manifiesto. Aquí no se repiten.
 - **El detalle de cada cosa** está en su documento, que se nombra entre paréntesis.
@@ -42,6 +42,16 @@
 - **Los faroles hacen sombra,** también con la gente y los animales.
 - **La materia tiene relieve,** con los mismos dibujos de siempre. El metal refleja con su color; lo pulido y el vidrio brillan; lo mojado brilla y se seca.
 - **El grimorio alumbra con el color de su clase,** igual de poco que antes.
+
+**La 17.4, cada criatura de su tierra.** La pidió el autor el 01-01-2027. Lleva adentro la 17.1, la 17.2 y la 17.3. Está construida y probada en la nube, sin publicar. Fuentes: rama `animales`.
+
+- **29 tierras,** con sus tonos, su trazo y lo que les crece encima: pasto, flores, hielo, piedra, setas, brasas. Vale para todos los animales base y para 28 monstruos. La gente solo se embarra, se moja y se nieva. El Wither, el dragón y el Warden no cambian.
+- **Cada uno nace con el pelo de su lugar.** Una cría saca el de la madre (45 %), el del padre (45 %) o el del lugar (10 %). Si vive unos tres días en otra parte, lo muda. Uno de cada 64 sale muy claro o muy oscuro.
+- **Lo corrupto se les mete de a poco** si viven al lado, desde las patas, y se les quita lejos. Es lo único morado. No los daña ni los vuelve contra nadie.
+- **Responden al lugar:** levantan granos al pisar, se embarran, se mojan, juntan nieve en el lomo y se sacuden.
+- **Tienen costumbres:** el cerdo se revuelca en el barro, la gallina se baña en polvo, la vaca se rasca en un tronco. Cuentan el calor y la lluvia. No rompen ni ponen bloques.
+- **Los ítems tirados** se acuestan, se cubren de lo que haya, flotan y se ensucian. El objeto no cambia: se junta y se guarda igual.
+- **Las pieles se pintan en cada equipo** sobre el dibujo que esté puesto. Se apaga con «Mundo vivo».
 
 ### El equipo
 
@@ -365,7 +375,7 @@ Aprobada el 29-12-2026.
 
 ### Ahora
 
-1. **Probar la 17.1, la 17.2 y la 17.3 juntas en el Lenovo,** desde la rama `luz-4060` (`guia/PARA-CODE-17.3.md`). Después, el evaluador la revisa antes de entregarla.
+1. **Terminar la 17.3 en el Lenovo** y juntarle la 17.4, desde la rama `animales` (`guia/PARA-CODE-17.4.md`). Después, el evaluador la revisa antes de entregarla.
 2. **El evaluador la revisa.** Después, el paquete completo para el segundo jugador.
 3. **El autor hace sus dos mundos para aprender** y dice qué no se entiende.
 5. **La tableta, al final,** todo de una vez. Se firma de nuevo y se instala desde cero, después de la 15.
