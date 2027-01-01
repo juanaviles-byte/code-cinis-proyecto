@@ -492,3 +492,17 @@ Rama `casas` (`c783f3d`). Encargo corto: sin suite, sin revisar el código y sin
 - **Junta:** `casas` quedó en `main` del Git privado, sin borrar ramas.
 - La captura de pantalla de Code llegó congelada en esta sesión; se trabajó con las capturas del juego (F2) y con el registro.
 - En la copia quedó la 17.5; la 17.4 publicada está en `apartado/mods-17.4-publicada`. El duplicado del mundo se puede borrar; no lo borré. Ahí quedaron una mesa de trabajo en el aire (−46, 90, 352) y puertas copiadas al aire sobre la aldea (y 150 y 170).
+
+## Publicada: la 17.5, 01-01-2027
+El autor pidió en el chat publicarla sola, para actualizar desde el juego. Se hizo igual que la 17.4, desde `main` con `casas` adentro.
+
+| Qué | Cómo |
+| --- | --- |
+| JAR | `codecinis-17.5.jar`, el mismo que se revisó en la copia: 23,5 MB, huella `0bce86618187d46c5a15d8a6fdefb3dc3bb33553bc7ffea28ecc2fc89ecd5c9b` |
+| Pruebas | `runGameTestServer`, una pasada: «All 555 required tests passed» |
+| Firma | `publica.sh` con ese `pruebas.log`, `tools/publicar/notas.txt` y `DATOS=6`. La 17.4 llevaba 5: las casas guardan una marca nueva |
+| Parche | Desde la 17.4: 1,9 MB (`codecinis-17.4-a-17.5.parche`, huella `76217a7d0f1081e2fde0799cb89a374e2f66208133e70370521e1bbc12ae8d68`) |
+| Publicado | `versiones/` de `juanaviles-byte/code-cinis`, en dos envíos: primero el JAR y el parche (`7248834`), después el índice (`3e9bc74`). Solo eso: ni el ZIP de instalar, ni mods de otros, ni la llave |
+| Comprobado | El JAR, el parche y el índice bajados de GitHub tienen la misma huella que los firmados |
+
+No se borró ninguna versión. Los mundos no se tocaron.
