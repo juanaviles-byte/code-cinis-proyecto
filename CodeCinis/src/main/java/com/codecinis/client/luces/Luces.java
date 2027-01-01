@@ -37,7 +37,7 @@ public final class Luces {
     private Luces() { }
 
     public static void conecta(IEventBus bus) {
-        bus.addListener((RegisterClientReloadListenersEvent e) -> e.registerReloadListener((ResourceManagerReloadListener) m -> { lista = Tonos.lee(m); RenderSystem.recordRenderCall(Pasos::olvida); }));
+        bus.addListener((RegisterClientReloadListenersEvent e) -> e.registerReloadListener((ResourceManagerReloadListener) m -> { lista = Tonos.lee(m); RenderSystem.recordRenderCall(() -> { Pasos.olvida(); Materia.olvida(); }); }));
         MinecraftForge.EVENT_BUS.register(Luces.class); MinecraftForge.EVENT_BUS.register(Freno.class); MinecraftForge.EVENT_BUS.addListener(Prueba::orden); Calidad.alCambiar(() -> { tope = Calidad.MAXIMO; Freno.espera(); });
     }
     /** El nivel que de verdad se dibuja: el elegido, o el paso al que bajo el freno. */
@@ -50,10 +50,10 @@ public final class Luces {
 
     @SubscribeEvent public static void alPasar(TickEvent.ClientTickEvent e) {
         if (e.phase != TickEvent.Phase.END) return; Minecraft m = Minecraft.getInstance(); ClientLevel l = m.level;
-        if (!va() || l == null || m.player == null) { if (viva) { viva = false; Pasos.suelta(); Relieve.suelta(); Focos.suelta(); Tonos.olvida(); DESTELLOS.clear(); } return; }
+        if (!va() || l == null || m.player == null) { if (viva) { viva = false; Pasos.suelta(); Relieve.suelta(); Focos.suelta(); Materia.suelta(); Tonos.olvida(); DESTELLOS.clear(); } return; }
         if (m.isPaused()) return; long t0 = System.nanoTime(); viva = true; boolean max = nivel() == Calidad.MAXIMO; Vec3 p = m.gameRenderer.getMainCamera().getPosition(); BlockPos b = BlockPos.containing(p); float alto = Mth.cos(l.getSunAngle(1));
         if (l.getGameTime() % 20 == 0) aguaCae = l.getBiome(b).value().getPrecipitationAt(b) == Biome.Precipitation.RAIN;
-        Tonos.pasa(l, p, alto, aguaCae); Relieve.pasa(l, b, Tonos.relieve()); Focos.pasa(l, b, max ? 12 : 6); DESTELLOS.removeIf(d -> ++d.t > 16);
+        Tonos.pasa(l, p, alto, aguaCae); Relieve.pasa(l, b, Tonos.relieve()); Focos.pasa(l, b, max ? 12 : 6); if (max) Materia.pasa(l, p, 8); else if (Materia.telaA() != 0) Materia.suelta(); DESTELLOS.removeIf(d -> ++d.t > 16);
         antesHondo = hondo; float q = 0; if (Tonos.relieve() && Relieve.listo() > 0 && !Relieve.agua(b.getX(), b.getZ())) q = Mth.clamp((Math.min(Relieve.suelo(b.getX(), b.getZ()), Relieve.piso(b.getX(), b.getZ())) - (float) p.y - 2) / 7, 0, 1); hondo += (q - hondo) * .12F; if (Relieve.listo() < 1) { hondo = q; antesHondo = q; }
         porTick += System.nanoTime() - t0; ticks++;
     }
@@ -79,9 +79,16 @@ public final class Luces {
         float brasa = ClientBook.ember() / 100F, deuda = Mth.clamp(ClientBook.state().debt() / 100F, 0, 1); pon(max ? Tonos.humedad : 0, brasa, deuda, calma);
         // Focos: primero lo que acaba de pasar, luego la Brasa del libro y despues los del lugar.
         int lugar = u.position(); u.position(lugar + 4); int n = 0; for (Destello d : DESTELLOS) { float k = (d.t + pa) / 16F; k = calma > 0 ? Mth.sin(Math.min(1, k) * Mth.PI) * .5F : Math.min(1, k * 8) * (1 - k) * (1 - k) * 1.8F; foco(d.p.x - c.x, d.p.y + 1.1 - c.y, d.p.z - c.z, 7, d.r * k, d.g * k, d.b * k); n++; }
-        if (ClientBook.isActive() && brasa > .02F) { Vec3 q = m.player.getEyePosition(pa).add(m.player.getViewVector(pa).scale(.6)).add(0, -.25, 0); /* Solo entibia lo que se tiene al lado: de noche lo oscuro se aclara mucho con muy poco, y con mas alcance encendia la escena entera. */ float k = .05F + .11F * brasa; foco(q.x - c.x, q.y - c.y, q.z - c.z, 1.7F + 1.1F * brasa, k, k * .42F, k * .12F); n++; }
+        if (ClientBook.isActive() && brasa > .02F) { Vec3 q = m.player.getEyePosition(pa).add(m.player.getViewVector(pa).scale(.6)).add(0, -.25, 0); /* Solo entibia lo que se tiene al lado: de noche lo oscuro se aclara mucho con muy poco, y con mas alcance encendia la escena entera. */ float k = .05F + .11F * brasa; int tu = com.codecinis.client.armadura.Vetas.color(com.codecinis.client.story.ClientStory.archetype(), false); float tr = (tu >> 16 & 255) / 255F, tg = (tu >> 8 & 255) / 255F, tb = (tu & 255) / 255F, tm = Math.max(.2F, Math.max(tr, Math.max(tg, tb))); tr = tr / tm * tr / tm; tg = tg / tm * tg / tm; tb = tb / tm * tb / tm; /* la brasa de siempre, tirada hacia el color de su clase */ foco(q.x - c.x, q.y - c.y, q.z - c.z, 1.7F + 1.1F * brasa, k * Mth.lerp(.6F, 1, tr), k * Mth.lerp(.6F, .42F, tg), k * Mth.lerp(.6F, .12F, tb)); u.put(u.position() - 1, 1); n++; }
         /* con vision nocturna ya esta todo claro: una luz encima no alumbra, mancha */ float ojo = Minecraft.getInstance().player != null && Minecraft.getInstance().player.hasEffect(net.minecraft.world.effect.MobEffects.NIGHT_VISION) ? .2F : 1; int caben = max ? 16 : 10; for (Focos.Foco q : Focos.puestos()) { if (n >= caben) break; float k = q.fuerza() * q.va * ojo; foco(q.x - c.x, q.y - c.y, q.z - c.z, q.q.radio(), q.r * k, q.g * k, q.b * k); n++; } int fin = u.position(); u.position(lugar); pon(Focos.PRESENCIA[0], Focos.PRESENCIA[1], Focos.PRESENCIA[2], n); u.position(57 * 4); com.codecinis.client.vivo.Estados.paraLaLuz(u, c, 4); while (u.position() < 65 * 4) u.put(0); Vec3 ci = l.getSkyColor(c, pa); pon((float) (ci.x * ci.x), (float) (ci.y * ci.y), (float) (ci.z * ci.z), l.getRainLevel(pa)); pon(ax, ay, luna ? 1 : 0, bajo); u.position(0); u.limit(u.capacity());
+        if (max && Materia.telaA() == 0) max = false; if (max) cubo(l, c, pa, calma > 0, ojo);
         junta += System.nanoTime() - t0; Pasos.dibuja(t, max, Relieve.tela(), rayos > 0, sx, sy, fuerza > 0); nanos += System.nanoTime() - t0; cuadros++; Medidor.recoge();
+    }
+    /** El cubo de materia, los faroles que mas pesan y quien les hace sombra. */
+    private static void cubo(ClientLevel l, Vec3 c, float pa, boolean calma, float ojo) {
+        FloatBuffer f = Pasos.F; f.clear(); f.put((float) (Materia.x() - c.x)).put((float) (Materia.y() - c.y)).put((float) (Materia.z() - c.z)).put(Materia.listo()); var q = Materia.faroles(); int n = Math.min(8, q.size()); f.put(n).put(0).put(Materia.grano()).put(0); double t = (System.nanoTime() - ARRANCA) / 1e9;
+        for (int i = 0; i < 8; i++) { if (i >= n) { for (int j = 0; j < 8; j++) f.put(0); continue; } var w = q.get(i); double fase = (w.id & 1023) * .7; /* una llama respira y se mece un poco; un farol cerrado no */ float k = w.va * ojo, mx = 0, mz = 0; if (w.llama && !calma) { k *= .94F + .06F * (float) (Math.sin(t * 7.3 + fase) * Math.sin(t * 4.1 + fase * 2)); mx = .035F * (float) Math.sin(t * 3.7 + fase); mz = .035F * (float) Math.cos(t * 2.9 + fase); } f.put((float) (w.x - c.x) + mx).put((float) (w.y - c.y)).put((float) (w.z - c.z) + mz).put(1 / (w.radio * w.radio)); f.put(w.r * k).put(w.g * k).put(w.b * k).put(0); }
+        int b = Materia.cuerpos(l, f, c, pa, 12); while (f.position() < f.capacity()) f.put(0); f.put(5, b); f.flip();
     }
     private static float base = 64;
     private static void pon(float a, float b, float c, float d) { Pasos.U.put(a).put(b).put(c).put(d); }

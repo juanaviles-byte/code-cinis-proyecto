@@ -16,6 +16,19 @@ vec3 refleja(vec3 S, vec3 R, vec3 cielo) {
     for (int i = 0; i < 12; i++) { vec3 q = S + R * t; vec4 h = D * vec4(q, 1.0); if (h.w <= .05) break; vec2 s = h.xy / h.w * .5 + .5; if (s.x <= .001 || s.y <= .001 || s.x >= .999 || s.y >= .999) break; float d = textureLod(Hondo, s, 0.0).r; if (d < 1.0) { float ve = length(desde(s, d)), yo = length(q); if (yo > ve && yo - ve < a * 1.6 + .3) { vec3 c = textureLod(Color, s, 0.0).rgb; vec2 b = smoothstep(vec2(0), vec2(.1), s) * smoothstep(vec2(0), vec2(.1), 1.0 - s); return mix(cielo, c * c, b.x * b.y); } } t += a; a *= 1.45; }
     return cielo;
 }
+uniform sampler2D Farol;
+vec4 farol(ivec2 p, float yo) { ivec2 b = (p - 1) / 2, m = ivec2(PANTALLA.xy) / 2 - 1; vec2 f = fract((vec2(p) - .5) * .5); vec4 t = vec4(0); float s = 1e-4; for (int i = 0; i < 4; i++) { ivec2 o = ivec2(i & 1, i >> 1), q = clamp(b + o, ivec2(0), m); float z = length(punto(q * 2)); vec2 g = mix(1.0 - f, f, vec2(o)); float w = (g.x * g.y + .02) / (.001 + abs(z - yo) / yo * 40.0); t += texelFetch(Farol, q, 0) * w; s += w; } return t / s; }
+// Lo que rebota alrededor de un punto, parejo entre casillas; y hacia donde viene mas.
+vec3 rebote(vec3 P, out vec3 hacia) {
+    vec3 w = P + CAMARA - .5, f = fract(w); ivec3 c = ivec3(floor(w)); vec3 t = vec3(0); float s = 1e-4; hacia = vec3(0);
+    for (int i = 0; i < 8; i++) { ivec3 o = ivec3(i & 1, i >> 1 & 1, i >> 2); vec4 v = texelFetch(Onda, hoja(c + o), 0); if (v.a < .5) continue; vec3 g = mix(1.0 - f, f, vec3(o)); float k = g.x * g.y * g.z + .004; t += v.rgb * k; s += k; hacia += (vec3(o) - .5) * dot(v.rgb, LUMA); } return t / s;
+}
+// El relieve sale del dibujo mismo: lo claro sobresale, lo oscuro se hunde. Se leen los cuatro pixeles de al lado en la pantalla.
+float tono(vec3 Q, float yo) { vec4 h = DIRECTA * vec4(Q, 1.0); vec2 s = h.xy / h.w * .5 + .5; if (h.w <= .05 || s.x <= 0.0 || s.y <= 0.0 || s.x >= 1.0 || s.y >= 1.0) return yo; float d = textureLod(Hondo, s, 0.0).r; if (abs(length(desde(s, d)) - length(Q)) > .05 + length(Q) * .004) return yo; return dot(textureLod(Color, s, 0.0).rgb, LUMA); }
+vec3 relieve(vec3 P, vec3 N, float cuanto, out float hoyo, out float detalle) {
+    vec3 T = abs(N.x) > .5 ? vec3(0, 0, 1) : vec3(1, 0, 0), B = abs(N.y) > .5 ? vec3(0, 0, 1) : vec3(0, 1, 0), W = P + CAMARA, Q = (floor((W - N * .01) * GRANO) + .5) / GRANO; Q = mix(Q, W, abs(N)) - CAMARA; float e = 1.0 / GRANO, c = dot(texelFetch(Color, ivec2(gl_FragCoord.xy), 0).rgb, LUMA); c = tono(Q, c);
+    float a = tono(Q + T * e, c), b = tono(Q - T * e, c), u = tono(Q + B * e, c), v = tono(Q - B * e, c), k = 1.0 / (c + .06); vec2 g = clamp(vec2(a - b, u - v) * k, -1.2, 1.2) * cuanto; hoyo = clamp(((a + b + u + v) * .25 - c) * k, 0.0, 1.0); /* cuanto mas claro u oscuro es este pixel que lo que lo rodea */ float m = (a + b + u + v + tono(Q + (T + B) * .20, c) + tono(Q - (T + B) * .20, c) + tono(Q + (T - B) * .20, c) + tono(Q - (T - B) * .20, c) + tono(Q + T * .36, c) + tono(Q - T * .36, c) + tono(Q + B * .36, c) + tono(Q - B * .36, c)) / 12.0; detalle = clamp((c + .01) / (m + .01), .3, 1.9); detalle = pow(detalle, 1.35); return normalize(N - T * g.x - B * g.y);
+}
 #endif
 // El cielo hacia un lado: claro abajo, su color arriba, y encendido alrededor del astro. Con lluvia todo eso se apaga.
 vec3 aire(vec3 R, float duro) {
@@ -42,7 +55,13 @@ void main() {
     vec3 nieblaC = mix(NIEBLA.rgb, NIEBLA_H.rgb, hondo); float haciaAstro = max(dot(V, ASTRO), 0.0); haciaAstro *= haciaAstro; haciaAstro *= haciaAstro; nieblaC += COLOR_ASTRO * haciaAstro * .35 * (1.0 - hondo) * SOMBRA;
 
 #ifdef MAXIMO
-    float mojado = 0.0;
+    float mojado = 0.0, hoyo = 0.0, detalle = 1.0, cubo = cielo ? 0.0 : enCubo(S), fino = 0.0; vec3 N2 = N; int que = 0; vec4 fa = vec4(0, 0, 0, 1); vec3 pinta = vec3(1);
+    if (cubo > 0.0 && deBloque(N)) {
+        ivec2 h = hoja(celda(S - N * .04)); que = int(texelFetch(Clase, h, 0).a * 255.0 + .5); pinta = texelFetch(Materia, h, 0).rgb; fino = (1.0 - smoothstep(11.0, 21.0, lejos)) * cubo;
+        if (fino > 0.0 && que > 0) { float hondo2 = que == 1 ? .85 : que == 2 ? .30 : que == 3 ? .55 : que == 4 ? .75 : que == 6 ? .45 : que == 7 ? .35 : que == 8 ? .20 : 0.0; N2 = relieve(P, N, hondo2 * fino, hoyo, detalle); detalle = mix(1.0, detalle, fino); hoyo *= fino * hondo2; }
+    }
+    else if (cubo > 0.0) { ivec2 h = hoja(celda(S + V * .07)); vec4 m = texelFetch(Materia, h, 0); if (m.a > .2) { que = int(texelFetch(Clase, h, 0).a * 255.0 + .5); pinta = m.rgb; } }
+    if (cubo > 0.0) fa = farol(p, lejos);
     if (!cielo) {
         vec2 s = sombra(p, lejos); vec3 W = S + CAMARA; float e = enMapa(S), aire = 1.0 - hondo;
         // Rincones: mas fuertes donde no hay sol, y nunca a negro.
@@ -50,9 +69,11 @@ void main() {
         // Sol y luna: lo que alumbran entibia, lo que tapan se enfria.
         float da = deBloque(N) ? smoothstep(-.02, .16, dot(N, ASTRO)) : 1.0, luz = s.g * da; vec3 sombraC = mix(vec3(.50, .58, .74), vec3(.62, .66, .74), step(.5, ESTADO.x));
         c *= mix(vec3(1), mix(sombraC, vec3(1) + COLOR_ASTRO * .30, luz), SOMBRA * aire * e);
+        // El relieve: de cara al sol se aclara, de espalda se apaga, y lo hundido guarda sombra.
+        if (fino > 0.0) { float r = dot(N2, ASTRO) - dot(N, ASTRO); c *= (1.0 + clamp(r, -.5, .5) * 1.25 * luz * SOMBRA * aire) * (1.0 - .42 * hoyo); c *= 1.0 + clamp((N2.y - N.y) * .5, -.25, .25) * aire * (1.0 - luz * SOMBRA); }
         if (ESTADO.x > .01 && e > 0.0) { // Solo se moja lo que ve el cielo y mira hacia arriba.
             vec4 m = columna(W); float alto = m.a < -900.0 ? m.r : m.g; mojado = m.a < -1500.0 ? 0.0 : ESTADO.x * e * smoothstep(-1.1, -.9, W.y - alto) * (deBloque(N) ? step(.5, N.y) : .35) * (m.a > -900.0 ? .45 : 1.0);
-            float q = mancha(W.xz * .55) * .65 + mancha(W.xz * 1.9 + 7.0) * .35, charco = deBloque(N) && m.a > -1500.0 ? step(.70 - .14 * ESTADO.x, q) * step(.05, mojado) * step(c0.g, max(c0.r, c0.b) * 1.08) : 0.0; // En el pasto no se hacen charcos.
+            float q = mancha(W.xz * .55) * .65 + mancha(W.xz * 1.9 + 7.0) * .35, charco = deBloque(N) && m.a > -1500.0 ? step(.70 - .14 * ESTADO.x, q + hoyo * .35 - (N.y - N2.y) * .25) * step(.05, mojado) * step(c0.g, max(c0.r, c0.b) * 1.08) : 0.0; // En el pasto no se hacen charcos.
             c *= mix(vec3(1), vec3(.52, .55, .62), mojado * (.65 + .35 * charco));
             if (m.a > -1500.0 && lejos < 40.0 && mojado > .05) { float f = pow(1.0 - max(dot(-V, N), 0.0), 3.0); vec3 R = reflect(V, N); float k = mojado * mix(.015, .60, charco) * (.12 + .88 * f) * (1.0 - smoothstep(28.0, 40.0, lejos)); if (k > .01) c = mix(c, refleja(S + N * .02, R, NIEBLA.rgb * .6), k); }
         }
@@ -92,10 +113,36 @@ void main() {
     } else if (cielo && EN_AGUA < .5 && HAY_MAPA > 0.0) { // El cielo limpio: el resplandor alrededor del astro, en escalones con trama.
         float g = max(dot(V, DISCO), 0.0), k = (1.0 - LLUEVE) * step(-.05, V.y) * (1.0 - HONDO_YO), g2 = g * g, h = g2 * g2 * g2 * .11 + g2 * g2 * .09 * BAJO * exp(-abs(V.y) * 3.5) + pow(g, 48.0) * .16; h = floor(h * 40.0 + tr) / 40.0; c += COLOR_ASTRO * h * k * mix(1.0, .16, DE_NOCHE);
     }
+#ifdef MAXIMO
+    if (cubo > 0.0) {
+        vec3 D, R = rebote(S + N * .55, D) * cubo; float dia = mix(TONO(2).w, TONO(5).w, hondo), noche = 1.0 - .9 * dia, t = max(c.r, max(c.g, c.b)), fl = dot(fa.rgb, LUMA); D /= max(length(D), 1e-4); vec3 N3 = N2 - N, W2 = S + CAMARA + N * .05; R *= 4.6 / (1.0 + dot(R, LUMA) * 3.6);
+        // De que color es la cosa: el matiz que se ve, con lo claro que es su materia.
+        float claro = que > 0 ? max(pinta.r, max(pinta.g, pinta.b)) : .48; vec3 base = (c + .0006) / (t + .0016) * claro * claro * detalle * (que == 5 ? .12 : 1.0); float techo = step(W2.y + 1.3, columna(W2).r); dia *= 1.0 - .6 * techo; noche = 1.0 - .9 * dia;
+        // Donde manda un farol, su sombra apaga la luz pareja del juego; lo que queda es lo que rebota.
+        float m = fl / (fl + .04) * noche * step(float(que == 5), .5); c *= mix(1.0, mix(.22, .75, fa.a), m);
+        // La luz toma el color de quien la da y de lo que toco antes de llegar.
+        float gd = clamp(dot(N3, D), -.6, .6); vec3 x = R * (1.0 + gd * 1.3) + fa.rgb * fa.a * 5.0 * (1.0 + gd * 1.5); float xl = dot(x, LUMA); c *= mix(vec3(1), clamp(x / max(xl, 1e-4), .3, 2.0), .45 * noche * step(float(que == 5), .5) * xl / (xl + .25));
+        c += base * x * mix(1.0, .20, dia) / (1.0 + t * 2.5);
+        // El sol o la luna que entra por una ventana. Si paso por un vitral, pinta el piso.
+        float cae = deBloque(N) ? dot(N2, ASTRO) : .5; if (techo > .5 && SOMBRA > .02 && cae > .02) { vec3 v = S + N * .05, sv = camina(v, v + ASTRO * 44.0); if (sv.r + sv.g + sv.b > .02) c += base * sv * bultos(v, v + ASTRO * 8.0) * COLOR_ASTRO * cae * SOMBRA * mix(1.5, .30, step(.5, DE_NOCHE)) * cubo; }
+        // Cada materia devuelve la luz a su manera: el metal con su propio color, lo pulido y el vidrio como espejo, lo demas apenas.
+        float esp = que == 2 ? 1.0 : que == 8 ? .75 : que == 5 ? .8 : que == 1 ? .10 : que == 3 ? .12 : 0.0; esp = max(esp, mojado * .55) * step(.001, cubo) * (1.0 - smoothstep(20.0, 34.0, lejos));
+        if (esp > 0.0) {
+            bool metal = que == 2; float filo = metal || que == 8 || que == 5 ? 46.0 : 14.0, fr = pow(1.0 - clamp(dot(-V, N2), 0.0, 1.0), 4.0); vec3 tin = metal ? pinta * pinta / max(.05, max(pinta.r, max(pinta.g, pinta.b))) * 1.15 : vec3(1), Hs = normalize(ASTRO - V), Hd = normalize(D - V); float al = 1.0 - hondo;
+            vec2 so = sombra(p, lejos); c += COLOR_ASTRO * tin * pow(max(dot(N2, Hs), 0.0), filo) * SOMBRA * so.g * al * esp * .55; c += x * tin * pow(max(dot(N2, Hd), 0.0), filo) * esp * .35 * (.25 + .75 * fa.a);
+            if (esp > .5 && lejos < 26.0) { vec3 Z = normalize(N + (N2 - N) * .35), Rr = reflect(V, Z); vec3 env = mix(x * .10 + .001, aire(Rr, 0.0) * step(0.0, Rr.y), al * clamp(float(columna(S + CAMARA).r < S.y + CAMARA.y + 1.2), 0.0, 1.0)); vec3 rf = que == 5 ? env : refleja(S + N * .03, Rr, env); c = mix(c, rf * tin, clamp((metal ? .26 : que == 5 ? .02 : .05) + (que == 5 ? .25 : .60) * fr, 0.0, .8) * esp * (1.0 - smoothstep(18.0, 26.0, lejos))); }
+        }
+    }
+#endif
     // Focos: la forja, el altar, la Brasa del libro, un conjuro. Escalones de un pixel, con trama, y nunca por la espalda de una cara.
     if (!cielo) {
         vec3 suma = vec3(0); float esc = azar(grano); int n = int(PRESENCIA.w + .5);
-        for (int i = 0; i < n; i++) { vec4 f = FOCO(i); vec3 L = f.xyz - S; float q = dot(L, L) * f.w; if (q >= 1.0) continue; float a = 1.0 - q; a *= a; a = floor(a * 16.0 + esc) / 16.0; float g = deBloque(N) ? clamp(dot(N, L) / sqrt(dot(L, L) + .02) * 1.2 + .12, 0.0, 1.0) : .7; suma += FCOLOR(i).rgb * a * g; }
+        for (int i = 0; i < n; i++) { vec4 f = FOCO(i); vec3 L = f.xyz - S; float q = dot(L, L) * f.w; if (q >= 1.0) continue; float a = 1.0 - q; a *= a; a = floor(a * 16.0 + esc) / 16.0; float g = deBloque(N) ? clamp(dot(N, L) / sqrt(dot(L, L) + .02) * 1.2 + .12, 0.0, 1.0) : .7; 
+#ifdef MAXIMO
+            vec3 h = vec3(1); if (cubo > 0.0 && FCOLOR(i).a < .5) { h = camina(S + N * .05, f.xyz + (vec3(azar(grano), azar(grano + 7.1), azar(grano + 13.7)) - .5) * .25) * bultos(S + N * .05, f.xyz); h = mix(vec3(1), h, cubo); } suma += FCOLOR(i).rgb * a * g * h; }
+#else
+            suma += FCOLOR(i).rgb * a * g; }
+#endif
         float t = max(c.r, max(c.g, c.b)); suma *= (1.0 - .8 * mix(TONO(2).w, TONO(5).w, hondo)) / (1.0 + t * 3.0); c += c / (t + .014) * suma * .30 + suma * .010;
     }
     // El lugar: lo cansado se lava y se seca, lo corrupto se come el color y se hunde, lo que sana trae la luz por el borde.

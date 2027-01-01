@@ -29,6 +29,7 @@ final class Focos {
     static void reglas(JsonArray a) { dichas = a; armadas = false; suelta(); }
     static void suelta() { CUBOS.clear(); PUESTOS.clear(); Arrays.fill(PRESENCIA, 0); mundo = null; }
     static List<Foco> puestos() { return PUESTOS; }
+    /** Lo que ya alumbra por su regla no se cuenta dos veces. */ static boolean conoce(BlockState s) { Regla q = regla(s); return q != null && q.fuerza > 0 && !q.noche; }
 
     /** Las etiquetas recien valen dentro de un mundo; por eso se arma al entrar. */
     private static void arma() {
