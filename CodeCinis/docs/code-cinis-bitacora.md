@@ -1,6 +1,6 @@
 # Code Cinis: bitácora
 
-**Número 154, 31-12-2026. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
+**Número 155, 01-01-2027. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
 
 - **Las reglas del juego y de trabajo** están en el manifiesto. Aquí no se repiten.
 - **El detalle de cada cosa** está en su documento, que se nombra entre paréntesis.
@@ -322,7 +322,7 @@ Aprobada el 29-12-2026.
 - **Nhoruun, el que Queda,** está fuera de las nueve, no persigue a nadie y puede contactar una vez (`code-cinis-el-que-queda.md`).
 - **Nueve firmas,** una por deidad, sobre el nivel S. **La senda de quien rompe sus pactos** termina en el lugar del heraldo anterior.
 - **Dos miedos que nunca se mezclan:** la carne, en la magia del pulso; el vacío, en Nhoruun y las Vislumbres.
-- **Gremios** con sedes que crecen (`code-cinis-gremios.md`). Sus encargos van por nuestro propio sistema. **Entre ellos hay comercio y también guerras** (31-12-2026).
+- **Gremios** con sedes que crecen (`code-cinis-gremios.md`). Sus encargos van por nuestro propio sistema. **Entre ellos hay comercio y también guerras** (31-12-2026). **La escasez crea la tensión y una promesa rota enciende la guerra** (01-01-2027): toda guerra tiene una causa que se ve venir y se puede evitar.
 - **Aldeas:** 29 tipos como tope y un jefe por aldea (`code-cinis-aldeas.md`, `code-cinis-jefes-de-aldea.md`).
 
 ### Tableta y teléfono
@@ -400,3 +400,4 @@ Orden que dio el autor el 31-12-2026.
 1. **El Canciller que comanda desde el tablero.** Construido, sin publicar: va en la 17.1 (`code-cinis-mesa-de-mando.md`). Se manda en la mesa y, si hay alguien cerca, la gente se mueve de verdad. La gente sale de la aldea, nadie muere, y las bandas vienen por causas. **Falta:** el mando, medir en un equipo chico y ajustar la dificultad jugando.
    **La edición de una sola clase** ya está construida: se juega solo con el Canciller, sin lo reservado, en un equipo chico. **Falta:** medirla en un equipo así y correr su instalador en Windows.
 2. **Los gremios,** con comercio y guerras entre ellos.
+3. **Más libros y más lectura en el mundo,** a la par de los gremios, pedido el 01-01-2027. Son libros que se encuentran, al modo de los grandes juegos de rol. Cómo funciona es propuesta (`code-cinis-libros-del-mundo.md`). Antes, el redactor de historias ordena todo el lore (`code-cinis-revision-del-lore.md`). Los misterios se escriben después, sobre lo que él entregue.
