@@ -1,11 +1,11 @@
 # Code Cinis: la primera estantería y los papeles del mundo
 
-**Entregas 2 y 3, 1 de enero de 2027. Escritas; falta la aprobación del autor.** Es solo escritura: no autoriza programar. Parte del orden del mundo, ya aprobado.
+**Entregas 2 y 3, 1 de enero de 2027. Escritas y corregidas; falta la aprobación del autor.** Es solo escritura: no autoriza programar. Parte del orden del mundo, ya aprobado.
 
 | Parte | Qué trae |
 | --- | --- |
 | A. Segundo lugar | Dónde aparece cada libro ya escrito |
-| B. Cuarenta libros nuevos | Del 35 al 74, con su ficha |
+| B. Cuarenta y un libros nuevos | Del 35 al 75, con su ficha. El 75 va con las aldeas |
 | C. Trece moldes | Seis hechos, un molde por cada lado |
 | D. Para construir | Lo que hay que resolver antes |
 

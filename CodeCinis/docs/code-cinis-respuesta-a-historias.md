@@ -11,9 +11,11 @@
 | ¿Y la décima? | Está hecha, y nada la abre. Espera a Belquor |
 | Cofres de Hravgard, Ysgrald y Krohmdal | Existen los tres |
 
-Se aplicaron los cambios exactos a los textos en español. Los libros 25 y 26 no tienen inglés en el archivo que los guarda: falta.
+Se aplicaron los cambios exactos a los textos en español. Los libros 25 y 26 ya tienen su inglés.
 
 ## Lo que hay que corregir en las Entregas 2 y 3
+
+**Corregido el mismo día** y ya puesto en `code-cinis-estanteria-y-papeles.md`. Queda por decidir si el juego hace ciertos dos rumores aprobados: el del zorro y el Umbrío, y el de la abeja y el Ámbar de Raíz.
 
 1. **Libro 73, el umbrío.** En el juego está en lo más hondo, casi siempre encerrado en piedra, y ningún zorro lleva a él. Quien lea el libro seguirá zorros para nada. O se cambia la frase, o se construye que un zorro lo huela. Las abejas y el ámbar de raíz tienen el mismo problema.
 2. **Papeles de bandas.** `{falta}` acepta cinco palabras, y en una banda solo calzan hierro y agua. «Buscaban paso» o «Nos hacía falta crédito» no se entienden.
