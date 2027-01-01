@@ -1,6 +1,6 @@
 # Code Cinis: bitácora
 
-**Número 157, 01-01-2027. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
+**Número 158, 01-01-2027. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
 
 - **Las reglas del juego y de trabajo** están en el manifiesto. Aquí no se repiten.
 - **El detalle de cada cosa** está en su documento, que se nombra entre paréntesis.
@@ -283,7 +283,7 @@ Aprobada el 29-12-2026.
 - **El libro conserva lo que se creía** y suma cada corrección con su fecha. Al volver a un lugar recuerda una sola cosa.
 - **Un archivo por mundo, de hasta 64 KB.** Los 4 KB por jugador no cambian. Las partidas actuales parten con la memoria vacía.
 - **Un solo reloj de días** para todo el mod.
-- **En la 42 hay un simbionte con voluntad y voz propias,** exclusivo de esa clase. Lo decidió el autor el 29-12-2026 y manda sobre la regla anterior. Con otra clase no habla y nadie lo nombra. La 44 conserva su metal vivo.
+- **En la 42 hay un simbionte con voluntad y voz propias,** exclusivo de esa clase. Lo decidió el autor el 29-12-2026 y manda sobre la regla anterior. Con otra clase no habla y nadie lo nombra. La 44 conserva su metal vivo. **Sigue hablando después del final Silencio** de Nhoruun (01-01-2027): no es una de las tres voces, no explica ese silencio ni habla por quien calló.
 - **Lo reservado lo escribe la dirección aparte.** Aquí no se anota nada de eso. Los agentes reciben sus datos cerrados y no los abren.
 
 ### La red de la 41
@@ -401,4 +401,4 @@ Orden que dio el autor el 31-12-2026.
 1. **El Canciller que comanda desde el tablero.** Construido, sin publicar: va en la 17.1 (`code-cinis-mesa-de-mando.md`). Se manda en la mesa y, si hay alguien cerca, la gente se mueve de verdad. La gente sale de la aldea, nadie muere, y las bandas vienen por causas. **Falta:** el mando, medir en un equipo chico y ajustar la dificultad jugando.
    **La edición de una sola clase** ya está construida: se juega solo con el Canciller, sin lo reservado, en un equipo chico. **Falta:** medirla en un equipo así y correr su instalador en Windows.
 2. **Los gremios,** con comercio y guerras entre ellos.
-3. **Más libros y más lectura en el mundo,** a la par de los gremios, pedido el 01-01-2027. Son libros que se encuentran, al modo de los grandes juegos de rol. Cómo funciona es propuesta (`code-cinis-libros-del-mundo.md`). El orden del mundo ya está aprobado. Los 41 libros nuevos y los 13 papeles del mundo están escritos y corregidos, y esperan aprobación (`code-cinis-estanteria-y-papeles.md`). Los misterios se escriben después.
+3. **Más libros y más lectura en el mundo,** a la par de los gremios, pedido el 01-01-2027. Son libros que se encuentran, al modo de los grandes juegos de rol. Cómo funciona es propuesta (`code-cinis-libros-del-mundo.md`). El orden del mundo ya está aprobado. **Los 41 libros nuevos, del 35 al 75, están aprobados** (01-01-2027). Los 13 papeles del mundo están escritos y esperan aprobación (`code-cinis-estanteria-y-papeles.md`). Los misterios se escriben después.
