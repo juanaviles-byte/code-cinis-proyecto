@@ -2,6 +2,20 @@
 
 Rama `luz-4060`. **Trae adentro la 17.1 y la 17.2:** se prueban las tres de una vez, desde esta rama. Sus encargos siguen valiendo: `PARA-CODE-17.1.md` y `PARA-CODE-17.2.md`. **No se publica hasta que el autor diga «publica».**
 
+## El paso extra, primero
+
+Pedido del autor el 01-01-2027: **implementarla, una prueba básica y optimizarla para la NVIDIA.** La tabla larga de más abajo queda para después.
+
+1. **Implementar.** Esta rama ya trae tus arreglos de `code-arreglos-17.1`. Si tienes cambios sin subir, guárdalos en tu rama y júntalos con esta. No pises nada.
+2. **Prueba básica,** en la copia y en Máxima: compila, entra a un mundo, el registro no dice «la luz del mundo no anda en este equipo», un farol hace sombra de noche, y al cambiar a Alta y volver sigue bien. Una foto de noche y una de día.
+3. **Ver qué tarjeta dibuja.** `/codecinis_luz mide` dice el nombre. Tiene que ser la RTX 4060. Si sale la del procesador, para y avísale al autor: eso se cambia en Windows y lo hace él.
+4. **Medir antes de tocar:** aldea de noche, cueva con lava y Nether, quieto y caminando. Anota cada paso (`onda`, `farol`, `mundo`), los cuadros y lo más lento.
+5. **Optimizar lo que más pese,** de a un cambio, midiendo después de cada uno. Ideas, sin orden fijo: saltarse pronto lo lejano y lo que no recibe luz; bajar las vueltas de `camina` donde no hacen falta; calcular a media resolución el sol por las ventanas; repartir `onda` entre cuadros; subir solo los cubos que cambiaron, sin frenar a la tarjeta.
+
+**Meta:** no bajar de 144 cuadros en la aldea, también caminando, y que la luz entera no pase de 3 ms.
+
+**Límites:** tiene que verse igual, con fotos de antes y después en el mismo punto. Sigue en OpenGL 3.2 o con una salida segura para otros equipos: hay otros jugadores sin NVIDIA. No instales ni cambies controladores, ni ajustes de Windows o del panel de NVIDIA. Si para llegar a la meta hay que perder algo que se ve, anótalo y pregunta.
+
 ## Qué es
 
 Solo en **Máxima**. La tarjeta recibe un cubo de 64 x 64 x 64 bloques alrededor del jugador, con el color, el brillo y la materia de cada uno (`luces/Materia.java`). Con eso:
@@ -36,6 +50,6 @@ Usa OpenGL 3.2, igual que antes: nada propio de NVIDIA. Si un sombreador no comp
 
 `/codecinis_luz mide` ahora separa `onda` y `farol`. Hazlo en la aldea de noche, en una cueva con lava y en el Nether, **quieto y caminando**, y compáralo con la 17.0 en el mismo punto.
 
-En la nube, sin tarjeta, la luz entera pesa cerca del doble que antes. En el Lenovo costaba entre 0,45 y 0,81 ms por cuadro, así que se esperan entre 1 y 2 ms. **Es una estimación.** La meta es no bajar de 144 cuadros en la aldea. Si pasa de 3 ms, dime qué paso pesa más y no lo bajes tú.
+En la nube, sin tarjeta, la luz entera pesa cerca del doble que antes. En el Lenovo costaba entre 0,45 y 0,81 ms por cuadro, así que se esperan entre 1 y 2 ms. **Es una estimación.** La meta es no bajar de 144 cuadros en la aldea. Lo que se puede bajar y lo que no está en «El paso extra».
 
 Si aparece un error claro, arréglalo. Lo de diseño, anótalo.
