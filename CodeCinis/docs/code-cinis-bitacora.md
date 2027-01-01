@@ -53,7 +53,7 @@
 - **Los ítems tirados** se acuestan, se cubren de lo que haya, flotan y se ensucian. El objeto no cambia: se junta y se guarda igual.
 - **Las pieles se pintan en cada equipo** sobre el dibujo que esté puesto. Se apaga con «Mundo vivo».
 
-**La 17.5, casas donde caben dos y gente que habla.** La pidió el autor el 01-01-2027. Está construida y probada en la nube, sin publicar. Fuentes: rama `casas`.
+**La 17.5, casas donde caben dos, gente que habla y neblina que deja ver.** La pidió el autor el 01-01-2027. Está construida y probada en la nube, sin publicar. Fuentes: rama `casas`.
 
 - **Puertas dobles:** de 310 puertas de las casas de aldea, ninguna era doble. Ahora lo son 308. El peldaño de la entrada también se hizo de dos.
 - **Pasos de adentro:** los huecos de un bloque entre cuartos se abrieron donde solo había muro.
@@ -62,6 +62,8 @@
 - **Los muebles dejan un pasillo de dos.** Cada casa conserva casi todo lo que tenía.
 - **Los mundos ya empezados también se arreglan,** cuando nadie mira ni duerme ahí. Cada arreglo va entero o no va: si alguien cambió uno de esos bloques, se respeta. **Cambia lo anterior:** antes, en esos mundos no se sacaba nada de lo que había.
 - **La gente habla en primera persona.** El libro narra; un vecino cuenta lo que vio o quién se lo contó, a su manera, según su carácter, su edad y lo que le tocó vivir. Vale también para lo que siente por el jugador y para las noticias de su aldea.
+- **La neblina deja ver:** se junta en lo más bajo del valle, el sol la enciende solo donde llega y no tapa lo de cerca. Antes, en un cañón mirando al sol, lo blanqueaba todo.
+- **El agua refleja los cerros con su misma neblina,** sin manchas azules de borde recto.
 - **Tres trigos en fila vuelven a ser pan, y tres cañas, papel.** El cordel de fibra los tapaba: ahora se hace en columna.
 
 ### El equipo

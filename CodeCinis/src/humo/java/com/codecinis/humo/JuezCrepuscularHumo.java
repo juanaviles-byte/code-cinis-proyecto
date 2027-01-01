@@ -28,6 +28,11 @@ public final class JuezCrepuscularHumo {
     private static final int N = 10;
     private static void sombra(GameTestHelper h) { hora(h, 18000); }
     private static void luz(GameTestHelper h) { hora(h, 6000); }
+    /** La lampara, y se espera a que alumbre: la luz se calcula en otro hilo, y con el equipo cargado llegaba tarde. */
+    private static void lampara(GameTestHelper h) {
+        BlockPos b = new BlockPos(5, PISO, 5); h.setBlock(b, Blocks.GLOWSTONE); var l = h.getLevel(); BlockPos q = h.absolutePos(b.south());
+        for (long hasta = System.nanoTime() + 8_000_000_000L; l.getBrightness(net.minecraft.world.level.LightLayer.BLOCK, q) < 8 && System.nanoTime() < hasta; ) { l.getChunkSource().getLightEngine().tryScheduleUpdate(); try { Thread.sleep(4); } catch (InterruptedException e) { Thread.currentThread().interrupt(); return; } }
+    }
     private static void hora(GameTestHelper h, long t) { h.getLevel().setDayTime(t); h.getLevel().updateSkyBrightness(); }
 
     @GameTest(template = SALA, batch = "juez_a", timeoutTicks = 200)
@@ -39,7 +44,7 @@ public final class JuezCrepuscularHumo {
         ServerPlayer p = con(h, N);
         Mob q = enemigo(h, 6, 8, 200, p);
         firme(q, 1);
-        h.setBlock(new BlockPos(5, PISO, 5), Blocks.GLOWSTONE);
+        lampara(h);
         mira(p, q);
         h.runAfterDelay(20, () -> {
             esperaLuz(p, true);
@@ -109,7 +114,7 @@ public final class JuezCrepuscularHumo {
     @GameTest(template = SALA, batch = "juez_d", timeoutTicks = 400)
     public static void juezHuelga(GameTestHelper h) {
         ServerPlayer p = con(h, N);
-        h.setBlock(new BlockPos(5, PISO, 5), Blocks.GLOWSTONE);
+        lampara(h);
         for (int i = 0; i < 4; i++) h.runAfterDelay(20 + i * 17, () -> {
             Mob q = enemigo(h, 6, 8, 100, p);
             mira(p, q);
@@ -173,7 +178,7 @@ public final class JuezCrepuscularHumo {
         luz(h);
         BlockPos mesa = new BlockPos(6, PISO, 8);
         h.setBlock(mesa, CodeCinis.PEDESTAL.get());
-        h.setBlock(new BlockPos(5, PISO, 5), Blocks.GLOWSTONE);
+        lampara(h);
         h.runAfterDelay(15, () -> {
             pesa(h, p, mesa, Items.IRON_INGOT, 1);
         });
@@ -197,7 +202,7 @@ public final class JuezCrepuscularHumo {
     public static void juezNoPierdeNada(GameTestHelper h) {
         ServerPlayer p = con(h, N);
         rango(p, 3);
-        h.setBlock(new BlockPos(5, PISO, 5), Blocks.GLOWSTONE);
+        lampara(h);
         Mob q = enemigo(h, 6, 8, 20, p);
         firme(q, 1);
         q.setItemSlot(net.minecraft.world.entity.EquipmentSlot.CHEST, new net.minecraft.world.item.ItemStack(Items.DIAMOND_CHESTPLATE));
@@ -231,7 +236,7 @@ public final class JuezCrepuscularHumo {
         ServerPlayer p = con(h, N);
         BlockPos mesa = new BlockPos(6, PISO, 8), foco = new BlockPos(5, PISO, 5);
         h.setBlock(mesa, CodeCinis.PEDESTAL.get());
-        h.setBlock(foco, Blocks.GLOWSTONE);
+        lampara(h);
         for (int vez = 0; vez < 3; vez++) {
             int v = vez, t = 20 + vez * 110;
             h.runAfterDelay(t - 15, () -> { h.setBlock(foco, v == 0 ? Blocks.GLOWSTONE : Blocks.AIR); hora(h, v == 0 ? 6000 : 18000); });
@@ -291,7 +296,7 @@ public final class JuezCrepuscularHumo {
         h.assertTrue(Vivas.de(p).vivo.modo() == 1, "en Llama no da vuelta la regla");
         Vivas.pide(p, Accion.CAMBIA);
         rango(p, 3);
-        h.setBlock(new BlockPos(5, PISO, 5), Blocks.GLOWSTONE);
+        lampara(h);
         Mob q = enemigo(h, 6, 8, 20, p);
         h.runAfterDelay(20, () -> {
             mira(p, q);

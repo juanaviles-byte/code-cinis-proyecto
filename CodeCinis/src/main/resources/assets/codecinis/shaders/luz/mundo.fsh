@@ -13,9 +13,13 @@ void medias(ivec2 p, float yo, bool hayFarol, out vec2 so, out vec4 fa) {
     for (int i = 0; i < 4; i++) { ivec2 o = ivec2(i & 1, i >> 1), q = clamp(b + o, ivec2(0), m); float z = length(punto(q * 2)); vec2 g = mix(1.0 - f, f, vec2(o)); float w = (g.x * g.y + .02) / (.001 + abs(z - yo) / yo * 40.0); so += texelFetch(Sombra, q, 0).rg * w; if (hayFarol) fa += texelFetch(Farol, q, 0) * w; s += w; }
     so /= s; fa = hayFarol ? fa / s : vec4(0, 0, 0, 1);
 }
+// El aire entre el espejo y lo reflejado. Lo llena main: sin esto un cerro con neblina se reflejaba limpio y dejaba manchas oscuras en el agua.
+vec3 aireC = vec3(0); float aireK = 0.0;
+// El cerro que tapa el reflejo aunque no salga en la pantalla, segun el relieve. Entra de a poco: sin bordes rectos.
+float tapado(vec3 S, vec3 R, out float donde) { float k = 0.0; donde = 60.0; for (int i = 0; i < 5; i++) { float t = 5.0 + float(i) * float(i) * 3.2; vec3 q = S + R * t; float e = enMapa(q); if (e <= 0.0) break; float h = columna(q + CAMARA).r - q.y - CAMARA.y, v = smoothstep(0.0, 1.5 + t * .10, h) * e; if (v > k) { k = v; donde = min(donde, t); } } return k; }
 vec3 refleja(vec3 S, vec3 R, vec3 cielo) {
     mat4 D = DIRECTA; float a = .35, t = .3;
-    for (int i = 0; i < 12; i++) { vec3 q = S + R * t; vec4 h = D * vec4(q, 1.0); if (h.w <= .05) break; vec2 s = h.xy / h.w * .5 + .5; if (s.x <= .001 || s.y <= .001 || s.x >= .999 || s.y >= .999) break; float d = textureLod(Hondo, s, 0.0).r; if (d < 1.0) { float ve = length(desde(s, d)), yo = length(q); if (yo > ve && yo - ve < a * 1.6 + .3) { vec3 c = textureLod(Color, s, 0.0).rgb; vec2 b = smoothstep(vec2(0), vec2(.1), s) * smoothstep(vec2(0), vec2(.1), 1.0 - s); return mix(cielo, c * c, b.x * b.y); } } t += a; a *= 1.45; }
+    for (int i = 0; i < 12; i++) { vec3 q = S + R * t; vec4 h = D * vec4(q, 1.0); if (h.w <= .05) break; vec2 s = h.xy / h.w * .5 + .5; if (s.x <= .001 || s.y <= .001 || s.x >= .999 || s.y >= .999) break; float d = textureLod(Hondo, s, 0.0).r; if (d < 1.0) { float ve = length(desde(s, d)), yo = length(q); if (yo > ve && yo - ve < a * 1.6 + .3) { vec3 c = textureLod(Color, s, 0.0).rgb; vec2 b = smoothstep(vec2(0), vec2(.1), s) * smoothstep(vec2(0), vec2(.1), 1.0 - s); return mix(cielo, mix(c * c, aireC, 1.0 - exp(-t * aireK)), b.x * b.y); } } t += a; a *= 1.45; }
     return cielo;
 }
 // Lo que rebota alrededor de un punto, parejo entre casillas; y hacia donde viene mas.
@@ -45,6 +49,13 @@ vec4 estado(vec3 P) {
     for (int i = 0; i < 4; i++) { vec4 A = LUGAR(i), B = CUAL(i); if (A.z <= 0.0) break; float d = length(P.xz - A.xy) + q * min(4.0, A.z * .22); if (d > A.z || abs(P.y - A.w) > A.z + 12.0) continue; float k = clamp((A.z - d) / min(4.0, A.z * .4), 0.0, 1.0) * B.w, f = abs(B.z), n = clamp((d - f) * .6 + .5, 0.0, 1.0); if (B.z < 0.0) n = 1.0 - n; e.xyz = max(e.xyz, mix(pesa(B.x), pesa(B.y), n) * k); if (B.x != B.y && B.z > 0.0) e.w = max(e.w, exp(-(d - f) * (d - f) * .5) * k); }
     e.x *= 1.0 - e.y; e.z *= (1.0 - e.x) * (1.0 - e.y); return e;
 }
+#ifdef MAXIMO
+// Cuanto del aire entre el ojo y el punto recibe sol. En un canon, lo que queda a la sombra del cerro no se enciende.
+float soleado(vec3 V, float lejos, float tr) {
+    float s = 0.0, largo = min(lejos, 72.0); for (int i = 0; i < 5; i++) { vec3 q = V * largo * (float(i) + tr) / 5.0; float e = enMapa(q), l = 1.0; if (e > 0.0) for (int j = 0; j < 3; j++) { float t = j == 0 ? 7.0 : j == 1 ? 18.0 : 38.0; vec3 w = q + ASTRO * t; l = min(l, 1.0 - enMapa(w) * smoothstep(0.0, 1.0 + t * .12, columna(w + CAMARA).r - w.y - CAMARA.y)); } s += l; }
+    return s / 5.0;
+}
+#endif
 // Cuanta niebla baja hay entre el ojo y el punto. Cuenta exacta: no hace falta caminar el aire.
 float junta(float y, float base, float grueso) { return y < base ? y - base : grueso * (1.0 - exp(-(y - base) / grueso)); }
 
@@ -52,7 +63,14 @@ void main() {
     ivec2 p = ivec2(gl_FragCoord.xy); vec3 c0 = texelFetch(Color, p, 0).rgb; float d = texelFetch(Hondo, p, 0).r; vec3 P = desde(uv, d); bool cielo = d >= 1.0 || P.y + CAMARA.y > NUBES; float lejos = length(P); vec3 V = P / lejos, N = vec3(0, 1, 0), S = P;
     vec3 c = c0 * c0; float hondo = 0.0, tr = trama(p); vec3 grano = vec3(0);
     if (!cielo) { N = cara(p, P); S = cuadra(P, N, lejos); hondo = hondura(S, N); grano = floor((S + CAMARA) * 16.0); } else hondo = HAY_MAPA > 0.0 ? 0.0 : HONDO_YO;
-    vec3 nieblaC = mix(NIEBLA.rgb, NIEBLA_H.rgb, hondo); float haciaAstro = max(dot(V, ASTRO), 0.0); haciaAstro *= haciaAstro; haciaAstro *= haciaAstro; nieblaC += COLOR_ASTRO * haciaAstro * .35 * (1.0 - hondo) * SOMBRA;
+    vec3 nieblaC = mix(NIEBLA.rgb, NIEBLA_H.rgb, hondo); float haciaAstro = max(dot(V, ASTRO), 0.0); haciaAstro *= haciaAstro; haciaAstro *= haciaAstro; float sol = 1.0;
+#ifdef MAXIMO
+    if (SOMBRA > .02 && HAY_MAPA > 0.0 && EN_AGUA < .5) sol = mix(1.0, soleado(V, cielo ? 72.0 : lejos, tr), HAY_MAPA * (1.0 - hondo));
+#endif
+    nieblaC *= mix(1.0, .58 + .42 * sol, SOMBRA); nieblaC += COLOR_ASTRO * haciaAstro * .22 * (1.0 - hondo) * SOMBRA * sol * sol;
+#ifdef MAXIMO
+    aireC = nieblaC; aireK = NIEBLA.w + BAJA.z * .55 * (1.0 - hondo);
+#endif
 
 #ifdef MAXIMO
     float dentro = 0.0, mojado = 0.0, hoyo = 0.0, detalle = 1.0, cubo = cielo ? 0.0 : enCubo(S), fino = 0.0; vec3 N2 = N; int que = 0; vec4 fa = vec4(0, 0, 0, 1); vec3 pinta = vec3(1);
@@ -86,6 +104,7 @@ void main() {
             vec2 z = (floor(W.xz * 8.0) + .5) / 8.0; float cerca = 1.0 - smoothstep(14.0, 50.0, lejos); vec3 M = ola(z, mix(.10, .30, cerca) * (1.0 + LLUEVE * .8)), R = reflect(V, M); R.y = abs(R.y) + .01; R = normalize(R);
             float f = pow(1.0 - clamp(dot(-V, M), 0.0, 1.0), 4.0); vec3 arriba = aire(R, 0.0);
 #ifdef MAXIMO
+            { float t, k = tapado(S, R, t); arriba = mix(arriba, mix(NIEBLA.rgb * .22, aireC, 1.0 - exp(-t * aireK)), k); }
             arriba = refleja(S + vec3(0, .03, 0), R, arriba);
 #endif
             c *= .86 + .28 * mancha(z * .11 + TIEMPO * .015); c = mix(c, vec3(dot(c, LUMA)) * vec3(.75, .95, 1.15), .55 * DE_NOCHE) * (1.0 - .30 * DE_NOCHE); // de noche el agua es oscura, no azul
@@ -152,12 +171,12 @@ void main() {
     if (!cielo) { vec4 e = estado(S); if (e.x + e.y + e.z + e.w > .004) { float g = dot(c, LUMA), arriba = .55 + .45 * step(.5, N.y); c = mix(c, vec3(g) * vec3(1.10, 1.0, .82) + .004, .62 * e.x * arriba); c = mix(c, vec3(g) * vec3(.62, .46, .80) * .62, .70 * e.y); c *= 1.0 + e.z * vec3(.02, .10, 0.0); c += vec3(.80, .95, .42) * (g * .5 + .02) * .55 * e.w * (1.0 - e.y); } }
     // Niebla: la del aire, la que se junta en lo hondo y la del horizonte.
     float ve = 1.0 - NADIE_VE; float larga = cielo ? 0.0 : 1.0 - exp(-max(lejos - 6.0, 0.0) * mix(NIEBLA.w, NIEBLA_H.w, hondo)); if (cielo) larga = (1.0 - exp(-160.0 * NIEBLA.w)) * exp(-max(V.y, 0.0) * 9.0) * (1.0 - HONDO_YO);
-    c = mix(c, nieblaC, clamp(larga, 0.0, .92) * ve);
+    c = mix(c, nieblaC, clamp(larga, 0.0, .86) * ve);
 #ifdef MAXIMO
     if (BAJA.z > 0.0) {
         float base = BAJA.x, hueco = 1.0, tramo = cielo ? 90.0 : lejos, y1 = CAMARA.y + V.y * tramo;
-        if (!cielo && enMapa(S) > 0.0) { vec3 W = S + CAMARA; float suelo = textureLod(Mapa, W.xz / 128.0, 0.0).b; hueco = mix(1.0, clamp(1.0 + (suelo - W.y) * .22, .55, 1.9), enMapa(S) * BAJA.w); vec2 z = (floor((W.xz + vec2(TIEMPO * .25, 0)) * 4.0)) / 4.0; hueco *= .72 + .56 * mancha(z * .16); }
-        float dy = y1 - CAMARA.y, a = abs(dy) < .01 ? (CAMARA.y < base ? 1.0 : exp(-(CAMARA.y - base) / BAJA.y)) : (junta(y1, base, BAJA.y) - junta(CAMARA.y, base, BAJA.y)) / dy; float m = 1.0 - exp(-max(a, 0.0) * max(tramo - 2.0, 0.0) * BAJA.z * hueco); m = mix(m, floor(m * 14.0 + tr) / 14.0, .5); c = mix(c, nieblaC * 1.12, clamp(m, 0.0, .80) * (1.0 - hondo) * (1.0 - .85 * dentro) * ve);
+        if (!cielo && enMapa(S) > 0.0) { vec3 W = S + CAMARA; float suelo = textureLod(Mapa, W.xz / 128.0, 0.0).b; hueco = mix(1.0, clamp(1.0 + (suelo - W.y) * .10, .55, 1.25), enMapa(S) * BAJA.w); vec2 z = (floor((W.xz + vec2(TIEMPO * .25, 0)) * 4.0)) / 4.0; hueco *= .72 + .56 * mancha(z * .16); }
+        float dy = y1 - CAMARA.y, a = abs(dy) < .01 ? (CAMARA.y < base ? 1.0 : exp(-(CAMARA.y - base) / BAJA.y)) : (junta(y1, base, BAJA.y) - junta(CAMARA.y, base, BAJA.y)) / dy; float m = 1.0 - exp(-max(a, 0.0) * max(tramo - 10.0, 0.0) * BAJA.z * hueco); m = mix(m, floor(m * 14.0 + tr) / 14.0, .5); c = mix(c, nieblaC * 1.04, .58 * m * (1.0 - hondo) * (1.0 - .85 * dentro) * ve);
     }
     if (RAYOS > 0.0) c += textureLod(Rayos, uv, 0.0).rgb * RAYOS * ve;
 #endif

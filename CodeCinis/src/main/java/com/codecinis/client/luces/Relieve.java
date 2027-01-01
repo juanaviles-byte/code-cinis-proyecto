@@ -57,5 +57,8 @@ final class Relieve {
     private static float alto(BlockState s) { return ALTO.computeIfAbsent(s, q -> { try { double y = q.getShape(EmptyBlockGetter.INSTANCE, BlockPos.ZERO).max(net.minecraft.core.Direction.Axis.Y); return y > 0 && y < 1 ? (float) y : 1F; } catch (RuntimeException e) { return 1F; } }); }
     /** El suelo medio cerca del ojo, para saber donde se apoya la niebla. */
     static float suelo(int x, int z) { return A[((z & M) * LADO + (x & M)) * 4 + 2]; }
+    /** Lo mas bajo de por aqui, sin contar los hoyos sueltos: ahi se apoya la niebla. Con la media, en un canon el rio quedaba sumergido en ella. */
+    private static final float[] CERCA = new float[49];
+    static float valle(int x, int z) { int n = 0; for (int i = -3; i <= 3; i++) for (int j = -3; j <= 3; j++) { float h = A[((z + j * 7 & M) * LADO + (x + i * 7 & M)) * 4 + 1]; if (h > NADA) CERCA[n++] = h; } if (n == 0) return suelo(x, z); Arrays.sort(CERCA, 0, n); return CERCA[n / 6]; }
     static float piso(int x, int z) { return A[((z & M) * LADO + (x & M)) * 4 + 1]; }
 }
