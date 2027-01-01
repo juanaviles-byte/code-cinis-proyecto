@@ -23,6 +23,8 @@ public final class Pestana {
         Suya(Builder b) { super(b); }
         private static Collection<ItemStack> ve(Collection<ItemStack> l) { return l.stream().filter(s -> !esconde.test(s) && !com.codecinis.mas.EdicionDelMundo.esconde(BuiltInRegistries.ITEM.getKey(s.getItem()).getPath())).toList(); }
         @Override public Collection<ItemStack> getDisplayItems() { return ve(super.getDisplayItems()); }
+        /** El buscador del creativo y JEI leen esta otra lista: en la partida de una sola clase tampoco lleva lo que queda fuera. */
+        @Override public Collection<ItemStack> getSearchTabDisplayItems() { Collection<ItemStack> l = super.getSearchTabDisplayItems(); return com.codecinis.core.Edicion.hay() ? l.stream().filter(s -> !com.codecinis.mas.EdicionDelMundo.esconde(BuiltInRegistries.ITEM.getKey(s.getItem()).getPath())).toList() : l; }
     }
     private Pestana() { }
     static void conecta(IEventBus bus) {

@@ -59,7 +59,9 @@ public final class JeiSecrets implements IModPlugin {
 
     /** Los instrumentos de las clases en suspension: existen, pero no salen en la lista. */
     private static final java.util.Set<ResourceLocation> ESPERAN = java.util.Arrays.stream(com.codecinis.viva.Lista.values()).filter(l -> !com.codecinis.viva.Lista.cerrada(l.numero) && !com.codecinis.core.Activas.es(l.numero)).map(l -> ResourceLocation.fromNamespaceAndPath(CodeCinis.ID, l.name().toLowerCase(java.util.Locale.ROOT))).collect(java.util.stream.Collectors.toSet());
-    static { for (ResourceLocation id : ForgeRegistries.ITEMS.getKeys()) if (id.getNamespace().equals(CodeCinis.ID) && com.codecinis.mas.EdicionDelMundo.esconde(id.getPath())) ESPERAN.add(id); }
+    /** Lo de la partida de una sola clase se mira al entrar al mundo y no al cargar esta clase: JEI la carga antes de que existan nuestras cosas, y entonces no encontraba ninguna. */
+    private static boolean mirada;
+    private static void deLaEdicion() { if (mirada) return; mirada = true; for (ResourceLocation id : ForgeRegistries.ITEMS.getKeys()) if (id.getNamespace().equals(CodeCinis.ID) && com.codecinis.mas.EdicionDelMundo.esconde(id.getPath())) ESPERAN.add(id); }
     private static boolean esconde(ResourceLocation id) { return ClientSecrets.hidesItem(id) || ESPERAN.contains(id); }
 
     /** Devuelve a la lista lo que ya no es secreto y quita lo que lo es. */
@@ -67,6 +69,7 @@ public final class JeiSecrets implements IModPlugin {
         if (runtime == null) {
             return;
         }
+        deLaEdicion();
         List<ItemStack> back = REMOVED.stream()
                 .filter(stack -> !esconde(ForgeRegistries.ITEMS.getKey(stack.getItem()))).toList();
         if (!back.isEmpty()) {
