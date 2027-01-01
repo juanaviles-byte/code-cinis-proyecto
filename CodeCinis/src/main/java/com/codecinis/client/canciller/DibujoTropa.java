@@ -45,7 +45,7 @@ final class DibujoTropa extends LivingEntityRenderer<Tropa, PlayerModel<Tropa>> 
     @Override protected void scale(Tropa q, PoseStack s, float pa) { s.scale(.92F, .92F, .92F); }
 
     @Override public void render(Tropa q, float giro, float pa, PoseStack s, MultiBufferSource b, int luz) {
-        boolean monta = ES[Math.min(5, q.es())] == Cual.CABALLO, rey = ES[Math.min(5, q.es())] == Cual.REY; int n = Calidad.desde(Calidad.NORMAL) && !rey ? monta ? Math.min(2, q.vida()) : q.vida() : 1; if (q.distanceToSqr(entityRenderDispatcher.camera.getPosition()) > 56 * 56) n = 1; float g = Mth.rotLerp(pa, q.yBodyRotO, q.yBodyRot) * Mth.DEG_TO_RAD, si = Mth.sin(g), co = Mth.cos(g);
+        boolean monta = ES[Math.min(5, q.es())] == Cual.CABALLO, rey = ES[Math.min(5, q.es())] == Cual.REY; int n = !Calidad.desde(Calidad.NORMAL) || rey ? 1 : Math.min(monta || !Calidad.desde(Calidad.ALTO) ? 2 : 3, q.vida()); if (q.distanceToSqr(entityRenderDispatcher.camera.getPosition()) > 56 * 56) n = 1; float g = Mth.rotLerp(pa, q.yBodyRotO, q.yBodyRot) * Mth.DEG_TO_RAD, si = Mth.sin(g), co = Mth.cos(g);
         for (int i = 0; i < n; i++) { cual = i; double[] d = n == 1 ? new double[] {0, 0} : monta ? MONTADOS[i] : DE_A[i]; s.pushPose(); s.translate(d[0] * co - d[1] * si, 0, d[0] * si + d[1] * co); if (monta) { montura(q, pa, s, b, luz, g); s.translate(0, .72F, 0); } super.render(q, giro, pa, s, b, luz); s.popPose(); } cual = 0; sena(q, s, b, luz, g, monta);
     }
     private void montura(Tropa q, float pa, PoseStack s, MultiBufferSource b, int luz, float g) {

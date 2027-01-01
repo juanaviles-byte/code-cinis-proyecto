@@ -24,7 +24,7 @@ final class PaginaAhora {
         Cuaderno.suma("hoy", () -> true, PaginaAhora::hoy, null);
     }
     /** Lo que cada sistema sabe se pide al abrir. */
-    private static void pregunta() { Hilo.pide(Guia.QUE); PaginaCaminos.pregunta(); Hilo.pide("pueblos"); Hilo.pide("arcano"); }
+    private static void pregunta() { Hilo.pide(Guia.QUE); PaginaCaminos.pregunta(); Hilo.pide("pueblos"); Hilo.pide("arcano"); if (com.codecinis.client.story.ClientStory.archetype() == 3) { CompoundTag t = new CompoundTag(); t.putString("hace", "ve"); Hilo.pide("guerra", t); } }
 
     /** La que toca, o la que viene despues de esa. */
     private static Guia.Leccion sigue(int salta) { for (Guia.Leccion l : Guia.TODAS) if (!ya.contains(l.id()) && salta-- == 0) return l; return null; }
@@ -37,6 +37,7 @@ final class PaginaAhora {
         if (c != null) mas.add(0, va(c, "caminos")); Renglon e = Gente.ahora(); if (e != null) mas.add(Math.min(1, mas.size()), va(e.chico(icono("pueblos")), "pueblos")); Renglon a = Capitulos.ahora(); if (a != null) mas.add(va(a.chico(icono("arcano")), "arcano"));
         Renglon p = com.codecinis.client.grimorios.VistaGrimorios.ahora(); if (p != null) mas.add(0, va(p.chico(icono("portadores")), "portadores"));
         Renglon as = com.codecinis.client.grimorios.VistaAsunto.ahora(); if (as != null) mas.add(0, va(as.chico(icono("portadores")), "portadores"));
+        Renglon gu = com.codecinis.client.canciller.VistaMando.ahora(); if (gu != null) mas.add(0, va(gu, "canciller"));
         if (mas.isEmpty()) mas.add(va(renglon(T + "libre").dice(T + "libre.dice").chico(icono("mapa")), "mapa"));
         l.add(renglon(T + "sigue").titulo()); l.add(mas.remove(0).color(EMBER)); if (!mas.isEmpty()) { l.add(renglon(T + "tambien").titulo()); l.addAll(mas.subList(0, Math.min(4, mas.size()))); }
         l.add(renglon(T + "libro").titulo()); int van = (int) Guia.TODAS.stream().filter(x -> ya.contains(x.id())).count(), son = Guia.TODAS.size();

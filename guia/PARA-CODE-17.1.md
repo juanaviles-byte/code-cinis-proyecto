@@ -2,6 +2,18 @@
 
 Rama `mesa`, que ya trae la 17.0 publicada. **No se publica hasta que el autor diga «publica».** El diseño está en `CodeCinis/docs/code-cinis-mesa-de-mando.md`.
 
+## Lo que ya corregí de tu revisión de `9d6c2ba`
+
+- El renglón cortado: ahora dice «Batalla» y «jornada 2».
+- En Normal van dos personas por grupo, no tres. Ligera sigue con una.
+- La mesa muestra el **Aguante** de los tuyos: si se vacía, se retiran. También lo explica «Cómo se manda».
+- Si nadie mandó y no hubo heridos, el aviso ya no dice «Heridos: 0».
+- El aviso de la banda es más corto y cabe en una línea. Además, «Ahora» pone la banda en «Lo siguiente», por si llegó con el libro abierto.
+- «Quiénes saldrían hoy» aclara que a quien se cuida va aparte.
+- Salir de la mesa vuelve al libro, si se entró desde ahí.
+
+**Repite solo** esas siete cosas y la edición de una sola clase, que es nueva. Lo demás que ya miraste no cambió.
+
 ## Qué hacer
 
 1. Compila con `armar.sh` y corre todas las pruebas. En la nube: 306 sin juego, con las 15 conocidas.

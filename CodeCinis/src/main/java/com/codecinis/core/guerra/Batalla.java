@@ -55,6 +55,7 @@ public final class Batalla {
     public Puesto puesto(int x, int y) { for (Puesto q : puestos) if (q.x == x && q.y == y) return q; return null; }
     public int tiene(int lado) { int n = 0; for (Puesto q : puestos) if (q.dueno == lado) n++; return n; }
     /** Lo que vale lo que queda en pie, sin contar al rey. */
+    /** Con menos de esto de lo que trajeron, se van. */ public static final double RETIRA = .42;
     public double fuerza(int lado) { double s = 0; for (Pieza p : son) if (p.lado == lado && p.vive() && p.es != Cual.REY) s += p.es.vale * (.4 + .2 * p.vida); return s; }
     public Pieza en(int x, int y) { for (Pieza p : son) if (p.vive() && p.x == x && p.y == y) return p; return null; }
     public Pieza rey(int lado) { for (Pieza p : son) if (p.lado == lado && p.es == Cual.REY) return p; return null; }
@@ -139,7 +140,7 @@ public final class Batalla {
     }
     /** Nadie pelea hasta el ultimo: con menos de la mitad, o sin su rey, se retiran. */
     private void fin(List<Suceso> l) {
-        boolean[] cae = new boolean[2]; String[] como = {"", ""}; for (int i = 0; i < 2; i++) { Pieza k = rey(i); if (k != null && !k.vive()) { cae[i] = true; como[i] = "rey"; } else if (fuerza(i) < parte[i] * .42) { cae[i] = true; como[i] = "retira"; } }
+        boolean[] cae = new boolean[2]; String[] como = {"", ""}; for (int i = 0; i < 2; i++) { Pieza k = rey(i); if (k != null && !k.vive()) { cae[i] = true; como[i] = "rey"; } else if (fuerza(i) < parte[i] * RETIRA) { cae[i] = true; como[i] = "retira"; } }
         if (cae[0] && cae[1]) { gano = fuerza(MIO) >= fuerza(SUYO) ? MIO : SUYO; por = "apenas"; } else if (cae[0] || cae[1]) { gano = cae[0] ? SUYO : MIO; por = como[1 - gano]; } else if (lleva[0] >= META || lleva[1] >= META) { gano = lleva[0] >= META ? MIO : SUYO; por = "puestos"; } else if (jornada >= TOPE) { gano = lleva[0] == lleva[1] ? defiende : lleva[0] > lleva[1] ? MIO : SUYO; por = "tiempo"; } if (gano >= 0) l.add(new Suceso(Que.FIN, -1, -1, gano, 0));
     }
 
