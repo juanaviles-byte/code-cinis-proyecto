@@ -58,7 +58,7 @@ Cada uno quedó donde su autor lo habría dejado o perdido. El texto no cambia.
 
 **No llevan:** el 20 sigue en espera, el 28 se guarda cuando salga Aether y el 29 ya quedó guardado. Los diez libros de las aldeas y los tres delgados están bien donde están.
 
-# B. Cuarenta libros nuevos
+# B. Cuarenta y un libros nuevos
 
 
 | Grupo | Libros | Números |
@@ -865,7 +865,7 @@ Cada uno quedó donde su autor lo habría dejado o perdido. El texto no cambia.
 | Choca con | 74. *Yo No Robé el Umbrío*. Jura que nadie cruzó. La minera la saludó en la puerta. |
 | Saber | Contexto: falta umbrío en un almacén, y la Guardia sospecha del Cazador. |
 | Saber, en inglés | Context: umbrío is missing from a storehouse, and the Guard suspects the Hunter. |
-| Margen | ««No acuso a nadie», y después da la descripción completa. Muy prolija.» |
+| Margen | «“No acuso a nadie”, y después da la descripción completa. Muy prolija.» |
 | Margen, en inglés | "'I accuse no one,' and then a full description. Very thorough." |
 
 ### 52. Defensa de Quemar a Tiempo
@@ -1178,7 +1178,7 @@ Cada uno quedó donde su autor lo habría dejado o perdido. El texto no cambia.
 | Choca con | 59. *Mi Hermana No Es su Libro*. Cree que todos los libros sirven para lo mismo. |
 | Saber | Contexto: para mucha gente, todos los grimorios son el mismo. |
 | Saber, en inglés | Context: to many people, every grimoire is the same one. |
-| Margen | ««El libro se sienta». Por fin alguien con educación. Lo demás está todo mal.» |
+| Margen | «“El libro se sienta”. Por fin alguien con educación. Lo demás está todo mal.» |
 | Margen, en inglés | "'The book takes a seat.' At last, someone with manners. The rest is all wrong." |
 
 ### 59. Mi Hermana No Es su Libro
@@ -1526,7 +1526,7 @@ Cada uno quedó donde su autor lo habría dejado o perdido. El texto no cambia.
 | Choca con | 64. *Cuenta de lo que Nos Llevamos*. La cuchara no volvió. En la cuenta de la banda figura devuelta. |
 | Saber | Contexto: una vecina alimentó a una banda, y su aldea no se lo perdona. |
 | Saber, en inglés | Context: a villager fed a band, and her village won't forgive her. |
-| Margen | ««El enemigo habrá pasado más tarde». Ponle más agua a la sopa y déjame cerca de esta señora.» |
+| Margen | «“El enemigo habrá pasado más tarde”. Ponle más agua a la sopa y déjame cerca de esta señora.» |
 | Margen, en inglés | "'The enemy must have come by later.' Water down the soup and leave me near this lady." |
 
 ### 67. Renuncio a Decidir por Todos
@@ -1669,6 +1669,45 @@ Cada uno quedó donde su autor lo habría dejado o perdido. El texto no cambia.
 | Saber, en inglés | True fact: gravel that falls onto a torch breaks apart by itself. |
 | Margen | «Una regla sin explicación y un golpe que contesta. Por mí, hacia el oeste. Siempre me gustó el oeste.» |
 | Margen, en inglés | "A rule with no reason and a knock that answers. West, if you ask me. I've always liked west." |
+
+### 75. Yo Traje la Mesa, y No Me Arrepiento
+
+*I Brought the Table, and I'm Not Sorry*
+
+> Volví a El Tizne sin decirle a nadie. Fui por la mesa, la misma por la que peleamos toda la mañana. Estaba entera, con una orilla negra. La traje de noche, a la rastra.
+>
+> En las casas no cupo: son redondas, y la mesa no. En la taberna, sí. Al otro día se sentaron todos, cada uno en el lado que quería allá. Nadie preguntó.
+>
+> Kelthaur la miró un rato largo. La fogata fue suya; lo sabemos los seis, y nunca se lo hemos dicho.
+>
+> Después le puso un mantel.
+
+**English**
+
+> I went back to El Tizne and told nobody. I went for the table, the same one we had fought over all morning. It was whole, black along one edge. I dragged it home by night.
+>
+> It wouldn't fit in the houses: they're round, and the table isn't. It fit in the tavern. Next day everyone sat, each on their old side. Nobody asked.
+>
+> Kelthaur looked at it a long while. That bonfire was Kelthaur's; all six of us know, and we've never said so.
+>
+> Now it has a tablecloth.
+
+| Campo | Ficha |
+| --- | --- |
+| Identificador | `yo_traje_la_mesa` |
+| Clase | Cuaderno |
+| Autor | Torgny Lusk, uno de los seis que discutían por una mesa. Quiere que se sepa quién la trajo, sin tener que contarlo él. |
+| Edad | Ahora |
+| Lugar | Casa en la aldea del hongal |
+| Segundo lugar | Portal en ruinas |
+| Cree | Que la fogata la hizo Kelthaur. |
+| Calla | Que la yesca la puso él. |
+| Se junta con | *Por Qué No Tenemos Chimenea*; *Yo Solo Fui a Dejar el Pan* |
+| Choca con | *Yo Solo Fui a Dejar el Pan*. Culpa a Kelthaur. Kelthaur escribió que la fogata la hicieron los seis. |
+| Saber | Contexto: la mesa de la discusión también llegó a Sin Chimenea, y nadie lo comenta. |
+| Saber, en inglés | Context: the table they argued over also reached No Chimneys, and nobody mentions it. |
+| Margen | «Seis culpan a uno, y ese uno escribió que fueron seis. La mesa no ha querido declarar.» |
+| Margen, en inglés | "Six blame one, and that one wrote that it was six. The table has declined to testify." |
 
 ## La mina y los minerales
 
@@ -1865,7 +1904,7 @@ Cada uno quedó donde su autor lo habría dejado o perdido. El texto no cambia.
 
 > Vendo piedras. Son seis, y de ninguna lo sé todo.
 >
-> La cinisita pide pico firme y guantes gruesos. La vigilita está en los cerros altos, donde no crece nada; hay que querer mucho una piedra para subir. El umbrío lo encuentran los zorros. Yo les sigo el hocico y les dejo algo a cambio. El ámbar de raíz lo conocen las abejas. La glosita me la compra la gente que escribe. La lunaria, la que mira mucho la luna.
+> La cinisita pide pico firme y guantes gruesos. La vigilita está en los cerros altos, donde no crece nada; hay que querer mucho una piedra para subir. El umbrío está muy abajo, donde la piedra se pone negra; de ese traigo poco. El ámbar de raíz queda debajo de los bosques viejos. La glosita me la compra la gente que escribe. La lunaria, la que mira mucho la luna.
 >
 > Las seis salen donde nadie ha pisado. Por eso mi oficio es caminar.
 >
@@ -1879,7 +1918,7 @@ Cada uno quedó donde su autor lo habría dejado o perdido. El texto no cambia.
 
 > I sell stones. There are six, and I don't know everything about any of them.
 >
-> Cinisita wants a strong pick and thick gloves. Vigilita is up on the high hills where nothing grows; you have to love a stone a great deal to climb for it. Umbrío is found by foxes. I follow their noses and leave them something in return. Root amber, the bees know about. Glosita is bought by people who write. Lunaria, by people who look at the moon a lot.
+> Cinisita wants a strong pick and thick gloves. Vigilita is up on the high hills where nothing grows; you have to love a stone a great deal to climb for it. Umbrío lies very deep, where the stone turns black; I never bring much of it. Root amber sits beneath the old forests. Glosita is bought by people who write. Lunaria, by people who look at the moon a lot.
 >
 > All six turn up where no one has set foot. That's why my trade is walking.
 >
@@ -1903,8 +1942,8 @@ Cada uno quedó donde su autor lo habría dejado o perdido. El texto no cambia.
 | Choca con | 74. *Yo No Robé el Umbrío*. Recuerda que le ofrecieron el umbrío. La minera jura que no lo ofreció a nadie. |
 | Saber | Dato cierto: las seis piedras salen solo en terreno que nadie ha pisado. |
 | Saber, en inglés | True fact: the six stones only turn up on ground no one has walked. |
-| Margen | «Sigue a los zorros y les deja algo. Anota eso. Lo de las rodillas también.» |
-| Margen, en inglés | "She follows the foxes and leaves them something. Write that down. The knees, too." |
+| Margen | «Quiere clientes que pregunten, y ella no preguntó por esas rodillas. Anótalo.» |
+| Margen, en inglés | "She wants customers who ask, and she never asked about those knees. Write that down." |
 
 ### 74. Yo No Robé el Umbrío
 
@@ -1965,6 +2004,8 @@ Seis hechos y trece moldes: uno por lado, y uno más para la aldea que quedó al
 | `{aldea}` | El apodo de la aldea |
 | `{lugar}` | Un lugar con su artículo: «el paso viejo», «la torre del sur». Nunca queda después de «de» ni de «a» |
 | `{falta}` | Una palabra de la tabla, sin artículo |
+| `{busca}` | Lo que se entró a buscar: una frase de la tabla |
+| `{porque}` | Por qué empezó: una frase de la tabla |
 | `{promesa}` | Una frase de la tabla, tal cual |
 | `{gesto}` | Lo que hizo el jugador. Si no hizo nada, la línea desaparece. Nunca dice quién fue |
 
@@ -1975,6 +2016,21 @@ Seis hechos y trece moldes: uno por lado, y uno más para la aldea que quedó al
 | guardia | guards | mandar gente para la ronda | to send people for the night round |
 | agua | water | repartir el agua por mitades | to share the water in halves |
 | crédito | credit | esperar el pago hasta la cosecha | to wait for payment until harvest |
+
+| Falta | `{busca}`, en la aldea | `{busca}`, in the village | `{porque}` | `{porque}`, in English |
+| --- | --- | --- | --- | --- |
+| hierro | clavos y bisagras | nails and hinges | ya no quedaba hierro | there was no iron left |
+| paso | un mapa donde salieran ellos | a map with their town on it | el camino estaba cerrado | the road was shut |
+| guardia | una puerta que cerrara bien | a door that would shut tight | no había quién velara de noche | there was no one to keep watch at night |
+| agua | baldes y agua | buckets and water | el agua no alcanzaba | there wasn't enough water |
+| crédito | harina, y dónde anotar que la debían | flour, and somewhere to write down the debt | ya nadie fiaba | no one was giving credit any more |
+
+**En el papel de la banda,** `{busca}` habla de «nosotros». Cambian dos:
+
+| Falta | `{busca}`, en la banda | `{busca}`, in the band |
+| --- | --- | --- |
+| paso | un mapa donde saliera nuestro pueblo | a map with our town on it |
+| crédito | harina, y dónde anotar que la debíamos | flour, and somewhere to write down the debt |
 
 | Gesto | Gesture |
 | --- | --- |
@@ -2179,27 +2235,27 @@ Seis hechos y trece moldes: uno por lado, y uno más para la aldea que quedó al
 >
 > Los nuestros que cayeron vuelven en dos o tres días. Los de ellos, también. A uno lo ayudé a pararse, y me dio las gracias antes de acordarse de quién era yo.
 >
-> Peleamos por {falta}. Aquí todavía no hay {falta}. Lo que hay es un lugar que cuidar y mucha gente cansada.
+> Fuimos a pelear porque {porque}. Eso sigue igual. Lo nuevo es un lugar que cuidar y mucha gente cansada.
 >
 > {gesto}
 
 **English**
 
-> {lugar} is ours now. Everyone wants to know what it was like. It was walking, waiting, and walking again.
+> We hold {lugar} now. Everyone wants to know what it was like. It was walking, waiting, and walking again.
 >
 > Our people who fell will be back in two or three days. Theirs, too. I helped one of them up, and he thanked me before he remembered who I was.
 >
-> We fought for {falta}. There is still no {falta} here. What there is, is a place to look after and a lot of tired people.
+> We went to fight because {porque}. That hasn't changed. What's new is a place to look after and a lot of tired people.
 >
 > {gesto}
 
 | Campo | Ficha |
 | --- | --- |
 | Identificador | `papel_batalla_ganada` |
-| Quién escribe | Alguien de {gremio} |
-| Espacios | `{lugar}`, `{falta}`, `{gesto}` |
-| Margen | «Ganaron el lugar y les sigue faltando lo mismo. Nadie lo puso en el título.» |
-| Margen, en inglés | "They won the place and still lack the same thing. Nobody put that in the title." |
+| Quién escribe | Alguien del lado que ganó |
+| Espacios | `{lugar}`, `{porque}`, `{gesto}` |
+| Margen | «Ganaron el lugar, y el problema sigue donde estaba. Nadie lo puso en el título.» |
+| Margen, en inglés | "They won the place, and the problem is right where it was. Nobody put that in the title." |
 
 ### Quien perdió: Parte que Nadie Quería Escribir
 
@@ -2211,7 +2267,7 @@ Seis hechos y trece moldes: uno por lado, y uno más para la aldea que quedó al
 >
 > La gente está entera. Vuelven en un par de días, con hambre y con versiones.
 >
-> No era nuestro el lugar, si soy franco. Era el camino hacia {falta}. Eso sí lo vamos a echar de menos.
+> El lugar nunca fue nuestro, si soy franco. Fuimos porque {porque}. Eso no lo perdimos: nos lo trajimos de vuelta.
 >
 > {gesto}
 
@@ -2223,15 +2279,15 @@ Seis hechos y trece moldes: uno por lado, y uno más para la aldea que quedó al
 >
 > Our people are in one piece. They'll be back in a couple of days, with appetites and versions.
 >
-> The place wasn't really ours, if I'm honest. It was the road to {falta}. That we will miss.
+> The place was never ours, if I'm honest. We went because {porque}. That we didn't lose: we brought it home with us.
 >
 > {gesto}
 
 | Campo | Ficha |
 | --- | --- |
 | Identificador | `papel_batalla_perdida` |
-| Quién escribe | Alguien de {rival} |
-| Espacios | `{lugar}`, `{falta}`, `{gesto}` |
+| Quién escribe | Alguien del lado que perdió |
+| Espacios | `{lugar}`, `{porque}`, `{gesto}` |
 | Margen | «Ordenar lo que ya está ordenado. Yo hago lo mismo con mis páginas cuando pierdes.» |
 | Margen, en inglés | "Tidying what's already tidy. I do the same with my pages when you lose." |
 
@@ -2243,7 +2299,7 @@ Seis hechos y trece moldes: uno por lado, y uno más para la aldea que quedó al
 
 > Se terminó. Firmamos en {lugar}, con la mesa coja y la misma pluma para los dos.
 >
-> Empezó por {falta}. Alguien preguntó si había valido la pena, y todos miramos los zapatos.
+> Empezó porque {porque}. Alguien preguntó si había valido la pena, y todos miramos los zapatos.
 >
 > {rival} volvió a prometer {promesa}. Esta vez se escribió qué hacer si no se puede, y a quién avisar primero. Debimos escribir eso antes que nada.
 >
@@ -2255,7 +2311,7 @@ Seis hechos y trece moldes: uno por lado, y uno más para la aldea que quedó al
 
 > It's over. We signed at {lugar}, on a wobbly table, with one pen between us.
 >
-> It began over {falta}. Someone asked if it had been worth it, and we all looked at our shoes.
+> It began because {porque}. Someone asked if it had been worth it, and we all looked at our shoes.
 >
 > {rival} promised once more {promesa}. This time we wrote down what to do if it can't be done, and who to tell first. We should have written that before anything else.
 >
@@ -2267,7 +2323,7 @@ Seis hechos y trece moldes: uno por lado, y uno más para la aldea que quedó al
 | --- | --- |
 | Identificador | `papel_guerra_termina_a` |
 | Quién escribe | Quien lleva el registro de {gremio} |
-| Espacios | `{rival}`, `{lugar}`, `{falta}`, `{promesa}`, `{gesto}` |
+| Espacios | `{rival}`, `{lugar}`, `{porque}`, `{promesa}`, `{gesto}` |
 | Margen | «La parte útil era qué hacer si no se puede. Ponla en todas tus promesas.» |
 | Margen, en inglés | "The useful part was what to do if you can't. Put it in all your promises." |
 
@@ -2347,7 +2403,7 @@ Seis hechos y trece moldes: uno por lado, y uno más para la aldea que quedó al
 
 > Anoche pasó una banda por {aldea}. Estamos todos.
 >
-> Golpearon poco y revolvieron mucho. Buscaban {falta}. Lo preguntaban en cada casa, hasta con un «por favor» que a mi vecina la tiene furiosa.
+> Golpearon poco y revolvieron mucho. Buscaban {busca}. Preguntaron en cada casa, hasta con un «por favor» que a mi vecina la tiene furiosa.
 >
 > Una se quedó mirando la mesa puesta. Después siguió.
 >
@@ -2359,7 +2415,7 @@ Seis hechos y trece moldes: uno por lado, y uno más para la aldea que quedó al
 
 > Last night a band came through {aldea}. We're all here.
 >
-> They hit little and rummaged a lot. They were after {falta}. They asked at every house, even with a "please" that has my neighbour furious.
+> They hit little and rummaged a lot. They were after {busca}. They asked at every house, even with a "please" that has my neighbour furious.
 >
 > One of them stood looking at a table laid for supper. Then she moved on.
 >
@@ -2371,15 +2427,15 @@ Seis hechos y trece moldes: uno por lado, y uno más para la aldea que quedó al
 | --- | --- |
 | Identificador | `papel_banda_aldea` |
 | Quién escribe | Quien hace la lista en {aldea} |
-| Espacios | `{aldea}`, `{falta}`, `{gesto}` |
-| Margen | «Revolvieron la casa diciendo «por favor». No sé si eso lo mejora.» |
-| Margen, en inglés | "They turned the house over saying "please". I can't tell if that makes it better." |
+| Espacios | `{aldea}`, `{busca}`, `{gesto}` |
+| Margen | «Revolvieron la casa diciendo “por favor”. No sé si eso lo mejora.» |
+| Margen, en inglés | "They turned the house over saying 'please'. I can't tell if that makes it better." |
 
 ### Alguien de la banda: Esa Aldea Tenía una Cerca Azul
 
 *That Village Had a Blue Fence*
 
-> Anoche fue {aldea}. Nos hacía falta {falta}. Siempre es eso.
+> Anoche fue {aldea}. Entramos a buscar {busca}. Siempre es eso.
 >
 > Había una cerca azul, igual a la que teníamos. Me quedé atrás para no entrar por ahí.
 >
@@ -2391,7 +2447,7 @@ Seis hechos y trece moldes: uno por lado, y uno más para la aldea que quedó al
 
 **English**
 
-> Last night it was {aldea}. We needed {falta}. It's always that.
+> Last night it was {aldea}. We went in for {busca}. It's always that.
 >
 > There was a blue fence, just like the one we used to have. I hung back so I wouldn't go in that way.
 >
@@ -2405,7 +2461,7 @@ Seis hechos y trece moldes: uno por lado, y uno más para la aldea que quedó al
 | --- | --- |
 | Identificador | `papel_banda_propio` |
 | Quién escribe | Alguien que anda con la banda |
-| Espacios | `{aldea}`, `{falta}`, `{gesto}` |
+| Espacios | `{aldea}`, `{busca}`, `{gesto}` |
 | Margen | «No entró por la cerca azul. Eso también es una manera de pedir perdón.» |
 | Margen, en inglés | "Kept away from the blue fence. That's a way of saying sorry, too." |
 
