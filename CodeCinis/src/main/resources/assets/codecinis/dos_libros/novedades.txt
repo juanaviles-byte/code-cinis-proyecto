@@ -29,3 +29,5 @@ pueblos|Los pueblos|Cada uno te encarga algo al día. Y un herrero le da a tu ar
 materia|Materia viva|Ceniza, brasa, vaho, espora y savia. Júntalas y mira qué pasa.
 interfaz|Tu clase en la pantalla|La barra, el inventario y el menú cambian con tu clase. Se apaga en Ajustes.
 portadores|Los otros libros|Lo que haces cambia cómo se llevan entre ellos. A veces uno viene a pedirte algo.
+libros|Libros por el mundo|Alguien los dejó en casas, tabernas, barcos y minas. Lo que lees queda aquí, en Mundo. No todos cuentan lo mismo.
+rastros|Síguelos|Un zorro que escarba y una abeja que pasa de largo saben algo que tú no. Al zorro, de lejos o agachado.

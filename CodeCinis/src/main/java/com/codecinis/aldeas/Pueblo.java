@@ -26,6 +26,7 @@ public final class Pueblo {
     long desde, censo = -999; int medida = -1, repartos;
     Pueblo(String clave, String tipo, BlockPos campana, Comunidad c) { this.clave = clave; this.tipo = tipo; this.campana = campana; this.c = c; }
 
+    /** De que tipo es la aldea de ese lugar; si no hay, la que iria por el clima. */ public static String tipo(ServerLevel l, BlockPos b) { return Aldeas.tipo(l, b); }
     /** La aldea que alcanza ese lugar, o nada. */ @Nullable public static Pueblo de(ServerLevel l, BlockPos b) { return Aldeas.alcanza(l, b, true); }
     /** La que tiene esa clave, este donde este. */ @Nullable public static Pueblo de(net.minecraft.server.MinecraftServer s, String clave) { return Aldeas.de(s).son.get(clave); }
     /** Quien decide hoy. Nada si todavia no hay o no esta cargado. */ @Nullable public Villager alcalde(ServerLevel l) { return c.alcalde != null && l.getEntity(c.alcalde) instanceof Villager v && v.isAlive() ? v : null; }

@@ -15,7 +15,7 @@ public final class Pestana {
     private static final DeferredRegister<CreativeModeTab> P = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, CodeCinis.ID);
     private static final String[] PRIMERO = {"code_cinis", "pedestal_de_resonancia", "sintonizador_de_resonancia", "altar_de_arcanos", "mesa_de_costura", "mortero", "cama_de_siembra", "atril_de_clases", "percha", "pila", "matraz_de_presion", "mazo", "carta_en_blanco"};
     /** Lo que no es una cosa suelta: solo existe con datos dentro o lo pone el juego. */
-    private static final Set<String> NO = Set.of("arma_forjada", "mineral", "mineral_dejado", "brebaje", "polvo", "pulso", "mascara", "luz_de_candil", "fuego_de_mision", "parte");
+    private static final Set<String> NO = Set.of("arma_forjada", "mineral", "mineral_dejado", "brebaje", "polvo", "pulso", "mascara", "luz_de_candil", "fuego_de_mision", "parte", "libro");
 
     /** En la pantalla del creativo cada quien ve lo suyo: lo de una clase cerrada solo aparece para quien la lleva. Lo dice el lado del cliente. */
     public static java.util.function.Predicate<ItemStack> esconde = s -> false;

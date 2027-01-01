@@ -48,7 +48,7 @@ final class Capitulos {
         Cuaderno.suma("viajes", () -> true, Capitulos::viajes, () -> Hilo.pide("viajes"));
         Cuaderno.suma("mapa", () -> true, Capitulos::mapa, () -> Hilo.pide("viajes"));
         PaginaLugares.suma(); com.codecinis.client.logros.PaginaLogros.suma();
-        com.codecinis.client.memoria.VistaMemoria.capitulos(); com.codecinis.client.grimorios.VistaGrimorios.capitulos(); com.codecinis.client.vacio.VistaVacio.capitulos(); com.codecinis.client.pulso.VistaPulso.capitulos();
+        com.codecinis.client.memoria.VistaMemoria.capitulos(); com.codecinis.client.libros.PaginaLibros.capitulos(); com.codecinis.client.grimorios.VistaGrimorios.capitulos(); com.codecinis.client.vacio.VistaVacio.capitulos(); com.codecinis.client.pulso.VistaPulso.capitulos();
         Cuaderno.suma("materia", () -> true, Capitulos::materia, null);
         ParaNexo.SUMAN.add(Capitulos::paraNexo);
     }
