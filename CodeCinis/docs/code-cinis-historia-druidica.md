@@ -4,8 +4,8 @@ Texto final de la primera historia jugable. Es solo escritura: no autoriza progr
 
 ## 1. El hilo de la historia
 
-1. Un libro gastado aparece ante un Gran Alquimista con más curiosidad que pulso.
-2. La presión le estalla en la mano, y el fuego alcanza la guarida de un Lobo de Cinis.
+1. Un libro gastado aparece ante un portador sin clase, con más curiosidad que pulso.
+2. Su primera mezcla le estalla en la mano, y el fuego alcanza la guarida de un Lobo de Cinis.
 3. El lobo huye cojeando. El jugador decide qué hacer con el daño que causó.
 4. Ese lobo rodea un claro hermoso, y así el jugador conoce a la Zarza Errante.
 5. Un pastor le hace jurar tres noches sin fuego. Los que rondan su rebaño tienen hambre por culpa de un incendio.
@@ -41,10 +41,10 @@ Drusvar y Skarla viven en aldeas comunes. Hasta el final de la quinta misión, l
 | Campo | Ficha |
 | --- | --- |
 | Identificador | `la_mano_que_estallo` |
-| Tipo | Huella: nace del primer estallido de presión al aire libre. |
+| Tipo | Huella: nace de la primera mezcla que estalla al aire libre. |
 | Página | Rocío |
 
-**Comienzo.** La presión revienta en la mano del jugador. El fuego corre por la hierba, espanta a los conejos y se apaga al anochecer. Del humo sale un lobo de pelo gris, con una pata trasera quemada. El libro anota: «Eso que salió del humo no era humo. Cojeaba.»
+**Comienzo.** Su primera mezcla revienta en la mano del jugador. El fuego corre por la hierba, espanta a los conejos y se apaga al anochecer. Del humo sale un lobo de pelo gris, con una pata trasera quemada. El libro anota: «Eso que salió del humo no era humo. Cojeaba.»
 
 **Rastro**
 
@@ -103,13 +103,13 @@ Drusvar y Skarla viven en aldeas comunes. Hasta el final de la quinta misión, l
 1. **Primera noche.** No pasa nada. Las ovejas duermen apretadas contra el lado norte de la cerca.
 2. **Primer amanecer.** Hay huellas de lobo. Son livianas, de animales flacos. Vienen desde el lugar del estallido, donde ya no quedan conejos.
 3. **Segunda noche.** Dos ojos brillan a lo lejos y no se acercan.
-4. **Tercera noche.** Los lobos llegan por el lado sin luz. Al jugador le sube la presión a la mano, como la primera vez.
+4. **Tercera noche.** Los lobos llegan por el lado sin luz. Al jugador le sube el fuego a la mano, como la primera vez.
 
 **Desenlaces**
 
 | Identificador | Qué hace el jugador | Qué cambia en el mundo | Qué anota el libro |
 | --- | --- | --- | --- |
-| `el_voto_de_no_arder_cumplir` | Aguanta con luz, raíces y su propio cuerpo hasta que amanece. Suelta la presión de a poco, como vapor. | El rebaño queda completo y Drusvar le regala lana. Los lobos se van sin comer, y esa semana aúllan más cerca de la aldea. La página trae escarcha. | «No ardió nada. Los oigo aullar con hambre. Eso también es parte de cumplir.» |
+| `el_voto_de_no_arder_cumplir` | Aguanta con luz, raíces y su propio cuerpo hasta que amanece. Suelta ese fuego de a poco, como vapor. | El rebaño queda completo y Drusvar le regala lana. Los lobos se van sin comer, y esa semana aúllan más cerca de la aldea. La página trae escarcha. | «No ardió nada. Los oigo aullar con hambre. Eso también es parte de cumplir.» |
 | `el_voto_de_no_arder_romper` | Usa fuego para salvar a una oveja que ya estaba en el suelo. | El juramento queda tachado y arde un tramo de la cerca. La oveja vive. Los lobos no regresan. Drusvar arregla las tablas sin decir palabra. La página trae hollín. | «Taché tu firma. Al lado anoté que la oveja respira. Que cada cual lea lo que quiera.» |
 | `el_voto_de_no_arder_ceder` | Abre la cerca y deja salir a una oveja hacia los lobos. | El juramento queda tachado. Los lobos comen y no vuelven en toda la estación. Drusvar cuenta de nuevo y no le abre la puerta hasta que le traiga otra oveja. La página trae lana y barro. | «Abriste la cerca. Los lobos comieron y el pastor contó de nuevo. A nadie le dio bien la suma.» |
 
@@ -162,7 +162,7 @@ Drusvar y Skarla viven en aldeas comunes. Hasta el final de la quinta misión, l
 
 | Identificador | Qué hace el jugador | Qué cambia en el mundo | Qué anota el libro |
 | --- | --- | --- | --- |
-| `el_jardin_que_pidio_fuego_obedece` | El fuego respeta la línea, y el jugador se queda hasta el primer brote. | El jugador se vuelve Botánico de Ceniza. Los brotes salen anaranjados y los animales regresan de a uno. En la línea de tierra no crece nada. La página trae polen. | «Quemaste, esperaste, floreció. Ya eres otra cosa. Alquimista también, eso no lo tacho.» |
+| `el_jardin_que_pidio_fuego_obedece` | El fuego respeta la línea, y el jugador se queda hasta el primer brote. | El jugador se vuelve Botánico de Ceniza. Los brotes salen anaranjados y los animales regresan de a uno. En la línea de tierra no crece nada. La página trae polen. | «Quemaste, esperaste, floreció. Ya eres otra cosa. Lo de antes también, eso no lo tacho.» |
 | `el_jardin_que_pidio_fuego_escapa` | El fuego cruza la línea. El jugador lo persigue, lo apaga y siembra también lo que no quería quemar. | El jugador se vuelve Botánico de Ceniza. El jardín es más grande de lo planeado. Un árbol antiguo queda de pie y negro, y no reverdece. La página trae hollín. | «El fuego pasó la línea y tú detrás. Sembraste hasta lo que no era parte del plan.» |
 | `el_jardin_que_pidio_fuego_irse` | El jugador se marcha antes del primer brote. | El juramento queda tachado y las Zarzas ocupan el terreno. Los animales se apartan del jugador. Si vuelve, lo limpia y lo siembra, el jardín florece y él se vuelve Botánico de Ceniza. La página aparece al regresar y trae espinas. | «Te fuiste con el suelo todavía negro. Tu firma quedó ahí, con una raya encima.» |
 
@@ -213,7 +213,7 @@ Cada frase aparece solo si se cumple lo que dice la columna «Cuándo». Por eso
 | `lobo_necesita_2` | ¿Qué necesitas? | Está herido. | «Duele la pata. Echarnos cerca. Lomo con lomo.» |
 | `lobo_muestrame_1` | Muéstrame | Hay un rastro herido. | «Sangre fresca en el pasto. Sigue la cola.» |
 | `lobo_muestrame_2` | Muéstrame | No hay rastro. | «Aquí no pasó nadie. No vamos a inventar un rastro.» |
-| `lobo_acuerdas_1` | ¿Te acuerdas? | Lo conoció cuando era Alquimista. | «Olías a azufre. Estornudábamos. Ahora hueles a tierra, y abajo sigue el azufre.» |
+| `lobo_acuerdas_1` | ¿Te acuerdas? | Lo conoció antes de ser Botánico. | «Olías a azufre. Estornudábamos. Ahora hueles a tierra, y abajo sigue el azufre.» |
 | `lobo_acuerdas_2` | ¿Te acuerdas? | El lobo peleó a su lado cuando cayó. | «Caíste en el barro. Nosotros encima, mostrando dientes. Nadie pasó.» |
 
 ### Lobo de Cinis
@@ -243,7 +243,7 @@ Cada frase aparece solo si se cumple lo que dice la columna «Cuándo». Por eso
 | `gato_necesita_2` | ¿Qué necesitas? | Es de noche. | «Tu cama. Mi lado es el del medio.» |
 | `gato_muestrame_1` | Muéstrame | Hay un peligro nocturno. | «Voy a caminar para allá. Si me sigues, es asunto tuyo.» |
 | `gato_muestrame_2` | Muéstrame | No percibe nada. | «Te muestro esta pared. Es lo más interesante que hay ahora.» |
-| `gato_acuerdas_1` | ¿Te acuerdas? | Lo conoció cuando era Alquimista. | «Hacías estallar cosas. Yo estaba debajo de la mesa por gusto, no por eso.» |
+| `gato_acuerdas_1` | ¿Te acuerdas? | Lo conoció antes de ser Botánico. | «Hacías estallar cosas. Yo estaba debajo de la mesa por gusto, no por eso.» |
 | `gato_acuerdas_2` | ¿Te acuerdas? | El jugador le dio salmón. | «Una vez me diste salmón. Eso no cambia nada entre nosotros. ¿Queda?» |
 
 ### Caballo
@@ -258,7 +258,7 @@ Cada frase aparece solo si se cumple lo que dice la columna «Cuándo». Por eso
 | `caballo_necesita_2` | ¿Qué necesitas? | Lleva días encerrado. | «Un trecho largo y derecho. Sin puertas al final.» |
 | `caballo_muestrame_1` | Muéstrame | El jugador tiene cama. | «La casa queda hacia allá. Las patas ya se la saben.» |
 | `caballo_muestrame_2` | Muéstrame | El jugador no tiene cama. | «No te conozco casa. Sin casa no hay vuelta que mostrar.» |
-| `caballo_acuerdas_1` | ¿Te acuerdas? | Lo conoció cuando era Alquimista. | «Subías con las manos calientes. Yo trotaba para que te diera el viento.» |
+| `caballo_acuerdas_1` | ¿Te acuerdas? | Lo conoció antes de ser Botánico. | «Subías con las manos calientes. Yo trotaba para que te diera el viento.» |
 | `caballo_acuerdas_2` | ¿Te acuerdas? | Viajaron lejos juntos. | «Anduvimos hasta que cambió el pasto. A la vuelta pesabas menos.» |
 
 ### Loro
@@ -273,7 +273,7 @@ Cada frase aparece solo si se cumple lo que dice la columna «Cuándo». Por eso
 | `loro_necesita_2` | ¿Qué necesitas? | Está cansado. | «Hombro. Loro quiere hombro. El otro no, ese es puro hueso.» |
 | `loro_muestrame_1` | Muéstrame | Hay un monstruo lejos. | «“Uuuh”, hace alguien, lejos. Loro vuela hasta la mitad y no más.» |
 | `loro_muestrame_2` | Muéstrame | No percibe nada. | «Loro para la oreja y no entra nadie. Nada, nada, nadita.» |
-| `loro_acuerdas_1` | ¿Te acuerdas? | Lo conoció cuando era Alquimista. | «“¡Ups!”, decías. ¡Pum! “¡Ups!” Loro aprendió esa palabra de ti.» |
+| `loro_acuerdas_1` | ¿Te acuerdas? | Lo conoció antes de ser Botánico. | «“¡Ups!”, decías. ¡Pum! “¡Ups!” Loro aprendió esa palabra de ti.» |
 | `loro_acuerdas_2` | ¿Te acuerdas? | Llevan mucho tiempo juntos. | «Primero Loro vino por las semillas. Después Loro se quedó por el hombro.» |
 
 ### Zorro
@@ -288,7 +288,7 @@ Cada frase aparece solo si se cumple lo que dice la columna «Cuándo». Por eso
 | `zorro_necesita_2` | ¿Qué necesitas? | Está escondiendo algo. | «Que mires hacia otro lado un momento. Son asuntos de suelo.» |
 | `zorro_muestrame_1` | Muéstrame | Hay un objeto en el suelo. | «Me sigues de lejos. Donde yo me siente, buscas. La baya, por adelantado.» |
 | `zorro_muestrame_2` | Muéstrame | No percibe nada. | «Hoy no tengo nada que vender. No te cobro la visita.» |
-| `zorro_acuerdas_1` | ¿Te acuerdas? | Lo conoció cuando era Alquimista. | «Tirabas polvos que picaban la nariz. Mal cliente. Ahora hueles a brote: mejor precio.» |
+| `zorro_acuerdas_1` | ¿Te acuerdas? | Lo conoció antes de ser Botánico. | «Tirabas polvos que picaban la nariz. Mal cliente. Ahora hueles a brote: mejor precio.» |
 | `zorro_acuerdas_2` | ¿Te acuerdas? | El jugador le dio bayas sin pedir nada. | «Me diste bayas gratis. Todavía le estoy buscando la trampa.» |
 
 ### Abeja
@@ -303,7 +303,7 @@ Cada frase aparece solo si se cumple lo que dice la columna «Cuándo». Por eso
 | `abeja_necesita_2` | ¿Qué necesitas? | Está lloviendo. | «Lluvia. Todas adentro. Falta tapar el lado del viento.» |
 | `abeja_muestrame_1` | Muéstrame | Confía en el jugador. | «Sigue la línea. Cuarenta aleteos, giro, veinte aleteos. Ahí.» |
 | `abeja_muestrame_2` | Muéstrame | El jugador rompió una colmena. | «Éramos más. Contamos dos veces. Para ti no hay línea.» |
-| `abeja_acuerdas_1` | ¿Te acuerdas? | Lo conoció como Alquimista y vio florecer su jardín. | «Primer humo tuyo: flores, cero. Último humo tuyo: contamos hasta cansarnos.» |
+| `abeja_acuerdas_1` | ¿Te acuerdas? | Lo conoció antes de ser Botánico y vio florecer su jardín. | «Primer humo tuyo: flores, cero. Último humo tuyo: contamos hasta cansarnos.» |
 | `abeja_acuerdas_2` | ¿Te acuerdas? | El jugador trasladó las colmenas. | «Casa en movimiento, de noche. Salieron todas. Llegaron todas. Cuenta cerrada.» |
 
 ### Cabra
@@ -318,7 +318,7 @@ Cada frase aparece solo si se cumple lo que dice la columna «Cuándo». Por eso
 | `cabra_necesita_2` | ¿Qué necesitas? | Tiene hambre. | «Trigo. Déjalo ahí, date la vuelta y afírmate bien.» |
 | `cabra_muestrame_1` | Muéstrame | Hay una veta a la vista. | «Esa pared tiene una raya que brilla. Llega, si te dan las patas.» |
 | `cabra_muestrame_2` | Muéstrame | No hay vetas cerca. | «Pura piedra boba. Ya la probé con los cuernos.» |
-| `cabra_acuerdas_1` | ¿Te acuerdas? | Lo conoció cuando era Alquimista. | «Tronabas por la mano y te ibas de espaldas. Ese sí era un buen cabezazo.» |
+| `cabra_acuerdas_1` | ¿Te acuerdas? | Lo conoció antes de ser Botánico. | «Tronabas por la mano y te ibas de espaldas. Ese sí era un buen cabezazo.» |
 | `cabra_acuerdas_2` | ¿Te acuerdas? | La cabra lo empujó y él volvió. | «Te boté y subiste de nuevo. Por eso te contesto.» |
 
 ### Oveja o vaca
@@ -333,7 +333,7 @@ Cada frase aparece solo si se cumple lo que dice la columna «Cuándo». Por eso
 | `oveja_o_vaca_necesita_2` | ¿Qué necesitas? | Tiene hambre. | «Pasto largo. Este ya lo pensamos dos veces.» |
 | `oveja_o_vaca_muestrame_1` | Muéstrame | Se acerca una tormenta. | «Nos vamos todas a lo seco, despacito. Ven. Donde caben todas cabe uno más.» |
 | `oveja_o_vaca_muestrame_2` | Muéstrame | El cielo está despejado. | «No hay nube que mostrarte. Hay pasto. ¿Quieres mirar pasto?» |
-| `oveja_o_vaca_acuerdas_1` | ¿Te acuerdas? | Lo conoció cuando era Alquimista. | «Llegabas con olor a quemado y corríamos todas. Hoy seguimos masticando.» |
+| `oveja_o_vaca_acuerdas_1` | ¿Te acuerdas? | Lo conoció antes de ser Botánico. | «Llegabas con olor a quemado y corríamos todas. Hoy seguimos masticando.» |
 | `oveja_o_vaca_acuerdas_2` | ¿Te acuerdas? | El jugador cuidó el rebaño. | «Tres noches te quedaste en la cerca, sin pestañear. Nosotras dormimos todas.» |
 
 ### Murciélago
@@ -359,7 +359,7 @@ Cada frase aparece solo si se cumple lo que dice la columna «Cuándo». Por eso
 | `huron_necesita_2` | ¿Qué necesitas? | Está cansado. | «¡No tengo sueño! ¡Juguemos! ¡Otra vuelta y después caigo dormido a la mitad de» |
 | `huron_muestrame_1` | Muéstrame | Hay un cofre cerca. | «¡Por acá, por abajo, por el ladito! ¡Más flaco! ¡Camina más flaco!» |
 | `huron_muestrame_2` | Muéstrame | No percibe nada. | «Te iba a mostrar… ¿Qué era? ¡Ah! Nada. No había nada. ¡Eso era!» |
-| `huron_acuerdas_1` | ¿Te acuerdas? | Lo conoció cuando era Alquimista. | «¡Tú hacías PUM! ¡Yo saltaba! ¡Hazlo de nuevo! No. Sí. No, mejor no.» |
+| `huron_acuerdas_1` | ¿Te acuerdas? | Lo conoció antes de ser Botánico. | «¡Tú hacías PUM! ¡Yo saltaba! ¡Hazlo de nuevo! No. Sí. No, mejor no.» |
 | `huron_acuerdas_2` | ¿Te acuerdas? | Le trajo un objeto al jugador. | «¡Te traje una cosa! ¿La tienes? ¿Dónde está? ¿Me la prestas? ¡Es mía!» |
 
 ### Nutria
@@ -374,7 +374,7 @@ Cada frase aparece solo si se cumple lo que dice la columna «Cuándo». Por eso
 | `nutria_necesita_2` | ¿Qué necesitas? | Está lejos del agua. | «Río. Aquí todo raspa y nada resbala.» |
 | `nutria_muestrame_1` | Muéstrame | Hay una salida de aire bajo el agua. | «Agárrate de mi cola. Más allá hay un huequito con aire para los dos.» |
 | `nutria_muestrame_2` | Muéstrame | No distingue el fondo. | «Está turbia. No veo abajo, así que no te llevo.» |
-| `nutria_acuerdas_1` | ¿Te acuerdas? | Lo conoció cuando era Alquimista. | «Metías las manos calientes al río y hacían “fssss”. Ahora solo se mojan.» |
+| `nutria_acuerdas_1` | ¿Te acuerdas? | Lo conoció antes de ser Botánico. | «Metías las manos calientes al río y hacían “fssss”. Ahora solo se mojan.» |
 | `nutria_acuerdas_2` | ¿Te acuerdas? | Nadaron juntos. | «Nadamos hasta las piedras. Tú salpicabas como piedra también.» |
 
 ### Panda rojo
@@ -389,7 +389,7 @@ Cada frase aparece solo si se cumple lo que dice la columna «Cuándo». Por eso
 | `panda_rojo_necesita_2` | ¿Qué necesitas? | Tiene hambre. | «Bambú. Despacito. … Lo rápido cae mal.» |
 | `panda_rojo_muestrame_1` | Muéstrame | Hay un lugar tranquilo. | «… Aquí. Siéntate. … Esto era.» |
 | `panda_rojo_muestrame_2` | Muéstrame | No hay calma cerca. | «Busqué dónde estar en paz. … Hoy el bosque está muy despierto.» |
-| `panda_rojo_acuerdas_1` | ¿Te acuerdas? | Lo conoció cuando era Alquimista. | «Venías con las manos temblando. … Hoy pesan más. Hoy descansan.» |
+| `panda_rojo_acuerdas_1` | ¿Te acuerdas? | Lo conoció antes de ser Botánico. | «Venías con las manos temblando. … Hoy pesan más. Hoy descansan.» |
 | `panda_rojo_acuerdas_2` | ¿Te acuerdas? | Descansaron juntos. | «Compartimos una sombra. … Yo cerré los ojos. Tú, al final, también.» |
 
 ## 4. Las 301 frases del libro

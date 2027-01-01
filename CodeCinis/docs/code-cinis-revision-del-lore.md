@@ -1,10 +1,10 @@
 # Code Cinis: revisión del lore
 
-**1 de enero de 2027. Propuesta de la dirección para el redactor de historias.** Nada de esto cambia un texto todavía. Lo decide el autor cuando el redactor entregue su versión.
+**1 de enero de 2027. Ya respondida: manda `code-cinis-orden-del-mundo.md`,** aprobado por el autor. Esto queda como punto de partida.
 
 ## Lo principal
 
-**Hay mucho escrito y casi nada se lee jugando.** Están listos 34 libros grandes, 10 de aldeas y 3 delgados. Ninguno se puede leer en el juego: los 24 primeros solo tienen reservado su número para guardar. Tampoco están los altares, los gremios, la Noche de Ceniza ni los rumores.
+**Hay mucho escrito y casi nada se lee jugando.** Están listos 34 libros grandes, 10 de aldeas y 3 delgados. Solo 15 se pueden leer en el juego: los 10 de aldeas y 5 notas de los bosques oscuros, y solo en español. De los 34 grandes, ninguno. Tampoco están los altares, los gremios, la Noche de Ceniza ni los rumores.
 
 **Cada historia está bien por separado, pero no se conocen entre sí.** Las nueve, la mina, los gremios, las aldeas y los portadores parecen cinco mundos distintos.
 
