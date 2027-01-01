@@ -1,6 +1,6 @@
 # Code Cinis: bitácora
 
-**Número 160, 01-01-2027. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
+**Número 161, 01-01-2027. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
 
 - **Las reglas del juego y de trabajo** están en el manifiesto. Aquí no se repiten.
 - **El detalle de cada cosa** está en su documento, que se nombra entre paréntesis.
@@ -35,6 +35,13 @@
 - **Los suelos se mezclan:** arena, grava, nieve, musgo, tierra y piedra entran unos en otros con el borde deshecho. No cambia ningún bloque.
 - **La mucosa y la miel son una masa:** se ven como una sola, más espesas donde hay más, y se hunden y tiemblan con quien las pisa. Cuánto rebotan no cambia.
 - **El sol en el agua** brilla en granos finos que aparecen y se van de a poco.
+
+**La 17.3** le saca provecho a la tarjeta del Lenovo. La pidió el autor el 01-01-2027. Solo en Máxima. Lleva adentro la 17.1 y la 17.2. Está construida y probada en la nube, sin publicar. Fuentes: rama `luz-4060`.
+
+- **La luz rebota:** la lava tiñe la cueva, una pared roja tiñe lo de al lado y un vitral pinta el piso con el sol.
+- **Los faroles hacen sombra,** también con la gente y los animales.
+- **La materia tiene relieve,** con los mismos dibujos de siempre. El metal refleja con su color; lo pulido y el vidrio brillan; lo mojado brilla y se seca.
+- **El grimorio alumbra con el color de su clase,** igual de poco que antes.
 
 ### El equipo
 
@@ -358,7 +365,7 @@ Aprobada el 29-12-2026.
 
 ### Ahora
 
-1. **Probar la 17.1 y la 17.2 juntas en el Lenovo** (`guia/PARA-CODE-17.1.md` y `guia/PARA-CODE-17.2.md`). Después, el evaluador la revisa antes de entregarla.
+1. **Probar la 17.1, la 17.2 y la 17.3 juntas en el Lenovo,** desde la rama `luz-4060` (`guia/PARA-CODE-17.3.md`). Después, el evaluador la revisa antes de entregarla.
 2. **El evaluador la revisa.** Después, el paquete completo para el segundo jugador.
 3. **El autor hace sus dos mundos para aprender** y dice qué no se entiende.
 5. **La tableta, al final,** todo de una vez. Se firma de nuevo y se instala desde cero, después de la 15.
@@ -412,4 +419,4 @@ Orden que dio el autor el 31-12-2026.
 2. **Los gremios,** con comercio y guerras entre ellos.
 3. **Más libros y más lectura en el mundo,** a la par de los gremios, pedido el 01-01-2027. Son libros que se encuentran, al modo de los grandes juegos de rol. Cómo funciona es propuesta (`code-cinis-libros-del-mundo.md`). El orden del mundo ya está aprobado. **Los 41 libros nuevos, del 35 al 75, y los 13 papeles del mundo están aprobados** (01-01-2027) (`code-cinis-estanteria-y-papeles.md`). Los misterios se escriben después.
    **Los libros ya están construidos** en la 17.2. Faltan los 13 papeles, que van con los gremios, las preguntas nuevas de tres libros y revisar el inglés de 46.
-4. **Texturas mucho más realistas, todas,** pedido el 01-01-2027: que se disuelvan en el ambiente y que cada material se porte como lo que es. Reemplaza la regla de los píxeles planos y cuadrados en los bloques. **Falta elegir** qué tan realista.
+4. **Texturas nuevas: en pausa,** por decisión del autor (01-01-2027). Lo que quería era aprovechar la tarjeta: eso va en la 17.3.

@@ -55,7 +55,7 @@ void main() {
     vec3 nieblaC = mix(NIEBLA.rgb, NIEBLA_H.rgb, hondo); float haciaAstro = max(dot(V, ASTRO), 0.0); haciaAstro *= haciaAstro; haciaAstro *= haciaAstro; nieblaC += COLOR_ASTRO * haciaAstro * .35 * (1.0 - hondo) * SOMBRA;
 
 #ifdef MAXIMO
-    float mojado = 0.0, hoyo = 0.0, detalle = 1.0, cubo = cielo ? 0.0 : enCubo(S), fino = 0.0; vec3 N2 = N; int que = 0; vec4 fa = vec4(0, 0, 0, 1); vec3 pinta = vec3(1);
+    float dentro = 0.0, mojado = 0.0, hoyo = 0.0, detalle = 1.0, cubo = cielo ? 0.0 : enCubo(S), fino = 0.0; vec3 N2 = N; int que = 0; vec4 fa = vec4(0, 0, 0, 1); vec3 pinta = vec3(1);
     if (cubo > 0.0 && deBloque(N)) {
         ivec2 h = hoja(celda(S - N * .04)); que = int(texelFetch(Clase, h, 0).a * 255.0 + .5); pinta = texelFetch(Materia, h, 0).rgb; fino = (1.0 - smoothstep(11.0, 21.0, lejos)) * cubo;
         if (fino > 0.0 && que > 0) { float hondo2 = que == 1 ? .85 : que == 2 ? .30 : que == 3 ? .55 : que == 4 ? .75 : que == 6 ? .45 : que == 7 ? .35 : que == 8 ? .20 : 0.0; N2 = relieve(P, N, hondo2 * fino, hoyo, detalle); detalle = mix(1.0, detalle, fino); hoyo *= fino * hondo2; }
@@ -117,14 +117,14 @@ void main() {
     if (cubo > 0.0) {
         vec3 D, R = rebote(S + N * .55, D) * cubo; float dia = mix(TONO(2).w, TONO(5).w, hondo), noche = 1.0 - .9 * dia, t = max(c.r, max(c.g, c.b)), fl = dot(fa.rgb, LUMA); D /= max(length(D), 1e-4); vec3 N3 = N2 - N, W2 = S + CAMARA + N * .05; R *= 4.6 / (1.0 + dot(R, LUMA) * 3.6);
         // De que color es la cosa: el matiz que se ve, con lo claro que es su materia.
-        float claro = que > 0 ? max(pinta.r, max(pinta.g, pinta.b)) : .48; vec3 base = (c + .0006) / (t + .0016) * claro * claro * detalle * (que == 5 ? .12 : 1.0); float techo = step(W2.y + 1.3, columna(W2).r); dia *= 1.0 - .6 * techo; noche = 1.0 - .9 * dia;
+        float claro = que > 0 ? max(pinta.r, max(pinta.g, pinta.b)) : .48; vec3 base = (c + .0006) / (t + .0016) * claro * claro * detalle * (que == 5 ? .12 : 1.0); dentro = step(W2.y + 1.3, columna(W2).r) * step(W2.y + 1.3, columna(W2 + N * vec3(3.5, 0, 3.5)).r) * step(W2.y + 1.3, columna(W2 + vec3(2.5, 0, 2.5)).r) * step(W2.y + 1.3, columna(W2 - vec3(2.5, 0, 2.5)).r); dia *= 1.0 - .6 * dentro; noche = 1.0 - .9 * dia;
         // Donde manda un farol, su sombra apaga la luz pareja del juego; lo que queda es lo que rebota.
         float m = fl / (fl + .04) * noche * step(float(que == 5), .5); c *= mix(1.0, mix(.22, .75, fa.a), m);
         // La luz toma el color de quien la da y de lo que toco antes de llegar.
-        float gd = clamp(dot(N3, D), -.6, .6); vec3 x = R * (1.0 + gd * 1.3) + fa.rgb * fa.a * 5.0 * (1.0 + gd * 1.5); float xl = dot(x, LUMA); c *= mix(vec3(1), clamp(x / max(xl, 1e-4), .3, 2.0), .45 * noche * step(float(que == 5), .5) * xl / (xl + .25));
-        c += base * x * mix(1.0, .20, dia) / (1.0 + t * 2.5);
+        float gd = clamp(dot(N3, D), -.6, .6); vec3 x = R * (1.0 + gd * 1.3) + fa.rgb * fa.a * 3.2 * (1.0 + gd * 1.5); /* varias luces juntas no queman */ float xl = dot(x, LUMA); x /= 1.0 + xl * .9; xl /= 1.0 + xl * .9; c *= mix(vec3(1), clamp(x / max(xl, 1e-4), .3, 2.0), .45 * noche * step(float(que == 5), .5) * xl / (xl + .25));
+        c += base * x * mix(.80, .07, dia) / (1.0 + t * 2.5);
         // El sol o la luna que entra por una ventana. Si paso por un vitral, pinta el piso.
-        float cae = deBloque(N) ? dot(N2, ASTRO) : .5; if (techo > .5 && SOMBRA > .02 && cae > .02) { vec3 v = S + N * .05, sv = camina(v, v + ASTRO * 44.0); if (sv.r + sv.g + sv.b > .02) c += base * sv * bultos(v, v + ASTRO * 8.0) * COLOR_ASTRO * cae * SOMBRA * mix(1.5, .30, step(.5, DE_NOCHE)) * cubo; }
+        float cae = deBloque(N) ? dot(N2, ASTRO) : .5; if (dentro > .5 && SOMBRA > .02 && cae > .02) { vec3 v = S + N * .05, sv = camina(v, v + ASTRO * 44.0); if (sv.r + sv.g + sv.b > .02) c += base * sv * bultos(v, v + ASTRO * 8.0) * COLOR_ASTRO * cae * SOMBRA * mix(1.5, .30, step(.5, DE_NOCHE)) * cubo; }
         // Cada materia devuelve la luz a su manera: el metal con su propio color, lo pulido y el vidrio como espejo, lo demas apenas.
         float esp = que == 2 ? 1.0 : que == 8 ? .75 : que == 5 ? .8 : que == 1 ? .10 : que == 3 ? .12 : 0.0; esp = max(esp, mojado * .55) * step(.001, cubo) * (1.0 - smoothstep(20.0, 34.0, lejos));
         if (esp > 0.0) {
@@ -154,7 +154,7 @@ void main() {
     if (BAJA.z > 0.0) {
         float base = BAJA.x, hueco = 1.0, tramo = cielo ? 90.0 : lejos, y1 = CAMARA.y + V.y * tramo;
         if (!cielo && enMapa(S) > 0.0) { vec3 W = S + CAMARA; float suelo = textureLod(Mapa, W.xz / 128.0, 0.0).b; hueco = mix(1.0, clamp(1.0 + (suelo - W.y) * .22, .55, 1.9), enMapa(S) * BAJA.w); vec2 z = (floor((W.xz + vec2(TIEMPO * .25, 0)) * 4.0)) / 4.0; hueco *= .72 + .56 * mancha(z * .16); }
-        float dy = y1 - CAMARA.y, a = abs(dy) < .01 ? (CAMARA.y < base ? 1.0 : exp(-(CAMARA.y - base) / BAJA.y)) : (junta(y1, base, BAJA.y) - junta(CAMARA.y, base, BAJA.y)) / dy; float m = 1.0 - exp(-max(a, 0.0) * max(tramo - 2.0, 0.0) * BAJA.z * hueco); m = mix(m, floor(m * 14.0 + tr) / 14.0, .5); c = mix(c, nieblaC * 1.12, clamp(m, 0.0, .80) * (1.0 - hondo) * ve);
+        float dy = y1 - CAMARA.y, a = abs(dy) < .01 ? (CAMARA.y < base ? 1.0 : exp(-(CAMARA.y - base) / BAJA.y)) : (junta(y1, base, BAJA.y) - junta(CAMARA.y, base, BAJA.y)) / dy; float m = 1.0 - exp(-max(a, 0.0) * max(tramo - 2.0, 0.0) * BAJA.z * hueco); m = mix(m, floor(m * 14.0 + tr) / 14.0, .5); c = mix(c, nieblaC * 1.12, clamp(m, 0.0, .80) * (1.0 - hondo) * (1.0 - .85 * dentro) * ve);
     }
     if (RAYOS > 0.0) c += textureLod(Rayos, uv, 0.0).rgb * RAYOS * ve;
 #endif
