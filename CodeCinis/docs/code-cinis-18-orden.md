@@ -3,7 +3,7 @@ Aprobada por el autor el 02-01-2027. **No se construye todavía:** se retoma cua
 
 ## Qué entra y en qué orden
 Se construye en este orden y se publica junto, solo con su «publica». Texto completo: `code-cinis-18-manifiesto.md`.
-1. La veta, con la mesa, la compuerta y el reloj, y el ensayo de la rejilla con el micelio. 2. Memoria por región, refugios que se ayudan y estaciones propias. 3. El río perdido, con tres finales. 4. Paleomante. 5. Duelos y cartas. 6. Subclases, máscara por clase y unión de cada escondida. 7. Lucidez, cacería y luz de las cuevas.
+1. La veta, con la mesa, la compuerta y el reloj, y el ensayo donde todo se toca. 2. Memoria por región, refugios que se ayudan y estaciones propias. 3. El río perdido, con tres finales. 4. Paleomante. 5. Duelos y cartas. 6. Subclases, máscara por clase y unión de cada escondida. 7. Lucidez, cacería y luz de las cuevas.
 Después: Resonante. En reserva: las nueve clases de «Reserva de diseño».
 Nada de esto exige mods nuevos. Si hay otros instalados, se aprovechan.
 
@@ -17,6 +17,14 @@ Aprobado por el autor el 02-01-2027: la simulación de vecinos (Juego de la Vida
 1. **La que decide:** en el servidor, chica y exacta, igual para todos. Red de la veta, refugios, duelos, daño y premios.
 2. **La que se ve:** en la tarjeta de cada jugador, grande. Jamás decide, no se guarda y no viaja por la red. Recibe de la primera dónde nace, con qué fuerza y dónde muere.
 
+**Alcance: todo el juego, todo píxel.** Pedido del autor el 02-01-2027. Ningún sistema queda fuera ni tiene su simulación aparte.
+- **Una sola tabla de materias,** en datos: piedra, tierra, arena, madera, hoja, hongo, agua, hielo, fuego, ceniza, metal, vidrio, tela, piel, pelo, hueso, papel, luz, vacío y corrupción. Cada una dice qué recibe, qué entrega y cómo vuelve al reposo.
+- **Todo lo que se dibuja tiene materia.** Bloques y objetos, por sus etiquetas y su sonido; seres, por partes; conjuros y cartas, por lo que son. Lo de otros mods entra igual; lo desconocido usa la materia más parecida.
+- **Los cruces son entre materias, no entre cosas.** No se escribe «fuego contra oveja», sino fuego contra pelo. Así lo nuevo ya sabe responder.
+- **Superficies cercanas:** una celda por píxel del dibujo (16 por 16 en cada cara). Un millón de celdas alcanza para unas 4.096 caras, cerca de 64 por 64 bloques de suelo. Más lejos, una celda por cada cuarto de bloque y después una por bloque.
+- **Seres, objetos y el libro:** su propia lámina de celdas, que toca a la del suelo donde pisan o caen.
+- **En reposo no cuesta:** solo se calculan las zonas donde algo está pasando.
+
 **La capa que se ve (propuesta técnica, sin medir)**
 - Rejilla de celdas alrededor del jugador, en texturas que se leen y escriben por turnos, con sombreador de fragmentos (OpenGL 3.2 no trae cómputo). Partir de `client/vivo` y `client/luces/Pasos`.
 - Primer ensayo: 1024 por 1024 celdas en Máximo, 512 en Alto, 256 en Normal, nada en Ligero. Entre 4 y 10 pasos por segundo, con mezcla suave entre uno y otro.
@@ -24,11 +32,11 @@ Aprobado por el autor el 02-01-2027: la simulación de vecinos (Juego de la Vida
 - La usan los conjuros, los suelos, la corrupción de cada clase (crece por el cuerpo con esta regla) y el armado de los hologramas.
 - Las partículas sueltas siguen siendo cúbicas y salen de las celdas que cambian. **Cambia lo anterior:** antes las de adorno no reaccionaban entre sí.
 - Toda vida tiene causa, tope y final: sin alimento se apaga. Nada de manchas eternas.
-- No cambia bloques. Sobre lo construido no crece. Nada encendido de noche sin causa; el violeta sigue siendo de la corrupción del mundo.
+- No cambia bloques. Lo construido se moja, se tizna o se escarcha a la vista y vuelve; nada echa raíces ahí. Nada encendido de noche sin causa; el violeta sigue siendo de la corrupción del mundo.
 - Sin destellos: ninguna zona grande cambia de claro a oscuro más de tres veces por segundo. Opción de calma en Ajustes.
 - Presupuesto inicial en la tarjeta del autor: hasta 1 ms por cuadro en Máximo, sin bajar de 144. Si baja, se reduce sola.
 
-**Ensayo que abre la puerta:** una sola materia (las hifas) sobre el suelo, medida en los dos equipos. Si no cumple, se achica antes de seguir con las demás.
+**Ensayo que abre la puerta:** una escena donde todo se toca: suelo, agua, fuego de un conjuro, un árbol, un animal, el jugador con su ropa, un objeto tirado y una pared construida. Se prueba que lo que parte en uno llegue a los demás, y se mide en los dos equipos. Si no cumple, se reduce la distancia, nunca lo que participa.
 
 ## Diez clases (orden para probar) · ramas · oculta
 1. Botánico de Ceniza (11): Sembrador / Guardafuego · 41 (vínculo ya en código)

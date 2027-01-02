@@ -1,6 +1,6 @@
 # Code Cinis: bitácora
 
-**Número 166, 02-01-2027. Es la base.** Solo lo aprobado y lo que viene. Las reglas están en el manifiesto y el detalle, en cada documento. El texto largo anterior está entero en `archivo/code-cinis-bitacora-165.md` y sigue valiendo en lo que aquí no se contradiga. **Si algo choca, manda lo último que decidió el autor.**
+**Número 167, 02-01-2027. Es la base.** Solo lo aprobado y lo que viene. Las reglas están en el manifiesto y el detalle, en cada documento. El texto largo anterior está entero en `archivo/code-cinis-bitacora-165.md` y sigue valiendo en lo que aquí no se contradiga. **Si algo choca, manda lo último que decidió el autor.**
 
 ## 1. Dónde estamos
 
@@ -31,7 +31,7 @@
 
 Detalle: `code-cinis-18-orden.md`. Fuentes: `code-cinis-18-manifiesto.md` y `code-cinis-18-vida-emergente.md`.
 
-- **La regla viva es la regla neurálgica del juego.** Cada celda mira a sus vecinas y de ahí nace lo que pasa, también en las partículas. El servidor decide; la tarjeta de cada uno muestra.
+- **La regla viva es la regla neurálgica del juego.** Cada celda mira a sus vecinas y de ahí nace lo que pasa, en todo el juego y en todo píxel: bloques, seres, ropa, objetos, conjuros, clima, cartas y libro, también lo de Minecraft y otros mods. Todo toca a todo, por materia. El servidor decide; la tarjeta de cada uno muestra.
 - **Diez clases,** cada una con dos subclases y su escondida: Botánico de Ceniza, Cazador de Sombras, Campeón del Códice, Paleomante, Invocador de Materia, Señor de los Elementos, Tarotista, Canciller del Velo, Boticario del Alba e Ingeniero de lo Arcano. Caballero de la Deuda, Guardia del Sello Vivo y Maestro del Crisol dejan de ofrecerse; quien las tenga las conserva.
 - **La máscara corrompe desde adentro** lo que es de cada clase, con su propio color. Los honguitos de la 41, turquesa.
 - **«Que mande ella» da la versión corrupta de la propia clase.** A la 42 se llega por «a la par» y su camino.
@@ -40,7 +40,7 @@ Detalle: `code-cinis-18-orden.md`. Fuentes: `code-cinis-18-manifiesto.md` y `cod
 
 **Orden de obra:** se construye así y se publica junto.
 
-1. La veta, con la mesa, la compuerta y el reloj, y el ensayo de la rejilla con el micelio.
+1. La veta, con la mesa, la compuerta y el reloj, y el ensayo donde todo se toca.
 2. Memoria por región, refugios que se ayudan y estaciones.
 3. El río perdido, con tres finales.
 4. Paleomante.

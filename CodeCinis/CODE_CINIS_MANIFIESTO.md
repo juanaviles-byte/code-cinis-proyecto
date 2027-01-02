@@ -20,7 +20,9 @@ Un mod propio de rol y acción para Minecraft 1.20.1, con Forge 47.4.28 y Java 1
 **El centro es el dispositivo de transformación, la máscara y la nanotecnología.** Las cartas, la herrería y la alquimia los alimentan. El libro une todo.
 
 ### La regla neurálgica: la regla viva
-**Cada celda mira a sus vecinas, y de ahí nace lo que pasa. Nadie ordena el resultado.** Viene del Juego de la Vida. De esta regla cuelga todo lo demás: el terreno, el micelio, los conjuros, las partículas, la corrupción, los duelos y los hologramas. Vale para todos los agentes.
+**Cada celda mira a sus vecinas, y de ahí nace lo que pasa. Nadie ordena el resultado.** Viene del Juego de la Vida. **Vale para todo el juego y para todo píxel,** sin excepción por sistema: bloques, agua, fuego, plantas, animales, monstruos, gente, ropa, armas, objetos tirados, conjuros, clima, cartas, hologramas, el libro, y también lo de Minecraft y lo de otros mods. El micelio es un ejemplo más. Vale para todos los agentes.
+
+**Un píxel es una celda.** Sabe de qué materia es, cómo está y qué tiene al lado, aunque lo de al lado sea de otra cosa: el fuego de un conjuro toca la capa, la capa toca el pasto y el pasto toca a la oveja. En reposo se ve igual que siempre; responde cuando algo lo alcanza.
 
 1. **Local.** Una celda solo conoce a las que toca. No pregunta por misión, clase, dueño ni plano.
 2. **A la vez.** Todas leen el mismo momento y cambian juntas.
@@ -28,7 +30,8 @@ Un mod propio de rol y acción para Minecraft 1.20.1, con Forge 47.4.28 y Java 1
 4. **Cada materia tiene su regla,** y las materias se cruzan: el agua apaga, la ceniza alimenta.
 5. **Dos capas que no se mezclan.** La que decide (señales, daño, premios) es chica, exacta y del servidor: igual para todos. La que se ve es grande y de la tarjeta de cada uno: no decide nada.
 6. **La geometría manda.** Lo que el jugador pone, quita o corta cambia el resultado. Una solución que nadie previó vale.
-7. **No toca lo construido,** no enciende la noche y no parpadea fuerte.
+7. **Lo construido siente, pero no se daña:** se moja, se tizna o se escarcha a la vista, y vuelve. No cambia ningún bloque, no enciende la noche y no parpadea fuerte.
+8. **Cerca, píxel a píxel; lejos, en celdas más grandes.** La regla es la misma. Las letras y los números siempre se leen.
 
 **La estadística y la probabilidad** dicen cuándo y dónde algo empieza. La regla viva dice qué pasa después. El detalle está en `docs/code-cinis-18-orden.md`.
 
