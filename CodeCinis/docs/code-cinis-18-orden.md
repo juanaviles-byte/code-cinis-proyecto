@@ -7,6 +7,29 @@ Se construye en este orden y se publica junto, solo con su «publica». Texto co
 Después: Resonante. En reserva: las nueve clases de «Reserva de diseño».
 Nada de esto exige mods nuevos. Si hay otros instalados, se aprovechan.
 
+## La regla viva, base de todo
+Aprobado por el autor el 02-01-2027: la simulación de vecinos (Juego de la Vida) vale para todo el juego y para las partículas. Fuente: `code-cinis-18-vida-emergente.md`, páginas 2 a 14.
+
+**Orden aprobado dentro de la 18.** La veta con la mesa, la compuerta y el reloj va primero. Luego el río, donde la compuerta es una vía más. Los refugios que se ayudan se funden con la memoria por región. En los duelos la red avanza un paso al cerrar la ronda. Cada una de las diez clases tiene su uso; se escriben los del Paleomante y el Tarotista, y el del Arquitecto pasa al Canciller. Después: redstone, Create y el goteo en cuevas.
+**La mesa parte con la regla del terreno** (seis caras). El Juego de la Vida es la segunda lámina. Se dice «señal», nunca «pulso». En las huellas se dice «el vacío».
+
+**Dos capas que nunca se mezclan**
+1. **La que decide:** en el servidor, chica y exacta, igual para todos. Red de la veta, refugios, duelos, daño y premios.
+2. **La que se ve:** en la tarjeta de cada jugador, grande. Jamás decide, no se guarda y no viaja por la red. Recibe de la primera dónde nace, con qué fuerza y dónde muere.
+
+**La capa que se ve (propuesta técnica, sin medir)**
+- Rejilla de celdas alrededor del jugador, en texturas que se leen y escriben por turnos, con sombreador de fragmentos (OpenGL 3.2 no trae cómputo). Partir de `client/vivo` y `client/luces/Pasos`.
+- Primer ensayo: 1024 por 1024 celdas en Máximo, 512 en Alto, 256 en Normal, nada en Ligero. Entre 4 y 10 pasos por segundo, con mezcla suave entre uno y otro.
+- Cada materia, su regla: fuego que corre y se gasta, hifas que se ramifican y quedan, escarcha que crece en puntas, agua en ondas, ceniza que cae y se junta, corrupción que invade y deja hueco. Se cruzan: el agua apaga, la ceniza alimenta al brote.
+- La usan los conjuros, los suelos, la corrupción de cada clase (crece por el cuerpo con esta regla) y el armado de los hologramas.
+- Las partículas sueltas siguen siendo cúbicas y salen de las celdas que cambian. **Cambia lo anterior:** antes las de adorno no reaccionaban entre sí.
+- Toda vida tiene causa, tope y final: sin alimento se apaga. Nada de manchas eternas.
+- No cambia bloques. Sobre lo construido no crece. Nada encendido de noche sin causa; el violeta sigue siendo de la corrupción del mundo.
+- Sin destellos: ninguna zona grande cambia de claro a oscuro más de tres veces por segundo. Opción de calma en Ajustes.
+- Presupuesto inicial en la tarjeta del autor: hasta 1 ms por cuadro en Máximo, sin bajar de 144. Si baja, se reduce sola.
+
+**Ensayo que abre la puerta:** una sola materia (las hifas) sobre el suelo, medida en los dos equipos. Si no cumple, se achica antes de seguir con las demás.
+
 ## Diez clases (orden para probar) · ramas · oculta
 1. Botánico de Ceniza (11): Sembrador / Guardafuego · 41 (vínculo ya en código)
 2. Cazador de Sombras (14): Rastreador / Lúcido · 32 (ya)

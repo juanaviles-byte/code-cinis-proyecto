@@ -1,6 +1,6 @@
 # Code Cinis: bitácora
 
-**Número 164, 02-01-2027. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
+**Número 165, 02-01-2027. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
 
 - **Las reglas del juego y de trabajo** están en el manifiesto. Aquí no se repiten.
 - **El detalle de cada cosa** está en su documento, que se nombra entre paréntesis.
@@ -442,6 +442,8 @@ Aprobada el 02-01-2027. Se retoma cuando el autor lo diga. Detalle: `code-cinis-
 - **«Que mande ella» da la versión corrupta de la propia clase.** A la 42 se llega por «a la par» y su camino. **Cambia lo anterior.**
 - **El duelo de grimorios pasa a ser por turnos,** contra personas o portadores, en primera persona, tercera o campo de batalla. **Reemplaza** al de tiempo real.
 - **Holograma en los dos duelos:** invocaciones grandes que mezclan 3D y cubos. **Cambia lo anterior:** ya no es solo cubos.
+- **La regla viva es la base de todo:** cada celda mira a sus vecinas y de ahí nace lo que pasa (`code-cinis-18-vida-emergente.md`). Parte con la veta, la mesa, la compuerta y el reloj. La mesa enseña primero la regla del terreno; el Juego de la Vida es la segunda lámina.
+- **También mueve las partículas de todo el juego.** Lo que decide lo calcula el servidor; lo que se ve, la tarjeta de cada jugador. **Cambia lo anterior:** las de adorno ahora reaccionan entre sí.
 - **Paleomante con fósiles propios.** Estaciones propias. Ningún mod nuevo es obligatorio.
 
 ### Después, en este orden
