@@ -433,6 +433,17 @@ Code la revisó en el Lenovo, y lo que anotó ya está corregido. **La 17.0 est�
 
 **Falta:** el mando, jugar de a dos y una crisis completa.
 
+### La 18, aprobada y sin construir
+
+Aprobada el 02-01-2027. Se retoma cuando el autor lo diga. Detalle: `code-cinis-18-orden.md` y `code-cinis-18-manifiesto.md`.
+
+- **Diez clases para la primera tanda:** Botánico de Ceniza, Cazador de Sombras, Campeón del Códice, Paleomante, Invocador de Materia, Señor de los Elementos, Tarotista, Canciller del Velo, Boticario del Alba e Ingeniero de lo Arcano. Cada una con dos subclases y su clase oculta. **Cambia lo anterior:** salen de las que se ofrecen Caballero de la Deuda, Guardia del Sello Vivo y Maestro del Crisol; quien ya las tenga las conserva.
+- **La máscara corrompe lo de cada clase desde adentro.** No se pone encima: lo corrupto es una extensión de ella. Cada clase con su color; los honguitos de la 41, turquesa.
+- **«Que mande ella» da la versión corrupta de la propia clase.** A la 42 se llega por «a la par» y su camino. **Cambia lo anterior.**
+- **El duelo de grimorios pasa a ser por turnos,** contra personas o portadores, en primera persona, tercera o campo de batalla. **Reemplaza** al de tiempo real.
+- **Holograma en los dos duelos:** invocaciones grandes que mezclan 3D y cubos. **Cambia lo anterior:** ya no es solo cubos.
+- **Paleomante con fósiles propios.** Estaciones propias. Ningún mod nuevo es obligatorio.
+
 ### Después, en este orden
 
 Orden que dio el autor el 31-12-2026.
