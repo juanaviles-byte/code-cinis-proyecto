@@ -67,7 +67,8 @@ Pedido por el autor el 02-01-2027: mejorar los pueblos de manera sustancial, tom
 
 - **Cuatro tamaños:** caserío, pueblo, feudo y ciudad. Uno grande es un hallazgo. Un solo reparto dice cuál nace dónde, para que no se amontonen ni se pisen.
 - **De dónde salen:** mods instalados, o piezas cuyo permiso deje adaptarlas, con crédito y con su misma licencia. Sin permiso claro, no se copia. Nada de pago ni de «uso personal».
-- **Candidatos, sin probar:** Towns and Towers (CC BY-NC-SA 4.0), ChoiceTheorem's Overhauled Village con Lithostitched, Integrated Villages con Supplementaries e Integrated API, BigCities y Castle Shift.
+- **Aprobados el 02-01-2027, falta probarlos:** Towns and Towers (CC BY-NC-SA 4.0), ChoiceTheorem's Overhauled Village con Lithostitched, Integrated Villages con Supplementaries e Integrated API, y Castle Shift para los feudos. **BigCities queda fuera,** por decisión del autor.
+- **Las ciudades las armamos nosotros:** pocas, medianas, con barrios hechos de piezas nuestras y de las permitidas.
 - **Su gente es nuestra gente:** roles, memoria, voz, encargos y tratos funcionan en cualquiera de ellos, leyendo camas, puestos y puertas, no una lista de piezas.
 - **En ciudades, pocos con vida entera** y el resto con rutina simple, hasta que se les habla.
 

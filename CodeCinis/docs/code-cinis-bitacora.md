@@ -1,6 +1,6 @@
 # Code Cinis: bitácora
 
-**Número 169, 02-01-2027. Es la base.** Solo lo aprobado y lo que viene. Las reglas están en el manifiesto y el detalle, en cada documento. El texto largo anterior está entero en `archivo/code-cinis-bitacora-165.md` y sigue valiendo en lo que aquí no se contradiga. **Si algo choca, manda lo último que decidió el autor.**
+**Número 170, 02-01-2027. Es la base.** Solo lo aprobado y lo que viene. Las reglas están en el manifiesto y el detalle, en cada documento. El texto largo anterior está entero en `archivo/code-cinis-bitacora-165.md` y sigue valiendo en lo que aquí no se contradiga. **Si algo choca, manda lo último que decidió el autor.**
 
 ## 1. Dónde estamos
 
@@ -79,6 +79,7 @@ Detalle: `code-cinis-18-orden.md`. Fuentes: `code-cinis-18-manifiesto.md` y `cod
 - Los 34 de siempre. Salen cuando exista su reemplazo, cada uno con un sí aparte: mochilas, Critters and Companions, Artifacts, When Dungeons Arise y Aether.
 - **Aprobados el 02-01-2027, sobre los 34:** Alex's Mobs, Aquaculture, Blueprint, Botania, Create, Ecologics, Fossils and Archeology: Revival, Ichthyology, Lodestone, Macaw's Bridges, MoreHitboxes, Naturalist, Presence Footsteps, Relics, Serene Seasons, Sound Physics Remastered, Unusual Fish Mod y Upgrade Aquatic. Más lo que necesiten para abrir, como Patchouli y OctoLib. JEI ya estaba.
 - **Abrieron todos juntos en el equipo del autor** (02-01-2027).
+- **Para los pueblos, aprobados y sin probar:** Towns and Towers, ChoiceTheorem's Overhauled Village, Integrated Villages y Castle Shift, con lo que pidan para abrir. BigCities no va: las ciudades las armamos nosotros.
 - **Sus archivos no van al Git.** El segundo jugador necesita los mismos: entran en el próximo ZIP, con aviso antes al autor.
 
 **Publicar**
