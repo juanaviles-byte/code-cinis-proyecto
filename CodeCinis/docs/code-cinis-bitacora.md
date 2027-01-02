@@ -1,10 +1,10 @@
 # Code Cinis: bitácora
 
-**Número 170, 02-01-2027. Es la base.** Solo lo aprobado y lo que viene. Las reglas están en el manifiesto y el detalle, en cada documento. El texto largo anterior está entero en `archivo/code-cinis-bitacora-165.md` y sigue valiendo en lo que aquí no se contradiga. **Si algo choca, manda lo último que decidió el autor.**
+**Número 171, 02-01-2027. Es la base.** Solo lo aprobado y lo que viene. Las reglas están en el manifiesto y el detalle, en cada documento. El texto largo anterior está entero en `archivo/code-cinis-bitacora-165.md` y sigue valiendo en lo que aquí no se contradiga. **Si algo choca, manda lo último que decidió el autor.**
 
 ## 1. Dónde estamos
 
-- **Publicada: la 17.5** (01-01-2027, `main` en `2a73ba1`, 555 pruebas de servidor). Es la que tienen los dos jugadores.
+- **Publicada: la 17.5** (01-01-2027, `main` en `2a73ba1`, 555 pruebas de servidor). Es la que reciben los dos jugadores.
 - **Siguiente: la 18.** Aprobada, sin construir. Parte cuando el autor lo diga.
 - **Equipo:** Lenovo LOQ, RTX 4060 y 16 GB. En la 17.5, 324 cuadros en Máximo, en un solo punto y una vez.
 - **Git privado:** `code-cinis-proyecto`. Nunca se hace público.
@@ -50,7 +50,7 @@ Detalle: `code-cinis-18-orden.md`. Fuentes: `code-cinis-18-manifiesto.md` y `cod
 7. Subclases, máscara por clase y escondidas.
 8. Lucidez, cacería y luz de las cuevas.
 
-**Después de la 18:** Resonante, redstone, Create y el goteo en cuevas. **En reserva:** las nueve clases del manifiesto integrado.
+**Después de la 18:** Resonante, la veta conectada a redstone y a Create, y el goteo en cuevas. **En reserva:** las nueve clases del manifiesto integrado.
 
 ## 4. Decidido y vigente
 

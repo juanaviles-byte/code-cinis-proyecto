@@ -10,7 +10,7 @@ Dice qué es el juego y con qué reglas se hace. Lo construido y lo que viene es
 
 ## 1. Qué es
 
-Un mod propio de rol y acción para Minecraft 1.20.1, con Forge 47.4.28 y Java 17. Se juega con DualShock 4, en un televisor.
+Un mod propio de rol y acción para Minecraft 1.20.1, con Forge 47.4.28 y Java 17. Está hecho para jugarse con DualShock 4, en un televisor. Por ahora el autor juega con teclado y mouse, y todo funciona con los dos.
 
 - **Nombre:** Code Cinis, siempre con C. Dentro del código, `codecinis` y `com.codecinis`.
 - **Es para dos jugadores y nadie más.** Hoy cada uno juega solo, en su propia partida. Los dos usan siempre la misma versión y el mismo paquete.
@@ -157,16 +157,19 @@ El ojo de la máscara y del libro nunca mira a un jugador.
 
 ## 6. El mundo
 
-- **Los jefes y criaturas de otros mods no se tocan.**
+- **Los jefes y criaturas de otros mods no se cambian:** ni su dibujo, ni su fuerza, ni lo que sueltan. La regla viva los alcanza solo en lo que se ve.
 - **Código propio primero.** Todo se puede completar con Minecraft, el mando y Code Cinis. Si falta otro mod, el juego abre y nada queda bloqueado.
-- **Sin biomas ni dimensiones propias.** Las aldeas propias sí, livianas.
+- **Los mods aprobados se aprovechan,** en vez de repetir lo que ya hacen: Serene Seasons da las estaciones, Fossils los fósiles, y los de fauna los animales. La lista está en la bitácora. El segundo jugador usa los mismos.
+- **Sin biomas ni dimensiones propias.** Los pueblos propios, sí.
+- **Caseríos, pueblos, feudos y ciudades,** según el bioma. Un solo reparto decide cuál nace dónde. Los grandes son un hallazgo. Los que vienen de otros mods se quedan en su mod; una pieza ajena se adapta solo si su licencia lo permite, con crédito.
 - **Aldeas con lógica.** Cada tipo nace de su lugar: de dónde sale el agua, qué comen, qué les da el entorno, qué les falta y qué les preocupa. Todo se alcanza caminando. Nada está ahí sin razón.
-- **Cada persona es alguien.** Entre doce y dieciocho por aldea, con rol, rutina, casa, familia, historia, penas y alegrías. Recuerda si la ayudaron, la golpearon o la rechazaron, y puede perdonar. Una persona decide por la aldea.
+- **Cada persona es alguien,** en cualquier pueblo, también en los de otros mods. Entre doce y dieciocho por aldea, con rol, rutina, casa, familia, historia, penas y alegrías. Recuerda si la ayudaron, la golpearon o la rechazaron, y puede perdonar. Una persona decide por la aldea.
+- **Los interiores se diseñan por cuarto, a mano.** Cada cuarto tiene un uso. Primero el paso, de dos bloques; después los muebles, en grupos y contra el muro. Nada tapa una puerta, una ventana ni una escalera. Se revisan con una foto de cada uno.
 - **Cada casa es de quien vive ahí.** No hay dos iguales por dentro, y cambian con lo que le pasa a su dueño, cuando nadie mira.
 - **El mundo contesta.** Todo bioma está vivo: respira, avisa, se cansa, se corrompe y sana. Lo que pasa viaja como señal por la raíz, la piedra, el agua, el aire o la gente, y cada uno responde a su manera. El micelio es un ejemplo, no la excepción.
 - **Objetos con sentido, los que hagan falta.** Hay minerales, piezas y objetos propios. Cada uno sale de un lugar, sirve para algo y tiene más de un uso. Lo que no cumple eso no entra.
 - **Ninguna receta depende de un solo material.** Las etiquetas dejan elegir: cuero, fieltro o paño; hierro, chapa o barra.
-- **Los sucesos nacen de causas.** Nada pasa por calendario: alguien provocó una tensión, y de esa tensión sale la probabilidad (`docs/code-cinis-mundo-por-causas.md`).
+- **Los sucesos nacen de causas.** Las estaciones cambian el lugar, pero ningún conflicto pasa por calendario: alguien provocó una tensión, y de esa tensión sale la probabilidad (`docs/code-cinis-mundo-por-causas.md`).
 - **El fuego no actúa** en aldeas ni junto a cofres y camas.
 - **No se cortan partes** a gente, animales ni jefes. No se posee a aldeanos, animales ni jugadores.
 - **Sin sangre,** salvo la que se ve al cortar con las tijeras, y nunca la de quien juega.
