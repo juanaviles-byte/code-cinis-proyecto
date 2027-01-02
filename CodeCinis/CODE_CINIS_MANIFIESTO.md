@@ -148,7 +148,7 @@ Alquimia, Vigilia, Sombras, Corrupción, Virtud, Oficio y Naturaleza, y Temple.
 
 **Corrompe desde adentro.** No se pone encima de nada: lo que es de la clase cambia su materia, su silueta y su andar, y pasa a ser una extensión de ella. El color es la mezcla de la clase y la máscara. Da poder con un costo. Si manda ella, queda la versión corrupta de la propia clase.
 
-**Siempre:** El ojo de la máscara y del libro nunca mira a un jugador.
+El ojo de la máscara y del libro nunca mira a un jugador.
 
 ---
 
