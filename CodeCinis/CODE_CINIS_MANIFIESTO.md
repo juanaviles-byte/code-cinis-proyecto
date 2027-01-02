@@ -1,6 +1,6 @@
 # Manifiesto de Code Cinis
 
-**Versión base, 30-12-2026.** Corresponde al juego 15. Reemplaza por completo al manifiesto anterior: lo que no está aquí no rige.
+**Versión base, 02-01-2027.** Corresponde al juego 17.5 y fija las reglas de la 18, que todavía no está construida. Reemplaza por completo al manifiesto anterior: lo que no está aquí no rige.
 
 Es un documento interno: no se publica ni va al segundo jugador.
 
@@ -19,18 +19,29 @@ Un mod propio de rol y acción para Minecraft 1.20.1, con Forge 47.4.28 y Java 1
 ### El corazón
 **El centro es el dispositivo de transformación, la máscara y la nanotecnología.** Las cartas, la herrería y la alquimia los alimentan. El libro une todo.
 
-### Todo está vivo
-Funciona con partículas que interactúan, estadística y probabilidad. Cada cosa tiene vida propia, se cruza con las demás y nada es estático. Vale para todos los agentes.
+### La regla neurálgica: la regla viva
+**Cada celda mira a sus vecinas, y de ahí nace lo que pasa. Nadie ordena el resultado.** Viene del Juego de la Vida. De esta regla cuelga todo lo demás: el terreno, el micelio, los conjuros, las partículas, la corrupción, los duelos y los hologramas. Vale para todos los agentes.
+
+1. **Local.** Una celda solo conoce a las que toca. No pregunta por misión, clase, dueño ni plano.
+2. **A la vez.** Todas leen el mismo momento y cambian juntas.
+3. **Con causa, tope y final.** Algo la enciende, no crece sin límite y se apaga sin alimento.
+4. **Cada materia tiene su regla,** y las materias se cruzan: el agua apaga, la ceniza alimenta.
+5. **Dos capas que no se mezclan.** La que decide (señales, daño, premios) es chica, exacta y del servidor: igual para todos. La que se ve es grande y de la tarjeta de cada uno: no decide nada.
+6. **La geometría manda.** Lo que el jugador pone, quita o corta cambia el resultado. Una solución que nadie previó vale.
+7. **No toca lo construido,** no enciende la noche y no parpadea fuerte.
+
+**La estadística y la probabilidad** dicen cuándo y dónde algo empieza. La regla viva dice qué pasa después. El detalle está en `docs/code-cinis-18-orden.md`.
 
 ---
 
-## 2. Cinco preguntas antes de aprobar algo
+## 2. Seis preguntas antes de aprobar algo
 
 1. **¿Nace de lo que el jugador vive,** o es un botón frío de menú?
 2. **¿Con qué otras tres cosas se cruza?**
 3. **¿Da algo con sentido que hacer** en el mundo, sin relleno?
 4. **¿Qué hace esta clase que ninguna otra puede?** Si dos se describen igual, una se rediseña.
 5. **¿Se siente vivo,** o está quieto esperando?
+6. **¿Qué regla de vecinos lo mueve?** Si el resultado está escrito de antemano, se rehace. Quedan fuera los textos, los menús y la historia.
 
 ### Cuándo algo está terminado
 Cuando pasa por ocho lugares: el juego, el libro, el grimorio digital, las ayudas, el sonido, se guarda, se cruza con otras tres cosas y tiene sus textos. **Lo que cambia en el juego cambia en los dos libros.**
@@ -61,12 +72,12 @@ El Code Cinis es el libro mismo, y es la guía del jugador.
 
 ## 4. Las clases
 
-**Hay 44: 26 visibles y 18 escondidas.** Las escondidas van siempre por número: 25 a 39, 41, 42 y 44. No aparecen en listas, ayudas, JEI ni en nada del otro jugador.
+**Hay 45: 27 visibles y 18 escondidas.** El Paleomante entra con la 18. Las escondidas van siempre por número: 25 a 39, 41, 42 y 44. No aparecen en listas, ayudas, JEI ni en nada del otro jugador.
 
 ### Las siete magias
 Alquimia, Vigilia, Sombras, Corrupción, Virtud, Oficio y Naturaleza, y Temple.
 
-### Las 26 visibles
+### Las visibles
 
 | Clase | Esencia | Lo que solo ella hace |
 | --- | --- | --- |
@@ -96,6 +107,8 @@ Alquimia, Vigilia, Sombras, Corrupción, Virtud, Oficio y Naturaleza, y Temple.
 | Segador del Pacto | El plazo | Ponerle hora a una muerte |
 | Destilador Sombrío | El aire envenenado | Respirar lo que ahoga a los demás |
 | Ingeniero de lo Arcano | La máquina que lo viste | Una piel de metal que se arma sobre su cuerpo |
+| Tarotista | El que lee el cielo | Apuesta con la suerte y paga lo que pide |
+| Paleomante (18) | El que decide qué vuelve | Devuelve la vida a lo que quedó en la piedra |
 
 ### Cómo se llega y cómo se sube
 - **Se parte sin clase,** con el libro básico y conjuros simples. Las partidas de estas primeras versiones traen la clase puesta, solo para probar y aprender las dinámicas. **En el mundo final se parte sin clase.**
@@ -125,11 +138,17 @@ Alquimia, Vigilia, Sombras, Corrupción, Virtud, Oficio y Naturaleza, y Temple.
 
 - **Se juega con unas pocas a la vez.** La lista está en `assets/codecinis/dos_libros/activas.txt`. Las demás esperan: no se borran, no se ofrecen y no aparecen, y quien ya lleve una la conserva.
 - **Todo lo nuevo se trabaja solo para las clases en juego.** El autor decide cuál entra y cuándo.
+- **Con la 18 son diez:** Botánico de Ceniza, Cazador de Sombras, Campeón del Códice, Paleomante, Invocador de Materia, Señor de los Elementos, Tarotista, Canciller del Velo, Boticario del Alba e Ingeniero de lo Arcano.
+- **Cada una tiene dos subclases y una escondida que nace de ella.** La subclase se elige desde Fragua, cambia una decisión y conserva los dos conjuros.
 - **La pantalla es de la clase:** barra, inventario, experiencia, corazones, comida y puntero. Solo cambia cómo se ve, nunca cuánta vida o hambre hay.
 - **Atrapar es igual para todas y se ve distinto en cada una.** La regla de las cartas es una sola; el gesto es de la clase.
 - **El Canciller del Velo se inspira en el ajedrez:** tablero, piezas, jugadas y jaque, en lo que se ve y en cómo piensa.
 
-**La máscara va aparte** y convive con cualquier clase. Se encuentra, se pone y crece una relación con ella. No se saca: se abre como un libro para mostrar la cara. Al final se elige: a la par, o que mande. El ojo de la máscara y del libro nunca mira a un jugador.
+**La máscara va aparte** y convive con cualquier clase. Se encuentra, se pone y crece una relación con ella. No se saca: se abre como un libro para mostrar la cara. Al final se elige: a la par, o que mande.
+
+**Corrompe desde adentro.** No se pone encima de nada: lo que es de la clase cambia su materia, su silueta y su andar, y pasa a ser una extensión de ella. El color es la mezcla de la clase y la máscara. Da poder con un costo. Si manda ella, queda la versión corrupta de la propia clase.
+
+**Siempre:** El ojo de la máscara y del libro nunca mira a un jugador.
 
 ---
 
@@ -193,10 +212,11 @@ Alquimia, Vigilia, Sombras, Corrupción, Virtud, Oficio y Naturaleza, y Temple.
 ## 8. Cómo se ve y cómo suena
 
 - **Píxeles planos y cuadrados,** del tamaño de los de Minecraft.
+- **Los hologramas de los duelos mezclan 3D y cubos:** se arman de cubos, pasan a un cuerpo continuo y se deshacen en cubos.
 - **Lo quieto va en cajas.** Los píxeles sueltos aparecen solo cuando algo se arma, se rompe, ataca, se transforma o viaja. La excepción es el metal vivo, que es de píxeles también cuando está quieto.
 - **Nada flota alrededor del jugador** ni tapa la pantalla.
 - **Los colores dicen la acción:** rojo ataca, verde cura, dorado protege, celeste sujeta, blanco revela y ámbar forja. La forma también se distingue en gris.
-- **El morado queda para lo necro.**
+- **El morado queda para lo necro** y la corrupción del mundo. La corrupción de la máscara lleva el color de cada clase.
 - **Cada conjuro se ve, suena y se mueve distinto.** Cinco momentos: carga, salida, viaje, golpe y resto.
 - **Diseños y nombres propios.** Las referencias a otras obras van disfrazadas. No se dibujan personajes conocidos.
 - **Se respetan las religiones vivas y los pueblos originarios.**
@@ -210,8 +230,18 @@ Alquimia, Vigilia, Sombras, Corrupción, Virtud, Oficio y Naturaleza, y Temple.
 - **Cada materia se mueve a su manera:** cae, pesa, rebota, resbala, sube, se mece, gotea o gira. El movimiento dice de qué está hecha.
 - **Responden a lo que hay:** al suelo, a los bloques y a quien juega. La capa de la 42, además, tiene peso y viento.
 - **La materia viva mira a sus seis vecinos:** arriba, abajo y los cuatro lados. Con eso cae, se derrama, sube, se pega y reacciona. Nadie ordena la cadena.
-- **Los píxeles de adorno no chocan entre ellos.** Solo reacciona entre sí la materia viva: con miles de píxeles, el computador no lo aguantaría.
+- **Los píxeles de adorno también reaccionan.** La tarjeta calcula una rejilla de celdas alrededor de quien juega, y los píxeles sueltos salen de las celdas que cambian. Cuántas, lo dice el nivel de calidad. Desde la 18.
+- **Sin destellos:** ninguna zona grande cambia de claro a oscuro más de tres veces por segundo. Hay opción de calma.
 - **Todo efecto nuevo sigue estas reglas.** Ninguno es un dibujo plano pegado a la pantalla.
+
+---
+
+### Los dos duelos
+
+- **Por turnos los dos,** el de grimorios y el de cartas, cada uno con sus reglas. Contra personas o contra quien lleve un grimorio.
+- **Se mira en primera persona, en tercera o desde el campo de batalla,** sin perder lo elegido.
+- **El riesgo se ve antes de confirmar.** Cuentan la altura, la cobertura y el suelo.
+- **Al cerrar la ronda, la regla viva avanza un paso** y cambia el terreno.
 
 ---
 
@@ -243,7 +273,7 @@ Todo se puede hacer con el DualShock 4. **Sin luz, sin vibración y sin gestos e
 - **Normal nunca cuesta más que la versión anterior.** Lo nuevo y caro se enciende desde Alto.
 - **No nacen objetos en el suelo** al picar con el libro: son menos cosas que el juego tiene que mover.
 - **Nada revisa el mundo a cada instante.** Todo se comprueba cuando algo pasa. Lo que depende del tiempo se calcula al consultarlo.
-- **Libro y efectos:** máximo 0,25 milésimas de segundo por cuadro.
+- **Libro y efectos:** máximo 0,25 milésimas de segundo por cuadro. **La rejilla viva** va aparte: hasta 1 milésima en Máximo, sin bajar de 144 cuadros. Es una meta, falta medirla.
 - **Cada entrega se compara con la anterior** en cuadros, en el mismo lugar.
 - **Lo que se guarda por jugador** es poco: máximo 4 KB en sus colecciones. **La memoria del mundo** va aparte: un archivo por mundo, de hasta 64 KB.
 - **Un solo reloj de días** para todo el mod.

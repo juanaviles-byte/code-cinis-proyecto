@@ -3,11 +3,11 @@ Aprobada por el autor el 02-01-2027. **No se construye todavía:** se retoma cua
 
 ## Qué entra y en qué orden
 Se construye en este orden y se publica junto, solo con su «publica». Texto completo: `code-cinis-18-manifiesto.md`.
-1. Memoria por región y estaciones propias, sin otro mod. 2. El río perdido, con tres finales. 3. Paleomante. 4. Duelos y cartas. 5. Ramas, máscara por clase y unión de cada oculta. 6. Lucidez, cacería y luz de las cuevas.
+1. La veta, con la mesa, la compuerta y el reloj, y el ensayo de la rejilla con el micelio. 2. Memoria por región, refugios que se ayudan y estaciones propias. 3. El río perdido, con tres finales. 4. Paleomante. 5. Duelos y cartas. 6. Subclases, máscara por clase y unión de cada escondida. 7. Lucidez, cacería y luz de las cuevas.
 Después: Resonante. En reserva: las nueve clases de «Reserva de diseño».
 Nada de esto exige mods nuevos. Si hay otros instalados, se aprovechan.
 
-## La regla viva, base de todo
+## La regla viva, regla neurálgica
 Aprobado por el autor el 02-01-2027: la simulación de vecinos (Juego de la Vida) vale para todo el juego y para las partículas. Fuente: `code-cinis-18-vida-emergente.md`, páginas 2 a 14.
 
 **Orden aprobado dentro de la 18.** La veta con la mesa, la compuerta y el reloj va primero. Luego el río, donde la compuerta es una vía más. Los refugios que se ayudan se funden con la memoria por región. En los duelos la red avanza un paso al cerrar la ronda. Cada una de las diez clases tiene su uso; se escriben los del Paleomante y el Tarotista, y el del Arquitecto pasa al Canciller. Después: redstone, Create y el goteo en cuevas.
