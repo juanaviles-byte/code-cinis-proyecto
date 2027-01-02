@@ -1,6 +1,6 @@
 # Code Cinis: bitácora
 
-**Número 168, 02-01-2027. Es la base.** Solo lo aprobado y lo que viene. Las reglas están en el manifiesto y el detalle, en cada documento. El texto largo anterior está entero en `archivo/code-cinis-bitacora-165.md` y sigue valiendo en lo que aquí no se contradiga. **Si algo choca, manda lo último que decidió el autor.**
+**Número 169, 02-01-2027. Es la base.** Solo lo aprobado y lo que viene. Las reglas están en el manifiesto y el detalle, en cada documento. El texto largo anterior está entero en `archivo/code-cinis-bitacora-165.md` y sigue valiendo en lo que aquí no se contradiga. **Si algo choca, manda lo último que decidió el autor.**
 
 ## 1. Dónde estamos
 
@@ -36,17 +36,19 @@ Detalle: `code-cinis-18-orden.md`. Fuentes: `code-cinis-18-manifiesto.md` y `cod
 - **La máscara corrompe desde adentro** lo que es de cada clase, con su propio color. Los honguitos de la 41, turquesa.
 - **«Que mande ella» da la versión corrupta de la propia clase.** A la 42 se llega por «a la par» y su camino.
 - **El duelo de grimorios pasa a turnos,** con primera persona, tercera y campo de batalla. Los dos duelos, con hologramas que mezclan 3D y cubos.
+- **Los pueblos se mejoran de manera sustancial:** caseríos, pueblos, feudos y ciudades según el bioma, tomados de la web cuando el permiso lo deja. Se conserva cómo se ven los nuestros por fuera y **se rehacen los interiores.** Su gente es nuestra gente.
 - **Los 18 mods aprobados el 02-01-2027 son parte de la 18** (sección 4). El Paleomante usa los fósiles y criaturas de Fossils; las estaciones son las de Serene Seasons. **Cambia lo anterior:** ya no se hacen propios, salvo una huella y una vía de reserva para que nada quede trabado si faltan.
 
 **Orden de obra:** se construye así y se publica junto.
 
 1. La veta, con la mesa, la compuerta y el reloj, y el ensayo donde todo se toca.
 2. Memoria por región, refugios que se ayudan y estaciones.
-3. El río perdido, con tres finales.
-4. Paleomante.
-5. Duelos y cartas.
-6. Subclases, máscara por clase y escondidas.
-7. Lucidez, cacería y luz de las cuevas.
+3. Pueblos, feudos y ciudades, con interiores rehechos.
+4. El río perdido, con tres finales.
+5. Paleomante.
+6. Duelos y cartas.
+7. Subclases, máscara por clase y escondidas.
+8. Lucidez, cacería y luz de las cuevas.
 
 **Después de la 18:** Resonante, redstone, Create y el goteo en cuevas. **En reserva:** las nueve clases del manifiesto integrado.
 
@@ -76,6 +78,7 @@ Detalle: `code-cinis-18-orden.md`. Fuentes: `code-cinis-18-manifiesto.md` y `cod
 **Mods**
 - Los 34 de siempre. Salen cuando exista su reemplazo, cada uno con un sí aparte: mochilas, Critters and Companions, Artifacts, When Dungeons Arise y Aether.
 - **Aprobados el 02-01-2027, sobre los 34:** Alex's Mobs, Aquaculture, Blueprint, Botania, Create, Ecologics, Fossils and Archeology: Revival, Ichthyology, Lodestone, Macaw's Bridges, MoreHitboxes, Naturalist, Presence Footsteps, Relics, Serene Seasons, Sound Physics Remastered, Unusual Fish Mod y Upgrade Aquatic. Más lo que necesiten para abrir, como Patchouli y OctoLib. JEI ya estaba.
+- **Abrieron todos juntos en el equipo del autor** (02-01-2027).
 - **Sus archivos no van al Git.** El segundo jugador necesita los mismos: entran en el próximo ZIP, con aviso antes al autor.
 
 **Publicar**

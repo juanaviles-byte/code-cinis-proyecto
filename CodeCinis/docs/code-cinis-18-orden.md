@@ -3,7 +3,7 @@ Aprobada por el autor el 02-01-2027. **No se construye todavía:** se retoma cua
 
 ## Qué entra y en qué orden
 Se construye en este orden y se publica junto, solo con su «publica». Texto completo: `code-cinis-18-manifiesto.md`.
-1. La veta, con la mesa, la compuerta y el reloj, y el ensayo donde todo se toca. 2. Memoria por región, refugios que se ayudan y estaciones, con Serene Seasons. 3. El río perdido, con tres finales. 4. Paleomante. 5. Duelos y cartas. 6. Subclases, máscara por clase y unión de cada escondida. 7. Lucidez, cacería y luz de las cuevas.
+1. La veta, con la mesa, la compuerta y el reloj, y el ensayo donde todo se toca. 2. Memoria por región, refugios que se ayudan y estaciones, con Serene Seasons. 3. Pueblos, feudos y ciudades, con interiores rehechos. 4. El río perdido, con tres finales. 5. Paleomante. 6. Duelos y cartas. 7. Subclases, máscara por clase y unión de cada escondida. 8. Lucidez, cacería y luz de las cuevas.
 Después: Resonante. En reserva: las nueve clases de «Reserva de diseño».
 
 ## Los mods aprobados y para qué se usan
@@ -61,6 +61,24 @@ Aprobado por el autor el 02-01-2027: la simulación de vecinos (Juego de la Vida
 - Presupuesto inicial en la tarjeta del autor: hasta 1 ms por cuadro en Máximo, sin bajar de 144. Si baja, se reduce sola.
 
 **Ensayo que abre la puerta:** una escena donde todo se toca: suelo, agua, fuego de un conjuro, un árbol, un animal, el jugador con su ropa, un objeto tirado y una pared construida. Se prueba que lo que parte en uno llegue a los demás, y se mide en los dos equipos. Si no cumple, se reduce la distancia, nunca lo que participa.
+
+## Pueblos, feudos y ciudades
+Pedido por el autor el 02-01-2027: mejorar los pueblos de manera sustancial, tomando de la web los que calcen con el juego. Mucha variedad, hasta ciudades y feudos, según el bioma. Lo de afuera de los nuestros gusta y se conserva. **Los interiores están mal distribuidos y se rehacen.**
+
+- **Cuatro tamaños:** caserío, pueblo, feudo y ciudad. Uno grande es un hallazgo. Un solo reparto dice cuál nace dónde, para que no se amontonen ni se pisen.
+- **De dónde salen:** mods instalados, o piezas cuyo permiso deje adaptarlas, con crédito y con su misma licencia. Sin permiso claro, no se copia. Nada de pago ni de «uso personal».
+- **Candidatos, sin probar:** Towns and Towers (CC BY-NC-SA 4.0), ChoiceTheorem's Overhauled Village con Lithostitched, Integrated Villages con Supplementaries e Integrated API, BigCities y Castle Shift.
+- **Su gente es nuestra gente:** roles, memoria, voz, encargos y tratos funcionan en cualquiera de ellos, leyendo camas, puestos y puertas, no una lista de piezas.
+- **En ciudades, pocos con vida entera** y el resto con rutina simple, hasta que se les habla.
+
+**Interiores.** Se diseñan por cuarto, a mano. Repartir muebles sueltos por espacio libre es lo que los deja mal.
+1. Cada cuarto tiene un uso: entrar, cocinar y comer, dormir, guardar, trabajar. Una casa chica une dos.
+2. Primero el paso, de dos bloques; después los muebles, contra el muro y por grupos: fogón con despensa, mesa con sillas, cama con arcón.
+3. Nada tapa una puerta, una ventana, una escalera ni el puesto de trabajo. Nada suelto al medio.
+4. Se entiende quién vive ahí: oficio, familia y lugar.
+5. Se revisa caminando y con una foto de cada cuarto, no solo con una prueba de paso.
+
+Los mundos ya empezados reciben los interiores donde nadie tocó. Los pueblos nuevos nacen solo en terreno nuevo.
 
 ## Diez clases (orden para probar) · ramas · oculta
 1. Botánico de Ceniza (11): Sembrador / Guardafuego · 41 (vínculo ya en código)
