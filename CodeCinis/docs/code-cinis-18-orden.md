@@ -3,9 +3,33 @@ Aprobada por el autor el 02-01-2027. **No se construye todavía:** se retoma cua
 
 ## Qué entra y en qué orden
 Se construye en este orden y se publica junto, solo con su «publica». Texto completo: `code-cinis-18-manifiesto.md`.
-1. La veta, con la mesa, la compuerta y el reloj, y el ensayo donde todo se toca. 2. Memoria por región, refugios que se ayudan y estaciones propias. 3. El río perdido, con tres finales. 4. Paleomante. 5. Duelos y cartas. 6. Subclases, máscara por clase y unión de cada escondida. 7. Lucidez, cacería y luz de las cuevas.
+1. La veta, con la mesa, la compuerta y el reloj, y el ensayo donde todo se toca. 2. Memoria por región, refugios que se ayudan y estaciones, con Serene Seasons. 3. El río perdido, con tres finales. 4. Paleomante. 5. Duelos y cartas. 6. Subclases, máscara por clase y unión de cada escondida. 7. Lucidez, cacería y luz de las cuevas.
 Después: Resonante. En reserva: las nueve clases de «Reserva de diseño».
-Nada de esto exige mods nuevos. Si hay otros instalados, se aprovechan.
+
+## Los mods aprobados y para qué se usan
+Aprobados por el autor el 02-01-2027. Mandan sobre lo que el manifiesto integrado dejaba por confirmar.
+
+| Mod | Papel en la 18 |
+| --- | --- |
+| Serene Seasons | El calendario. Da la estación; nosotros, lo que cambia con ella |
+| Fossils and Archeology: Revival, MoreHitboxes | Fósiles, criaturas y etapas del Paleomante |
+| Alex's Mobs, Naturalist, Ecologics | Fauna por hábitat: depredadores, presas y rutas |
+| Ichthyology, Unusual Fish Mod, Upgrade Aquatic, Aquaculture | Peces y hallazgos que llevan al cauce |
+| Create, Botania | Rueda, compuerta y reserva del desvío |
+| Relics | Reliquias con portador y marca visible |
+| Presence Footsteps, Sound Physics Remastered | Oír dónde y sobre qué se pisa. El sigilo lo calcula el servidor |
+| Macaw's Bridges | Puentes. Cuentan como paso construido |
+| Blueprint, Lodestone | Bibliotecas de otros mods |
+
+Todo lo suyo entra en la tabla de materias por etiquetas y sonido. No se copian ni se cambian sus dibujos ni sus criaturas. Si falta uno, el juego abre y la misión se termina por otra vía.
+
+**Primero de todo, antes de construir:** abrir el juego con los 34 y estos, y revisar lo que se puede pisar:
+- Serene Seasons con los cultivos de nuestras aldeas, la nieve, la lluvia y los colores del pasto.
+- Presence Footsteps con nuestros sonidos y huellas.
+- Tres mods de peces y dos de fauna a la vez: cuántos nacen y si repiten especies. Naturalist saca animales de granja de sabanas y pantanos.
+- Fossils cerca de aldeas. Create con nuestra luz. Teclas repetidas. Cuadros antes y después.
+Ya abrieron juntos en la nube nueve: Botania, Create, Fossils, Lodestone, Macaw's Bridges, MoreHitboxes, Naturalist, Relics y Sound Physics. Los otros nueve no se han probado ahí.
+
 
 ## La regla viva, regla neurálgica
 Aprobado por el autor el 02-01-2027: la simulación de vecinos (Juego de la Vida) vale para todo el juego y para las partículas. Fuente: `code-cinis-18-vida-emergente.md`, páginas 2 a 14.
@@ -42,7 +66,7 @@ Aprobado por el autor el 02-01-2027: la simulación de vecinos (Juego de la Vida
 1. Botánico de Ceniza (11): Sembrador / Guardafuego · 41 (vínculo ya en código)
 2. Cazador de Sombras (14): Rastreador / Lúcido · 32 (ya)
 3. Campeón del Códice (5): Naturalista / Duelista · 33 (vínculo nuevo)
-4. Paleomante (nueva, fósiles propios; con Fossils usa también los suyos): Restauración / Necromancia fósil · 37 (nuevo)
+4. Paleomante (nueva, con los fósiles de Fossils; una huella propia de reserva si falta): Restauración / Necromancia fósil · 37 (nuevo)
 5. Invocador de Materia (7): Cantero / Portador · 38 (ya)
 6. Señor de los Elementos (4): Custodio / Convergente · 31 (nuevo). Acortar su inicio: hoy pide 6 biomas extremos.
 7. Tarotista (45): Astrólogo / Tahúr · 30 (nuevo)
