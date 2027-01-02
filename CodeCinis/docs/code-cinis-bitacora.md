@@ -1,6 +1,6 @@
 # Code Cinis: bitácora
 
-**Número 163, 01-01-2027. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
+**Número 164, 02-01-2027. Es la base.** Solo está lo aprobado y lo que viene. Lo anterior quedó guardado completo en la 123.
 
 - **Las reglas del juego y de trabajo** están en el manifiesto. Aquí no se repiten.
 - **El detalle de cada cosa** está en su documento, que se nombra entre paréntesis.
